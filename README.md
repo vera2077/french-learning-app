@@ -20,7 +20,7 @@ Passes 1-6C, Expansion Passes 1-4, the mastery slice and the full 30-unit CEFR e
 With the workspace SDK installed:
 
 ```powershell
-& 'C:\Users\melodi\hobby\.dotnet\dotnet.exe' build FrenchLearningApp.sln -v:minimal -nologo
+& 'C:\Users\{USERNAME}\hobby\.dotnet\dotnet.exe' build FrenchLearningApp.sln -v:minimal -nologo
 ```
 
 ## Run
