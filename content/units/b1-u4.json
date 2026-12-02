@@ -1,0 +1,3651 @@
+{
+  "id": "b1-u4",
+  "title": "Work and careers",
+  "description": "Apply for a job, describe experience and communicate politely in a B1 workplace.",
+  "canDo": [
+    "Understand the requirements in a short job advert.",
+    "Follow common questions in a job interview.",
+    "Describe past experience with a concrete result.",
+    "Make polite requests in a formal email.",
+    "Write a short, targeted cover letter.",
+    "Explain a job offer and its requirements to a friend."
+  ],
+  "lessons": [
+    {
+      "id": "b1-u4-l1",
+      "unitId": "b1-u4",
+      "title": "The job search",
+      "topic": "Finding a job",
+      "summary": "Learn to read a job advert and talk about the search.",
+      "objectives": [
+        "Name job-search documents.",
+        "Read the key requirements in an advert.",
+        "Say what you are looking for."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u4-l1-grammar-01",
+          "title": "Depuis with the present",
+          "explanation": "Use depuis with the present tense for an action that started in the past and continues.",
+          "examples": [
+            "Je cherche un emploi depuis mars.",
+            "Elle travaille ici depuis deux ans."
+          ]
+        },
+        {
+          "id": "b1-u4-l1-grammar-02",
+          "title": "Present tense for current search",
+          "explanation": "Use the present tense for current habits, needs and applications.",
+          "examples": [
+            "J'envoie des candidatures chaque semaine.",
+            "Je suis disponible dès lundi."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u4-l1-vocab-v01",
+          "french": "emploi",
+          "english": "job",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v01.mp3",
+          "exampleFrench": "Je cherche un emploi stable.",
+          "exampleEnglish": "I am looking for a stable job."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v02",
+          "french": "métier",
+          "english": "profession",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v02.mp3",
+          "exampleFrench": "Son métier est infirmier.",
+          "exampleEnglish": "His profession is nurse."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v03",
+          "french": "poste",
+          "english": "position",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v03.mp3",
+          "exampleFrench": "Ce poste est à temps plein.",
+          "exampleEnglish": "This position is full-time."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v04",
+          "french": "annonce",
+          "english": "advert",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v04.mp3",
+          "exampleFrench": "L'annonce paraît lundi.",
+          "exampleEnglish": "The advert appears on Monday."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v05",
+          "french": "candidature",
+          "english": "application",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v05.mp3",
+          "exampleFrench": "J'envoie ma candidature ce soir.",
+          "exampleEnglish": "I send my application tonight."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v06",
+          "french": "CV",
+          "english": "CV",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v06.mp3",
+          "exampleFrench": "Mon CV tient sur une page.",
+          "exampleEnglish": "My CV fits on one page."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v07",
+          "french": "lettre de motivation",
+          "english": "cover letter",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v07.mp3",
+          "exampleFrench": "La lettre de motivation explique mon intérêt.",
+          "exampleEnglish": "The cover letter explains my interest."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v08",
+          "french": "entretien",
+          "english": "interview",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v08.mp3",
+          "exampleFrench": "L'entretien dure quarante minutes.",
+          "exampleEnglish": "The interview lasts forty minutes."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v09",
+          "french": "recruteur",
+          "english": "recruiter",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v09.mp3",
+          "exampleFrench": "Le recruteur pose des questions précises.",
+          "exampleEnglish": "The recruiter asks precise questions."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v10",
+          "french": "entreprise",
+          "english": "company",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v10.mp3",
+          "exampleFrench": "L'entreprise compte cinquante salariés.",
+          "exampleEnglish": "The company has fifty employees."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v11",
+          "french": "salaire",
+          "english": "salary",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v11.mp3",
+          "exampleFrench": "Le salaire est indiqué dans l'annonce.",
+          "exampleEnglish": "The salary is stated in the advert."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v12",
+          "french": "horaire",
+          "english": "schedule",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v12.mp3",
+          "exampleFrench": "L'horaire est flexible.",
+          "exampleEnglish": "The schedule is flexible."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v13",
+          "french": "contrat",
+          "english": "contract",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v13.mp3",
+          "exampleFrench": "Le contrat commence en septembre.",
+          "exampleEnglish": "The contract starts in September."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v14",
+          "french": "compétence",
+          "english": "skill",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v14.mp3",
+          "exampleFrench": "Cette compétence est recherchée.",
+          "exampleEnglish": "This skill is sought after."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v15",
+          "french": "expérience",
+          "english": "experience",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v15.mp3",
+          "exampleFrench": "J'ai deux ans d'expérience.",
+          "exampleEnglish": "I have two years of experience."
+        },
+        {
+          "id": "b1-u4-l1-vocab-v16",
+          "french": "disponible",
+          "english": "available",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l1-vocab-v16.mp3",
+          "exampleFrench": "Je suis disponible dès lundi.",
+          "exampleEnglish": "I am available from Monday."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u4-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Read a job advert and prepare an application.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u4-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Lisez une annonce et repérez les informations utiles.",
+              "english": "Read an advert and find the useful information.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u4-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel emploi cherchez-vous ?",
+              "english": "What job are you looking for?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u4-l1-block-03",
+              "kind": "Explanation",
+              "title": "Depuis with the present",
+              "french": "Je cherche un emploi depuis mars.",
+              "english": "Use depuis with the present tense for an action that started in the past and continues.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l1-block-03.mp3"
+            },
+            {
+              "id": "b1-u4-l1-block-04",
+              "kind": "Explanation",
+              "title": "Present tense for current search",
+              "french": "J'envoie des candidatures chaque semaine.",
+              "english": "Use the present tense for current habits, needs and applications.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l1-block-04.mp3"
+            },
+            {
+              "id": "b1-u4-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je cherche un poste stable depuis deux mois. J'envoie mon CV et ma lettre de motivation.",
+              "english": "I have been looking for a stable position for two months. I send my CV and cover letter.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u4-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "L'entreprise cherche une personne disponible en septembre.",
+              "english": "The company is looking for a person available in September.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l1-block-06.mp3"
+            },
+            {
+              "id": "b1-u4-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Lisez l'annonce : poste à temps plein, deux ans d'expérience, permis exigé.",
+              "english": "Read the advert: full-time position, two years of experience, driving licence required.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l1-block-07.mp3"
+            },
+            {
+              "id": "b1-u4-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Dites quel poste vous cherchez et depuis quand.",
+              "english": "Say which position you are looking for and since when.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u4-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u4-l1-ex-mc-01",
+                "b1-u4-l1-ex-mc-02",
+                "b1-u4-l1-ex-fb-01",
+                "b1-u4-l1-ex-wo-01",
+                "b1-u4-l1-ex-tr-01",
+                "b1-u4-l1-ex-dict-01",
+                "b1-u4-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u4-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : l'annonce, le CV et la disponibilité.",
+              "english": "Today: the advert, the CV and availability.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u4-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « poste ».",
+          "french": "Je cherche un poste stable depuis deux mois. J'envoie mon CV et ma lettre de motivation.",
+          "options": [
+            "position",
+            "salary",
+            "interview",
+            "contract"
+          ],
+          "answer": "position",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un poste is a position or job.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "L'entreprise cherche une personne disponible en septembre.",
+          "options": [
+            "The company needs someone available in September.",
+            "The company needs someone available in October.",
+            "The company needs an intern in September.",
+            "The company needs a manager in October.",
+            "L'entreprise cherche une personne disponible en septembre."
+          ],
+          "answer": "L'entreprise cherche une personne disponible en septembre.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear cherche une personne disponible en septembre.",
+          "audioFile": "media/audio/b1-u4-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u4-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of depuis or a present-tense verb.",
+          "french": "Je cherche un emploi ___ mars.",
+          "options": [
+            "depuis",
+            "pour",
+            "pendant",
+            "dans"
+          ],
+          "answer": "depuis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Depuis marks the starting point of an ongoing search.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I am sending my application today'.",
+          "french": null,
+          "options": null,
+          "answer": "J'envoie ma candidature aujourd'hui",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'envoie",
+            "ma",
+            "candidature",
+            "aujourd'hui"
+          ],
+          "explanation": "J'envoie, then ma candidature, then aujourd'hui.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je cherche un poste depuis deux mois.",
+          "options": null,
+          "answer": "I have been looking for a position for two months.",
+          "acceptableAnswers": [
+            "I have been looking for a position for two months",
+            "I have been looking for a job for two months"
+          ],
+          "tokens": null,
+          "explanation": "Depuis with the present becomes 'have been ... for' in English.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "L'entreprise cherche une personne disponible en septembre.",
+          "acceptableAnswers": [
+            "L'entreprise cherche une personne disponible en septembre"
+          ],
+          "tokens": null,
+          "explanation": "The company is looking for a person available in September.",
+          "audioFile": "media/audio/b1-u4-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u4-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences about the job you are looking for. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je cherche un poste stable depuis deux mois. J'envoie mon CV et ma lettre de motivation.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use depuis and the present tense.",
+          "audioFile": null,
+          "checklist": [
+            "I named the job.",
+            "I said how long I have been looking.",
+            "I said when I am available."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u4-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je cherche un poste stable depuis deux mois. J'envoie mon CV et ma lettre de motivation.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u4-l1-block-05"
+        },
+        {
+          "id": "b1-u4-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Dites quel poste vous cherchez et depuis quand.",
+          "englishGuidance": "Say which position you are looking for and since when.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u4-l2",
+      "unitId": "b1-u4",
+      "title": "Experience",
+      "topic": "Talking about experience",
+      "summary": "Describe past work and study experience clearly.",
+      "objectives": [
+        "Use the passé composé for completed experience.",
+        "Describe tasks and results.",
+        "Give a concrete example."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u4-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u4-l2-grammar-01",
+          "title": "Passé composé for experience",
+          "explanation": "Use the passé composé for completed actions with a result in the present.",
+          "examples": [
+            "J'ai travaillé deux ans dans une équipe.",
+            "Elle a organisé un projet court."
+          ]
+        },
+        {
+          "id": "b1-u4-l2-grammar-02",
+          "title": "Imparfait for background",
+          "explanation": "Use the imparfait for context, habits and ongoing situations in the past.",
+          "examples": [
+            "Quand j'étais stagiaire, je répondais aux clients."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u4-l2-vocab-v01",
+          "french": "stage",
+          "english": "internship",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v01.mp3",
+          "exampleFrench": "J'ai fait un stage à Lyon.",
+          "exampleEnglish": "I did an internship in Lyon."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v02",
+          "french": "responsable",
+          "english": "manager",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v02.mp3",
+          "exampleFrench": "Ma responsable m'a formé.",
+          "exampleEnglish": "My manager trained me."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v03",
+          "french": "équipe",
+          "english": "team",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v03.mp3",
+          "exampleFrench": "L'équipe travaille bien ensemble.",
+          "exampleEnglish": "The team works well together."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v04",
+          "french": "projet",
+          "english": "project",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v04.mp3",
+          "exampleFrench": "J'ai mené un projet court.",
+          "exampleEnglish": "I led a short project."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v05",
+          "french": "réalisation",
+          "english": "achievement",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v05.mp3",
+          "exampleFrench": "Ma principale réalisation est ce service.",
+          "exampleEnglish": "My main achievement is this service."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v06",
+          "french": "mission",
+          "english": "task",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v06.mp3",
+          "exampleFrench": "Ma mission était d'accueillir les clients.",
+          "exampleEnglish": "My task was to welcome clients."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v07",
+          "french": "client",
+          "english": "client",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v07.mp3",
+          "exampleFrench": "Le client a apprécié la réponse.",
+          "exampleEnglish": "The client appreciated the answer."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v08",
+          "french": "délai",
+          "english": "deadline",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v08.mp3",
+          "exampleFrench": "J'ai respecté le délai.",
+          "exampleEnglish": "I met the deadline."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v09",
+          "french": "qualité",
+          "english": "quality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v09.mp3",
+          "exampleFrench": "La qualité du travail compte.",
+          "exampleEnglish": "The quality of the work matters."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v10",
+          "french": "organiser",
+          "english": "to organise",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v10.mp3",
+          "exampleFrench": "J'organise mon travail chaque matin.",
+          "exampleEnglish": "I organise my work every morning."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v11",
+          "french": "gérer",
+          "english": "to manage",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v11.mp3",
+          "exampleFrench": "Elle gère plusieurs dossiers.",
+          "exampleEnglish": "She manages several files."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v12",
+          "french": "collaborer",
+          "english": "to collaborate",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v12.mp3",
+          "exampleFrench": "Nous collaborons avec une autre équipe.",
+          "exampleEnglish": "We collaborate with another team."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v13",
+          "french": "former",
+          "english": "to train",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v13.mp3",
+          "exampleFrench": "J'ai formé deux nouveaux collègues.",
+          "exampleEnglish": "I trained two new colleagues."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v14",
+          "french": "bilan",
+          "english": "review",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v14.mp3",
+          "exampleFrench": "Je fais le bilan de mon stage.",
+          "exampleEnglish": "I review my internship."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v15",
+          "french": "référence",
+          "english": "reference",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v15.mp3",
+          "exampleFrench": "Mon ancien responsable peut servir de référence.",
+          "exampleEnglish": "My former manager can provide a reference."
+        },
+        {
+          "id": "b1-u4-l2-vocab-v16",
+          "french": "ancien",
+          "english": "former",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l2-vocab-v16.mp3",
+          "exampleFrench": "Mon ancien poste était plus calme.",
+          "exampleEnglish": "My former position was calmer."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u4-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Describe experience with tasks and results.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u4-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Décrivez une expérience passée avec un exemple concret.",
+              "english": "Describe a past experience with a concrete example.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u4-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle expérience vous a le plus appris ?",
+              "english": "Which experience taught you the most?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u4-l2-block-03",
+              "kind": "Explanation",
+              "title": "Passé composé for experience",
+              "french": "J'ai travaillé deux ans dans une équipe.",
+              "english": "Use the passé composé for completed actions with a result in the present.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l2-block-03.mp3"
+            },
+            {
+              "id": "b1-u4-l2-block-04",
+              "kind": "Explanation",
+              "title": "Imparfait for background",
+              "french": "Quand j'étais stagiaire, je répondais aux clients.",
+              "english": "Use the imparfait for context, habits and ongoing situations in the past.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l2-block-04.mp3"
+            },
+            {
+              "id": "b1-u4-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "J'ai fait un stage dans une petite entreprise. Je répondais aux clients et je gérais les dossiers.",
+              "english": "I did an internship in a small company. I answered clients and managed files.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u4-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Pendant mon stage, j'ai formé deux nouveaux collègues.",
+              "english": "During my internship, I trained two new colleagues.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l2-block-06.mp3"
+            },
+            {
+              "id": "b1-u4-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Décrivez une mission : le contexte, votre action et le résultat.",
+              "english": "Describe a task: the context, your action and the result.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l2-block-07.mp3"
+            },
+            {
+              "id": "b1-u4-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Racontez une expérience avec un résultat mesurable.",
+              "english": "Tell about one experience with a measurable result.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u4-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u4-l2-ex-mc-01",
+                "b1-u4-l2-ex-mc-02",
+                "b1-u4-l2-ex-fb-01",
+                "b1-u4-l2-ex-wo-01",
+                "b1-u4-l2-ex-tr-01",
+                "b1-u4-l2-ex-dict-01",
+                "b1-u4-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u4-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le passé composé, l'imparfait et les résultats.",
+              "english": "Today: passé composé, imparfait and results.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u4-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « stage ».",
+          "french": "J'ai fait un stage dans une petite entreprise. Je répondais aux clients et je gérais les dossiers.",
+          "options": [
+            "internship",
+            "salary",
+            "manager",
+            "deadline"
+          ],
+          "answer": "internship",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un stage is an internship.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Pendant mon stage, j'ai formé deux nouveaux collègues.",
+          "options": [
+            "I trained two new colleagues during my internship.",
+            "I met two new clients during my internship.",
+            "I trained two new colleagues after my interview.",
+            "I managed two new projects during my internship.",
+            "Pendant mon stage, j'ai formé deux nouveaux collègues."
+          ],
+          "answer": "Pendant mon stage, j'ai formé deux nouveaux collègues.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear j'ai formé deux nouveaux collègues.",
+          "audioFile": "media/audio/b1-u4-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u4-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct passé composé form.",
+          "french": "J'___ un stage dans une petite entreprise.",
+          "options": [
+            "ai fait",
+            "suis fait",
+            "ai fais",
+            "fais"
+          ],
+          "answer": "ai fait",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Faire uses avoir: j'ai fait.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I managed several files'.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai géré plusieurs dossiers",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "géré",
+            "plusieurs",
+            "dossiers"
+          ],
+          "explanation": "J'ai géré, then plusieurs dossiers.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "J'ai formé deux nouveaux collègues.",
+          "options": null,
+          "answer": "I trained two new colleagues.",
+          "acceptableAnswers": [
+            "I trained two new colleagues"
+          ],
+          "tokens": null,
+          "explanation": "The passé composé describes a completed action.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Pendant mon stage, j'ai formé deux nouveaux collègues.",
+          "acceptableAnswers": [
+            "Pendant mon stage, j'ai formé deux nouveaux collègues"
+          ],
+          "tokens": null,
+          "explanation": "During my internship, I trained two new colleagues.",
+          "audioFile": "media/audio/b1-u4-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u4-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short paragraph about one experience with a result. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai fait un stage dans une petite entreprise. Je répondais aux clients et je gérais les dossiers.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the passé composé for actions and the imparfait for background.",
+          "audioFile": null,
+          "checklist": [
+            "I gave the context.",
+            "I named my action.",
+            "I stated a result."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u4-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "J'ai fait un stage dans une petite entreprise. Je répondais aux clients et je gérais les dossiers.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u4-l2-block-05"
+        },
+        {
+          "id": "b1-u4-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Racontez une expérience avec un résultat mesurable.",
+          "englishGuidance": "Tell about one experience with a measurable result.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u4-l3",
+      "unitId": "b1-u4",
+      "title": "Polite requests",
+      "topic": "Writing politely",
+      "summary": "Make polite requests in emails and interviews.",
+      "objectives": [
+        "Use the conditional for politeness.",
+        "Write a short formal email.",
+        "Close with an appropriate formula."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u4-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u4-l3-grammar-01",
+          "title": "Conditional of politeness",
+          "explanation": "Use the conditional to soften a request.",
+          "examples": [
+            "Pourriez-vous me confirmer la date ?",
+            "J'aimerais obtenir un entretien."
+          ]
+        },
+        {
+          "id": "b1-u4-l3-grammar-02",
+          "title": "Formal email frames",
+          "explanation": "Open with je me permets de vous écrire and close with cordialement.",
+          "examples": [
+            "Je me permets de vous écrire au sujet du poste.",
+            "Dans l'attente de votre réponse, cordialement."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u4-l3-vocab-v01",
+          "french": "pourriez-vous",
+          "english": "could you",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v01.mp3",
+          "exampleFrench": "Pourriez-vous me confirmer l'horaire ?",
+          "exampleEnglish": "Could you confirm the schedule for me?"
+        },
+        {
+          "id": "b1-u4-l3-vocab-v02",
+          "french": "auriez-vous",
+          "english": "would you have",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v02.mp3",
+          "exampleFrench": "Auriez-vous un moment cette semaine ?",
+          "exampleEnglish": "Would you have a moment this week?"
+        },
+        {
+          "id": "b1-u4-l3-vocab-v03",
+          "french": "je voudrais",
+          "english": "I would like",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v03.mp3",
+          "exampleFrench": "Je voudrais poser ma candidature.",
+          "exampleEnglish": "I would like to apply."
+        },
+        {
+          "id": "b1-u4-l3-vocab-v04",
+          "french": "serait-il possible",
+          "english": "would it be possible",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v04.mp3",
+          "exampleFrench": "Serait-il possible de décaler l'entretien ?",
+          "exampleEnglish": "Would it be possible to move the interview?"
+        },
+        {
+          "id": "b1-u4-l3-vocab-v05",
+          "french": "je me permets",
+          "english": "I take the liberty",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v05.mp3",
+          "exampleFrench": "Je me permets de vous écrire.",
+          "exampleEnglish": "I take the liberty of writing to you."
+        },
+        {
+          "id": "b1-u4-l3-vocab-v06",
+          "french": "cordialement",
+          "english": "kind regards",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v06.mp3",
+          "exampleFrench": "Cordialement, Marie Dupont.",
+          "exampleEnglish": "Kind regards, Marie Dupont."
+        },
+        {
+          "id": "b1-u4-l3-vocab-v07",
+          "french": "bien à vous",
+          "english": "best wishes",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v07.mp3",
+          "exampleFrench": "Bien à vous, et merci encore.",
+          "exampleEnglish": "Best wishes, and thank you again."
+        },
+        {
+          "id": "b1-u4-l3-vocab-v08",
+          "french": "je vous prie",
+          "english": "I beg you",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v08.mp3",
+          "exampleFrench": "Je vous prie de m'excuser.",
+          "exampleEnglish": "I beg your pardon."
+        },
+        {
+          "id": "b1-u4-l3-vocab-v09",
+          "french": "seriez-vous",
+          "english": "would you be",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v09.mp3",
+          "exampleFrench": "Seriez-vous disponible vendredi ?",
+          "exampleEnglish": "Would you be available on Friday?"
+        },
+        {
+          "id": "b1-u4-l3-vocab-v10",
+          "french": "aimerais",
+          "english": "would like",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v10.mp3",
+          "exampleFrench": "J'aimerais en savoir plus.",
+          "exampleEnglish": "I would like to know more."
+        },
+        {
+          "id": "b1-u4-l3-vocab-v11",
+          "french": "souhaiterais",
+          "english": "would wish",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v11.mp3",
+          "exampleFrench": "Je souhaiterais un entretien.",
+          "exampleEnglish": "I would like an interview."
+        },
+        {
+          "id": "b1-u4-l3-vocab-v12",
+          "french": "me transmettre",
+          "english": "to send me",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v12.mp3",
+          "exampleFrench": "Pourriez-vous me transmettre le dossier ?",
+          "exampleEnglish": "Could you send me the file?"
+        },
+        {
+          "id": "b1-u4-l3-vocab-v13",
+          "french": "me confirmer",
+          "english": "to confirm to me",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v13.mp3",
+          "exampleFrench": "Merci de me confirmer la date.",
+          "exampleEnglish": "Please confirm the date to me."
+        },
+        {
+          "id": "b1-u4-l3-vocab-v14",
+          "french": "à votre convenance",
+          "english": "at your convenience",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v14.mp3",
+          "exampleFrench": "Appelez-moi à votre convenance.",
+          "exampleEnglish": "Call me at your convenience."
+        },
+        {
+          "id": "b1-u4-l3-vocab-v15",
+          "french": "dans l'attente",
+          "english": "awaiting",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v15.mp3",
+          "exampleFrench": "Dans l'attente de votre réponse, je vous remercie.",
+          "exampleEnglish": "Awaiting your reply, thank you."
+        },
+        {
+          "id": "b1-u4-l3-vocab-v16",
+          "french": "pièce jointe",
+          "english": "attachment",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l3-vocab-v16.mp3",
+          "exampleFrench": "Vous trouverez mon CV en pièce jointe.",
+          "exampleEnglish": "You will find my CV attached."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u4-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Use the conditional to write a polite request.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u4-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Écrivez un e-mail poli pour demander une information.",
+              "english": "Write a polite email to ask for information.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u4-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Comment demandez-vous un rendez-vous poliment ?",
+              "english": "How do you ask for an appointment politely?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u4-l3-block-03",
+              "kind": "Explanation",
+              "title": "Conditional of politeness",
+              "french": "Pourriez-vous me confirmer la date ?",
+              "english": "Use the conditional to soften a request.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l3-block-03.mp3"
+            },
+            {
+              "id": "b1-u4-l3-block-04",
+              "kind": "Explanation",
+              "title": "Formal email frames",
+              "french": "Je me permets de vous écrire au sujet du poste.",
+              "english": "Open with je me permets de vous écrire and close with cordialement.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l3-block-04.mp3"
+            },
+            {
+              "id": "b1-u4-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Bonjour, je me permets de vous écrire. Pourriez-vous me confirmer l'horaire de l'entretien ? Cordialement.",
+              "english": "Hello, I take the liberty of writing. Could you confirm the interview time? Kind regards.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u4-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Serait-il possible de décaler l'entretien à vendredi ?",
+              "english": "Would it be possible to move the interview to Friday?",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l3-block-06.mp3"
+            },
+            {
+              "id": "b1-u4-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Transformez la demande directe en demande polie.",
+              "english": "Turn the direct request into a polite one.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l3-block-07.mp3"
+            },
+            {
+              "id": "b1-u4-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Demandez poliment une précision sur le poste.",
+              "english": "Politely ask for one detail about the position.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u4-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u4-l3-ex-mc-01",
+                "b1-u4-l3-ex-mc-02",
+                "b1-u4-l3-ex-fb-01",
+                "b1-u4-l3-ex-wo-01",
+                "b1-u4-l3-ex-tr-01",
+                "b1-u4-l3-ex-dict-01",
+                "b1-u4-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u4-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : pourriez-vous, auriez-vous et les formules.",
+              "english": "Today: could you, would you have, and closing formulas.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u4-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « pourriez-vous ».",
+          "french": "Bonjour, je me permets de vous écrire. Pourriez-vous me confirmer l'horaire de l'entretien ? Cordialement.",
+          "options": [
+            "could you",
+            "I would like",
+            "kind regards",
+            "attached"
+          ],
+          "answer": "could you",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Pourriez-vous is a polite way to ask 'could you'.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Serait-il possible de décaler l'entretien à vendredi ?",
+          "options": [
+            "Could the interview be moved to Friday?",
+            "Could the interview be cancelled on Friday?",
+            "Could the offer be sent on Friday?",
+            "Could the meeting start on Friday?",
+            "Serait-il possible de décaler l'entretien à vendredi ?"
+          ],
+          "answer": "Serait-il possible de décaler l'entretien à vendredi ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear serait-il possible de décaler l'entretien.",
+          "audioFile": "media/audio/b1-u4-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u4-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the polite conditional form.",
+          "french": "___ me confirmer la date ?",
+          "options": [
+            "Pourriez-vous",
+            "Pouvez",
+            "Pourrez",
+            "Pouviez"
+          ],
+          "answer": "Pourriez-vous",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The conditional pourriez softens the request.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I would like to apply'.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais poser ma candidature",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "poser",
+            "ma",
+            "candidature"
+          ],
+          "explanation": "Je voudrais, then poser ma candidature.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Serait-il possible de décaler l'entretien ?",
+          "options": null,
+          "answer": "Would it be possible to move the interview?",
+          "acceptableAnswers": [
+            "Would it be possible to move the interview",
+            "Would it be possible to postpone the interview"
+          ],
+          "tokens": null,
+          "explanation": "Serait-il possible is a polite conditional question.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je me permets de vous écrire au sujet du poste.",
+          "acceptableAnswers": [
+            "Je me permets de vous écrire au sujet du poste"
+          ],
+          "tokens": null,
+          "explanation": "I take the liberty of writing to you about the position.",
+          "audioFile": "media/audio/b1-u4-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u4-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a four-line polite email asking to confirm an interview time. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je me permets de vous écrire. Pourriez-vous me confirmer l'horaire de l'entretien ? Cordialement.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use pourriez-vous and a formal closing.",
+          "audioFile": null,
+          "checklist": [
+            "I used a polite opening.",
+            "I made one clear request.",
+            "I used a conditional.",
+            "I closed appropriately."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u4-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Bonjour, je me permets de vous écrire. Pourriez-vous me confirmer l'horaire de l'entretien ? Cordialement.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u4-l3-block-05"
+        },
+        {
+          "id": "b1-u4-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Demandez poliment une précision sur le poste.",
+          "englishGuidance": "Politely ask for one detail about the position.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u4-l4",
+      "unitId": "b1-u4",
+      "title": "The interview",
+      "topic": "Interview skills",
+      "summary": "Answer common interview questions with clear examples.",
+      "objectives": [
+        "Understand common interview questions.",
+        "Give a structured answer.",
+        "Ask one useful question."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u4-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u4-l4-grammar-01",
+          "title": "Question forms",
+          "explanation": "Use inversion or est-ce que for polite interview questions.",
+          "examples": [
+            "Pouvez-vous décrire votre parcours ?",
+            "Qu'est-ce qui vous motive ?"
+          ]
+        },
+        {
+          "id": "b1-u4-l4-grammar-02",
+          "title": "Structured answers",
+          "explanation": "Use situation, action, result to keep an answer clear.",
+          "examples": [
+            "La situation demandait une décision rapide. J'ai organisé l'équipe et le résultat a été positif."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u4-l4-vocab-v01",
+          "french": "parcours",
+          "english": "background",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v01.mp3",
+          "exampleFrench": "Pouvez-vous décrire votre parcours ?",
+          "exampleEnglish": "Can you describe your background?"
+        },
+        {
+          "id": "b1-u4-l4-vocab-v02",
+          "french": "motivation",
+          "english": "motivation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v02.mp3",
+          "exampleFrench": "Ma motivation vient du contact humain.",
+          "exampleEnglish": "My motivation comes from human contact."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v03",
+          "french": "point fort",
+          "english": "strength",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v03.mp3",
+          "exampleFrench": "Mon point fort est l'organisation.",
+          "exampleEnglish": "My strength is organisation."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v04",
+          "french": "point faible",
+          "english": "weakness",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v04.mp3",
+          "exampleFrench": "Mon point faible est l'impatience.",
+          "exampleEnglish": "My weakness is impatience."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v05",
+          "french": "exemple",
+          "english": "example",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v05.mp3",
+          "exampleFrench": "Je peux donner un exemple concret.",
+          "exampleEnglish": "I can give a concrete example."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v06",
+          "french": "situation",
+          "english": "situation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v06.mp3",
+          "exampleFrench": "La situation demandait une décision rapide.",
+          "exampleEnglish": "The situation required a quick decision."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v07",
+          "french": "résultat",
+          "english": "result",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v07.mp3",
+          "exampleFrench": "Le résultat a été positif.",
+          "exampleEnglish": "The result was positive."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v08",
+          "french": "disponibilité",
+          "english": "availability",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v08.mp3",
+          "exampleFrench": "Ma disponibilité commence en octobre.",
+          "exampleEnglish": "My availability starts in October."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v09",
+          "french": "prétention",
+          "english": "expectation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v09.mp3",
+          "exampleFrench": "Quelle est votre prétention salariale ?",
+          "exampleEnglish": "What is your salary expectation?"
+        },
+        {
+          "id": "b1-u4-l4-vocab-v10",
+          "french": "question",
+          "english": "question",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v10.mp3",
+          "exampleFrench": "J'ai une question sur l'équipe.",
+          "exampleEnglish": "I have a question about the team."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v11",
+          "french": "remercier",
+          "english": "to thank",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v11.mp3",
+          "exampleFrench": "Je vous remercie pour cet entretien.",
+          "exampleEnglish": "I thank you for this interview."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v12",
+          "french": "écoute",
+          "english": "listening",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v12.mp3",
+          "exampleFrench": "L'écoute active aide à répondre.",
+          "exampleEnglish": "Active listening helps you answer."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v13",
+          "french": "clair",
+          "english": "clear",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v13.mp3",
+          "exampleFrench": "Donnez une réponse claire et courte.",
+          "exampleEnglish": "Give a clear, short answer."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v14",
+          "french": "concret",
+          "english": "concrete",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v14.mp3",
+          "exampleFrench": "Un exemple concret vaut mieux qu'un slogan.",
+          "exampleEnglish": "A concrete example is better than a slogan."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v15",
+          "french": "confiance",
+          "english": "confidence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v15.mp3",
+          "exampleFrench": "Parlez de vous avec confiance.",
+          "exampleEnglish": "Talk about yourself with confidence."
+        },
+        {
+          "id": "b1-u4-l4-vocab-v16",
+          "french": "suivre",
+          "english": "to follow",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l4-vocab-v16.mp3",
+          "exampleFrench": "J'ai suivi une formation interne.",
+          "exampleEnglish": "I followed internal training."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u4-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Answer interview questions with concrete examples.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u4-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Répondez à trois questions d'entretien avec des exemples.",
+              "english": "Answer three interview questions with examples.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u4-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle question d'entretien vous stresse le plus ?",
+              "english": "Which interview question stresses you most?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u4-l4-block-03",
+              "kind": "Explanation",
+              "title": "Question forms",
+              "french": "Pouvez-vous décrire votre parcours ?",
+              "english": "Use inversion or est-ce que for polite interview questions.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l4-block-03.mp3"
+            },
+            {
+              "id": "b1-u4-l4-block-04",
+              "kind": "Explanation",
+              "title": "Structured answers",
+              "french": "La situation demandait une décision rapide. J'ai organisé l'équipe et le résultat a été positif.",
+              "english": "Use situation, action, result to keep an answer clear.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l4-block-04.mp3"
+            },
+            {
+              "id": "b1-u4-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Mon point fort est l'organisation. Par exemple, j'ai géré trois projets en même temps.",
+              "english": "My strength is organisation. For example, I managed three projects at once.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u4-l4-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Pouvez-vous donner un exemple concret ?",
+              "english": "Can you give a concrete example?",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l4-block-06.mp3"
+            },
+            {
+              "id": "b1-u4-l4-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Répondez à la question avec la structure situation-action-résultat.",
+              "english": "Answer the question with situation-action-result.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l4-block-07.mp3"
+            },
+            {
+              "id": "b1-u4-l4-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez votre point fort avec un exemple.",
+              "english": "Present your strength with an example.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l4-block-08.mp3"
+            },
+            {
+              "id": "b1-u4-l4-block-11",
+              "kind": "Dialogue",
+              "title": "At the interview",
+              "french": "— Bonjour, asseyez-vous. Parlez-moi de votre expérience.\n— J'ai travaillé deux ans comme assistante. J'organisais les dossiers et j'accueillais les clients.\n— Pouvez-vous donner un exemple concret ?\n— Lors d'un salon, j'ai coordonné trois stands et respecté tous les délais.",
+              "english": "— Hello, please sit down. Tell me about your experience.\n— I worked for two years as an assistant. I organised files and welcomed clients.\n— Can you give a concrete example?\n— At a trade fair, I coordinated three stands and met every deadline.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u4-l4-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u4-l4-ex-mc-01",
+                "b1-u4-l4-ex-mc-02",
+                "b1-u4-l4-ex-fb-01",
+                "b1-u4-l4-ex-wo-01",
+                "b1-u4-l4-ex-tr-01",
+                "b1-u4-l4-ex-dict-01",
+                "b1-u4-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u4-l4-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les questions, les exemples et la confiance.",
+              "english": "Today: questions, examples and confidence.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u4-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « parcours ».",
+          "french": "Mon point fort est l'organisation. Par exemple, j'ai géré trois projets en même temps.",
+          "options": [
+            "background",
+            "salary",
+            "deadline",
+            "contract"
+          ],
+          "answer": "background",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le parcours is your background or career path.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Pouvez-vous donner un exemple concret ?",
+          "options": [
+            "Can you give a concrete example?",
+            "Can you give a salary expectation?",
+            "Can you describe the company?",
+            "Can you start on Monday?",
+            "Pouvez-vous donner un exemple concret ?"
+          ],
+          "answer": "Pouvez-vous donner un exemple concret ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear un exemple concret.",
+          "audioFile": "media/audio/b1-u4-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u4-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the interview question.",
+          "french": "Pouvez-vous décrire votre ___ ?",
+          "options": [
+            "parcours",
+            "salaire",
+            "bureau",
+            "délai"
+          ],
+          "answer": "parcours",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Parcours is the usual word for professional background.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I can give a concrete example'.",
+          "french": null,
+          "options": null,
+          "answer": "Je peux donner un exemple concret",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "peux",
+            "donner",
+            "un",
+            "exemple",
+            "concret"
+          ],
+          "explanation": "Je peux, then donner, then un exemple concret.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Mon point fort est l'organisation.",
+          "options": null,
+          "answer": "My strength is organisation.",
+          "acceptableAnswers": [
+            "My strength is organisation",
+            "My strong point is organisation"
+          ],
+          "tokens": null,
+          "explanation": "Point fort means strength.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Pouvez-vous donner un exemple concret ?",
+          "acceptableAnswers": [
+            "Pouvez-vous donner un exemple concret "
+          ],
+          "tokens": null,
+          "explanation": "Can you give a concrete example?",
+          "audioFile": "media/audio/b1-u4-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u4-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write answers to two interview questions using situation-action-result. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Mon point fort est l'organisation. Par exemple, j'ai géré trois projets en même temps.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keep each answer short and structured.",
+          "audioFile": null,
+          "checklist": [
+            "I answered the question directly.",
+            "I gave a concrete example.",
+            "I stated a result."
+          ]
+        },
+        {
+          "id": "b1-u4-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the answer that gives the concrete example the interviewer asks for.",
+          "french": "— Pouvez-vous donner un exemple ?\n— ___",
+          "options": [
+            "Bien sûr, lors d'un salon j'ai coordonné trois stands.",
+            "Je suis disponible vendredi.",
+            "Merci beaucoup, madame.",
+            "Oui, je m'appelle Lina."
+          ],
+          "answer": "Bien sûr, lors d'un salon j'ai coordonné trois stands.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The formal interview register calls for a concrete example, so the answer gives a specific situation and result.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u4-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Mon point fort est l'organisation. Par exemple, j'ai géré trois projets en même temps.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u4-l4-block-05"
+        },
+        {
+          "id": "b1-u4-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez votre point fort avec un exemple.",
+          "englishGuidance": "Present your strength with an example.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u4-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "poste / peste",
+          "french": "le poste / la peste",
+          "englishGuidance": "Hear the rounded /o/ in poste and the open /ɛ/ in peste.",
+          "checklist": [
+            "I heard the difference.",
+            "I said both clearly.",
+            "I used poste in a sentence."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u4-l4-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Situation, action, result",
+          "french": "Situation : un salon chargé. Action : j'ai coordonné trois stands. Résultat : tous les délais ont été respectés.",
+          "englishGuidance": "Group each label with its phrase and stress the result.",
+          "checklist": [
+            "I grouped the three parts.",
+            "I stressed the result.",
+            "I kept a calm, professional rhythm."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u4-l5",
+      "unitId": "b1-u4",
+      "title": "The cover letter",
+      "topic": "Writing a cover letter",
+      "summary": "Write a short, specific cover letter for a real advert.",
+      "objectives": [
+        "Identify the advert's key requirements.",
+        "Match experience to requirements.",
+        "Write a clear closing request."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u4-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u4-l5-grammar-01",
+          "title": "Formal letter structure",
+          "explanation": "Use an object line, a polite opening, two body paragraphs and a closing formula.",
+          "examples": [
+            "Objet : candidature au poste d'assistant.",
+            "Madame, Monsieur, je vous adresse ma candidature."
+          ]
+        },
+        {
+          "id": "b1-u4-l5-grammar-02",
+          "title": "Connecting evidence",
+          "explanation": "Use parce que, puisque and grâce à to link experience to requirements.",
+          "examples": [
+            "Je réponds à cette exigence parce que j'ai géré un projet similaire."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u4-l5-vocab-v01",
+          "french": "objet",
+          "english": "subject",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v01.mp3",
+          "exampleFrench": "L'objet de la lettre est clair.",
+          "exampleEnglish": "The subject of the letter is clear."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v02",
+          "french": "madame",
+          "english": "madam",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v02.mp3",
+          "exampleFrench": "Madame, je vous écris au sujet du poste.",
+          "exampleEnglish": "Madam, I am writing about the position."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v03",
+          "french": "monsieur",
+          "english": "sir",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v03.mp3",
+          "exampleFrench": "Monsieur, veuillez trouver ma candidature.",
+          "exampleEnglish": "Sir, please find my application."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v04",
+          "french": "présenter",
+          "english": "to present",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v04.mp3",
+          "exampleFrench": "Je présente mon expérience en deux paragraphes.",
+          "exampleEnglish": "I present my experience in two paragraphs."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v05",
+          "french": "expliquer",
+          "english": "to explain",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v05.mp3",
+          "exampleFrench": "J'explique pourquoi ce poste m'intéresse.",
+          "exampleEnglish": "I explain why this position interests me."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v06",
+          "french": "démontrer",
+          "english": "to demonstrate",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v06.mp3",
+          "exampleFrench": "Je démontre ma capacité avec un exemple.",
+          "exampleEnglish": "I demonstrate my ability with an example."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v07",
+          "french": "conclure",
+          "english": "to conclude",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v07.mp3",
+          "exampleFrench": "Je conclus en proposant un entretien.",
+          "exampleEnglish": "I conclude by proposing an interview."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v08",
+          "french": "formule",
+          "english": "phrase",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v08.mp3",
+          "exampleFrench": "La formule de politesse reste simple.",
+          "exampleEnglish": "The polite phrase remains simple."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v09",
+          "french": "ci-joint",
+          "english": "attached",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v09.mp3",
+          "exampleFrench": "Ci-joint mon CV et mes références.",
+          "exampleEnglish": "Attached are my CV and references."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v10",
+          "french": "poste",
+          "english": "position",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v10.mp3",
+          "exampleFrench": "Le poste correspond à mon profil.",
+          "exampleEnglish": "The position matches my profile."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v11",
+          "french": "profil",
+          "english": "profile",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v11.mp3",
+          "exampleFrench": "Votre profil nous intéresse.",
+          "exampleEnglish": "Your profile interests us."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v12",
+          "french": "candidature spontanée",
+          "english": "speculative application",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v12.mp3",
+          "exampleFrench": "J'envoie une candidature spontanée.",
+          "exampleEnglish": "I send a speculative application."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v13",
+          "french": "réponse",
+          "english": "reply",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v13.mp3",
+          "exampleFrench": "J'attends votre réponse avec intérêt.",
+          "exampleEnglish": "I look forward to your reply."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v14",
+          "french": "entretien",
+          "english": "interview",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v14.mp3",
+          "exampleFrench": "Je serais heureux d'obtenir un entretien.",
+          "exampleEnglish": "I would be happy to obtain an interview."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v15",
+          "french": "signature",
+          "english": "signature",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v15.mp3",
+          "exampleFrench": "La signature termine la lettre.",
+          "exampleEnglish": "The signature ends the letter."
+        },
+        {
+          "id": "b1-u4-l5-vocab-v16",
+          "french": "convaincre",
+          "english": "to convince",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l5-vocab-v16.mp3",
+          "exampleFrench": "La lettre doit convaincre sans exagérer.",
+          "exampleEnglish": "The letter must convince without exaggerating."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u4-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Write a targeted cover letter.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u4-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Rédigez une lettre de motivation courte et précise.",
+              "english": "Write a short, precise cover letter.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u4-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Que doit contenir une bonne lettre de motivation ?",
+              "english": "What should a good cover letter contain?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u4-l5-block-03",
+              "kind": "Explanation",
+              "title": "Formal letter structure",
+              "french": "Objet : candidature au poste d'assistant.",
+              "english": "Use an object line, a polite opening, two body paragraphs and a closing formula.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l5-block-03.mp3"
+            },
+            {
+              "id": "b1-u4-l5-block-04",
+              "kind": "Explanation",
+              "title": "Connecting evidence",
+              "french": "Je réponds à cette exigence parce que j'ai géré un projet similaire.",
+              "english": "Use parce que, puisque and grâce à to link experience to requirements.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l5-block-04.mp3"
+            },
+            {
+              "id": "b1-u4-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Objet : candidature au poste d'assistant. Madame, Monsieur, je vous adresse ma candidature. J'ai deux ans d'expérience et je maîtrise les outils demandés. Je serais heureux d'en discuter en entretien.",
+              "english": "Subject: application for the assistant position. Dear Sir or Madam, I am applying. I have two years of experience and I know the required tools. I would be happy to discuss it in an interview.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u4-l5-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Vous trouverez mon CV en pièce jointe.",
+              "english": "You will find my CV attached.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l5-block-06.mp3"
+            },
+            {
+              "id": "b1-u4-l5-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Associez deux exigences de l'annonce à deux preuves de votre parcours.",
+              "english": "Match two advert requirements to two pieces of evidence from your background.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l5-block-07.mp3"
+            },
+            {
+              "id": "b1-u4-l5-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Rédigez l'objet et le premier paragraphe de votre lettre.",
+              "english": "Write the subject line and first paragraph of your letter.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l5-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u4-l5-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u4-l5-ex-mc-01",
+                "b1-u4-l5-ex-mc-02",
+                "b1-u4-l5-ex-fb-01",
+                "b1-u4-l5-ex-wo-01",
+                "b1-u4-l5-ex-tr-01",
+                "b1-u4-l5-ex-dict-01",
+                "b1-u4-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u4-l5-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : l'objet, les preuves et la conclusion.",
+              "english": "Today: the subject, evidence and conclusion.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u4-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « objet ».",
+          "french": "Objet : candidature au poste d'assistant. Madame, Monsieur, je vous adresse ma candidature. J'ai deux ans d'expérience et je maîtrise les outils demandés. Je serais heureux d'en discuter en entretien.",
+          "options": [
+            "subject",
+            "signature",
+            "attachment",
+            "salary"
+          ],
+          "answer": "subject",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "L'objet is the subject line of a letter.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Vous trouverez mon CV en pièce jointe.",
+          "options": [
+            "You will find my CV attached.",
+            "You will find my references attached.",
+            "You will find my salary attached.",
+            "You will find my interview attached.",
+            "Vous trouverez mon CV en pièce jointe."
+          ],
+          "answer": "Vous trouverez mon CV en pièce jointe.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear mon CV en pièce jointe.",
+          "audioFile": "media/audio/b1-u4-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u4-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the formal opening.",
+          "french": "Madame, Monsieur, je vous adresse ma ___ .",
+          "options": [
+            "candidature",
+            "signature",
+            "réponse",
+            "convocation"
+          ],
+          "answer": "candidature",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je vous adresse ma candidature is the formal application phrase.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I would be happy to obtain an interview'.",
+          "french": null,
+          "options": null,
+          "answer": "Je serais heureux d'obtenir un entretien",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "serais",
+            "heureux",
+            "d'obtenir",
+            "un",
+            "entretien"
+          ],
+          "explanation": "Je serais heureux, then d'obtenir un entretien.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Vous trouverez mon CV en pièce jointe.",
+          "options": null,
+          "answer": "You will find my CV attached.",
+          "acceptableAnswers": [
+            "You will find my CV attached",
+            "Please find my CV attached"
+          ],
+          "tokens": null,
+          "explanation": "En pièce jointe means attached.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vous adresse ma candidature pour le poste d'assistant.",
+          "acceptableAnswers": [
+            "Je vous adresse ma candidature pour le poste d'assistant"
+          ],
+          "tokens": null,
+          "explanation": "I am sending my application for the assistant position.",
+          "audioFile": "media/audio/b1-u4-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u4-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a cover letter of 100–140 words for the advert in this lesson. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Objet : candidature au poste d'assistant. Madame, Monsieur, je vous adresse ma candidature. J'ai deux ans d'expérience et je maîtrise les outils demandés. Je serais heureux d'en discuter en entretien.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the advert's exact requirements and one concrete example.",
+          "audioFile": null,
+          "checklist": [
+            "I named the position.",
+            "I matched two requirements.",
+            "I gave evidence.",
+            "I closed with an interview request."
+          ]
+        },
+        {
+          "id": "b1-u4-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "How much experience does the advert require?",
+          "french": "Notre cabinet recherche un assistant administratif à temps plein. Missions : accueil des clients, gestion des dossiers et rédaction de courriels. Profil : deux ans d'expérience, français et anglais courants, sens de l'organisation. Nous offrons une formation interne et un horaire flexible. Envoyez CV et lettre de motivation avant le 20 septembre.",
+          "options": [
+            "Two years",
+            "Five years",
+            "No experience",
+            "One month"
+          ],
+          "answer": "Two years",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The profile asks for two years of experience.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What does the employer offer?",
+          "french": "Notre cabinet recherche un assistant administratif à temps plein. Missions : accueil des clients, gestion des dossiers et rédaction de courriels. Profil : deux ans d'expérience, français et anglais courants, sens de l'organisation. Nous offrons une formation interne et un horaire flexible. Envoyez CV et lettre de motivation avant le 20 septembre.",
+          "options": [
+            "Internal training and flexible hours",
+            "A company car",
+            "Free housing",
+            "Daily travel"
+          ],
+          "answer": "Internal training and flexible hours",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The advert offers internal training and a flexible schedule.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u4-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Objet : candidature au poste d'assistant. Madame, Monsieur, je vous adresse ma candidature. J'ai deux ans d'expérience et je maîtrise les outils demandés. Je serais heureux d'en discuter en entretien.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u4-l5-block-05"
+        },
+        {
+          "id": "b1-u4-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Rédigez l'objet et le premier paragraphe de votre lettre.",
+          "englishGuidance": "Write the subject line and first paragraph of your letter.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u4-l6",
+      "unitId": "b1-u4",
+      "title": "Review",
+      "topic": "Consolidating work and careers",
+      "summary": "Review applications, interviews and polite requests.",
+      "objectives": [
+        "Reuse job-search vocabulary.",
+        "Choose the right tense for experience.",
+        "Write a short follow-up message."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u4-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u4-l6-grammar-01",
+          "title": "Depuis and il y a",
+          "explanation": "Use depuis for an ongoing situation and il y a for a point in the past.",
+          "examples": [
+            "Je travaille ici depuis un an.",
+            "J'ai envoyé ma candidature il y a deux semaines."
+          ]
+        },
+        {
+          "id": "b1-u4-l6-grammar-02",
+          "title": "Polite follow-up",
+          "explanation": "Use the conditional and a light tone to follow up after an interview.",
+          "examples": [
+            "Je me permets de vous relancer au sujet de ma candidature."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u4-l6-vocab-v01",
+          "french": "recrutement",
+          "english": "recruitment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v01.mp3",
+          "exampleFrench": "Le recrutement prend trois semaines.",
+          "exampleEnglish": "Recruitment takes three weeks."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v02",
+          "french": "embauche",
+          "english": "hiring",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v02.mp3",
+          "exampleFrench": "L'embauche est confirmée.",
+          "exampleEnglish": "The hiring is confirmed."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v03",
+          "french": "refus",
+          "english": "refusal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v03.mp3",
+          "exampleFrench": "Un refus peut être une occasion.",
+          "exampleEnglish": "A refusal can be an opportunity."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v04",
+          "french": "acceptation",
+          "english": "acceptance",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v04.mp3",
+          "exampleFrench": "J'attends l'acceptation officielle.",
+          "exampleEnglish": "I await official acceptance."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v05",
+          "french": "négociation",
+          "english": "negotiation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v05.mp3",
+          "exampleFrench": "La négociation porte sur le salaire.",
+          "exampleEnglish": "The negotiation concerns the salary."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v06",
+          "french": "période d'essai",
+          "english": "trial period",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v06.mp3",
+          "exampleFrench": "La période d'essai dure deux mois.",
+          "exampleEnglish": "The trial period lasts two months."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v07",
+          "french": "télétravail",
+          "english": "remote work",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v07.mp3",
+          "exampleFrench": "Le télétravail est possible le vendredi.",
+          "exampleEnglish": "Remote work is possible on Friday."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v08",
+          "french": "collègue",
+          "english": "colleague",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v08.mp3",
+          "exampleFrench": "Un collègue m'a montré les outils.",
+          "exampleEnglish": "A colleague showed me the tools."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v09",
+          "french": "manager",
+          "english": "manager",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v09.mp3",
+          "exampleFrench": "Mon manager fixe les priorités.",
+          "exampleEnglish": "My manager sets priorities."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v10",
+          "french": "feedback",
+          "english": "feedback",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v10.mp3",
+          "exampleFrench": "Le feedback aide à progresser.",
+          "exampleEnglish": "Feedback helps you improve."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v11",
+          "french": "objectif",
+          "english": "objective",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v11.mp3",
+          "exampleFrench": "Mon objectif est de livrer vendredi.",
+          "exampleEnglish": "My objective is to deliver on Friday."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v12",
+          "french": "carrière",
+          "english": "career",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v12.mp3",
+          "exampleFrench": "Cette expérience sert ma carrière.",
+          "exampleEnglish": "This experience serves my career."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v13",
+          "french": "réseau",
+          "english": "network",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v13.mp3",
+          "exampleFrench": "Le réseau professionnel ouvre des portes.",
+          "exampleEnglish": "A professional network opens doors."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v14",
+          "french": "recommencer",
+          "english": "to start again",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v14.mp3",
+          "exampleFrench": "Je recommence ma recherche avec méthode.",
+          "exampleEnglish": "I restart my search methodically."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v15",
+          "french": "bilan",
+          "english": "review",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v15.mp3",
+          "exampleFrench": "Je fais un bilan après chaque entretien.",
+          "exampleEnglish": "I review after every interview."
+        },
+        {
+          "id": "b1-u4-l6-vocab-v16",
+          "french": "confiant",
+          "english": "confident",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u4-l6-vocab-v16.mp3",
+          "exampleFrench": "Je reste confiant mais réaliste.",
+          "exampleEnglish": "I remain confident but realistic."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u4-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate the job-search sequence.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u4-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Révisez la candidature, l'entretien et la relance.",
+              "english": "Review application, interview and follow-up.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u4-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'avez-vous appris sur votre propre candidature ?",
+              "english": "What have you learned about your own application?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u4-l6-block-03",
+              "kind": "Explanation",
+              "title": "Depuis and il y a",
+              "french": "Je travaille ici depuis un an.",
+              "english": "Use depuis for an ongoing situation and il y a for a point in the past.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l6-block-03.mp3"
+            },
+            {
+              "id": "b1-u4-l6-block-04",
+              "kind": "Explanation",
+              "title": "Polite follow-up",
+              "french": "Je me permets de vous relancer au sujet de ma candidature.",
+              "english": "Use the conditional and a light tone to follow up after an interview.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l6-block-04.mp3"
+            },
+            {
+              "id": "b1-u4-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "J'ai envoyé ma candidature il y a deux semaines. Je travaille dans ce domaine depuis un an et je reste disponible.",
+              "english": "I sent my application two weeks ago. I have worked in this field for a year and I remain available.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u4-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je me permets de vous relancer au sujet de ma candidature.",
+              "english": "I take the liberty of following up about my application.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l6-block-06.mp3"
+            },
+            {
+              "id": "b1-u4-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Choisissez entre depuis et il y a dans trois phrases.",
+              "english": "Choose between depuis and il y a in three sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l6-block-07.mp3"
+            },
+            {
+              "id": "b1-u4-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez un court message de relance après un entretien.",
+              "english": "Write a short follow-up message after an interview.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u4-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u4-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u4-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u4-l6-ex-mc-01",
+                "b1-u4-l6-ex-mc-02",
+                "b1-u4-l6-ex-fb-01",
+                "b1-u4-l6-ex-wo-01",
+                "b1-u4-l6-ex-tr-01",
+                "b1-u4-l6-ex-dict-01",
+                "b1-u4-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u4-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : la relance, les délais et le bilan.",
+              "english": "Today: follow-up, deadlines and review.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u4-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « relancer ».",
+          "french": "J'ai envoyé ma candidature il y a deux semaines. Je travaille dans ce domaine depuis un an et je reste disponible.",
+          "options": [
+            "to follow up",
+            "to refuse",
+            "to hire",
+            "to train"
+          ],
+          "answer": "to follow up",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Relancer means to follow up or nudge.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je me permets de vous relancer au sujet de ma candidature.",
+          "options": [
+            "I am following up about my application.",
+            "I am refusing the application.",
+            "I am hiring for the application.",
+            "I am training for the application.",
+            "Je me permets de vous relancer au sujet de ma candidature."
+          ],
+          "answer": "Je me permets de vous relancer au sujet de ma candidature.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear je me permets de vous relancer.",
+          "audioFile": "media/audio/b1-u4-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u4-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with depuis or il y a.",
+          "french": "J'ai envoyé ma candidature ___ deux semaines.",
+          "options": [
+            "il y a",
+            "depuis",
+            "pendant",
+            "dans"
+          ],
+          "answer": "il y a",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il y a marks a point in the past: two weeks ago.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I have worked here for a year'.",
+          "french": null,
+          "options": null,
+          "answer": "Je travaille ici depuis un an",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "travaille",
+            "ici",
+            "depuis",
+            "un",
+            "an"
+          ],
+          "explanation": "Depuis un an with the present.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je travaille ici depuis un an.",
+          "options": null,
+          "answer": "I have worked here for a year.",
+          "acceptableAnswers": [
+            "I have worked here for a year",
+            "I have been working here for a year"
+          ],
+          "tokens": null,
+          "explanation": "Depuis with the present becomes 'have been ... for'.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u4-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je me permets de vous relancer au sujet de ma candidature.",
+          "acceptableAnswers": [
+            "Je me permets de vous relancer au sujet de ma candidature"
+          ],
+          "tokens": null,
+          "explanation": "I take the liberty of following up about my application.",
+          "audioFile": "media/audio/b1-u4-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u4-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short follow-up email after an interview. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai envoyé ma candidature il y a deux semaines. Je travaille dans ce domaine depuis un an et je reste disponible.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keep it short and polite.",
+          "audioFile": null,
+          "checklist": [
+            "I referred to the interview.",
+            "I restated my interest.",
+            "I asked for a timeline.",
+            "I closed politely."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u4-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "J'ai envoyé ma candidature il y a deux semaines. Je travaille dans ce domaine depuis un an et je reste disponible.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u4-l6-block-05"
+        },
+        {
+          "id": "b1-u4-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez un court message de relance après un entretien.",
+          "englishGuidance": "Write a short follow-up message after an interview.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "b1-u4-can-01",
+      "level": "B1",
+      "mode": "Reception",
+      "skills": [
+        "Recognition"
+      ],
+      "text": "Understand the requirements in a short job advert.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u4-can-02",
+      "level": "B1",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Follow common questions in a job interview.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u4-can-03",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe past experience with a concrete result.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u4-can-04",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Make polite requests in a formal email.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u4-can-05",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a short, targeted cover letter.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u4-can-06",
+      "level": "B1",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a job offer and its requirements to a friend.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "b1-u4-edge-01",
+      "fromId": "b1-u4-l1",
+      "toId": "b1-u4-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u4-edge-02",
+      "fromId": "b1-u4-l2",
+      "toId": "b1-u4-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u4-edge-03",
+      "fromId": "b1-u4-l3",
+      "toId": "b1-u4-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u4-edge-04",
+      "fromId": "b1-u4-l4",
+      "toId": "b1-u4-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u4-edge-05",
+      "fromId": "b1-u4-l5",
+      "toId": "b1-u4-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u4-edge-06",
+      "fromId": "b1-u4-l6",
+      "toId": "b1-u4-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u4-edge-07",
+      "fromId": "b1-u4-in-01-check-01",
+      "toId": "b1-u4-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u4-edge-08",
+      "fromId": "b1-u4-in-02-check-01",
+      "toId": "b1-u4-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u4-edge-09",
+      "fromId": "b1-u4-in-03-check-01",
+      "toId": "b1-u4-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u4-edge-10",
+      "fromId": "b1-u4-in-04-check-01",
+      "toId": "b1-u4-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u4-edge-11",
+      "fromId": "b1-u4-in-05-check-01",
+      "toId": "b1-u4-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u4-edge-12",
+      "fromId": "b1-u4-in-06-check-01",
+      "toId": "b1-u4-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u4-edge-13",
+      "fromId": "b1-u4-task-01",
+      "toId": "b1-u4-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u4-edge-14",
+      "fromId": "b1-u4-l2-ex-fb-01",
+      "toId": "b1-u4-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "b1-u4-edge-15",
+      "fromId": "b1-u4-l2-ex-writ-01",
+      "toId": "b1-u4-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u4-edge-16",
+      "fromId": "b1-u4-l4-ex-writ-01",
+      "toId": "b1-u4-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u4-edge-17",
+      "fromId": "b1-u4-l5-ex-writ-01",
+      "toId": "b1-u4-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u4-edge-18",
+      "fromId": "b1-u4-l6-ex-writ-01",
+      "toId": "b1-u4-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "b1-u4-in-01",
+      "lessonId": "b1-u4-l1",
+      "title": "Job advert",
+      "mode": "Reading",
+      "french": "Nous recherchons un assistant administratif à temps plein. Deux ans d'expérience souhaités. Maîtrise du français et de l'anglais. Prise de poste en septembre. Envoyez CV et lettre de motivation avant le 15 août.",
+      "english": "A short job advert for an administrative assistant.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u4-l1-vocab-v01",
+        "b1-u4-l1-vocab-v02",
+        "b1-u4-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u4-l1-grammar-01",
+        "b1-u4-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u4-can-01"
+      ],
+      "checks": [
+        {
+          "id": "b1-u4-in-01-check-01",
+          "prompt": "What is the start date?",
+          "options": [
+            "September",
+            "October",
+            "August",
+            "January"
+          ],
+          "answer": "September",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u4-in-01-check-02",
+          "prompt": "What should candidates send?",
+          "options": [
+            "A CV and cover letter",
+            "Only a CV",
+            "A reference letter",
+            "A salary request"
+          ],
+          "answer": "A CV and cover letter",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the main requirements to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    },
+    {
+      "id": "b1-u4-in-02",
+      "lessonId": "b1-u4-l2",
+      "title": "Internship reference",
+      "mode": "Reading",
+      "french": "Pendant son stage de six mois, Lina a accueilli les clients et organisé les dossiers. Elle a formé deux collègues et respecté tous les délais. Son responsable souligne sa qualité de travail et son autonomie.",
+      "english": "A short reference for an intern.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u4-l2-vocab-v01",
+        "b1-u4-l2-vocab-v02",
+        "b1-u4-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u4-l2-grammar-01",
+        "b1-u4-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u4-can-02"
+      ],
+      "checks": [
+        {
+          "id": "b1-u4-in-02-check-01",
+          "prompt": "How long was the internship?",
+          "options": [
+            "Six months",
+            "Two months",
+            "One year",
+            "Three weeks"
+          ],
+          "answer": "Six months",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u4-in-02-check-02",
+          "prompt": "What did Lina do?",
+          "options": [
+            "She welcomed clients and organised files",
+            "She managed the budget",
+            "She hired new staff",
+            "She wrote the advert"
+          ],
+          "answer": "She welcomed clients and organised files",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise the reference for a recruiter.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    },
+    {
+      "id": "b1-u4-in-03",
+      "lessonId": "b1-u4-l3",
+      "title": "Interview email",
+      "mode": "Reading",
+      "french": "Bonjour Madame, je me permets de vous écrire au sujet de l'entretien de jeudi. Serait-il possible de le décaler à vendredi matin ? Je reste disponible à votre convenance. Cordialement, Jules Martin.",
+      "english": "A short email about an interview time.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u4-l3-vocab-v01",
+        "b1-u4-l3-vocab-v02",
+        "b1-u4-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u4-l3-grammar-01",
+        "b1-u4-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u4-can-03"
+      ],
+      "checks": [
+        {
+          "id": "b1-u4-in-03-check-01",
+          "prompt": "What does Jules want?",
+          "options": [
+            "To move the interview",
+            "To cancel the interview",
+            "To refuse the job",
+            "To change the salary"
+          ],
+          "answer": "To move the interview",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Read the email and tell a friend what it asks.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    },
+    {
+      "id": "b1-u4-in-04",
+      "lessonId": "b1-u4-l4",
+      "title": "Interview notes",
+      "mode": "Listening",
+      "french": "Le recruteur demande un exemple concret. La candidate décrit une situation difficile, explique son action et donne un résultat positif.",
+      "english": "Interview notes about a candidate's example.",
+      "audioFile": "media/audio/b1-u4-in-04.mp3",
+      "vocabularyIds": [
+        "b1-u4-l4-vocab-v01",
+        "b1-u4-l4-vocab-v02",
+        "b1-u4-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u4-l4-grammar-01",
+        "b1-u4-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u4-can-04"
+      ],
+      "checks": [
+        {
+          "id": "b1-u4-in-04-check-01",
+          "prompt": "What does the recruiter ask for?",
+          "options": [
+            "A concrete example",
+            "A salary figure",
+            "A reference letter",
+            "A new CV"
+          ],
+          "answer": "A concrete example",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the candidate's answer structure to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    },
+    {
+      "id": "b1-u4-in-05",
+      "lessonId": "b1-u4-l5",
+      "title": "Administrative assistant advert",
+      "mode": "Reading",
+      "french": "Notre cabinet recherche un assistant administratif à temps plein. Missions : accueil des clients, gestion des dossiers et rédaction de courriels. Profil : deux ans d'expérience, français et anglais courants, sens de l'organisation. Nous offrons une formation interne et un horaire flexible. Envoyez CV et lettre de motivation avant le 20 septembre.",
+      "english": "A full advert for an administrative assistant.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u4-l5-vocab-v01",
+        "b1-u4-l5-vocab-v02",
+        "b1-u4-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u4-l5-grammar-01",
+        "b1-u4-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u4-can-05"
+      ],
+      "checks": [
+        {
+          "id": "b1-u4-in-05-check-01",
+          "prompt": "Which skill is required?",
+          "options": [
+            "Organisation",
+            "Driving",
+            "Accounting",
+            "Design"
+          ],
+          "answer": "Organisation",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u4-in-05-check-02",
+          "prompt": "What does the company offer?",
+          "options": [
+            "Internal training and flexible hours",
+            "A company car",
+            "Remote work only",
+            "A signing bonus"
+          ],
+          "answer": "Internal training and flexible hours",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the advert's requirements to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    },
+    {
+      "id": "b1-u4-in-06",
+      "lessonId": "b1-u4-l6",
+      "title": "Follow-up message",
+      "mode": "Reading",
+      "french": "Bonjour Madame, je me permets de vous relancer au sujet de l'entretien de mardi. Je reste très intéressé par le poste et disponible pour toute précision. Pourriez-vous m'indiquer le délai de réponse ? Cordialement, Samir Benali.",
+      "english": "A short follow-up after an interview.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u4-l6-vocab-v01",
+        "b1-u4-l6-vocab-v02",
+        "b1-u4-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u4-l6-grammar-01",
+        "b1-u4-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u4-can-06"
+      ],
+      "checks": [
+        {
+          "id": "b1-u4-in-06-check-01",
+          "prompt": "Why is Samir writing?",
+          "options": [
+            "To follow up after an interview",
+            "To refuse the job",
+            "To ask for a salary increase",
+            "To cancel an interview"
+          ],
+          "answer": "To follow up after an interview",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the follow-up message to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "b1-u4-task-01",
+      "lessonId": "b1-u4-l6",
+      "title": "Cover letter and interview follow-up",
+      "scenarioEnglish": "You have found an administrative assistant advert and want to apply. Write a short cover letter, then a follow-up message after an interview.",
+      "inputIds": [
+        "b1-u4-in-05",
+        "b1-u4-in-06"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez une lettre de motivation de 100–140 mots pour l'annonce, puis un court message de relance après un entretien. Utilisez le conditionnel de politesse et depuis/il y a.",
+      "modelText": "Objet : candidature au poste d'assistant administratif. Madame, Monsieur, je vous adresse ma candidature. J'ai deux ans d'expérience dans l'accueil et la gestion de dossiers. Dans mon poste précédent, j'ai organisé les plannings de trois personnes et réduit les retards. Je maîtrise le français et l'anglais et je serais heureux d'en discuter en entretien. Cordialement, Alex Martin. — Bonjour Madame, je me permets de vous relancer au sujet de mon entretien de mardi. Je reste très intéressé par le poste et disponible pour toute précision. Cordialement, Alex Martin.",
+      "rubric": [
+        {
+          "id": "b1-u4-task-01-rub-01",
+          "text": "The letter names the position and the company.",
+          "guidance": "Check the object line and opening."
+        },
+        {
+          "id": "b1-u4-task-01-rub-02",
+          "text": "The letter matches two advert requirements with evidence.",
+          "guidance": "Look for concrete experience, not general claims."
+        },
+        {
+          "id": "b1-u4-task-01-rub-03",
+          "text": "The tone is polite and formal.",
+          "guidance": "Check the conditional and closing formula."
+        },
+        {
+          "id": "b1-u4-task-01-rub-04",
+          "text": "The follow-up is short and refers to the interview.",
+          "guidance": "Check the timeline request and signature."
+        }
+      ],
+      "canDoIds": [
+        "b1-u4-can-06"
+      ],
+      "reflectionPrompt": "Which requirement was hardest to prove, and what evidence would you add?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "b1-u4-spiral-01",
+      "fromLessonId": "b1-u4-l1",
+      "toLessonId": "a2-u5-l1",
+      "itemIds": [
+        "a2-u5-l1-ex-mc-01"
+      ],
+      "note": "Recycle work and study vocabulary from A2."
+    },
+    {
+      "id": "b1-u4-spiral-02",
+      "fromLessonId": "b1-u4-l3",
+      "toLessonId": "a2-u4-l4",
+      "itemIds": [
+        "a2-u4-l4-ex-mc-01"
+      ],
+      "note": "Recycle polite appointment requests."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "b1-u4-cumcheck-01",
+    "title": "Work and careers cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "b1-u4-l1-ex-mc-01",
+      "b1-u4-l1-ex-mc-02",
+      "b1-u4-l1-ex-fb-01",
+      "b1-u4-l1-ex-wo-01",
+      "b1-u4-l1-ex-tr-01",
+      "b1-u4-l1-ex-dict-01",
+      "b1-u4-l2-ex-mc-01",
+      "b1-u4-l2-ex-mc-02",
+      "b1-u4-l2-ex-fb-01",
+      "b1-u4-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "b1-u4-can-01",
+      "b1-u4-can-02",
+      "b1-u4-can-03",
+      "b1-u4-can-04",
+      "b1-u4-can-05",
+      "b1-u4-can-06"
+    ]
+  }
+}

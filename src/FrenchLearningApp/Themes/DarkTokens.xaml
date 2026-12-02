@@ -1,0 +1,47 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!--
+        Optional dark companion to DesignTokens.xaml. The UI wiring lane may
+        merge this AFTER DesignTokens.xaml when Settings.Theme resolves to Dark.
+        It overrides the same keys; no view or style hard-codes a colour.
+    -->
+
+    <Color x:Key="PaperColor">#161B1E</Color>
+    <Color x:Key="SurfaceColor">#20282B</Color>
+    <Color x:Key="SurfaceMutedColor">#2A3437</Color>
+    <Color x:Key="InkColor">#EDE7DB</Color>
+    <Color x:Key="InkSoftColor">#AFB9B6</Color>
+    <Color x:Key="LineColor">#3A4648</Color>
+    <Color x:Key="AccentColor">#79B9AC</Color>
+    <Color x:Key="AccentHoverColor">#96CFC3</Color>
+    <Color x:Key="AccentPaleColor">#243C38</Color>
+    <Color x:Key="WarmColor">#D89B7B</Color>
+    <Color x:Key="WarmPaleColor">#3D302A</Color>
+    <Color x:Key="SuccessColor">#7FC0A2</Color>
+    <Color x:Key="SuccessPaleColor">#263B32</Color>
+    <Color x:Key="AttentionColor">#E39A92</Color>
+    <Color x:Key="AttentionPaleColor">#3D2A28</Color>
+    <Color x:Key="SelectionColor">#2F4A44</Color>
+    <Color x:Key="OnAccentColor">#14201E</Color>
+    <Color x:Key="ShadowColor">#66101619</Color>
+
+    <SolidColorBrush x:Key="PageBackgroundBrush" Color="#161B1E"/>
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#20282B"/>
+    <SolidColorBrush x:Key="SurfaceMutedBrush" Color="#2A3437"/>
+    <SolidColorBrush x:Key="InkBrush" Color="#EDE7DB"/>
+    <SolidColorBrush x:Key="InkSoftBrush" Color="#AFB9B6"/>
+    <SolidColorBrush x:Key="LineBrush" Color="#3A4648"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#79B9AC"/>
+    <SolidColorBrush x:Key="AccentHoverBrush" Color="#96CFC3"/>
+    <SolidColorBrush x:Key="AccentPaleBrush" Color="#243C38"/>
+    <SolidColorBrush x:Key="WarmBrush" Color="#D89B7B"/>
+    <SolidColorBrush x:Key="WarmPaleBrush" Color="#3D302A"/>
+    <SolidColorBrush x:Key="SuccessBrush" Color="#7FC0A2"/>
+    <SolidColorBrush x:Key="SuccessPaleBrush" Color="#263B32"/>
+    <SolidColorBrush x:Key="AttentionBrush" Color="#E39A92"/>
+    <SolidColorBrush x:Key="AttentionPaleBrush" Color="#3D2A28"/>
+    <SolidColorBrush x:Key="SelectionBrush" Color="#2F4A44"/>
+    <SolidColorBrush x:Key="OnAccentBrush" Color="#14201E"/>
+
+</ResourceDictionary>

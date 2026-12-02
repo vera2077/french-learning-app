@@ -1,0 +1,484 @@
+{
+  "title": "FrenchLearningApp Offline Curriculum",
+  "schemaVersion": 3,
+  "levels": [
+    {
+      "code": "A1",
+      "title": "A1 — Beginning French",
+      "description": "Greetings, introductions, everyday objects, numbers, time, simple present tense, basic questions, and short messages.",
+      "units": [
+        {
+          "id": "a1-u1",
+          "title": "First words: hello and my name",
+          "description": "A gentle starting unit built around greetings and simple introductions.",
+          "canDo": [
+            "Greet someone and say your name in French.",
+            "Notice when to use tu or vous in a simple introduction.",
+            "Introduce yourself with one short spoken or written sentence.",
+            "Count from 0 to 20 and say how old you are.",
+            "Introduce another person with c'est, il and elle.",
+            "Take part in a short first conversation using greetings, names, age and introductions."
+          ],
+          "sourceFile": "units/a1-u1.json"
+        },
+        {
+          "id": "a1-u2",
+          "title": "Family and people",
+          "description": "Meet family members, introduce people and describe a family photo with simple present-tense French.",
+          "sourceFile": "units/a1-u2.json",
+          "canDo": [
+            "Understand a short spoken introduction to a family.",
+            "Introduce a family member with voici and a possessive adjective.",
+            "Use possessive adjectives to talk about family and home.",
+            "Ask and answer simple questions about people.",
+            "Understand a short family portrait with position words.",
+            "Write five connected sentences introducing your family."
+          ]
+        },
+        {
+          "id": "a1-u3",
+          "title": "Home and everyday objects",
+          "description": "Describe rooms, furniture, objects and where things are in a French home.",
+          "sourceFile": "units/a1-u3.json",
+          "canDo": [
+            "Understand a short description of rooms in a home.",
+            "Say what there is in a home with il y a.",
+            "Recognise common furniture and everyday objects.",
+            "Ask and say where an object is.",
+            "Describe a room in writing with adjectives.",
+            "Describe a home and a routine in a short spoken exchange."
+          ]
+        },
+        {
+          "id": "a1-u4",
+          "title": "Food, café and shopping",
+          "description": "Order at a café, shop at a market and talk about food quantities and preferences.",
+          "sourceFile": "units/a1-u4.json",
+          "canDo": [
+            "Understand a simple café menu and prices.",
+            "Order politely with je voudrais and s'il vous plaît.",
+            "Recognise common food and drink words with partitive articles.",
+            "Ask for quantities and prices at a market.",
+            "Write a simple shopping list with il faut and avoir besoin de.",
+            "Handle a café order and a market exchange in speech."
+          ]
+        },
+        {
+          "id": "a1-u5",
+          "title": "Daily routine and time",
+          "description": "Talk about your day, tell the time, make appointments and describe a weekly routine.",
+          "sourceFile": "units/a1-u5.json",
+          "canDo": [
+            "Understand a simple description of someone's daily routine.",
+            "Understand clock times and a simple weekly schedule.",
+            "Tell the time and ask for an appointment.",
+            "Describe your day with reflexive verbs and sequencing words.",
+            "Write a simple daily or weekly schedule.",
+            "Explain someone's routine and comment on balance."
+          ]
+        },
+        {
+          "id": "a1-u6",
+          "title": "Town, directions and travel",
+          "description": "Find your way around town, ask for directions and buy a ticket.",
+          "sourceFile": "units/a1-u6.json",
+          "canDo": [
+            "Understand simple directions to a place in town.",
+            "Understand a short timetable or ticket notice.",
+            "Ask politely where a place is.",
+            "Buy a simple ticket and understand the price.",
+            "Write a short route or one-day itinerary.",
+            "Explain a simple route to a visitor."
+          ]
+        }
+      ]
+    },
+    {
+      "code": "A2",
+      "title": "A2 — Elementary French",
+      "description": "Routines, travel, shopping, health, past events, near future, descriptions, and short dialogues. Pass 2 adds one complete unit on everyday routines.",
+      "units": [
+        {
+          "id": "a2-u1",
+          "title": "Everyday routines",
+          "description": "Describe a daily routine, tell the time, follow a short schedule, and write about your own day.",
+          "canDo": [
+            "Understand and retell someone's daily routine in simple French.",
+            "Ask for and tell the time, and say when you do things.",
+            "Read a short daily schedule and pick out the key times and activities.",
+            "Write a short paragraph about your own routine.",
+            "Shadow a short dialogue and self-assess with a simple checklist.",
+            "Notice basic French pronunciation, including silent final letters and linked words.",
+            "Buy food and ask prices with partitive articles and polite requests.",
+            "Ask for and follow simple directions around town.",
+            "Describe common aches and arrange a simple appointment.",
+            "Recount a recent weekend with the passé composé.",
+            "Make, accept and decline simple plans and invitations."
+          ],
+          "sourceFile": "units/a2-u1.json"
+        },
+        {
+          "id": "a2-u2",
+          "title": "Around town: services and practical errands",
+          "description": "Handle everyday services, shopping, transport and simple problems in a French town.",
+          "canDo": [
+            "Ask about hours and make a polite request.",
+            "Buy food and ask about quantities.",
+            "Use transport and buy a ticket.",
+            "Report a problem and ask for help.",
+            "Summarise a practical notice."
+          ],
+          "sourceFile": "units/a2-u2.json"
+        },
+        {
+          "id": "a2-u3",
+          "title": "Shopping, money and clothes",
+          "description": "Buy clothes, compare prices and handle a simple return.",
+          "sourceFile": "units/a2-u3.json",
+          "canDo": [
+            "Understand a simple conversation about clothes, sizes and prices.",
+            "Understand a short returns notice or size guide.",
+            "Describe and compare clothes in speaking.",
+            "Ask politely for an exchange or refund.",
+            "Write a short shopping message with a price and payment method.",
+            "Explain a returns policy or size guide to another person."
+          ]
+        },
+        {
+          "id": "a2-u4",
+          "title": "Health, body and appointments",
+          "description": "Describe symptoms, make an appointment, understand medicine instructions and talk about healthy habits.",
+          "sourceFile": "units/a2-u4.json",
+          "canDo": [
+            "Understand a short description of a symptom and its duration.",
+            "Understand simple advice on a health notice or medicine label.",
+            "Describe symptoms and ask for an appointment.",
+            "Give simple advice about medicine or healthy habits.",
+            "Write a short health routine or appointment message.",
+            "Explain a medicine instruction or health notice to someone else."
+          ]
+        },
+        {
+          "id": "a2-u5",
+          "title": "Work, study and plans",
+          "description": "Talk about jobs, studies and future plans with confidence.",
+          "sourceFile": "units/a2-u5.json",
+          "canDo": [
+            "Understand a short job interview and identify experience and availability.",
+            "Understand a training-course page and its practical details.",
+            "Talk about future work or study plans with aller + infinitive.",
+            "Describe studies, qualifications and how long you have studied.",
+            "Write a short professional profile with skills and goals.",
+            "Explain a simple career plan and its next step to someone else."
+          ]
+        },
+        {
+          "id": "a2-u6",
+          "title": "Past events and leisure",
+          "description": "Talk about weekends, trips and invitations with the passé composé.",
+          "sourceFile": "units/a2-u6.json",
+          "canDo": [
+            "Understand a simple account of a past weekend.",
+            "Understand a short diary entry about a day out.",
+            "Talk about past activities using the passé composé.",
+            "Invite someone and accept or decline politely.",
+            "Write a connected diary entry about a past day.",
+            "Retell a friend's past weekend in simple French."
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B1",
+      "title": "B1 — Intermediate French",
+      "description": "Opinions, plans, experiences, narratives, connected speech, and common work or study situations. Pass 3 adds one unit on weekend stories and near-future plans.",
+      "units": [
+        {
+          "id": "b1-u1",
+          "title": "Weekend plans and past experiences",
+          "description": "Recount a recent weekend, describe what happened and how it felt, and make simple near-future plans.",
+          "canDo": [
+            "Recount what you did last weekend in a short, connected story.",
+            "Use the passé composé with avoir and être, including basic agreement, to talk about finished actions.",
+            "Make near-future plans with aller plus an infinitive.",
+            "Understand the main events of a short weekend narrative when you hear it.",
+            "Shadow a short dialogue and self-assess your clarity and pronunciation.",
+            "Write a short paragraph about a past weekend and a plan for the next one.",
+            "Tell a short story with passé composé for events and imparfait for background, linked with d'abord, puis and enfin.",
+            "Give an opinion with à mon avis and support it with parce que or car, using adjectives that agree.",
+            "Discuss work and study schedules with devoir, pouvoir and simple time questions.",
+            "Give gentle advice with il faut and place le, la, les, y and en correctly before an infinitive.",
+            "Understand a short original passage and answer factual questions about it.",
+            "Write an informal email that combines a past story, an opinion with reasons and a near-future plan."
+          ],
+          "sourceFile": "units/b1-u1.json"
+        },
+        {
+          "id": "b1-u2",
+          "title": "Housing and neighbourhood",
+          "description": "Find, describe and discuss housing, report problems and present a neighbourhood.",
+          "sourceFile": "units/b1-u2.json",
+          "canDo": [
+            "Understand the key details of a housing advert.",
+            "Understand a neighbourhood guide and a complaint message.",
+            "Describe a home and its rooms in clear connected sentences.",
+            "Report a housing problem politely and ask for action.",
+            "Compare local services and recommend a neighbourhood.",
+            "Explain a housing situation or neighbourhood to another person."
+          ]
+        },
+        {
+          "id": "b1-u3",
+          "title": "Education and learning",
+          "description": "Compare courses, set learning goals, follow classroom language and write a realistic study plan.",
+          "sourceFile": "units/b1-u3.json",
+          "canDo": [
+            "Understand a short course prospectus and identify price, duration and outcomes.",
+            "Follow classroom instructions and ask for clarification.",
+            "Describe learning goals and habits in clear sentences.",
+            "Compare two courses and justify a choice with criteria.",
+            "Explain a study plan or course choice to another person.",
+            "Write a realistic weekly study plan with priorities."
+          ]
+        },
+        {
+          "id": "b1-u4",
+          "title": "Work and careers",
+          "description": "Apply for a job, describe experience and communicate politely in a B1 workplace.",
+          "sourceFile": "units/b1-u4.json",
+          "canDo": [
+            "Understand the requirements in a short job advert.",
+            "Follow common questions in a job interview.",
+            "Describe past experience with a concrete result.",
+            "Make polite requests in a formal email.",
+            "Write a short, targeted cover letter.",
+            "Explain a job offer and its requirements to a friend."
+          ]
+        },
+        {
+          "id": "b1-u5",
+          "title": "Media, technology and opinion",
+          "description": "Discuss media, give nuanced opinions and write a balanced review.",
+          "sourceFile": "units/b1-u5.json",
+          "canDo": [
+            "Identify types of media and the sources behind a short news item.",
+            "Give and qualify an opinion about a media story.",
+            "Follow a discussion and identify agreement, disagreement and concession.",
+            "Discuss a reported story and separate facts from interpretation.",
+            "Write a balanced review with criteria and a recommendation.",
+            "Summarise a media debate and explain the main positions to someone else."
+          ]
+        },
+        {
+          "id": "b1-u6",
+          "title": "Travel, problems and solutions",
+          "description": "Handle travel plans, disruptions, complaints and alternative itineraries with confidence.",
+          "sourceFile": "units/b1-u6.json",
+          "canDo": [
+            "Understand a travel timetable and identify departure, arrival and connection details.",
+            "Describe a travel problem and what happened.",
+            "Propose a practical solution using si + present + future.",
+            "Make a polite formal complaint and request a refund.",
+            "Write an adapted itinerary with clear stages.",
+            "Explain a travel problem and solution to another traveller."
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B2",
+      "title": "B2 — Upper-intermediate French",
+      "description": "Abstract topics, nuanced opinions, registers, longer texts, and natural-speed listening. Pass 4 adds one unit on cities and mobility.",
+      "units": [
+        {
+          "id": "b2-u1",
+          "title": "Cities and mobility",
+          "description": "Discuss traffic, public transport, pedestrians, pollution and access needs, then propose balanced solutions for a city centre.",
+          "canDo": [
+            "Understand the main points and attitudes in a natural news-style discussion about city traffic.",
+            "Compare formal and informal register when talking about urban policy.",
+            "Express hypotheses, contrasts and concessions with si, tandis que and bien que.",
+            "Write a balanced opinion paragraph with a self-check.",
+            "Shadow a short exchange and self-assess clarity, rhythm and linked speech.",
+            "Recognise and use vocabulary for transport, pollution, access needs and possible solutions.",
+            "Weigh likely and unlikely consequences of city measures with si clauses and the conditional.",
+            "Present decisions in the passive and report what a source said in a formal public statement.",
+            "Identify stance, connectors and nominalisation in a short news article.",
+            "Write a balanced essay with a thesis, a counterargument, concession, refutation and a conclusion.",
+            "Take part in a formal debate, report both sides and write a balanced 150-word response."
+          ],
+          "sourceFile": "units/b2-u1.json"
+        },
+        {
+          "id": "b2-u2",
+          "title": "Society and inequality",
+          "description": "Analyse social facts, argue with concession, debate and write an op-ed about inequality.",
+          "sourceFile": "units/b2-u2.json",
+          "canDo": [
+            "Understand a social-data article and distinguish finding from interpretation.",
+            "Use the subjunctive after necessity, doubt and concession.",
+            "Build a balanced argument with concession, evidence and conclusion.",
+            "Take part in a structured debate, reformulating and refuting.",
+            "Write a structured op-ed with a thesis, evidence and proposal.",
+            "Mediate social data for a general audience without overclaiming."
+          ]
+        },
+        {
+          "id": "b2-u3",
+          "title": "Economy and work",
+          "description": "Analyse economic trends, negotiate working conditions and write an analytical report.",
+          "sourceFile": "units/b2-u3.json",
+          "canDo": [
+            "Understand a spoken report on economic trends and identify the main direction.",
+            "Identify causes and consequences in a written economic report.",
+            "Transform active decisions into precise passive reports.",
+            "Present a demand, concession and condition in a negotiation.",
+            "Summarise two negotiation positions without taking sides.",
+            "Write a structured analytical report with a finding and a recommendation."
+          ]
+        },
+        {
+          "id": "b2-u4",
+          "title": "Science, health and technology",
+          "description": "Explain discoveries, test claims and discuss the ethics of research in clear B2 French.",
+          "sourceFile": "units/b2-u4.json",
+          "canDo": [
+            "Understand a science podcast about a discovery and its limits.",
+            "Understand the method, result and limitation in a short science article.",
+            "Formulate a testable hypothesis with appropriate caution.",
+            "Explain a mechanism and its consequences in clear written French.",
+            "Write an explainer that defines terms and qualifies the evidence.",
+            "Explain a scientific or ethical issue to a non-specialist audience."
+          ]
+        },
+        {
+          "id": "b2-u5",
+          "title": "Politics, law and justice",
+          "description": "Institutions, rights and public argument at B2.",
+          "sourceFile": "units/b2-u5.json",
+          "canDo": [
+            "Understand how a bill becomes law in France.",
+            "Follow the main positions in a structured debate.",
+            "Explain rights, duties and remedies with modal nuance.",
+            "Take part in a debate by conceding and reformulating.",
+            "Write an open letter with a precise, measured request.",
+            "Summarise a policy issue and recommend a priority."
+          ]
+        },
+        {
+          "id": "b2-u6",
+          "title": "Arts and culture",
+          "description": "Describe, interpret and evaluate cultural works, then write a structured review.",
+          "sourceFile": "units/b2-u6.json",
+          "canDo": [
+            "Understand a review that evaluates a cultural work.",
+            "Describe the composition and effect of a visual work.",
+            "Interpret symbols and support an interpretation.",
+            "Balance praise and criticism in a critical judgement.",
+            "Write a structured review with a thesis and evidence.",
+            "Compare two works and recommend one to a reader."
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C1",
+      "title": "C1 — Advanced French",
+      "description": "Implicit meaning, persuasion, complex grammar, and academic or professional discussion. Pass 5 adds one unit on persuasion and professional communication.",
+      "units": [
+        {
+          "id": "c1-u1",
+          "title": "Persuasion and professional communication",
+          "description": "Interpret implicit attitudes, compare registers, hedge and persuade carefully, and write a nuanced professional response about the future of work.",
+          "canDo": [
+            "Understand implicit meaning, attitude and reservations in a natural professional discussion.",
+            "Compare formal, neutral and colloquial register and explain the effect of each choice.",
+            "Hedge claims and persuade without overclaiming, conceding counterarguments fairly.",
+            "Analyse a longer opinion text for stance, assumptions and rhetorical strategy.",
+            "Write a persuasive, balanced response of about 150 words with a self-check.",
+            "Shadow a formal exchange and self-assess style, rhythm and emphasis.",
+            "Recognise and use advanced vocabulary for autonomy, oversight, collaboration, inclusion and productivity.",
+            "Interpret understatement, irony and euphemism to identify a speaker's real attitude and reservations in a professional exchange.",
+            "Calibrate a claim with modalisation, the conditional and explicit limits on the evidence behind it.",
+            "Recognise anaphora, antithesis and rhetorical questions, and use them to frame a persuasive argument.",
+            "Write a courteous formal email that makes a precise request, disagrees respectfully and synthesises two positions.",
+            "Summarise an executive briefing, defend a nuanced position with reported stance, and write a balanced 150–180-word professional response."
+          ],
+          "sourceFile": "units/c1-u1.json"
+        },
+        {
+          "id": "c1-u2",
+          "title": "Debate and argumentation",
+          "description": "Argue, concede, refute and write a C1 opinion essay. Build a debate brief, evaluate evidence and transfer a method for improving your own argumentation.",
+          "sourceFile": "units/c1-u2.json",
+          "canDo": [
+            "Follow the structure of a C1 argument and identify what a conclusion actually establishes.",
+            "Concede a valid point and qualify disagreement in a clear written response.",
+            "Evaluate the source, method and scope of evidence in a C1 text.",
+            "Participate in a structured debate, reformulating an objection before responding.",
+            "Write a structured C1 opinion essay with a qualified thesis and explicit scope.",
+            "Synthesise a debate and produce an observable plan for improving one's own argumentation."
+          ]
+        },
+        {
+          "id": "c1-u3",
+          "title": "Academic and scientific writing",
+          "description": "Build control of academic French: nominalisation, hedging, source use, abstracts and literature reviews.",
+          "sourceFile": "units/c1-u3.json",
+          "canDo": [
+            "Identify the structure, scope and hedging of a C1 academic text.",
+            "Condense clauses with nominalisation and impersonal constructions.",
+            "Hedge claims precisely without making them vague.",
+            "Integrate and attribute sources with a clear critical stance.",
+            "Write a structured abstract with context, question, method, result and contribution.",
+            "Explain an academic abstract clearly to a non-specialist reader."
+          ]
+        },
+        {
+          "id": "c1-u4",
+          "title": "Ethics, policy and global affairs",
+          "description": "Weigh values, map stakeholders, negotiate conditions and write a justified policy brief.",
+          "sourceFile": "units/c1-u4.json",
+          "canDo": [
+            "Identify the values and trade-offs in a policy dilemma.",
+            "Explain a policy option and its justification clearly.",
+            "Compare policy options using explicit criteria.",
+            "Negotiate a conditional agreement with stakeholders.",
+            "Write a justified policy brief with a clear recommendation.",
+            "Mediate competing interests and explain the resulting trade-off."
+          ]
+        },
+        {
+          "id": "c1-u5",
+          "title": "Environment, research and data",
+          "description": "Read evidence, describe trends, discuss causes and present findings with appropriate caution.",
+          "sourceFile": "units/c1-u5.json",
+          "canDo": [
+            "Interpret a climate or research summary and separate evidence from interpretation.",
+            "Describe and compare data accurately without overclaiming.",
+            "Explain a possible causal pathway while acknowledging uncertainty.",
+            "Take part in a research meeting, reformulate and qualify agreement.",
+            "Write a clear data report for a non-specialist audience.",
+            "Synthesise findings and recommend a measured next step."
+          ]
+        },
+        {
+          "id": "c1-u6",
+          "title": "Identity, memory and culture",
+          "description": "Advanced French for interpreting and producing personal and collective memory narratives.",
+          "sourceFile": "units/c1-u6.json",
+          "canDo": [
+            "Follow a personal narrative about identity and identify its point of view.",
+            "Interpret a memoir extract and distinguish personal from collective memory.",
+            "Describe a dual belonging with precise, non-stereotyped language.",
+            "Conduct or answer an oral-history interview with an appropriate register.",
+            "Write a coherent memoir extract that shapes a family silence.",
+            "Explain how memory and narrative construct identity to a partner."
+          ]
+        }
+      ]
+    }
+  ],
+  "version": "1.3.0",
+  "minimumAppVersion": "1.3.0"
+}

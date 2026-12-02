@@ -1,0 +1,3679 @@
+{
+  "id": "c1-u2",
+  "title": "Debate and argumentation",
+  "description": "Argue, concede, refute and write a C1 opinion essay. Build a debate brief, evaluate evidence and transfer a method for improving your own argumentation.",
+  "canDo": [
+    "Follow the structure of a C1 argument and identify what a conclusion actually establishes.",
+    "Concede a valid point and qualify disagreement in a clear written response.",
+    "Evaluate the source, method and scope of evidence in a C1 text.",
+    "Participate in a structured debate, reformulating an objection before responding.",
+    "Write a structured C1 opinion essay with a qualified thesis and explicit scope.",
+    "Synthesise a debate and produce an observable plan for improving one's own argumentation."
+  ],
+  "lessons": [
+    {
+      "id": "c1-u2-l1",
+      "unitId": "c1-u2",
+      "title": "The shape of an argument",
+      "topic": "Thesis, premises and conclusion",
+      "summary": "Build and test a C1 argument: identify the thesis, the premises and the conclusion, and refuse the leap from correlation to causation.",
+      "objectives": [
+        "Identify a thesis, its premises and its conclusion.",
+        "Distinguish correlation from causation.",
+        "Explain what a conclusion actually establishes."
+      ],
+      "estimatedMinutes": 30,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u2-l1-grammar-01",
+          "title": "La structure d'un argument",
+          "explanation": "Un argument articule une thèse, des prémisses et une conclusion. La thèse énonce ce que l'on veut établir ; les prémisses apportent les raisons ; la conclusion exprime ce qui en découle. Les connecteurs donc, ainsi et par conséquent marquent la conclusion, tandis que car, puisque et étant donné que introduisent une raison.",
+          "examples": [
+            "Les loyers augmentent ; or les ménages modestes ont moins de choix ; il faut donc élargir l'offre.",
+            "Puisque les données sont partielles, la conclusion doit rester prudente.",
+            "La prémisse est vraie, mais elle ne suffit pas à établir la thèse."
+          ]
+        },
+        {
+          "id": "c1-u2-l1-grammar-02",
+          "title": "Distinguer corrélation et causalité",
+          "explanation": "Deux phénomènes peuvent varier ensemble sans que l'un cause l'autre. Pour passer de la corrélation à la causalité, il faut une hypothèse mécanique, des preuves indépendantes et l'exclusion d'explications concurrentes. Des formules comme « Cela n'implique pas que… » ou « Rien ne prouve que… » permettent de refuser une inférence trop rapide.",
+          "examples": [
+            "La hausse des prix coïncide avec celle des loyers ; cela n'implique pas que l'une cause l'autre.",
+            "Rien ne prouve que cette mesure ait produit la baisse observée.",
+            "Une corrélation stable peut néanmoins orienter la recherche."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u2-l1-vocab-argument",
+          "french": "argument",
+          "english": "argument",
+          "gender": "m",
+          "ipa": "/aʁ.ɡy.mɑ̃/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-argument.mp3",
+          "exampleFrench": "Un argument solide repose sur des preuves vérifiables.",
+          "exampleEnglish": "A sound argument rests on verifiable evidence."
+        },
+        {
+          "id": "c1-u2-l1-vocab-these",
+          "french": "thèse",
+          "english": "thesis",
+          "gender": "f",
+          "ipa": "/tɛz/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-these.mp3",
+          "exampleFrench": "La thèse doit être formulée avant les preuves.",
+          "exampleEnglish": "The thesis must be stated before the evidence."
+        },
+        {
+          "id": "c1-u2-l1-vocab-premisse",
+          "french": "prémisse",
+          "english": "premise",
+          "gender": "f",
+          "ipa": "/pʁe.mis/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-premisse.mp3",
+          "exampleFrench": "Chaque prémisse doit soutenir la conclusion.",
+          "exampleEnglish": "Each premise must support the conclusion."
+        },
+        {
+          "id": "c1-u2-l1-vocab-conclusion",
+          "french": "conclusion",
+          "english": "conclusion",
+          "gender": "f",
+          "ipa": "/kɔ̃.kly.zjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-conclusion.mp3",
+          "exampleFrench": "La conclusion découle des prémisses, pas de l'émotion.",
+          "exampleEnglish": "The conclusion follows from the premises, not from emotion."
+        },
+        {
+          "id": "c1-u2-l1-vocab-correlation",
+          "french": "corrélation",
+          "english": "correlation",
+          "gender": "f",
+          "ipa": "/kɔ.ʁe.la.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-correlation.mp3",
+          "exampleFrench": "Une corrélation n'implique pas nécessairement une causalité.",
+          "exampleEnglish": "A correlation does not necessarily imply causation."
+        },
+        {
+          "id": "c1-u2-l1-vocab-causalite",
+          "french": "causalité",
+          "english": "causality",
+          "gender": "f",
+          "ipa": "/ko.za.li.te/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-causalite.mp3",
+          "exampleFrench": "Établir une causalité exige davantage qu'une observation.",
+          "exampleEnglish": "Establishing causality requires more than observation."
+        },
+        {
+          "id": "c1-u2-l1-vocab-sophisme",
+          "french": "sophisme",
+          "english": "fallacy",
+          "gender": "m",
+          "ipa": "/sɔ.fism/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-sophisme.mp3",
+          "exampleFrench": "Ce sophisme confond l'origine d'une idée avec sa validité.",
+          "exampleEnglish": "This fallacy confuses the origin of an idea with its validity."
+        },
+        {
+          "id": "c1-u2-l1-vocab-rhetorique",
+          "french": "rhétorique",
+          "english": "rhetoric",
+          "gender": "f",
+          "ipa": "/ʁe.tɔ.ʁik/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-rhetorique.mp3",
+          "exampleFrench": "La rhétorique peut éclairer ou masquer le raisonnement.",
+          "exampleEnglish": "Rhetoric can illuminate or obscure reasoning."
+        },
+        {
+          "id": "c1-u2-l1-vocab-auditoire",
+          "french": "auditoire",
+          "english": "audience",
+          "gender": "m",
+          "ipa": "/o.di.twaʁ/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-auditoire.mp3",
+          "exampleFrench": "L'auditoire attend des raisons, pas seulement des slogans.",
+          "exampleEnglish": "The audience expects reasons, not just slogans."
+        },
+        {
+          "id": "c1-u2-l1-vocab-controverse",
+          "french": "controverse",
+          "english": "controversy",
+          "gender": "f",
+          "ipa": "/kɔ̃.tʁɔ.vɛʁs/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-controverse.mp3",
+          "exampleFrench": "La controverse porte sur les faits autant que sur les valeurs.",
+          "exampleEnglish": "The controversy concerns facts as much as values."
+        },
+        {
+          "id": "c1-u2-l1-vocab-enjeu",
+          "french": "enjeu",
+          "english": "stake",
+          "gender": "m",
+          "ipa": "/ɑ̃.ʒø/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-enjeu.mp3",
+          "exampleFrench": "L'enjeu principal est la confiance dans les institutions.",
+          "exampleEnglish": "The main stake is trust in institutions."
+        },
+        {
+          "id": "c1-u2-l1-vocab-posture",
+          "french": "posture",
+          "english": "stance",
+          "gender": "f",
+          "ipa": "/pɔs.tyʁ/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-posture.mp3",
+          "exampleFrench": "Sa posture critique reste cohérente avec ses engagements.",
+          "exampleEnglish": "His critical stance remains consistent with his commitments."
+        },
+        {
+          "id": "c1-u2-l1-vocab-demonstration",
+          "french": "démonstration",
+          "english": "demonstration",
+          "gender": "f",
+          "ipa": "/de.mɔ̃s.tʁa.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-demonstration.mp3",
+          "exampleFrench": "La démonstration progresse du général au particulier.",
+          "exampleEnglish": "The demonstration moves from the general to the particular."
+        },
+        {
+          "id": "c1-u2-l1-vocab-pertinence",
+          "french": "pertinence",
+          "english": "relevance",
+          "gender": "f",
+          "ipa": "/pɛʁ.ti.nɑ̃s/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-pertinence.mp3",
+          "exampleFrench": "La pertinence d'un exemple dépend de la thèse défendue.",
+          "exampleEnglish": "The relevance of an example depends on the thesis being defended."
+        },
+        {
+          "id": "c1-u2-l1-vocab-etayer",
+          "french": "étayer",
+          "english": "to support",
+          "gender": null,
+          "ipa": "/e.tɛ.je/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-etayer.mp3",
+          "exampleFrench": "Il faut étayer cette affirmation par une source indépendante.",
+          "exampleEnglish": "This claim must be supported by an independent source."
+        },
+        {
+          "id": "c1-u2-l1-vocab-delimiter",
+          "french": "délimiter",
+          "english": "to delimit",
+          "gender": null,
+          "ipa": "/de.li.mi.te/",
+          "audioFile": "media/audio/c1-u2-l1-vocab-delimiter.mp3",
+          "exampleFrench": "Délimitez le sujet avant de proposer une solution.",
+          "exampleEnglish": "Delimit the topic before proposing a solution."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u2-l1-section-01",
+          "title": "Getting started",
+          "blocks": [
+            {
+              "id": "c1-u2-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson aim",
+              "french": "À la fin de cette leçon, vous saurez identifier la thèse, les prémisses et la conclusion d'un argument, et distinguer une corrélation d'une causalité.",
+              "english": "Identify a thesis, its premises and its conclusion, and distinguish correlation from causation.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u2-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm-up",
+              "french": "Quelle différence faites-vous entre « les faits montrent que » et « les faits suggèrent que » ?",
+              "english": "Explain the difference between claiming that facts show something and claiming that they suggest it.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Orientation",
+          "objective": "Preview the lesson goal and activate what you already know.",
+          "estimatedMinutes": 4
+        },
+        {
+          "id": "c1-u2-l1-section-02",
+          "title": "New language",
+          "blocks": [
+            {
+              "id": "c1-u2-l1-block-03",
+              "kind": "Explanation",
+              "title": "Key language",
+              "french": "Un argument n'est pas une accumulation d'opinions. Il articule une thèse, des prémisses et une conclusion. La thèse est ce que l'on veut établir ; les prémisses sont les raisons avancées ; la conclusion est ce qui en découle. Un bon argument rend ce lien explicite et accepte d'être contesté.",
+              "english": "An argument is not a pile of opinions. It links a thesis, premises and a conclusion, and makes the inferential link explicit enough to be challenged.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l1-block-03.mp3"
+            },
+            {
+              "id": "c1-u2-l1-block-04",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Les loyers ont augmenté dans les quartiers centraux ; or les ménages modestes disposent de moins de choix ; il faut donc élargir l'offre de logements abordables.",
+              "english": "Rents have risen in central neighbourhoods; yet low-income households have fewer choices; so the supply of affordable housing must be expanded.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l1-block-04.mp3"
+            }
+          ],
+          "kind": "Presentation",
+          "objective": "Meet the key language and work through the extended reading.",
+          "estimatedMinutes": 8
+        },
+        {
+          "id": "c1-u2-l1-section-03",
+          "title": "Using the language",
+          "blocks": [
+            {
+              "id": "c1-u2-l1-block-05",
+              "kind": "Listening",
+              "title": "Listening",
+              "french": "Dans le débat public, on confond souvent corrélation et causalité. Deux phénomènes peuvent évoluer ensemble sans que l'un provoque l'autre. Avant de conclure, demandez quelles autres explications restent possibles.",
+              "english": "Listen for the distinction between two phenomena moving together and one causing the other.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l1-block-05.mp3"
+            },
+            {
+              "id": "c1-u2-l1-block-06",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Reformulez la thèse de l'exemple en une phrase, puis nommez la prémisse qui la soutient.",
+              "english": "Restate the thesis in one sentence, then name the premise that supports it.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l1-block-06.mp3"
+            },
+            {
+              "id": "c1-u2-l1-block-07",
+              "kind": "PracticePrompt",
+              "title": "Speaking prompt",
+              "french": "À voix haute, présentez un argument en trois phrases : thèse, prémisse, conclusion. Utilisez « donc » une seule fois.",
+              "english": "Present a three-sentence argument aloud: thesis, premise, conclusion. Use 'donc' once.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l1-block-07.mp3"
+            }
+          ],
+          "kind": "Communication",
+          "objective": "Use the language in guided listening, dialogue and practice.",
+          "estimatedMinutes": 9
+        },
+        {
+          "id": "c1-u2-l1-section-04",
+          "title": "Check and recap",
+          "blocks": [
+            {
+              "id": "c1-u2-l1-block-08",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": "Vérifiez que votre thèse est contestable, que votre prémisse apporte une raison et que votre conclusion découle du lien.",
+              "english": "Check that the thesis is contestable, the premise supplies a reason and the conclusion follows from the link.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u2-l1-ex-mc-01",
+                "c1-u2-l1-ex-mc-02",
+                "c1-u2-l1-ex-fb-01",
+                "c1-u2-l1-ex-wo-01",
+                "c1-u2-l1-ex-tr-01",
+                "c1-u2-l1-ex-dict-01",
+                "c1-u2-l1-ex-read-01",
+                "c1-u2-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u2-l1-block-09",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Un argument se juge à la qualité du lien entre ses parties, pas à la force de la conviction qu'il inspire.",
+              "english": "An argument is judged by the quality of the link between its parts, not by the conviction it inspires.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Consolidation",
+          "objective": "Check your understanding and review what you can now do.",
+          "estimatedMinutes": 5
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u2-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which element states what the speaker wants to establish?",
+          "french": "La thèse est ce que l'on veut établir.",
+          "options": [
+            "The thesis",
+            "The premise",
+            "The conclusion",
+            "The audience"
+          ],
+          "answer": "The thesis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The thesis is the claim to be established; premises give reasons and the conclusion follows.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the distinction the speaker emphasises.",
+          "french": "Dans le débat public, on confond souvent corrélation et causalité. Deux phénomènes peuvent évoluer ensemble sans que l'un provoque l'autre. Avant de conclure, demandez quelles autres explications restent possibles.",
+          "options": [
+            "Correlation and causation",
+            "Formal and informal register",
+            "Cause and consequence",
+            "Thesis and conclusion"
+          ],
+          "answer": "Correlation and causation",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The speaker warns that two phenomena can move together without one causing the other.",
+          "audioFile": "media/audio/c1-u2-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u2-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the sentence with the connector that introduces the second premise.",
+          "french": "Les loyers augmentent ; or les ménages modestes ont moins de choix.",
+          "options": null,
+          "answer": "or",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Or links the second premise to the first in this argument.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Grammar",
+          "prompt": "Put the words in order to state the conclusion.",
+          "french": null,
+          "options": null,
+          "answer": "Il faut donc élargir l'offre de logements",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Il",
+            "faut",
+            "donc",
+            "élargir",
+            "l'offre",
+            "de",
+            "logements"
+          ],
+          "explanation": "The conclusion follows the premises and is introduced by donc.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: « Les loyers augmentent ; or les ménages modestes ont moins de choix. »",
+          "french": "Les loyers augmentent ; or les ménages modestes ont moins de choix.",
+          "options": null,
+          "answer": "Rents are rising; yet low-income households have fewer choices.",
+          "acceptableAnswers": [
+            "Rents are increasing; yet low-income households have less choice."
+          ],
+          "tokens": null,
+          "explanation": "Or marks a contrast between the two premises.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Les loyers augmentent, or les ménages modestes ont moins de choix.",
+          "acceptableAnswers": [
+            "Les loyers augmentent, or les ménages modestes ont moins de choix",
+            "Les loyers augmentent ; or les ménages modestes ont moins de choix."
+          ],
+          "tokens": null,
+          "explanation": "The dictation joins two premises with or.",
+          "audioFile": "media/audio/c1-u2-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u2-l1-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the passage. What must a coherent position distinguish?",
+          "french": "Une position cohérente doit distinguer trois choses : le droit de parler, la possibilité d'être entendu et la qualité de l'échange. Confondre ces dimensions conduit à des conclusions opposées à partir des mêmes faits.",
+          "options": [
+            "The right to speak, the chance to be heard and the quality of exchange",
+            "The number of users, the speed of posting and the length of messages",
+            "Private ownership, public funding and legal liability",
+            "Facts, values and emotions"
+          ],
+          "answer": "The right to speak, the chance to be heard and the quality of exchange",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passage separates three dimensions that are often confused.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a three-sentence argument on a topic of your choice: thesis, premise, conclusion. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La mesure est nécessaire. En effet, les données montrent une hausse des besoins. Il faut donc l'adopter sans délai.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your three sentences with the model; each sentence should have one function.",
+          "audioFile": null,
+          "checklist": [
+            "Did I state a contestable thesis?",
+            "Did I give one reason, not several?",
+            "Did I make the conclusion follow from the premise?"
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u2-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the argument model",
+          "french": "Un argument n'est pas une accumulation d'opinions. Il articule une thèse, des prémisses et une conclusion. La thèse est ce que l'on veut établir ; les prémisses sont les raisons avancées ; la conclusion est ce qui en découle. Un bon argument rend ce lien explicite et accepte d'être contesté.",
+          "englishGuidance": "Repeat the model, copying the pauses around each premise.",
+          "checklist": [
+            "Did I keep the three-part structure audible?",
+            "Did I pause before the conclusion?",
+            "Did I stress donc once?"
+          ],
+          "guidance": "Use the explanation block as your model.",
+          "modelItemId": "c1-u2-l1-block-03"
+        },
+        {
+          "id": "c1-u2-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Deliver a three-part argument",
+          "french": "Présentez un argument en trois phrases : thèse, prémisse, conclusion.",
+          "englishGuidance": "Record thirty seconds. Make the inferential link explicit.",
+          "checklist": [
+            "Did I state a contestable thesis?",
+            "Did I give one reason?",
+            "Did my conclusion follow?"
+          ],
+          "guidance": "Do not add a second conclusion; keep the structure clean."
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l2",
+      "unitId": "c1-u2",
+      "title": "Concede and qualify",
+      "topic": "Concession and qualification",
+      "summary": "Concede a valid point, limit its scope and keep your own thesis visible in a C1 discussion.",
+      "objectives": [
+        "Concede a real point without capitulating.",
+        "Qualify a disagreement with precise restrictions.",
+        "Keep the thesis identifiable after a concession."
+      ],
+      "estimatedMinutes": 30,
+      "prerequisiteLessonIds": [
+        "c1-u2-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u2-l2-grammar-01",
+          "title": "Concéder avec bien que et même si",
+          "explanation": "Bien que introduit une concession et appelle le subjonctif : bien que la mesure soit coûteuse. Même si introduit une hypothèse concessive et appelle l'indicatif : même si la mesure est coûteuse. Certes... mais met en relief l'écart entre ce que l'on accorde et ce que l'on maintient.",
+          "examples": [
+            "Bien que la réforme simplifie les démarches, elle exclut une partie des usagers.",
+            "Même si le coût initial est élevé, l'économie à long terme reste plausible.",
+            "Certes, le dispositif est coûteux, mais il vaut mieux qu'une absence de règle."
+          ]
+        },
+        {
+          "id": "c1-u2-l2-grammar-02",
+          "title": "Nuancer avec dans la mesure où et pour autant",
+          "explanation": "Dans la mesure où limite la portée d'une affirmation à une condition ou à un domaine. Pour autant marque une restriction après une concession : la difficulté demeure, pour autant elle n'annule pas le projet. Ces expressions évitent le tout ou rien.",
+          "examples": [
+            "La mesure est acceptable dans la mesure où elle reste réversible.",
+            "Le texte est exigeant ; pour autant, il n'est pas incompréhensible.",
+            "Dans la mesure où les données manquent, la prudence s'impose."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u2-l2-vocab-conceder",
+          "french": "concéder",
+          "english": "to concede",
+          "gender": null,
+          "ipa": "/kɔ̃.se.de/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-conceder.mp3",
+          "exampleFrench": "On peut concéder un point sans abandonner sa thèse.",
+          "exampleEnglish": "One can concede a point without abandoning one's thesis."
+        },
+        {
+          "id": "c1-u2-l2-vocab-nuance",
+          "french": "nuance",
+          "english": "nuance",
+          "gender": "f",
+          "ipa": "/nɥɑ̃s/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-nuance.mp3",
+          "exampleFrench": "La nuance évite de réduire l'adversaire à une caricature.",
+          "exampleEnglish": "Nuance avoids reducing one's opponent to a caricature."
+        },
+        {
+          "id": "c1-u2-l2-vocab-reserve",
+          "french": "réserve",
+          "english": "reservation",
+          "gender": "f",
+          "ipa": "/ʁe.zɛʁv/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-reserve.mp3",
+          "exampleFrench": "J'exprime une réserve sur la portée de cette mesure.",
+          "exampleEnglish": "I express a reservation about the scope of this measure."
+        },
+        {
+          "id": "c1-u2-l2-vocab-objection",
+          "french": "objection",
+          "english": "objection",
+          "gender": "f",
+          "ipa": "/ɔb.ʒɛk.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-objection.mp3",
+          "exampleFrench": "L'objection la plus forte concerne le coût social.",
+          "exampleEnglish": "The strongest objection concerns the social cost."
+        },
+        {
+          "id": "c1-u2-l2-vocab-certes",
+          "french": "certes",
+          "english": "admittedly",
+          "gender": null,
+          "ipa": "/sɛʁt/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-certes.mp3",
+          "exampleFrench": "Certes, la réforme simplifie les démarches.",
+          "exampleEnglish": "Admittedly, the reform simplifies procedures."
+        },
+        {
+          "id": "c1-u2-l2-vocab-neanmoins",
+          "french": "néanmoins",
+          "english": "nevertheless",
+          "gender": null,
+          "ipa": "/ne.ɑ̃.mwɛ̃/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-neanmoins.mp3",
+          "exampleFrench": "Néanmoins, elle exclut ceux qui n'ont pas d'accès numérique.",
+          "exampleEnglish": "Nevertheless, it excludes those without digital access."
+        },
+        {
+          "id": "c1-u2-l2-vocab-toutefois",
+          "french": "toutefois",
+          "english": "however",
+          "gender": null,
+          "ipa": "/tut.fwa/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-toutefois.mp3",
+          "exampleFrench": "Toutefois, cette objection ne suffit pas à condamner le projet.",
+          "exampleEnglish": "However, this objection is not enough to condemn the project."
+        },
+        {
+          "id": "c1-u2-l2-vocab-relativiser",
+          "french": "relativiser",
+          "english": "to relativize",
+          "gender": null,
+          "ipa": "/ʁə.la.ti.vi.ze/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-relativiser.mp3",
+          "exampleFrench": "Il ne s'agit pas de relativiser l'urgence, mais de la qualifier.",
+          "exampleEnglish": "It is not a matter of relativizing the urgency, but of qualifying it."
+        },
+        {
+          "id": "c1-u2-l2-vocab-temperer",
+          "french": "tempérer",
+          "english": "to temper",
+          "gender": null,
+          "ipa": "/tɑ̃.pe.ʁe/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-temperer.mp3",
+          "exampleFrench": "Ces résultats tempèrent l'enthousiasme initial.",
+          "exampleEnglish": "These results temper the initial enthusiasm."
+        },
+        {
+          "id": "c1-u2-l2-vocab-admettre",
+          "french": "admettre",
+          "english": "to admit",
+          "gender": null,
+          "ipa": "/ad.mɛtʁ/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-admettre.mp3",
+          "exampleFrench": "Il faut admettre que la preuve reste partielle.",
+          "exampleEnglish": "We must admit that the evidence remains partial."
+        },
+        {
+          "id": "c1-u2-l2-vocab-limite",
+          "french": "limite",
+          "english": "limit",
+          "gender": "f",
+          "ipa": "/li.mit/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-limite.mp3",
+          "exampleFrench": "La limite de l'argument est clairement énoncée.",
+          "exampleEnglish": "The limit of the argument is clearly stated."
+        },
+        {
+          "id": "c1-u2-l2-vocab-condition",
+          "french": "condition",
+          "english": "condition",
+          "gender": "f",
+          "ipa": "/kɔ̃.di.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-condition.mp3",
+          "exampleFrench": "La mesure fonctionne à condition d'être accompagnée.",
+          "exampleEnglish": "The measure works provided it is accompanied."
+        },
+        {
+          "id": "c1-u2-l2-vocab-concession",
+          "french": "concession",
+          "english": "concession",
+          "gender": "f",
+          "ipa": "/kɔ̃.sɛ.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-concession.mp3",
+          "exampleFrench": "Une concession bien placée renforce la crédibilité.",
+          "exampleEnglish": "A well-placed concession strengthens credibility."
+        },
+        {
+          "id": "c1-u2-l2-vocab-restriction",
+          "french": "restriction",
+          "english": "restriction",
+          "gender": "f",
+          "ipa": "/ʁɛs.tʁik.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-restriction.mp3",
+          "exampleFrench": "La restriction précise ce que la concession ne couvre pas.",
+          "exampleEnglish": "The restriction specifies what the concession does not cover."
+        },
+        {
+          "id": "c1-u2-l2-vocab-modaliser",
+          "french": "modaliser",
+          "english": "to modalize",
+          "gender": null,
+          "ipa": "/mɔ.da.li.ze/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-modaliser.mp3",
+          "exampleFrench": "Modalisez votre affirmation pour éviter l'excès de certitude.",
+          "exampleEnglish": "Modalize your claim to avoid excessive certainty."
+        },
+        {
+          "id": "c1-u2-l2-vocab-prudence",
+          "french": "prudence",
+          "english": "caution",
+          "gender": "f",
+          "ipa": "/pʁy.dɑ̃s/",
+          "audioFile": "media/audio/c1-u2-l2-vocab-prudence.mp3",
+          "exampleFrench": "La prudence analytique n'empêche pas de conclure.",
+          "exampleEnglish": "Analytical caution does not prevent one from concluding."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u2-l2-section-01",
+          "title": "Getting started",
+          "blocks": [
+            {
+              "id": "c1-u2-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson aim",
+              "french": "À la fin de cette leçon, vous saurez concéder un point valable et qualifier votre désaccord sans dissoudre votre thèse.",
+              "english": "Concede a valid point and qualify disagreement without dissolving your thesis.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u2-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm-up",
+              "french": "Que gagne-t-on à reconnaître une part de vérité dans la position adverse ?",
+              "english": "What does a speaker gain by acknowledging part of the opposing case?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Orientation",
+          "objective": "Preview the lesson goal and activate what you already know.",
+          "estimatedMinutes": 4
+        },
+        {
+          "id": "c1-u2-l2-section-02",
+          "title": "Extended reading",
+          "blocks": [
+            {
+              "id": "c1-u2-l2-block-03",
+              "kind": "Reading",
+              "title": "Reading 1: the question",
+              "french": "Faut-il encadrer les débats en ligne ? La question divise dès qu'on la pose. D'un côté, les plateformes promettent un espace d'expression élargi ; de l'autre, elles concentrent des échanges dont la violence et la désinformation découragent une partie du public. Le débat ne porte donc pas seulement sur la liberté d'expression, mais sur les conditions qui rendent cette liberté réellement exerçable. Une position cohérente doit commencer par distinguer trois choses : le droit de parler, la possibilité d'être entendu et la qualité de l'échange. Confondre ces dimensions conduit à des conclusions opposées à partir des mêmes faits. Si l'on exige seulement le droit de parler, toute modération paraît suspecte ; si l'on juge uniquement la qualité de l'échange, la censure devient tentante. Une politique légitime doit tenir les trois ensemble et rendre explicites les arbitrages qu'elle opère. Cette distinction a une conséquence pratique : une réforme peut améliorer la visibilité d'un groupe sans améliorer la qualité du débat, ou protéger les participants sans garantir que les arguments circulent. Évaluer une politique exige donc des indicateurs multiples, et non un seul chiffre présenté comme preuve définitive.",
+              "english": "Read the opening of the debate brief.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l2-block-03.mp3"
+            },
+            {
+              "id": "c1-u2-l2-block-04",
+              "kind": "Reading",
+              "title": "Reading 2: the objection",
+              "french": "La principale objection à l'encadrement est connue : confier la régulation à des entreprises privées revient à leur donner un pouvoir politique sans légitimité démocratique. L'argument est sérieux. Les règles de modération sont souvent opaques, appliquées à grande échelle et difficiles à contester. Un utilisateur sanctionné ne sait pas toujours quelle règle il a enfreinte, ni devant quelle instance il peut se défendre. À cela s'ajoute un risque de biais : les contenus minoritaires, les langues peu représentées et les formulations ironiques sont plus souvent mal classés. Les données disponibles suggèrent que la modération automatique réduit certaines formes de harcèlement, mais qu'elle produit aussi des erreurs difficilement réversibles. Une étude portant sur plusieurs plateformes observe que les recours aboutissent rarement, faute d'information accessible. Ces constats ne condamnent pas l'encadrement ; ils en déplacent les exigences. La question n'est pas de savoir s'il faut des règles, mais quelles garanties doivent les accompagner. Le problème de légitimité ne se réduit pas à la transparence : même publiques, des règles conçues sans les utilisateurs concernés peuvent rester injustes. Les travaux sur la modération soulignent aussi que les erreurs se concentrent sur les marges, là où les recours sont les plus faibles. Une garantie purement procédurale risque donc de légitimer un pouvoir sans corriger ses effets.",
+              "english": "Read the objection and the evidence it cites.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l2-block-04.mp3"
+            },
+            {
+              "id": "c1-u2-l2-block-05",
+              "kind": "Reading",
+              "title": "Reading 3: the response",
+              "french": "Une réponse crédible consiste à séparer les fonctions. La plateforme peut détecter et signaler ; une instance indépendante devrait décider des sanctions lourdes ; l'utilisateur devrait disposer d'un recours effectif et d'une motivation écrite. Cette architecture ne supprime ni les erreurs ni les désaccords, mais elle les rend visibles et contestables. Elle répond à l'objection principale sans abandonner l'objectif de protection. Elle a toutefois une limite : elle suppose des moyens humains et une coopération entre plateformes, États et société civile. À court terme, on peut commencer par les mesures les moins intrusives : transparence des règles, données accessibles aux chercheurs, délais de recours et audit indépendant. Ces mesures ne tranchent pas le fond du débat, mais elles en améliorent les conditions. En ce sens, encadrer n'est pas étouffer : c'est rendre l'échange à la fois plus sûr et plus honnête. Reste à savoir comment mesurer ces progrès. Une évaluation crédible devrait suivre les recours, la vitesse de correction, la diversité des voix entendues et la qualité des échanges, plutôt que le seul volume de contenus supprimés. Ces indicateurs ne sont pas neutres, mais ils rendent les choix discutables. C'est précisément ce que la transparence doit permettre : non pas supprimer le désaccord, mais lui donner un objet commun. La véritable alternative n'est pas entre régulation et liberté, mais entre une régulation opaque et une régulation responsable.",
+              "english": "Read the proposed response and its limit.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l2-block-05.mp3"
+            }
+          ],
+          "kind": "Presentation",
+          "objective": "Meet the key language and work through the extended reading.",
+          "estimatedMinutes": 8
+        },
+        {
+          "id": "c1-u2-l2-section-03",
+          "title": "Using the language",
+          "blocks": [
+            {
+              "id": "c1-u2-l2-block-06",
+              "kind": "Explanation",
+              "title": "Concede and qualify",
+              "french": "Concéder n'est pas capituler. On reconnaît un point valable, puis on en limite la portée. « Certes… mais », « bien que », « dans la mesure où » et « pour autant » permettent de distinguer ce que l'on accorde de ce que l'on conteste.",
+              "english": "Conceding is not capitulating. Acknowledge a valid point, then limit its scope with certes... mais, bien que, dans la mesure où or pour autant.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l2-block-06.mp3"
+            },
+            {
+              "id": "c1-u2-l2-block-07",
+              "kind": "Example",
+              "title": "Model concession",
+              "french": "Certes, la mesure simplifie les démarches, mais elle risque de pénaliser les personnes qui n'ont pas accès au numérique.",
+              "english": "Admittedly, the measure simplifies procedures, but it may penalise people without digital access.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l2-block-07.mp3"
+            },
+            {
+              "id": "c1-u2-l2-block-08",
+              "kind": "Listening",
+              "title": "Listening: credibility",
+              "french": "Une concession bien placée renforce la crédibilité de celui qui parle. Elle montre qu'il a compris l'objection et qu'il ne la caricature pas. La nuance, toutefois, ne doit pas noyer la thèse.",
+              "english": "Listen for how a concession can strengthen credibility without drowning the thesis.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l2-block-08.mp3"
+            },
+            {
+              "id": "c1-u2-l2-block-09",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Transformez « Cette réforme est mauvaise » en une concession nuancée de deux phrases.",
+              "english": "Turn the blunt judgement into a two-sentence qualified concession.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l2-block-09.mp3"
+            },
+            {
+              "id": "c1-u2-l2-block-10",
+              "kind": "PracticePrompt",
+              "title": "Speaking prompt",
+              "french": "Répondez à l'objection suivante en concédant un point, puis en qualifiant votre désaccord : « Cette politique coûte trop cher. »",
+              "english": "Answer the objection by conceding one point, then qualifying your disagreement.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l2-block-10.mp3"
+            }
+          ],
+          "kind": "Communication",
+          "objective": "Use the language in guided listening, dialogue and practice.",
+          "estimatedMinutes": 9
+        },
+        {
+          "id": "c1-u2-l2-section-04",
+          "title": "Check and recap",
+          "blocks": [
+            {
+              "id": "c1-u2-l2-block-11",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": "Vérifiez que la concession est réelle, que la restriction est explicite et que votre thèse reste identifiable.",
+              "english": "Check that the concession is real, the restriction explicit and the thesis still identifiable.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u2-l2-ex-mc-01",
+                "c1-u2-l2-ex-mc-02",
+                "c1-u2-l2-ex-fb-01",
+                "c1-u2-l2-ex-dict-01",
+                "c1-u2-l2-ex-read-01",
+                "c1-u2-l2-ex-read-02",
+                "c1-u2-l2-ex-read-03",
+                "c1-u2-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u2-l2-block-12",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "La concession ouvre un espace de négociation ; la qualification empêche cet espace de dissoudre votre position.",
+              "english": "Concession opens a space for negotiation; qualification stops that space from dissolving your position.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Consolidation",
+          "objective": "Check your understanding and review what you can now do.",
+          "estimatedMinutes": 5
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u2-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which sentence concedes a point before maintaining a disagreement?",
+          "french": "Certes, la mesure simplifie les démarches, mais elle exclut certains usagers.",
+          "options": [
+            "Certes, la mesure simplifie les démarches, mais elle exclut certains usagers.",
+            "La mesure est mauvaise et inutile.",
+            "Tout le monde est d'accord avec la mesure.",
+            "La mesure simplifie les démarches."
+          ],
+          "answer": "Certes, la mesure simplifie les démarches, mais elle exclut certains usagers.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Certes... mais acknowledges a valid point and then limits it.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose what a well-placed concession does.",
+          "french": "Une concession bien placée renforce la crédibilité de celui qui parle. Elle montre qu'il a compris l'objection et qu'il ne la caricature pas. La nuance, toutefois, ne doit pas noyer la thèse.",
+          "options": [
+            "It strengthens credibility without drowning the thesis",
+            "It replaces the thesis with the objection",
+            "It proves the opponent is right",
+            "It ends the debate"
+          ],
+          "answer": "It strengthens credibility without drowning the thesis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The speaker says concession shows understanding but must not drown the thesis.",
+          "audioFile": "media/audio/c1-u2-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u2-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the concession with the correct opening word.",
+          "french": "Bien que la réforme simplifie les démarches, elle exclut certains usagers.",
+          "options": null,
+          "answer": "Bien",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Bien que introduces a concession and takes the subjunctive.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Certes, la mesure simplifie les démarches, mais elle exclut certains usagers.",
+          "acceptableAnswers": [
+            "Certes la mesure simplifie les démarches mais elle exclut certains usagers"
+          ],
+          "tokens": null,
+          "explanation": "The sentence models a concession followed by a restriction.",
+          "audioFile": "media/audio/c1-u2-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u2-l2-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the first reading block. What does the author say a coherent position must distinguish?",
+          "french": "Faut-il encadrer les débats en ligne ? La question divise dès qu'on la pose. D'un côté, les plateformes promettent un espace d'expression élargi ; de l'autre, elles concentrent des échanges dont la violence et la désinformation découragent une partie du public. Le débat ne porte donc pas seulement sur la liberté d'expression, mais sur les conditions qui rendent cette liberté réellement exerçable. Une position cohérente doit commencer par distinguer trois choses : le droit de parler, la possibilité d'être entendu et la qualité de l'échange. Confondre ces dimensions conduit à des conclusions opposées à partir des mêmes faits. Si l'on exige seulement le droit de parler, toute modération paraît suspecte ; si l'on juge uniquement la qualité de l'échange, la censure devient tentante. Une politique légitime doit tenir les trois ensemble et rendre explicites les arbitrages qu'elle opère. Cette distinction a une conséquence pratique : une réforme peut améliorer la visibilité d'un groupe sans améliorer la qualité du débat, ou protéger les participants sans garantir que les arguments circulent. Évaluer une politique exige donc des indicateurs multiples, et non un seul chiffre présenté comme preuve définitive.",
+          "options": [
+            "The right to speak, the chance to be heard and the quality of exchange",
+            "Public and private platforms",
+            "National and European law",
+            "Facts and opinions"
+          ],
+          "answer": "The right to speak, the chance to be heard and the quality of exchange",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passage separates three dimensions that are often confused.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l2-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the second reading block. What is the main objection to regulation?",
+          "french": "La principale objection à l'encadrement est connue : confier la régulation à des entreprises privées revient à leur donner un pouvoir politique sans légitimité démocratique. L'argument est sérieux. Les règles de modération sont souvent opaques, appliquées à grande échelle et difficiles à contester. Un utilisateur sanctionné ne sait pas toujours quelle règle il a enfreinte, ni devant quelle instance il peut se défendre. À cela s'ajoute un risque de biais : les contenus minoritaires, les langues peu représentées et les formulations ironiques sont plus souvent mal classés. Les données disponibles suggèrent que la modération automatique réduit certaines formes de harcèlement, mais qu'elle produit aussi des erreurs difficilement réversibles. Une étude portant sur plusieurs plateformes observe que les recours aboutissent rarement, faute d'information accessible. Ces constats ne condamnent pas l'encadrement ; ils en déplacent les exigences. La question n'est pas de savoir s'il faut des règles, mais quelles garanties doivent les accompagner. Le problème de légitimité ne se réduit pas à la transparence : même publiques, des règles conçues sans les utilisateurs concernés peuvent rester injustes. Les travaux sur la modération soulignent aussi que les erreurs se concentrent sur les marges, là où les recours sont les plus faibles. Une garantie purement procédurale risque donc de légitimer un pouvoir sans corriger ses effets.",
+          "options": [
+            "Private companies would exercise political power without democratic legitimacy",
+            "Regulation would cost too much",
+            "Users do not want any rules",
+            "Moderation is technically impossible"
+          ],
+          "answer": "Private companies would exercise political power without democratic legitimacy",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passage says platforms already have too much power and their rules are opaque.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l2-ex-read-03",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the third reading block. What does the author recommend first?",
+          "french": "Une réponse crédible consiste à séparer les fonctions. La plateforme peut détecter et signaler ; une instance indépendante devrait décider des sanctions lourdes ; l'utilisateur devrait disposer d'un recours effectif et d'une motivation écrite. Cette architecture ne supprime ni les erreurs ni les désaccords, mais elle les rend visibles et contestables. Elle répond à l'objection principale sans abandonner l'objectif de protection. Elle a toutefois une limite : elle suppose des moyens humains et une coopération entre plateformes, États et société civile. À court terme, on peut commencer par les mesures les moins intrusives : transparence des règles, données accessibles aux chercheurs, délais de recours et audit indépendant. Ces mesures ne tranchent pas le fond du débat, mais elles en améliorent les conditions. En ce sens, encadrer n'est pas étouffer : c'est rendre l'échange à la fois plus sûr et plus honnête. Reste à savoir comment mesurer ces progrès. Une évaluation crédible devrait suivre les recours, la vitesse de correction, la diversité des voix entendues et la qualité des échanges, plutôt que le seul volume de contenus supprimés. Ces indicateurs ne sont pas neutres, mais ils rendent les choix discutables. C'est précisément ce que la transparence doit permettre : non pas supprimer le désaccord, mais lui donner un objet commun. La véritable alternative n'est pas entre régulation et liberté, mais entre une régulation opaque et une régulation responsable.",
+          "options": [
+            "Transparency, accessible data, appeal delays and independent audit",
+            "A complete ban on anonymous accounts",
+            "State ownership of all platforms",
+            "Criminal prosecution of moderators"
+          ],
+          "answer": "Transparency, accessible data, appeal delays and independent audit",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The final paragraph lists the least intrusive first steps.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a two-sentence qualified concession on a measure you support. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Certes, la mesure comporte un coût initial, mais elle répond à un besoin réel. Dans la mesure où elle reste réversible, elle mérite d'être testée.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare the concession, the restriction and the maintained thesis.",
+          "audioFile": null,
+          "checklist": [
+            "Did I concede a real point?",
+            "Did I limit its scope explicitly?",
+            "Did my thesis remain visible?"
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u2-l2-spk-minimal-01",
+          "kind": "MinimalPair",
+          "title": "Contrast ou and où",
+          "french": "Le débat porte sur le coût, ou sur la méthode ? Je ne sais pas où se situe le désaccord.",
+          "englishGuidance": "Contrast the conjunction ou with the relative où.",
+          "checklist": [
+            "Did I keep ou short and open?",
+            "Did I make où more closed?",
+            "Did the sentence remain intelligible?"
+          ],
+          "guidance": "Say the pair slowly, then at normal speed."
+        },
+        {
+          "id": "c1-u2-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the concession model",
+          "french": "Concéder n'est pas capituler. On reconnaît un point valable, puis on en limite la portée. « Certes… mais », « bien que », « dans la mesure où » et « pour autant » permettent de distinguer ce que l'on accorde de ce que l'on conteste.",
+          "englishGuidance": "Copy the stress on certes and the pause before mais.",
+          "checklist": [
+            "Did I stress the concession?",
+            "Did I pause before the restriction?",
+            "Did I keep the thesis audible?"
+          ],
+          "guidance": "Use the explanation block as your model.",
+          "modelItemId": "c1-u2-l2-block-06"
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l3",
+      "unitId": "c1-u2",
+      "title": "Refute with evidence",
+      "topic": "Evidence, source and causal inference",
+      "summary": "Evaluate sources, samples and causal claims, then refute conclusions that exceed the evidence.",
+      "objectives": [
+        "Evaluate the source, sample and method behind a claim.",
+        "Distinguish association from causation.",
+        "Refute an overreach without denying the data."
+      ],
+      "estimatedMinutes": 30,
+      "prerequisiteLessonIds": [
+        "c1-u2-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u2-l3-grammar-01",
+          "title": "Exprimer la cause et la conséquence",
+          "explanation": "La cause peut être introduite par parce que, puisque, étant donné que, en raison de ou à cause de. La conséquence se marque par donc, par conséquent, si bien que ou d'où. À l'écrit argumenté, variez les connecteurs et vérifiez que le lien logique est réel, non simplement rhétorique.",
+          "examples": [
+            "Étant donné que l'échantillon est réduit, les résultats restent indicatifs.",
+            "La méthodologie a changé ; par conséquent, les séries ne sont pas comparables.",
+            "Cette confusion produit une conclusion hâtive, d'où la nécessité d'une réanalyse."
+          ]
+        },
+        {
+          "id": "c1-u2-l3-grammar-02",
+          "title": "Modaliser une affirmation",
+          "explanation": "Modaliser consiste à doser la certitude : semble, tend à, pourrait, selon, d'après, il est probable que. Le conditionnel marque souvent une prudence analytique. Une affirmation non modalisée peut transformer une hypothèse en fait, ce qui affaiblit l'argument.",
+          "examples": [
+            "Les résultats semblent confirmer l'hypothèse, sans l'établir définitivement.",
+            "Selon deux sources indépendantes, la tendance se stabilise.",
+            "Il est probable que d'autres facteurs interviennent."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u2-l3-vocab-preuve",
+          "french": "preuve",
+          "english": "evidence",
+          "gender": "f",
+          "ipa": "/pʁœv/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-preuve.mp3",
+          "exampleFrench": "La preuve doit être pertinente pour la question posée.",
+          "exampleEnglish": "The evidence must be relevant to the question asked."
+        },
+        {
+          "id": "c1-u2-l3-vocab-donnee",
+          "french": "donnée",
+          "english": "data point",
+          "gender": "f",
+          "ipa": "/dɔ.ne/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-donnee.mp3",
+          "exampleFrench": "Cette donnée provient d'une enquête indépendante.",
+          "exampleEnglish": "This data point comes from an independent survey."
+        },
+        {
+          "id": "c1-u2-l3-vocab-source",
+          "french": "source",
+          "english": "source",
+          "gender": "f",
+          "ipa": "/suʁs/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-source.mp3",
+          "exampleFrench": "Citez la source avant d'interpréter le chiffre.",
+          "exampleEnglish": "Cite the source before interpreting the figure."
+        },
+        {
+          "id": "c1-u2-l3-vocab-etude",
+          "french": "étude",
+          "english": "study",
+          "gender": "f",
+          "ipa": "/e.tyd/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-etude.mp3",
+          "exampleFrench": "L'étude porte sur un échantillon de deux mille personnes.",
+          "exampleEnglish": "The study covers a sample of two thousand people."
+        },
+        {
+          "id": "c1-u2-l3-vocab-echantillon",
+          "french": "échantillon",
+          "english": "sample",
+          "gender": "m",
+          "ipa": "/e.ʃɑ̃.ti.jɔ̃/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-echantillon.mp3",
+          "exampleFrench": "Un échantillon réduit limite la portée des conclusions.",
+          "exampleEnglish": "A small sample limits the scope of the conclusions."
+        },
+        {
+          "id": "c1-u2-l3-vocab-biais",
+          "french": "biais",
+          "english": "bias",
+          "gender": "m",
+          "ipa": "/bjɛ/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-biais.mp3",
+          "exampleFrench": "Le biais de sélection affaiblit l'allégation.",
+          "exampleEnglish": "Selection bias weakens the allegation."
+        },
+        {
+          "id": "c1-u2-l3-vocab-corroborer",
+          "french": "corroborer",
+          "english": "to corroborate",
+          "gender": null,
+          "ipa": "/kɔ.ʁɔ.bɔ.ʁe/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-corroborer.mp3",
+          "exampleFrench": "Deux sources indépendantes corroborent ce récit.",
+          "exampleEnglish": "Two independent sources corroborate this account."
+        },
+        {
+          "id": "c1-u2-l3-vocab-refuter",
+          "french": "réfuter",
+          "english": "to refute",
+          "gender": null,
+          "ipa": "/ʁe.fy.te/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-refuter.mp3",
+          "exampleFrench": "Réfuter une thèse exige de traiter sa meilleure version.",
+          "exampleEnglish": "Refuting a thesis requires addressing its strongest version."
+        },
+        {
+          "id": "c1-u2-l3-vocab-contredire",
+          "french": "contredire",
+          "english": "to contradict",
+          "gender": null,
+          "ipa": "/kɔ̃.tʁə.diʁ/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-contredire.mp3",
+          "exampleFrench": "Ces résultats contredisent l'hypothèse initiale.",
+          "exampleEnglish": "These results contradict the initial hypothesis."
+        },
+        {
+          "id": "c1-u2-l3-vocab-allegation",
+          "french": "allégation",
+          "english": "allegation",
+          "gender": "f",
+          "ipa": "/a.le.ɡa.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-allegation.mp3",
+          "exampleFrench": "L'allégation reste non étayée par des documents.",
+          "exampleEnglish": "The allegation remains unsupported by documents."
+        },
+        {
+          "id": "c1-u2-l3-vocab-fiabilite",
+          "french": "fiabilité",
+          "english": "reliability",
+          "gender": "f",
+          "ipa": "/fja.bi.li.te/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-fiabilite.mp3",
+          "exampleFrench": "La fiabilité de la source dépend de sa méthode.",
+          "exampleEnglish": "The reliability of the source depends on its method."
+        },
+        {
+          "id": "c1-u2-l3-vocab-methodologie",
+          "french": "méthodologie",
+          "english": "methodology",
+          "gender": "f",
+          "ipa": "/me.tɔ.dɔ.lɔ.ʒi/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-methodologie.mp3",
+          "exampleFrench": "La méthodologie est décrite dans l'annexe.",
+          "exampleEnglish": "The methodology is described in the appendix."
+        },
+        {
+          "id": "c1-u2-l3-vocab-statistique",
+          "french": "statistique",
+          "english": "statistic",
+          "gender": "f",
+          "ipa": "/sta.tis.tik/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-statistique.mp3",
+          "exampleFrench": "Une statistique isolée ne prouve pas une tendance.",
+          "exampleEnglish": "An isolated statistic does not prove a trend."
+        },
+        {
+          "id": "c1-u2-l3-vocab-temoignage",
+          "french": "témoignage",
+          "english": "testimony",
+          "gender": "m",
+          "ipa": "/te.mwa.ɲaʒ/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-temoignage.mp3",
+          "exampleFrench": "Le témoignage éclaire le vécu sans remplacer les données.",
+          "exampleEnglish": "Testimony illuminates lived experience without replacing data."
+        },
+        {
+          "id": "c1-u2-l3-vocab-infirmer",
+          "french": "infirmer",
+          "english": "to invalidate",
+          "gender": null,
+          "ipa": "/ɛ̃.fiʁ.me/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-infirmer.mp3",
+          "exampleFrench": "Ces éléments infirment la conclusion du rapport.",
+          "exampleEnglish": "These elements invalidate the report's conclusion."
+        },
+        {
+          "id": "c1-u2-l3-vocab-demontrer",
+          "french": "démontrer",
+          "english": "to demonstrate",
+          "gender": null,
+          "ipa": "/de.mɔ̃.tʁe/",
+          "audioFile": "media/audio/c1-u2-l3-vocab-demontrer.mp3",
+          "exampleFrench": "Il reste à démontrer que le dispositif produit cet effet.",
+          "exampleEnglish": "It remains to be demonstrated that the scheme produces this effect."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u2-l3-section-01",
+          "title": "Getting started",
+          "blocks": [
+            {
+              "id": "c1-u2-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson aim",
+              "french": "À la fin de cette leçon, vous saurez évaluer une preuve et réfuter une conclusion qui va au-delà de ce qu'elle établit.",
+              "english": "Evaluate evidence and refute a conclusion that exceeds what the evidence establishes.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u2-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm-up",
+              "french": "Qu'est-ce qui rend une source crédible à vos yeux ?",
+              "english": "What makes a source credible to you?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Orientation",
+          "objective": "Preview the lesson goal and activate what you already know.",
+          "estimatedMinutes": 4
+        },
+        {
+          "id": "c1-u2-l3-section-02",
+          "title": "New language",
+          "blocks": [
+            {
+              "id": "c1-u2-l3-block-03",
+              "kind": "Explanation",
+              "title": "Key language",
+              "french": "Réfuter ne consiste pas à nier. On examine la source, l'échantillon, la méthode et la portée de la preuve. Une donnée peut être exacte et pourtant ne pas établir la conclusion qu'on lui prête.",
+              "english": "Refuting is not denying. Examine the source, sample, method and scope. A figure can be accurate and still fail to establish the conclusion attached to it.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l3-block-03.mp3"
+            },
+            {
+              "id": "c1-u2-l3-block-04",
+              "kind": "Example",
+              "title": "Model",
+              "french": "L'étude montre une association entre deux variables ; elle n'établit pas, à elle seule, que l'une cause l'autre.",
+              "english": "The study shows an association between two variables; on its own it does not establish that one causes the other.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l3-block-04.mp3"
+            }
+          ],
+          "kind": "Presentation",
+          "objective": "Meet the key language and work through the extended reading.",
+          "estimatedMinutes": 8
+        },
+        {
+          "id": "c1-u2-l3-section-03",
+          "title": "Using the language",
+          "blocks": [
+            {
+              "id": "c1-u2-l3-block-05",
+              "kind": "Listening",
+              "title": "Listening",
+              "french": "Un chiffre sans méthode est une opinion déguisée. Avant d'accepter une allégation, demandez qui a mesuré quoi, sur quel échantillon et avec quelles limites.",
+              "english": "Listen for the questions that turn a number into evidence: who measured what, on which sample, with which limits.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l3-block-05.mp3"
+            },
+            {
+              "id": "c1-u2-l3-block-06",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "À partir de la phrase « 70 % des personnes interrogées sont favorables », identifiez deux informations manquantes pour évaluer la preuve.",
+              "english": "Name two missing pieces of information needed to evaluate the 70 percent claim.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l3-block-06.mp3"
+            },
+            {
+              "id": "c1-u2-l3-block-07",
+              "kind": "PracticePrompt",
+              "title": "Speaking prompt",
+              "french": "Réfutez l'affirmation « Cette mesure est efficace puisque les chiffres ont augmenté » en distinguant corrélation et causalité.",
+              "english": "Refute the claim by distinguishing correlation from causation.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l3-block-07.mp3"
+            }
+          ],
+          "kind": "Communication",
+          "objective": "Use the language in guided listening, dialogue and practice.",
+          "estimatedMinutes": 9
+        },
+        {
+          "id": "c1-u2-l3-section-04",
+          "title": "Check and recap",
+          "blocks": [
+            {
+              "id": "c1-u2-l3-block-08",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": "Vérifiez que vous avez nommé la source, la limite et la conclusion réellement autorisée par la preuve.",
+              "english": "Check that you named the source, the limit and the conclusion the evidence actually authorises.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u2-l3-ex-mc-01",
+                "c1-u2-l3-ex-mc-02",
+                "c1-u2-l3-ex-fb-01",
+                "c1-u2-l3-ex-wo-01",
+                "c1-u2-l3-ex-tr-01",
+                "c1-u2-l3-ex-dict-01",
+                "c1-u2-l3-ex-read-01",
+                "c1-u2-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u2-l3-block-09",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Une preuve solide ne se contente pas d'impressionner : elle délimite ce qu'elle permet de conclure.",
+              "english": "Strong evidence does not merely impress; it delimits what may be concluded.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Consolidation",
+          "objective": "Check your understanding and review what you can now do.",
+          "estimatedMinutes": 5
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u2-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which question best tests a causal claim?",
+          "french": "Une corrélation n'établit pas une causalité.",
+          "options": [
+            "Could another factor explain the observed change?",
+            "How many words does the report contain?",
+            "Who wrote the press release?",
+            "Is the conclusion popular?"
+          ],
+          "answer": "Could another factor explain the observed change?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "A causal claim needs rival explanations to be excluded.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose what you should ask before accepting an allegation.",
+          "french": "Un chiffre sans méthode est une opinion déguisée. Avant d'accepter une allégation, demandez qui a mesuré quoi, sur quel échantillon et avec quelles limites.",
+          "options": [
+            "Who measured what, on which sample and with which limits",
+            "Whether the speaker is confident",
+            "How many people shared the claim",
+            "Whether the claim is recent"
+          ],
+          "answer": "Who measured what, on which sample and with which limits",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The speaker lists source, sample and limits as the questions that turn a number into evidence.",
+          "audioFile": "media/audio/c1-u2-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u2-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the modalised claim.",
+          "french": "Les résultats semblent confirmer l'hypothèse, sans l'établir.",
+          "options": null,
+          "answer": "semblent",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Sembler + infinitive softens the claim.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Grammar",
+          "prompt": "Put the words in order to state the limit of the study.",
+          "french": null,
+          "options": null,
+          "answer": "Cette étude ne prouve pas la causalité",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Cette",
+            "étude",
+            "ne",
+            "prouve",
+            "pas",
+            "la",
+            "causalité"
+          ],
+          "explanation": "Ne... pas negates the causal inference, not the association.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: « L'étude montre une association, non une causalité. »",
+          "french": "L'étude montre une association, non une causalité.",
+          "options": null,
+          "answer": "The study shows an association, not causation.",
+          "acceptableAnswers": [
+            "The study shows association, not causality."
+          ],
+          "tokens": null,
+          "explanation": "The contrast association/causation must be preserved.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Une corrélation n'établit pas une causalité.",
+          "acceptableAnswers": [
+            "Une corrélation n'établit pas une causalité"
+          ],
+          "tokens": null,
+          "explanation": "The dictation states the key distinction.",
+          "audioFile": "media/audio/c1-u2-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u2-l3-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the extract. What does the study fail to establish on its own?",
+          "french": "L'étude montre une association entre deux variables ; elle n'établit pas, à elle seule, que l'une cause l'autre. Une corrélation stable peut néanmoins orienter la recherche.",
+          "options": [
+            "That one variable causes the other",
+            "That the variables are measured",
+            "That the sample exists",
+            "That the results are published"
+          ],
+          "answer": "That one variable causes the other",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The extract says the study shows an association but not causation.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short refutation of the claim that a rise in numbers proves a policy works. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La hausse observée ne prouve pas que la politique en soit la cause. D'autres facteurs peuvent expliquer l'évolution. Il faudrait une comparaison et une analyse des mécanismes.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare how the model separates correlation, alternative explanations and the evidence needed.",
+          "audioFile": null,
+          "checklist": [
+            "Did I avoid denying the data?",
+            "Did I name an alternative explanation?",
+            "Did I state what evidence would be needed?"
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u2-l3-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Rhythm of a refutation",
+          "french": "Une corrélation | n'établit pas | une causalité.",
+          "englishGuidance": "Group the sentence into three rhythmic blocks.",
+          "checklist": [
+            "Did I pause at each bar?",
+            "Did I stress établit?",
+            "Did I avoid rushing the final noun?"
+          ],
+          "guidance": "The bars mark breath groups, not punctuation."
+        },
+        {
+          "id": "c1-u2-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the evidence warning",
+          "french": "Réfuter ne consiste pas à nier. On examine la source, l'échantillon, la méthode et la portée de la preuve. Une donnée peut être exacte et pourtant ne pas établir la conclusion qu'on lui prête.",
+          "englishGuidance": "Copy the measured, analytical tone.",
+          "checklist": [
+            "Did I keep the tone measured?",
+            "Did I stress the contrast?",
+            "Did I finish without speeding up?"
+          ],
+          "guidance": "Use the explanation block as your model.",
+          "modelItemId": "c1-u2-l3-block-03"
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l4",
+      "unitId": "c1-u2",
+      "title": "The debate",
+      "topic": "Taking the floor and reformulating",
+      "summary": "Take, hold and yield the floor, reformulate an objection and answer it without personal attack.",
+      "objectives": [
+        "Reformulate an objection before answering it.",
+        "Use polite formulas to take and yield the floor.",
+        "Target the argument rather than the person."
+      ],
+      "estimatedMinutes": 30,
+      "prerequisiteLessonIds": [
+        "c1-u2-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u2-l4-grammar-01",
+          "title": "Prendre et rendre la parole",
+          "explanation": "Les formules de prise de parole organisent le débat : puis-je revenir sur ce point ? Si vous me permettez, j'aimerais nuancer. Pour rendre la parole : je vous laisse répondre ; votre point mérite une réponse. Ces formules ne sont pas décoratives : elles protègent la possibilité même du désaccord.",
+          "examples": [
+            "Si vous me permettez, j'aimerais revenir sur la question du coût.",
+            "Je vous laisse répondre, puis je reviendrai sur la méthode.",
+            "Puis-je compléter avant que nous passions à la synthèse ?"
+          ]
+        },
+        {
+          "id": "c1-u2-l4-grammar-02",
+          "title": "Reformuler et synthétiser",
+          "explanation": "La reformulation montre que l'on a compris avant de contester : si je vous entends bien, vous soutenez que... ; autrement dit, vous craignez que... La synthèse distingue les points d'accord, les désaccords réels et les questions ouvertes. Elle ne caricature aucune position.",
+          "examples": [
+            "Si je vous entends bien, vous contestez la méthode plutôt que l'objectif.",
+            "Autrement dit, le désaccord porte sur le calendrier, non sur le principe.",
+            "En synthèse, nous partageons le diagnostic mais divergeons sur les moyens."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u2-l4-vocab-debat",
+          "french": "débat",
+          "english": "debate",
+          "gender": "m",
+          "ipa": "/de.ba/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-debat.mp3",
+          "exampleFrench": "Le débat oppose deux conceptions de la justice sociale.",
+          "exampleEnglish": "The debate pits two conceptions of social justice against each other."
+        },
+        {
+          "id": "c1-u2-l4-vocab-intervenant",
+          "french": "intervenant",
+          "english": "participant",
+          "gender": "m",
+          "ipa": "/ɛ̃.tɛʁ.və.nɑ̃/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-intervenant.mp3",
+          "exampleFrench": "Chaque intervenant dispose de trois minutes.",
+          "exampleEnglish": "Each participant has three minutes."
+        },
+        {
+          "id": "c1-u2-l4-vocab-moderateur",
+          "french": "modérateur",
+          "english": "moderator",
+          "gender": "m",
+          "ipa": "/mɔ.de.ʁa.tœʁ/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-moderateur.mp3",
+          "exampleFrench": "Le modérateur garantit l'équilibre du temps de parole.",
+          "exampleEnglish": "The moderator ensures balanced speaking time."
+        },
+        {
+          "id": "c1-u2-l4-vocab-temps-de-parole",
+          "french": "temps de parole",
+          "english": "speaking time",
+          "gender": "m",
+          "ipa": "/tɑ̃ də pa.ʁɔl/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-temps-de-parole.mp3",
+          "exampleFrench": "Le temps de parole doit être partagé équitablement.",
+          "exampleEnglish": "Speaking time must be shared fairly."
+        },
+        {
+          "id": "c1-u2-l4-vocab-interpeller",
+          "french": "interpeller",
+          "english": "to challenge",
+          "gender": null,
+          "ipa": "/ɛ̃.tɛʁ.pɛ.le/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-interpeller.mp3",
+          "exampleFrench": "Elle interpelle son adversaire sur le coût réel.",
+          "exampleEnglish": "She challenges her opponent on the real cost."
+        },
+        {
+          "id": "c1-u2-l4-vocab-reformuler",
+          "french": "reformuler",
+          "english": "to rephrase",
+          "gender": null,
+          "ipa": "/ʁə.fɔʁ.my.le/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-reformuler.mp3",
+          "exampleFrench": "Reformulez l'objection avant de la contester.",
+          "exampleEnglish": "Rephrase the objection before challenging it."
+        },
+        {
+          "id": "c1-u2-l4-vocab-replique",
+          "french": "réplique",
+          "english": "reply",
+          "gender": "f",
+          "ipa": "/ʁe.plik/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-replique.mp3",
+          "exampleFrench": "Sa réplique vise l'argument, non la personne.",
+          "exampleEnglish": "His reply targets the argument, not the person."
+        },
+        {
+          "id": "c1-u2-l4-vocab-synthese",
+          "french": "synthèse",
+          "english": "synthesis",
+          "gender": "f",
+          "ipa": "/sɛ̃.tɛz/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-synthese.mp3",
+          "exampleFrench": "La synthèse distingue les accords des désaccords.",
+          "exampleEnglish": "The synthesis distinguishes agreements from disagreements."
+        },
+        {
+          "id": "c1-u2-l4-vocab-consensus",
+          "french": "consensus",
+          "english": "consensus",
+          "gender": "m",
+          "ipa": "/kɔ̃.sɛ̃.sys/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-consensus.mp3",
+          "exampleFrench": "Le consensus porte sur la méthode, pas sur la conclusion.",
+          "exampleEnglish": "The consensus concerns method, not the conclusion."
+        },
+        {
+          "id": "c1-u2-l4-vocab-desaccord",
+          "french": "désaccord",
+          "english": "disagreement",
+          "gender": "m",
+          "ipa": "/de.za.kɔʁ/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-desaccord.mp3",
+          "exampleFrench": "Le désaccord reste fécond s'il est formulé précisément.",
+          "exampleEnglish": "Disagreement remains productive when precisely formulated."
+        },
+        {
+          "id": "c1-u2-l4-vocab-convaincre",
+          "french": "convaincre",
+          "english": "to convince",
+          "gender": null,
+          "ipa": "/kɔ̃.vɛ̃kʁ/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-convaincre.mp3",
+          "exampleFrench": "Convaincre exige des raisons, pas seulement de l'assurance.",
+          "exampleEnglish": "Convincing requires reasons, not just confidence."
+        },
+        {
+          "id": "c1-u2-l4-vocab-persuader",
+          "french": "persuader",
+          "english": "to persuade",
+          "gender": null,
+          "ipa": "/pɛʁ.sɥa.de/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-persuader.mp3",
+          "exampleFrench": "Persuader touche aussi l'émotion, sans remplacer la preuve.",
+          "exampleEnglish": "Persuading also engages emotion, without replacing evidence."
+        },
+        {
+          "id": "c1-u2-l4-vocab-ceder-la-parole",
+          "french": "céder la parole",
+          "english": "to yield the floor",
+          "gender": null,
+          "ipa": "/se.de la pa.ʁɔl/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-ceder-la-parole.mp3",
+          "exampleFrench": "Il cède la parole à son interlocutrice.",
+          "exampleEnglish": "He yields the floor to his interlocutor."
+        },
+        {
+          "id": "c1-u2-l4-vocab-couper-la-parole",
+          "french": "couper la parole",
+          "english": "to interrupt",
+          "gender": null,
+          "ipa": "/ku.pe la pa.ʁɔl/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-couper-la-parole.mp3",
+          "exampleFrench": "Couper la parole répétée nuit à la qualité du débat.",
+          "exampleEnglish": "Repeated interruption harms the quality of the debate."
+        },
+        {
+          "id": "c1-u2-l4-vocab-clore",
+          "french": "clore",
+          "english": "to close",
+          "gender": null,
+          "ipa": "/klɔʁ/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-clore.mp3",
+          "exampleFrench": "Le modérateur clôt le débat après la synthèse.",
+          "exampleEnglish": "The moderator closes the debate after the synthesis."
+        },
+        {
+          "id": "c1-u2-l4-vocab-ecoute",
+          "french": "écoute",
+          "english": "listening",
+          "gender": "f",
+          "ipa": "/e.kut/",
+          "audioFile": "media/audio/c1-u2-l4-vocab-ecoute.mp3",
+          "exampleFrench": "L'écoute active précède la réplique.",
+          "exampleEnglish": "Active listening precedes the reply."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u2-l4-section-01",
+          "title": "Getting started",
+          "blocks": [
+            {
+              "id": "c1-u2-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson aim",
+              "french": "À la fin de cette leçon, vous saurez prendre, garder et rendre la parole dans un débat, et reformuler une objection avant d'y répondre.",
+              "english": "Take, hold and yield the floor in a debate, and rephrase an objection before answering it.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u2-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm-up",
+              "french": "Comment reprendre la parole sans couper l'autre ?",
+              "english": "How can you take the floor without interrupting?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Orientation",
+          "objective": "Preview the lesson goal and activate what you already know.",
+          "estimatedMinutes": 4
+        },
+        {
+          "id": "c1-u2-l4-section-02",
+          "title": "New language",
+          "blocks": [
+            {
+              "id": "c1-u2-l4-block-03",
+              "kind": "Explanation",
+              "title": "Key language",
+              "french": "Dans un débat, la civilité n'est pas un ornement. Elle rend l'échange possible. On annonce son intention, on reformule l'objection, on demande la parole et on rend la parole. La réplique vise l'argument, pas la personne.",
+              "english": "In debate, civility is not decoration; it makes exchange possible. Announce your intention, rephrase the objection, ask for the floor and yield it. Target the argument, not the person.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l4-block-03.mp3"
+            },
+            {
+              "id": "c1-u2-l4-block-04",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Si je comprends bien, vous craignez que la mesure soit trop coûteuse. Je voudrais nuancer ce point : le coût initial doit être comparé aux économies attendues.",
+              "english": "If I understand, you fear the measure is too costly. I would qualify that: initial cost must be compared with expected savings.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l4-block-04.mp3"
+            }
+          ],
+          "kind": "Presentation",
+          "objective": "Meet the key language and work through the extended reading.",
+          "estimatedMinutes": 8
+        },
+        {
+          "id": "c1-u2-l4-section-03",
+          "title": "Using the language",
+          "blocks": [
+            {
+              "id": "c1-u2-l4-block-05",
+              "kind": "Listening",
+              "title": "Listening",
+              "french": "Un modérateur efficace distribue le temps de parole, reformule les positions et empêche les attaques personnelles. Il ne tranche pas le fond ; il protège les conditions de l'échange.",
+              "english": "Listen for the moderator's role: distribute time, rephrase positions, prevent personal attacks.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l4-block-05.mp3"
+            },
+            {
+              "id": "c1-u2-l4-block-06",
+              "kind": "Dialogue",
+              "title": "Model debate exchange",
+              "french": "— Vous proposez de réduire le temps de parole. Pourquoi cette proposition ? — Si je vous entends bien, vous craignez que les interventions longues empêchent la réplique. Je partage cette préoccupation, mais je proposerais plutôt un temps garanti pour chaque groupe.",
+              "english": "A model exchange: reformulate, concede, propose.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l4-block-06.mp3"
+            },
+            {
+              "id": "c1-u2-l4-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Reformulez la position adverse en une phrase, puis demandez la parole pour y répondre.",
+              "english": "Rephrase the opposing position in one sentence, then ask for the floor to answer.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l4-block-07.mp3"
+            },
+            {
+              "id": "c1-u2-l4-block-08",
+              "kind": "PracticePrompt",
+              "title": "Speaking prompt",
+              "french": "Tenez une réplique de trente secondes : reconnaissez un point, contestez-en un autre, puis concluez par une question à votre interlocuteur.",
+              "english": "Deliver a thirty-second reply: acknowledge one point, contest another, end with a question.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l4-block-08.mp3"
+            }
+          ],
+          "kind": "Communication",
+          "objective": "Use the language in guided listening, dialogue and practice.",
+          "estimatedMinutes": 9
+        },
+        {
+          "id": "c1-u2-l4-section-04",
+          "title": "Check and recap",
+          "blocks": [
+            {
+              "id": "c1-u2-l4-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": "Vérifiez que vous avez reformulé avant de contester, que vous avez visé l'argument et que vous avez rendu la parole.",
+              "english": "Check that you rephrased before contesting, targeted the argument and yielded the floor.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u2-l4-ex-mc-01",
+                "c1-u2-l4-ex-mc-02",
+                "c1-u2-l4-ex-fb-01",
+                "c1-u2-l4-ex-wo-01",
+                "c1-u2-l4-ex-tr-01",
+                "c1-u2-l4-ex-dict-01",
+                "c1-u2-l4-ex-read-01",
+                "c1-u2-l4-ex-writ-01",
+                "c1-u2-l4-ex-dialogue-01"
+              ]
+            },
+            {
+              "id": "c1-u2-l4-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Un débat réussi laisse l'interlocuteur capable de continuer à parler, même quand le désaccord demeure.",
+              "english": "A successful debate leaves the other person able to keep speaking even when disagreement remains.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Consolidation",
+          "objective": "Check your understanding and review what you can now do.",
+          "estimatedMinutes": 5
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u2-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "What should a speaker do before answering an objection?",
+          "french": "Reformulez l'objection avant de la contester.",
+          "options": [
+            "Rephrase the objection to show it has been understood",
+            "Interrupt before the opponent finishes",
+            "Change the subject",
+            "Appeal to the moderator"
+          ],
+          "answer": "Rephrase the objection to show it has been understood",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Rephrasing precedes response and protects the exchange.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose what an effective moderator protects.",
+          "french": "Un modérateur efficace distribue le temps de parole, reformule les positions et empêche les attaques personnelles. Il ne tranche pas le fond ; il protège les conditions de l'échange.",
+          "options": [
+            "The conditions of exchange",
+            "The strongest party's advantage",
+            "The shortest speeches",
+            "The final decision"
+          ],
+          "answer": "The conditions of exchange",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The moderator does not decide the substance; the moderator protects the conditions of exchange.",
+          "audioFile": "media/audio/c1-u2-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u2-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the reformulation phrase.",
+          "french": "Si je vous entends ___, vous contestez la méthode.",
+          "options": null,
+          "answer": "bien",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Si je vous entends bien is a reformulation formula.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Grammar",
+          "prompt": "Put the words in order to ask for the floor.",
+          "french": null,
+          "options": null,
+          "answer": "Puis-je revenir sur ce point",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Puis-je",
+            "revenir",
+            "sur",
+            "ce",
+            "point"
+          ],
+          "explanation": "Puis-je is a polite inversion.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: « Si je vous entends bien, vous contestez la méthode. »",
+          "french": "Si je vous entends bien, vous contestez la méthode.",
+          "options": null,
+          "answer": "If I understand you correctly, you are challenging the method.",
+          "acceptableAnswers": [
+            "If I hear you correctly, you dispute the method."
+          ],
+          "tokens": null,
+          "explanation": "Si je vous entends bien signals a reformulation.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Puis-je revenir sur le coût de cette mesure ?",
+          "acceptableAnswers": [
+            "Puis-je revenir sur le coût de cette mesure"
+          ],
+          "tokens": null,
+          "explanation": "The dictation models a polite request for the floor.",
+          "audioFile": "media/audio/c1-u2-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u2-l4-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the exchange. What does the second speaker do first?",
+          "french": "— Vous proposez de réduire le temps de parole. Pourquoi cette proposition ? — Si je vous entends bien, vous craignez que les interventions longues empêchent la réplique. Je partage cette préoccupation, mais je proposerais plutôt un temps garanti pour chaque groupe.",
+          "options": [
+            "Acknowledge the objection before qualifying it",
+            "Refuse to answer",
+            "Attack the moderator",
+            "Change the topic"
+          ],
+          "answer": "Acknowledge the objection before qualifying it",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The reply begins with a reformulation and a concession.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a thirty-second reply that reformulates an objection, concedes one point and contests another. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Si je vous entends bien, vous jugez le dispositif trop lent. Je reconnais que les délais posent problème, mais la solution n'est pas de supprimer l'évaluation : il faut en accélérer le calendrier.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare the reformulation, concession and maintained disagreement.",
+          "audioFile": null,
+          "checklist": [
+            "Did I reformulate before contesting?",
+            "Did I concede one real point?",
+            "Did I keep my own position visible?"
+          ]
+        },
+        {
+          "id": "c1-u2-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the most appropriate question in this debate exchange.",
+          "french": "- Vous proposez de réduire le temps de parole. ___ ? - Parce que les interventions trop longues empêchent la réplique.",
+          "options": [
+            "Pourquoi cette proposition ?",
+            "C'est hors sujet.",
+            "Je n'ai pas d'avis.",
+            "Vous avez tort, point final."
+          ],
+          "answer": "Pourquoi cette proposition ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The reply gives a reason, so the missing turn must ask for that reason; the register is formal and direct.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u2-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Take the floor and reply",
+          "french": "Reformulez l'objection, concédez un point, contestez-en un autre, puis rendez la parole.",
+          "englishGuidance": "Record forty seconds. Use a polite formula to take and yield the floor.",
+          "checklist": [
+            "Did I reformulate first?",
+            "Did I concede one point?",
+            "Did I yield the floor?"
+          ],
+          "guidance": "Target the argument, not the person."
+        },
+        {
+          "id": "c1-u2-l4-spk-minimal-01",
+          "kind": "MinimalPair",
+          "title": "Singular and plural in debate",
+          "french": "Le débat continue. Les débats continuent. L'accord progresse. Les accords progressent.",
+          "englishGuidance": "Make the plural liaison and final consonants audible without exaggerating.",
+          "checklist": [
+            "Did I distinguish singular and plural?",
+            "Did I keep the liaison natural?",
+            "Did the meaning stay clear?"
+          ],
+          "guidance": "Listen for the article as well as the ending."
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l5",
+      "unitId": "c1-u2",
+      "title": "The opinion essay",
+      "topic": "Structure, thesis and scope",
+      "summary": "Plan and draft a C1 opinion essay with a clear problem, a contestable thesis and an explicit scope.",
+      "objectives": [
+        "Structure an introduction around context, tension and thesis.",
+        "Write a body paragraph that integrates an objection.",
+        "Clarify the scope of the conclusion."
+      ],
+      "estimatedMinutes": 30,
+      "prerequisiteLessonIds": [
+        "c1-u2-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u2-l5-grammar-01",
+          "title": "Structurer une argumentation écrite",
+          "explanation": "Une introduction pose le contexte, la tension et la thèse. Chaque paragraphe développe une idée, l'étaye et la relie à la thèse. Les transitions annoncent le mouvement suivant plutôt que de résumer. La conclusion déplace la question : elle indique ce que l'argument permet désormais de penser.",
+          "examples": [
+            "Le contexte révèle une tension entre efficacité et équité.",
+            "Cette objection conduit à examiner le coût réel de la mesure.",
+            "La conclusion ne clôt pas le débat : elle en précise les termes."
+          ]
+        },
+        {
+          "id": "c1-u2-l5-grammar-02",
+          "title": "Exprimer la portée et la limite",
+          "explanation": "La portée indique ce que la thèse permet de conclure ; la limite indique ce qu'elle ne couvre pas. Des formules comme dans cette perspective, à ce stade, sous réserve de, il ne s'agit pas de... mais de... évite l'excès de certitude. Reconnaître une limite n'affaiblit pas la thèse : cela la rend utilisable.",
+          "examples": [
+            "Dans cette perspective, la mesure reste justifiée à court terme.",
+            "Il ne s'agit pas de renoncer à l'objectif, mais d'en différer la mise en œuvre.",
+            "Sous réserve d'une évaluation indépendante, l'hypothèse est plausible."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u2-l5-vocab-problematique",
+          "french": "problématique",
+          "english": "core question",
+          "gender": "f",
+          "ipa": "/pʁɔ.ble.ma.tik/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-problematique.mp3",
+          "exampleFrench": "La problématique organise tout l'essai.",
+          "exampleEnglish": "The core question organizes the entire essay."
+        },
+        {
+          "id": "c1-u2-l5-vocab-plan",
+          "french": "plan",
+          "english": "plan",
+          "gender": "m",
+          "ipa": "/plɑ̃/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-plan.mp3",
+          "exampleFrench": "Le plan annonce deux mouvements distincts.",
+          "exampleEnglish": "The plan announces two distinct movements."
+        },
+        {
+          "id": "c1-u2-l5-vocab-antithese",
+          "french": "antithèse",
+          "english": "counter-thesis",
+          "gender": "f",
+          "ipa": "/ɑ̃.ti.tɛz/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-antithese.mp3",
+          "exampleFrench": "L'antithèse doit être exposée dans sa version la plus forte.",
+          "exampleEnglish": "The counter-thesis must be presented in its strongest form."
+        },
+        {
+          "id": "c1-u2-l5-vocab-introduction",
+          "french": "introduction",
+          "english": "introduction",
+          "gender": "f",
+          "ipa": "/ɛ̃.tʁɔ.dyk.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-introduction.mp3",
+          "exampleFrench": "L'introduction crée une tension avant d'annoncer la thèse.",
+          "exampleEnglish": "The introduction creates tension before announcing the thesis."
+        },
+        {
+          "id": "c1-u2-l5-vocab-developpement",
+          "french": "développement",
+          "english": "development",
+          "gender": "m",
+          "ipa": "/de.vlɔp.mɑ̃/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-developpement.mp3",
+          "exampleFrench": "Chaque paragraphe du développement défend une idée.",
+          "exampleEnglish": "Each body paragraph defends one idea."
+        },
+        {
+          "id": "c1-u2-l5-vocab-transition",
+          "french": "transition",
+          "english": "transition",
+          "gender": "f",
+          "ipa": "/tʁɑ̃.zi.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-transition.mp3",
+          "exampleFrench": "La transition relie l'objection à la réponse.",
+          "exampleEnglish": "The transition links the objection to the response."
+        },
+        {
+          "id": "c1-u2-l5-vocab-exemple",
+          "french": "exemple",
+          "english": "example",
+          "gender": "m",
+          "ipa": "/ɛɡ.zɑ̃pl/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-exemple.mp3",
+          "exampleFrench": "Un exemple précis vaut mieux que trois généralités.",
+          "exampleEnglish": "One precise example is better than three generalities."
+        },
+        {
+          "id": "c1-u2-l5-vocab-citation",
+          "french": "citation",
+          "english": "quotation",
+          "gender": "f",
+          "ipa": "/si.ta.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-citation.mp3",
+          "exampleFrench": "La citation est intégrée à la phrase et analysée.",
+          "exampleEnglish": "The quotation is integrated into the sentence and analysed."
+        },
+        {
+          "id": "c1-u2-l5-vocab-reformulation",
+          "french": "reformulation",
+          "english": "reformulation",
+          "gender": "f",
+          "ipa": "/ʁə.fɔʁ.my.la.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-reformulation.mp3",
+          "exampleFrench": "La reformulation montre que l'objection a été comprise.",
+          "exampleEnglish": "Reformulation shows that the objection has been understood."
+        },
+        {
+          "id": "c1-u2-l5-vocab-registre",
+          "french": "registre",
+          "english": "register",
+          "gender": "m",
+          "ipa": "/ʁə.ʒistʁ/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-registre.mp3",
+          "exampleFrench": "Le registre soutenu convient à une lettre officielle.",
+          "exampleEnglish": "Formal register suits an official letter."
+        },
+        {
+          "id": "c1-u2-l5-vocab-portee",
+          "french": "portée",
+          "english": "scope",
+          "gender": "f",
+          "ipa": "/pɔʁ.te/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-portee.mp3",
+          "exampleFrench": "La portée de la conclusion reste limitée au cas étudié.",
+          "exampleEnglish": "The scope of the conclusion is limited to the case studied."
+        },
+        {
+          "id": "c1-u2-l5-vocab-style",
+          "french": "style",
+          "english": "style",
+          "gender": "m",
+          "ipa": "/stil/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-style.mp3",
+          "exampleFrench": "Un style clair sert l'argument.",
+          "exampleEnglish": "A clear style serves the argument."
+        },
+        {
+          "id": "c1-u2-l5-vocab-argumentation",
+          "french": "argumentation",
+          "english": "argumentation",
+          "gender": "f",
+          "ipa": "/aʁ.ɡy.mɑ̃.ta.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-argumentation.mp3",
+          "exampleFrench": "L'argumentation progresse par étapes explicites.",
+          "exampleEnglish": "Argumentation proceeds through explicit steps."
+        },
+        {
+          "id": "c1-u2-l5-vocab-structure",
+          "french": "structure",
+          "english": "structure",
+          "gender": "f",
+          "ipa": "/stʁyk.tyʁ/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-structure.mp3",
+          "exampleFrench": "La structure rend la thèse mémorable.",
+          "exampleEnglish": "Structure makes the thesis memorable."
+        },
+        {
+          "id": "c1-u2-l5-vocab-brouillon",
+          "french": "brouillon",
+          "english": "draft",
+          "gender": "m",
+          "ipa": "/bʁu.jɔ̃/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-brouillon.mp3",
+          "exampleFrench": "Le brouillon permet de tester l'ordre des idées.",
+          "exampleEnglish": "The draft allows one to test the order of ideas."
+        },
+        {
+          "id": "c1-u2-l5-vocab-relecture",
+          "french": "relecture",
+          "english": "proofreading",
+          "gender": "f",
+          "ipa": "/ʁə.lɛk.tyʁ/",
+          "audioFile": "media/audio/c1-u2-l5-vocab-relecture.mp3",
+          "exampleFrench": "La relecture vérifie les accords et les transitions.",
+          "exampleEnglish": "Proofreading checks agreement and transitions."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u2-l5-section-01",
+          "title": "Getting started",
+          "blocks": [
+            {
+              "id": "c1-u2-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson aim",
+              "french": "À la fin de cette leçon, vous saurez structurer un essai d'opinion et délimiter la portée de votre thèse.",
+              "english": "Structure an opinion essay and delimit the scope of your thesis.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u2-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm-up",
+              "french": "Quelle est la différence entre une opinion et une thèse argumentée ?",
+              "english": "What distinguishes an opinion from an argued thesis?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Orientation",
+          "objective": "Preview the lesson goal and activate what you already know.",
+          "estimatedMinutes": 4
+        },
+        {
+          "id": "c1-u2-l5-section-02",
+          "title": "New language",
+          "blocks": [
+            {
+              "id": "c1-u2-l5-block-03",
+              "kind": "Explanation",
+              "title": "Key language",
+              "french": "Un essai d'opinion annonce une problématique, une thèse et un plan. Chaque paragraphe développe une idée, l'étaye par un exemple ou une source, puis la relie à la thèse. La conclusion ne répète pas : elle déplace la question.",
+              "english": "An opinion essay announces a core question, a thesis and a plan. Each paragraph develops one idea, supports it and links it back. The conclusion moves the question forward rather than repeating.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l5-block-03.mp3"
+            },
+            {
+              "id": "c1-u2-l5-block-04",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La transition « cette objection conduit à examiner le coût réel de la mesure » annonce la suite au lieu de résumer.",
+              "english": "The transition announces the next move instead of summarising the previous one.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l5-block-04.mp3"
+            }
+          ],
+          "kind": "Presentation",
+          "objective": "Meet the key language and work through the extended reading.",
+          "estimatedMinutes": 8
+        },
+        {
+          "id": "c1-u2-l5-section-03",
+          "title": "Using the language",
+          "blocks": [
+            {
+              "id": "c1-u2-l5-block-05",
+              "kind": "Listening",
+              "title": "Listening",
+              "french": "Un correcteur repère d'abord la structure : problème, thèse, objections, réponse, portée. Si le plan se perd, les meilleures phrases ne suffisent pas.",
+              "english": "Listen for the structure a reader notices first: problem, thesis, objections, response, scope.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l5-block-05.mp3"
+            },
+            {
+              "id": "c1-u2-l5-block-06",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Rédigez une introduction de trois phrases : contexte, tension, thèse.",
+              "english": "Write a three-sentence introduction: context, tension, thesis.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l5-block-06.mp3"
+            },
+            {
+              "id": "c1-u2-l5-block-07",
+              "kind": "PracticePrompt",
+              "title": "Speaking prompt",
+              "french": "À l'oral, développez un paragraphe qui concède une objection, la réfute avec un exemple et revient à votre thèse.",
+              "english": "Orally develop one body paragraph that concedes an objection, refutes it with an example and returns to your thesis.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l5-block-07.mp3"
+            }
+          ],
+          "kind": "Communication",
+          "objective": "Use the language in guided listening, dialogue and practice.",
+          "estimatedMinutes": 9
+        },
+        {
+          "id": "c1-u2-l5-section-04",
+          "title": "Check and recap",
+          "blocks": [
+            {
+              "id": "c1-u2-l5-block-08",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": "Vérifiez que chaque paragraphe a une idée directrice, une preuve et un lien avec la thèse.",
+              "english": "Check that each paragraph has a controlling idea, evidence and a link to the thesis.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u2-l5-ex-mc-01",
+                "c1-u2-l5-ex-mc-02",
+                "c1-u2-l5-ex-fb-01",
+                "c1-u2-l5-ex-wo-01",
+                "c1-u2-l5-ex-tr-01",
+                "c1-u2-l5-ex-dict-01",
+                "c1-u2-l5-ex-read-01",
+                "c1-u2-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u2-l5-block-09",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "La clarté d'un essai vient de la structure ; la force vient de la précision des preuves.",
+              "english": "An essay's clarity comes from structure; its force comes from precise evidence.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Consolidation",
+          "objective": "Check your understanding and review what you can now do.",
+          "estimatedMinutes": 5
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u2-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "What belongs in the introduction of an opinion essay?",
+          "french": "L'introduction crée une tension avant d'annoncer la thèse.",
+          "options": [
+            "Context, tension and thesis",
+            "Every example and source",
+            "The full conclusion",
+            "A list of all objections"
+          ],
+          "answer": "Context, tension and thesis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The introduction frames the problem and announces the thesis.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose what a reader notices first.",
+          "french": "Un correcteur repère d'abord la structure : problème, thèse, objections, réponse, portée. Si le plan se perd, les meilleures phrases ne suffisent pas.",
+          "options": [
+            "The structure: problem, thesis, objections, response, scope",
+            "The length of the sentences",
+            "The number of quotations",
+            "The author's biography"
+          ],
+          "answer": "The structure: problem, thesis, objections, response, scope",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The speaker says structure is noticed before stylistic detail.",
+          "audioFile": "media/audio/c1-u2-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u2-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the transition.",
+          "french": "Cette objection conduit à examiner le coût réel de la mesure.",
+          "options": null,
+          "answer": "conduit",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Conduire à introduces the next move of the argument.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Grammar",
+          "prompt": "Put the words in order to state what the conclusion does.",
+          "french": null,
+          "options": null,
+          "answer": "La conclusion déplace la question",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "conclusion",
+            "déplace",
+            "la",
+            "question"
+          ],
+          "explanation": "The conclusion moves the question rather than repeating the thesis.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: « La conclusion ne répète pas la thèse : elle en précise la portée. »",
+          "french": "La conclusion ne répète pas la thèse : elle en précise la portée.",
+          "options": null,
+          "answer": "The conclusion does not repeat the thesis: it clarifies its scope.",
+          "acceptableAnswers": [
+            "The conclusion does not restate the thesis; it specifies its scope."
+          ],
+          "tokens": null,
+          "explanation": "Préciser la portée means clarifying what the thesis covers.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Chaque paragraphe relie une idée à la thèse.",
+          "acceptableAnswers": [
+            "Chaque paragraphe relie une idée à la thèse"
+          ],
+          "tokens": null,
+          "explanation": "The dictation states the function of a body paragraph.",
+          "audioFile": "media/audio/c1-u2-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u2-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the paragraph. What does the transition do?",
+          "french": "La transition « cette objection conduit à examiner le coût réel de la mesure » annonce la suite au lieu de résumer. Elle prépare le lecteur à un déplacement de l'argument, non à une répétition.",
+          "options": [
+            "It announces the next movement of the argument",
+            "It repeats the introduction",
+            "It lists every source",
+            "It closes the essay"
+          ],
+          "answer": "It announces the next movement of the argument",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The transition leads to examining the real cost instead of summarising.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a three-sentence introduction: context, tension, thesis. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le débat sur la régulation des plateformes oppose liberté d'expression et protection des usagers. Pourtant, la question n'est pas de savoir s'il faut des règles, mais quelles garanties les rendent légitimes. Cet essai soutient qu'une régulation indépendante et transparente est préférable à l'absence de règle.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare whether the three sentences perform context, tension and thesis.",
+          "audioFile": null,
+          "checklist": [
+            "Did I establish a real tension?",
+            "Did I state a contestable thesis?",
+            "Did I avoid announcing the whole plan?"
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u2-l5-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Rhythm of a conclusion",
+          "french": "La conclusion | ne répète pas la thèse : | elle en précise la portée.",
+          "englishGuidance": "Pause at the bars and stress the contrast.",
+          "checklist": [
+            "Did I pause at both bars?",
+            "Did I stress précise?",
+            "Did I keep the final phrase together?"
+          ],
+          "guidance": "The colon marks a change of movement, not a full stop."
+        },
+        {
+          "id": "c1-u2-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Present an introduction",
+          "french": "Présentez votre introduction : contexte, tension, thèse.",
+          "englishGuidance": "Record thirty seconds. Do not read a full essay.",
+          "checklist": [
+            "Did I establish context?",
+            "Did I name a tension?",
+            "Did I state a thesis?"
+          ],
+          "guidance": "Stop after the thesis; the body is a separate task."
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l6",
+      "unitId": "c1-u2",
+      "title": "Consolidation: argue and reflect",
+      "topic": "Transfer and self-assessment",
+      "summary": "Consolidate argumentation strategies, review observable actions and transfer a method to a new debate.",
+      "objectives": [
+        "Name an observable strength and weakness.",
+        "Choose a strategy and a next step.",
+        "Transfer a debate method to a new situation."
+      ],
+      "estimatedMinutes": 30,
+      "prerequisiteLessonIds": [
+        "c1-u2-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u2-l6-grammar-01",
+          "title": "Réviser les connecteurs logiques",
+          "explanation": "Les connecteurs ne sont pas interchangeables. Car et puisque introduisent une cause ; donc et par conséquent une conséquence ; cependant et néanmoins une opposition ; certes... mais une concession suivie d'un maintien. Choisissez le lien exact, puis vérifiez qu'il correspond au raisonnement.",
+          "examples": [
+            "Puisque les preuves sont partielles, la conclusion reste prudente.",
+            "Le dispositif est coûteux ; néanmoins, il répond à un besoin réel.",
+            "Certes, le calendrier est serré, mais la méthode reste viable."
+          ]
+        },
+        {
+          "id": "c1-u2-l6-grammar-02",
+          "title": "Choisir entre concession et restriction",
+          "explanation": "La concession accorde un point ; la restriction en limite la portée. Bien que + subjonctif concède ; dans la mesure où limite ; pour autant restreint après une concession. Enchaîner les trois sans nécessité produit un style lourd et brouille la thèse.",
+          "examples": [
+            "Bien que le rapport soit incomplet, il éclaire la décision.",
+            "La mesure est utile dans la mesure où elle est évaluée.",
+            "Le calendrier est ambitieux ; pour autant, il n'est pas irréaliste."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u2-l6-vocab-bilan",
+          "french": "bilan",
+          "english": "review",
+          "gender": "m",
+          "ipa": "/bi.lɑ̃/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-bilan.mp3",
+          "exampleFrench": "Le bilan distingue les acquis des points à revoir.",
+          "exampleEnglish": "The review distinguishes gains from points to revisit."
+        },
+        {
+          "id": "c1-u2-l6-vocab-acquerir",
+          "french": "acquérir",
+          "english": "to acquire",
+          "gender": null,
+          "ipa": "/a.ke.ʁiʁ/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-acquerir.mp3",
+          "exampleFrench": "On acquiert une compétence par une pratique répétée.",
+          "exampleEnglish": "One acquires a skill through repeated practice."
+        },
+        {
+          "id": "c1-u2-l6-vocab-mobiliser",
+          "french": "mobiliser",
+          "english": "to mobilize",
+          "gender": null,
+          "ipa": "/mɔ.bi.li.ze/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-mobiliser.mp3",
+          "exampleFrench": "Mobilisez vos connaissances dans une situation nouvelle.",
+          "exampleEnglish": "Mobilize your knowledge in a new situation."
+        },
+        {
+          "id": "c1-u2-l6-vocab-approfondir",
+          "french": "approfondir",
+          "english": "to deepen",
+          "gender": null,
+          "ipa": "/a.pʁɔ.fɔ̃.diʁ/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-approfondir.mp3",
+          "exampleFrench": "Approfondir un argument exige d'en tester les limites.",
+          "exampleEnglish": "Deepening an argument requires testing its limits."
+        },
+        {
+          "id": "c1-u2-l6-vocab-reviser",
+          "french": "réviser",
+          "english": "to revise",
+          "gender": null,
+          "ipa": "/ʁe.vi.ze/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-reviser.mp3",
+          "exampleFrench": "Révisez les connecteurs avant la prochaine production.",
+          "exampleEnglish": "Revise the connectors before the next production."
+        },
+        {
+          "id": "c1-u2-l6-vocab-autoevaluation",
+          "french": "autoévaluation",
+          "english": "self-assessment",
+          "gender": "f",
+          "ipa": "/o.to.e.va.lɥa.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-autoevaluation.mp3",
+          "exampleFrench": "L'autoévaluation porte sur des gestes observables.",
+          "exampleEnglish": "Self-assessment concerns observable actions."
+        },
+        {
+          "id": "c1-u2-l6-vocab-progression",
+          "french": "progression",
+          "english": "progress",
+          "gender": "f",
+          "ipa": "/pʁɔ.ɡʁɛ.sjɔ̃/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-progression.mp3",
+          "exampleFrench": "La progression se mesure à la qualité des révisions.",
+          "exampleEnglish": "Progress is measured by the quality of revisions."
+        },
+        {
+          "id": "c1-u2-l6-vocab-point-faible",
+          "french": "point faible",
+          "english": "weak point",
+          "gender": "m",
+          "ipa": "/pwɛ̃ fɛbl/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-point-faible.mp3",
+          "exampleFrench": "Mon point faible reste la concession trop tardive.",
+          "exampleEnglish": "My weak point remains the too-late concession."
+        },
+        {
+          "id": "c1-u2-l6-vocab-point-fort",
+          "french": "point fort",
+          "english": "strong point",
+          "gender": "m",
+          "ipa": "/pwɛ̃ fɔʁ/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-point-fort.mp3",
+          "exampleFrench": "Mon point fort est la reformulation des objections.",
+          "exampleEnglish": "My strong point is rephrasing objections."
+        },
+        {
+          "id": "c1-u2-l6-vocab-strategie",
+          "french": "stratégie",
+          "english": "strategy",
+          "gender": "f",
+          "ipa": "/stʁa.te.ʒi/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-strategie.mp3",
+          "exampleFrench": "La stratégie consiste à annoncer la concession dès l'introduction.",
+          "exampleEnglish": "The strategy is to announce the concession in the introduction."
+        },
+        {
+          "id": "c1-u2-l6-vocab-transferer",
+          "french": "transférer",
+          "english": "to transfer",
+          "gender": null,
+          "ipa": "/tʁɑ̃s.fe.ʁe/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-transferer.mp3",
+          "exampleFrench": "Transférez cette méthode à un débat professionnel.",
+          "exampleEnglish": "Transfer this method to a professional debate."
+        },
+        {
+          "id": "c1-u2-l6-vocab-synthetiser",
+          "french": "synthétiser",
+          "english": "to synthesize",
+          "gender": null,
+          "ipa": "/sɛ̃.te.ti.ze/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-synthetiser.mp3",
+          "exampleFrench": "Synthétisez les positions avant de conclure.",
+          "exampleEnglish": "Synthesize the positions before concluding."
+        },
+        {
+          "id": "c1-u2-l6-vocab-debattre",
+          "french": "débattre",
+          "english": "to debate",
+          "gender": null,
+          "ipa": "/de.batʁ/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-debattre.mp3",
+          "exampleFrench": "Débattre suppose d'accepter la contradiction.",
+          "exampleEnglish": "Debating means accepting contradiction."
+        },
+        {
+          "id": "c1-u2-l6-vocab-nuancer",
+          "french": "nuancer",
+          "english": "to qualify",
+          "gender": null,
+          "ipa": "/nɥɑ̃.se/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-nuancer.mp3",
+          "exampleFrench": "Nuancez votre conclusion sans affaiblir votre thèse.",
+          "exampleEnglish": "Qualify your conclusion without weakening your thesis."
+        },
+        {
+          "id": "c1-u2-l6-vocab-perseverer",
+          "french": "persévérer",
+          "english": "to persevere",
+          "gender": null,
+          "ipa": "/pɛʁ.se.ve.ʁe/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-perseverer.mp3",
+          "exampleFrench": "Persévérez malgré la lenteur des progrès visibles.",
+          "exampleEnglish": "Persevere despite the slowness of visible progress."
+        },
+        {
+          "id": "c1-u2-l6-vocab-expliciter",
+          "french": "expliciter",
+          "english": "to make explicit",
+          "gender": null,
+          "ipa": "/ɛks.pli.si.te/",
+          "audioFile": "media/audio/c1-u2-l6-vocab-expliciter.mp3",
+          "exampleFrench": "Explicitez le lien entre la preuve et la conclusion.",
+          "exampleEnglish": "Make explicit the link between evidence and conclusion."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u2-l6-section-01",
+          "title": "Getting started",
+          "blocks": [
+            {
+              "id": "c1-u2-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson aim",
+              "french": "À la fin de cette leçon, vous saurez consolider vos stratégies d'argumentation et transférer une méthode à une situation nouvelle.",
+              "english": "Consolidate argumentation strategies and transfer a method to a new situation.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u2-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm-up",
+              "french": "Quelle compétence de débat voulez-vous transférer à une situation réelle ?",
+              "english": "Which debate skill do you want to transfer to a real situation?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Orientation",
+          "objective": "Preview the lesson goal and activate what you already know.",
+          "estimatedMinutes": 4
+        },
+        {
+          "id": "c1-u2-l6-section-02",
+          "title": "New language",
+          "blocks": [
+            {
+              "id": "c1-u2-l6-block-03",
+              "kind": "Explanation",
+              "title": "Key language",
+              "french": "Consolider, c'est réutiliser les acquis dans un contexte nouveau. On identifie une stratégie, on la teste, on observe ce qui résiste, puis on ajuste. L'autoévaluation porte sur des gestes observables, pas sur une impression générale.",
+              "english": "Consolidation means reusing what you have learned in a new context: identify a strategy, test it, notice resistance, adjust. Self-assessment targets observable actions.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l6-block-03.mp3"
+            },
+            {
+              "id": "c1-u2-l6-block-04",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Lors de mon prochain débat, je reformulerai l'objection avant de répondre, puis je demanderai une preuve précise.",
+              "english": "In my next debate I will rephrase the objection before answering, then ask for precise evidence.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l6-block-04.mp3"
+            }
+          ],
+          "kind": "Presentation",
+          "objective": "Meet the key language and work through the extended reading.",
+          "estimatedMinutes": 8
+        },
+        {
+          "id": "c1-u2-l6-section-03",
+          "title": "Using the language",
+          "blocks": [
+            {
+              "id": "c1-u2-l6-block-05",
+              "kind": "Listening",
+              "title": "Listening",
+              "french": "La progression en argumentation ne se mesure pas au nombre de mots appris, mais à la capacité de reconnaître une faiblesse dans son propre raisonnement et de la corriger.",
+              "english": "Listen for the criterion of progress: recognising and correcting a weakness in one's own reasoning.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l6-block-05.mp3"
+            },
+            {
+              "id": "c1-u2-l6-block-06",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Choisissez une faiblesse observée dans votre essai, formulez-la précisément et proposez une action de révision.",
+              "english": "Choose one weakness observed in your essay, state it precisely and propose a revision action.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l6-block-06.mp3"
+            },
+            {
+              "id": "c1-u2-l6-block-07",
+              "kind": "PracticePrompt",
+              "title": "Speaking prompt",
+              "french": "Présentez en une minute votre bilan : une force, une faiblesse, une stratégie et la prochaine étape.",
+              "english": "Present a one-minute review: one strength, one weakness, one strategy and the next step.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u2-l6-block-07.mp3"
+            }
+          ],
+          "kind": "Communication",
+          "objective": "Use the language in guided listening, dialogue and practice.",
+          "estimatedMinutes": 9
+        },
+        {
+          "id": "c1-u2-l6-section-04",
+          "title": "Check and recap",
+          "blocks": [
+            {
+              "id": "c1-u2-l6-block-08",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": "Vérifiez que votre bilan nomme un geste observable, une preuve de progrès et une action concrète.",
+              "english": "Check that the review names an observable action, evidence of progress and a concrete next step.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u2-l6-ex-mc-01",
+                "c1-u2-l6-ex-mc-02",
+                "c1-u2-l6-ex-fb-01",
+                "c1-u2-l6-ex-wo-01",
+                "c1-u2-l6-ex-tr-01",
+                "c1-u2-l6-ex-dict-01",
+                "c1-u2-l6-ex-read-01",
+                "c1-u2-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u2-l6-block-09",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "La maîtrise se consolide quand le retour critique devient une habitude de travail.",
+              "english": "Mastery consolidates when critical review becomes a working habit.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ],
+          "kind": "Consolidation",
+          "objective": "Check your understanding and review what you can now do.",
+          "estimatedMinutes": 5
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u2-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which action is an observable self-assessment?",
+          "french": "L'autoévaluation porte sur des gestes observables.",
+          "options": [
+            "I will reformulate the objection before answering",
+            "I am bad at debating",
+            "I feel more confident now",
+            "I like this topic"
+          ],
+          "answer": "I will reformulate the objection before answering",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Observable actions can be reviewed; general impressions cannot.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose how progress is measured.",
+          "french": "La progression en argumentation ne se mesure pas au nombre de mots appris, mais à la capacité de reconnaître une faiblesse dans son propre raisonnement et de la corriger.",
+          "options": [
+            "By recognising and correcting a weakness in one's own reasoning",
+            "By counting learned words",
+            "By winning every debate",
+            "By speaking faster"
+          ],
+          "answer": "By recognising and correcting a weakness in one's own reasoning",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The speaker contrasts word counts with correcting one's own reasoning.",
+          "audioFile": "media/audio/c1-u2-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u2-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the concession.",
+          "french": "Bien que le rapport soit incomplet, il éclaire la décision.",
+          "options": null,
+          "answer": "Bien",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Bien que takes the subjunctive: soit.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Grammar",
+          "prompt": "Put the words in order to state your revision plan.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais reformuler l'objection avant de répondre",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "vais",
+            "reformuler",
+            "l'objection",
+            "avant",
+            "de",
+            "répondre"
+          ],
+          "explanation": "The plan names an action and its order.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: « La maîtrise se consolide quand le retour critique devient une habitude. »",
+          "french": "La maîtrise se consolide quand le retour critique devient une habitude.",
+          "options": null,
+          "answer": "Mastery consolidates when critical review becomes a habit.",
+          "acceptableAnswers": [
+            "Mastery is consolidated when critical feedback becomes a habit."
+          ],
+          "tokens": null,
+          "explanation": "Se consolider means to become established or consolidated.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais reformuler l'objection avant de répondre.",
+          "acceptableAnswers": [
+            "Je vais reformuler l'objection avant de répondre"
+          ],
+          "tokens": null,
+          "explanation": "The dictation states a concrete debate action.",
+          "audioFile": "media/audio/c1-u2-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u2-l6-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the review. What makes the plan observable?",
+          "french": "Lors de mon prochain débat, je reformulerai l'objection avant de répondre, puis je demanderai une preuve précise. Ce plan est observable : il nomme un geste et le moment où il intervient.",
+          "options": [
+            "It names an action and a moment: reformulate before answering",
+            "It says the speaker will do better",
+            "It lists three grammar rules",
+            "It promises to win"
+          ],
+          "answer": "It names an action and a moment: reformulate before answering",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The plan specifies a gesture and its place in the exchange.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u2-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a four-sentence revision plan: one strength, one weakness, one strategy and the next step. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Ma force est de reformuler les objections avant d'y répondre. Ma faiblesse est de placer la concession trop tard. Je vais annoncer la concession dès l'introduction et vérifier chaque transition. La prochaine étape est de rédiger un essai complet en appliquant ce plan.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare whether each sentence names an observable element and a next step.",
+          "audioFile": null,
+          "checklist": [
+            "Did I name a concrete strength?",
+            "Did I name a concrete weakness?",
+            "Did I state a strategy and a next step?"
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u2-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the consolidation model",
+          "french": "Consolider, c'est réutiliser les acquis dans un contexte nouveau. On identifie une stratégie, on la teste, on observe ce qui résiste, puis on ajuste. L'autoévaluation porte sur des gestes observables, pas sur une impression générale.",
+          "englishGuidance": "Copy the calm, reflective pace.",
+          "checklist": [
+            "Did I keep the pace calm?",
+            "Did I stress the observable action?",
+            "Did I finish the final clause?"
+          ],
+          "guidance": "Use the explanation block as your model.",
+          "modelItemId": "c1-u2-l6-block-03"
+        },
+        {
+          "id": "c1-u2-l6-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Rhythm of a revision plan",
+          "french": "Je vais reformuler l'objection | avant de répondre.",
+          "englishGuidance": "Pause before the infinitive clause.",
+          "checklist": [
+            "Did I pause at the bar?",
+            "Did I stress reformuler?",
+            "Did I link avant de smoothly?"
+          ],
+          "guidance": "Keep the plan audible as one sentence."
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "c1-u2-can-01",
+      "level": "C1",
+      "mode": "Reception",
+      "skills": [
+        "Recognition"
+      ],
+      "text": "Follow the structure of a C1 argument and identify what a conclusion actually establishes.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume interaction, production and mediation scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u2-can-02",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Concede a valid point and qualify disagreement in a clear written response.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume interaction, production and mediation scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u2-can-03",
+      "level": "C1",
+      "mode": "Reception",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Evaluate the source, method and scope of evidence in a C1 text.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume interaction, production and mediation scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u2-can-04",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Participate in a structured debate, reformulating an objection before responding.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume interaction, production and mediation scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u2-can-05",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a structured C1 opinion essay with a qualified thesis and explicit scope.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume interaction, production and mediation scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u2-can-06",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Synthesise a debate and produce an observable plan for improving one's own argumentation.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume interaction, production and mediation scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "c1-u2-edge-01",
+      "fromId": "c1-u2-l1",
+      "toId": "c1-u2-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u2-edge-02",
+      "fromId": "c1-u2-l2",
+      "toId": "c1-u2-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u2-edge-03",
+      "fromId": "c1-u2-l3",
+      "toId": "c1-u2-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u2-edge-04",
+      "fromId": "c1-u2-l4",
+      "toId": "c1-u2-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u2-edge-05",
+      "fromId": "c1-u2-l5",
+      "toId": "c1-u2-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u2-edge-06",
+      "fromId": "c1-u2-l6",
+      "toId": "c1-u2-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u2-edge-07",
+      "fromId": "c1-u2-in-01-check-01",
+      "toId": "c1-u2-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u2-edge-08",
+      "fromId": "c1-u2-in-03-check-01",
+      "toId": "c1-u2-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u2-edge-09",
+      "fromId": "c1-u2-task-01",
+      "toId": "c1-u2-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u2-edge-10",
+      "fromId": "c1-u2-l1-ex-mc-01",
+      "toId": "c1-u2-can-01",
+      "kind": "Practises"
+    },
+    {
+      "id": "c1-u2-edge-11",
+      "fromId": "c1-u2-l2-ex-fb-01",
+      "toId": "c1-u2-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "c1-u2-edge-12",
+      "fromId": "c1-u2-l4-ex-dialogue-01",
+      "toId": "c1-u2-can-04",
+      "kind": "Practises"
+    },
+    {
+      "id": "c1-u2-edge-13",
+      "fromId": "c1-u2-l5-ex-writ-01",
+      "toId": "c1-u2-can-05",
+      "kind": "Practises"
+    },
+    {
+      "id": "c1-u2-edge-14",
+      "fromId": "c1-u2-l6-ex-read-01",
+      "toId": "c1-u2-can-03",
+      "kind": "Reviews"
+    },
+    {
+      "id": "c1-u2-edge-15",
+      "fromId": "c1-u2-l6-ex-mc-01",
+      "toId": "c1-u2-can-06",
+      "kind": "Reviews"
+    },
+    {
+      "id": "c1-u2-edge-16",
+      "fromId": "c1-u2-l2-ex-writ-01",
+      "toId": "c1-u2-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u2-edge-17",
+      "fromId": "c1-u2-l4-ex-writ-01",
+      "toId": "c1-u2-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u2-edge-18",
+      "fromId": "c1-u2-task-01",
+      "toId": "c1-u2-can-05",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "c1-u2-in-01",
+      "lessonId": "c1-u2-l1",
+      "title": "The structure of a public argument",
+      "mode": "ListeningAndReading",
+      "french": "Dans le débat public, un argument se juge à la clarté de ses prémisses et à la portée de sa conclusion. Une thèse forte n'est pas une thèse bruyante : c'est une thèse que l'on peut contester avec des raisons. Lorsqu'un intervenant confond corrélation et causalité, il transforme une observation en preuve. Le débat perd alors sa fonction : permettre à des désaccords réels de devenir intelligibles.",
+      "english": "A short briefing on how premises, conclusions and causal claims function in public argument.",
+      "audioFile": "media/audio/c1-u2-in-01.mp3",
+      "vocabularyIds": [
+        "c1-u2-l1-vocab-argument",
+        "c1-u2-l1-vocab-these",
+        "c1-u2-l1-vocab-premisse"
+      ],
+      "grammarIds": [
+        "c1-u2-l1-grammar-01",
+        "c1-u2-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u2-can-01"
+      ],
+      "checks": [
+        {
+          "id": "c1-u2-in-01-check-01",
+          "prompt": "What does a strong thesis allow?",
+          "options": [
+            "It can be contested with reasons",
+            "It ends the debate",
+            "It avoids all evidence",
+            "It repeats the majority view"
+          ],
+          "answer": "It can be contested with reasons",
+          "explanation": "The text defines a strong thesis as contestable with reasons.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "c1-u2-in-01-check-02",
+          "prompt": "What mistake does the text identify?",
+          "options": [
+            "Confusing correlation with causation",
+            "Using too many sources",
+            "Speaking too slowly",
+            "Refusing to conclude"
+          ],
+          "answer": "Confusing correlation with causation",
+          "explanation": "The text says this mistake turns an observation into proof.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Reformulate the main claim in one sentence, then name one limit of the evidence.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 demanding"
+    },
+    {
+      "id": "c1-u2-in-02",
+      "lessonId": "c1-u2-l2",
+      "title": "Regulating online debate: three dimensions",
+      "mode": "Reading",
+      "french": "Une position cohérente doit distinguer le droit de parler, la possibilité d'être entendu et la qualité de l'échange. Confondre ces dimensions conduit à des conclusions opposées à partir des mêmes faits. Si l'on exige seulement le droit de parler, toute modération paraît suspecte ; si l'on juge uniquement la qualité de l'échange, la censure devient tentante. Une politique légitime doit tenir les trois ensemble et rendre explicites les arbitrages qu'elle opère. Cette distinction a une conséquence pratique : une réforme peut améliorer la visibilité d'un groupe sans améliorer la qualité du débat, ou protéger les participants sans garantir que les arguments circulent. Évaluer une politique exige donc des indicateurs multiples, et non un seul chiffre présenté comme preuve définitive.",
+      "english": "A reading extract on the three dimensions that a legitimate regulation of online debate must hold together.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u2-l2-vocab-conceder",
+        "c1-u2-l2-vocab-nuance",
+        "c1-u2-l2-vocab-reserve"
+      ],
+      "grammarIds": [
+        "c1-u2-l2-grammar-01",
+        "c1-u2-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u2-can-02"
+      ],
+      "checks": [
+        {
+          "id": "c1-u2-in-02-check-01",
+          "prompt": "Which three dimensions must be distinguished?",
+          "options": [
+            "The right to speak, the chance to be heard and the quality of exchange",
+            "Speed, anonymity and cost",
+            "Law, market and technology",
+            "Facts, values and emotions"
+          ],
+          "answer": "The right to speak, the chance to be heard and the quality of exchange",
+          "explanation": "The first sentence lists the three dimensions.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "c1-u2-in-02-check-02",
+          "prompt": "What happens if only the quality of exchange is judged?",
+          "options": [
+            "Censorship becomes tempting",
+            "Debate becomes impossible",
+            "Platforms disappear",
+            "Users stop speaking"
+          ],
+          "answer": "Censorship becomes tempting",
+          "explanation": "The text says judging only quality makes censorship tempting.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Reformulate the main claim in one sentence, then name one limit of the evidence.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 demanding"
+    },
+    {
+      "id": "c1-u2-in-03",
+      "lessonId": "c1-u2-l3",
+      "title": "What a number can and cannot prove",
+      "mode": "ListeningAndReading",
+      "french": "Un chiffre sans méthode est une opinion déguisée. Avant d'accepter une allégation, demandez qui a mesuré quoi, sur quel échantillon et avec quelles limites. Une étude peut montrer une association stable sans établir une causalité. La prudence analytique ne consiste pas à douter de tout : elle consiste à délimiter ce que la preuve autorise à conclure.",
+      "english": "A short methodological briefing on source, sample and the limits of causal inference.",
+      "audioFile": "media/audio/c1-u2-in-03.mp3",
+      "vocabularyIds": [
+        "c1-u2-l3-vocab-preuve",
+        "c1-u2-l3-vocab-donnee",
+        "c1-u2-l3-vocab-source"
+      ],
+      "grammarIds": [
+        "c1-u2-l3-grammar-01",
+        "c1-u2-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u2-can-03"
+      ],
+      "checks": [
+        {
+          "id": "c1-u2-in-03-check-01",
+          "prompt": "What should you ask before accepting a claim?",
+          "options": [
+            "Who measured what, on which sample and with which limits",
+            "Whether the speaker is famous",
+            "How many words the report contains",
+            "Whether the claim is new"
+          ],
+          "answer": "Who measured what, on which sample and with which limits",
+          "explanation": "The text lists these questions explicitly.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "c1-u2-in-03-check-02",
+          "prompt": "What does analytical caution mean?",
+          "options": [
+            "Delimiting what the evidence allows us to conclude",
+            "Rejecting all evidence",
+            "Accepting the loudest claim",
+            "Avoiding conclusions forever"
+          ],
+          "answer": "Delimiting what the evidence allows us to conclude",
+          "explanation": "The final sentence defines caution as delimitation, not total doubt.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Reformulate the main claim in one sentence, then name one limit of the evidence.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 demanding"
+    },
+    {
+      "id": "c1-u2-in-04",
+      "lessonId": "c1-u2-l4",
+      "title": "A model debate exchange",
+      "mode": "ListeningAndReading",
+      "french": "— Vous proposez de réduire le temps de parole. Pourquoi cette proposition ? — Si je vous entends bien, vous craignez que les interventions longues empêchent la réplique. Je partage cette préoccupation, mais je proposerais plutôt un temps garanti pour chaque groupe. — Dans ce cas, comment garantir que les petits groupes soient réellement entendus ? — En publiant la répartition du temps et en confiant le contrôle au modérateur.",
+      "english": "A model exchange showing reformulation, concession and a request for the floor.",
+      "audioFile": "media/audio/c1-u2-in-04.mp3",
+      "vocabularyIds": [
+        "c1-u2-l4-vocab-debat",
+        "c1-u2-l4-vocab-intervenant",
+        "c1-u2-l4-vocab-moderateur"
+      ],
+      "grammarIds": [
+        "c1-u2-l4-grammar-01",
+        "c1-u2-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u2-can-04"
+      ],
+      "checks": [
+        {
+          "id": "c1-u2-in-04-check-01",
+          "prompt": "What does the second speaker do first?",
+          "options": [
+            "Reformulate the objection",
+            "Attack the moderator",
+            "Change the subject",
+            "Refuse to answer"
+          ],
+          "answer": "Reformulate the objection",
+          "explanation": "The reply begins with si je vous entends bien.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "c1-u2-in-04-check-02",
+          "prompt": "What solution does the second speaker propose?",
+          "options": [
+            "Guaranteed time for each group",
+            "Cancelling the debate",
+            "Longer speeches",
+            "A private vote"
+          ],
+          "answer": "Guaranteed time for each group",
+          "explanation": "The speaker proposes un temps garanti pour chaque groupe.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Reformulate the main claim in one sentence, then name one limit of the evidence.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 demanding"
+    },
+    {
+      "id": "c1-u2-in-05",
+      "lessonId": "c1-u2-l5",
+      "title": "What an introduction must do",
+      "mode": "Reading",
+      "french": "Une introduction d'essai ne résume pas le sujet : elle crée une tension. Elle situe le problème, montre pourquoi la réponse évidente ne suffit pas, puis annonce une thèse contestable. Une thèse n'est pas une opinion vague ; c'est une proposition que le développement doit étayer et que le lecteur doit pouvoir discuter. La conclusion, ensuite, ne répète pas la thèse : elle en précise la portée.",
+      "english": "A reading extract on the function of an introduction and the difference between a thesis and a vague opinion.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u2-l5-vocab-problematique",
+        "c1-u2-l5-vocab-plan",
+        "c1-u2-l5-vocab-antithese"
+      ],
+      "grammarIds": [
+        "c1-u2-l5-grammar-01",
+        "c1-u2-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u2-can-05"
+      ],
+      "checks": [
+        {
+          "id": "c1-u2-in-05-check-01",
+          "prompt": "What should an introduction create?",
+          "options": [
+            "A tension",
+            "A complete bibliography",
+            "A final decision",
+            "A list of examples"
+          ],
+          "answer": "A tension",
+          "explanation": "The text says the introduction creates a tension rather than summarising.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "c1-u2-in-05-check-02",
+          "prompt": "What does the conclusion do?",
+          "options": [
+            "It clarifies the scope of the thesis",
+            "It repeats the introduction",
+            "It adds new evidence",
+            "It avoids the thesis"
+          ],
+          "answer": "It clarifies the scope of the thesis",
+          "explanation": "The final sentence states this function.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Reformulate the main claim in one sentence, then name one limit of the evidence.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 demanding"
+    },
+    {
+      "id": "c1-u2-in-06",
+      "lessonId": "c1-u2-l6",
+      "title": "A review that names observable actions",
+      "mode": "ListeningAndReading",
+      "french": "Lors de mon prochain débat, je reformulerai l'objection avant de répondre, puis je demanderai une preuve précise. Ce plan est observable : il nomme un geste et le moment où il intervient. Une autoévaluation utile ne dit pas « je vais mieux faire » ; elle décrit ce que l'on fera différemment et comment on saura que le changement a eu lieu.",
+      "english": "A short review model that turns self-assessment into observable actions.",
+      "audioFile": "media/audio/c1-u2-in-06.mp3",
+      "vocabularyIds": [
+        "c1-u2-l6-vocab-bilan",
+        "c1-u2-l6-vocab-acquerir",
+        "c1-u2-l6-vocab-mobiliser"
+      ],
+      "grammarIds": [
+        "c1-u2-l6-grammar-01",
+        "c1-u2-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u2-can-06"
+      ],
+      "checks": [
+        {
+          "id": "c1-u2-in-06-check-01",
+          "prompt": "What makes the plan observable?",
+          "options": [
+            "It names an action and when it happens",
+            "It promises to do better",
+            "It lists grammar rules",
+            "It avoids a next step"
+          ],
+          "answer": "It names an action and when it happens",
+          "explanation": "The text says the plan names a gesture and its moment.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "c1-u2-in-06-check-02",
+          "prompt": "What does a useful self-assessment avoid?",
+          "options": [
+            "The vague promise to do better",
+            "A concrete next step",
+            "A named weakness",
+            "A review date"
+          ],
+          "answer": "The vague promise to do better",
+          "explanation": "The text contrasts vague promises with observable actions.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Reformulate the main claim in one sentence, then name one limit of the evidence.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 demanding"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "c1-u2-task-01",
+      "lessonId": "c1-u2-l6",
+      "title": "Write a debate brief",
+      "scenarioEnglish": "You are preparing a short brief for a debate. State the question, your thesis, the strongest objection and a qualified response.",
+      "inputIds": [
+        "c1-u2-in-04",
+        "c1-u2-in-06"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez un brief de débat en quatre parties : question, thèse, objection principale, réponse qualifiée. Terminez par une phrase qui indique la portée de votre thèse.",
+      "modelText": "La question est de savoir s'il faut encadrer les débats en ligne. Je soutiens qu'une régulation indépendante et transparente est préférable à l'absence de règle. L'objection principale est que les plateformes exerceraient un pouvoir politique sans légitimité. On peut y répondre en séparant détection, sanction et recours : une instance indépendante décide des sanctions lourdes et l'utilisateur dispose d'une motivation écrite. Cette réponse ne supprime pas les désaccords, mais elle rend les arbitrages visibles et contestables ; sa portée reste limitée aux plateformes qui acceptent ce cadre.",
+      "rubric": [
+        {
+          "id": "c1-u2-task-01-rub-01",
+          "text": "The brief states a contestable thesis.",
+          "guidance": "Check that the thesis could be opposed with reasons."
+        },
+        {
+          "id": "c1-u2-task-01-rub-02",
+          "text": "The objection is presented in its strongest form.",
+          "guidance": "Look for a real objection, not a caricature."
+        },
+        {
+          "id": "c1-u2-task-01-rub-03",
+          "text": "The response concedes and qualifies.",
+          "guidance": "Check for a concession and an explicit limit."
+        },
+        {
+          "id": "c1-u2-task-01-rub-04",
+          "text": "The final sentence states the scope.",
+          "guidance": "The scope should say what the thesis does and does not cover."
+        }
+      ],
+      "canDoIds": [
+        "c1-u2-can-05",
+        "c1-u2-can-06"
+      ],
+      "reflectionPrompt": "Which sentence in your brief would you revise first, and why?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "c1-u2-spiral-01",
+      "fromLessonId": "c1-u2-l1",
+      "toLessonId": "c1-u1-l1",
+      "itemIds": [
+        "c1-u1-l1-ex-mc-01"
+      ],
+      "note": "Reuse the distinction between explicit claim and implicit stance from C1 persuasion."
+    },
+    {
+      "id": "c1-u2-spiral-02",
+      "fromLessonId": "c1-u2-l5",
+      "toLessonId": "b2-u1-l1",
+      "itemIds": [
+        "b2-u1-l1-ex-mc-01"
+      ],
+      "note": "Reuse the city-mobility argument structure when planning the essay."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "c1-u2-cumcheck-01",
+    "title": "Debate and argumentation cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises and library checks, in authored order.",
+    "itemIds": [
+      "c1-u2-l1-ex-mc-01",
+      "c1-u2-l2-ex-fb-01",
+      "c1-u2-l3-ex-dict-01",
+      "c1-u2-l4-ex-dialogue-01",
+      "c1-u2-l4-ex-mc-02",
+      "c1-u2-in-01-check-01",
+      "c1-u2-in-02-check-01",
+      "c1-u2-in-03-check-01",
+      "c1-u2-in-04-check-01",
+      "c1-u2-in-05-check-01",
+      "c1-u2-in-06-check-01"
+    ],
+    "canDoIds": [
+      "c1-u2-can-01",
+      "c1-u2-can-02",
+      "c1-u2-can-03",
+      "c1-u2-can-04",
+      "c1-u2-can-05",
+      "c1-u2-can-06"
+    ]
+  }
+}

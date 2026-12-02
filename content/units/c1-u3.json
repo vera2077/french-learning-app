@@ -1,0 +1,3675 @@
+{
+  "id": "c1-u3",
+  "title": "Academic and scientific writing",
+  "description": "Build control of academic French: nominalisation, hedging, source use, abstracts and literature reviews.",
+  "canDo": [
+    "Identify the structure, scope and hedging of a C1 academic text.",
+    "Condense clauses with nominalisation and impersonal constructions.",
+    "Hedge claims precisely without making them vague.",
+    "Integrate and attribute sources with a clear critical stance.",
+    "Write a structured abstract with context, question, method, result and contribution.",
+    "Explain an academic abstract clearly to a non-specialist reader."
+  ],
+  "lessons": [
+    {
+      "id": "c1-u3-l1",
+      "unitId": "c1-u3",
+      "title": "Academic style",
+      "topic": "Nominalisation and impersonal voice",
+      "summary": "Recognise and produce condensed academic claims.",
+      "objectives": [
+        "Recognise academic moves.",
+        "Use the grammar accurately.",
+        "Produce a short academic text."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u3-l1-grammar-01",
+          "title": "Nominalisation",
+          "explanation": "Nominalisation turns a verb or adjective into a noun so a claim can be condensed.",
+          "examples": [
+            "La hausse des prix inquiète les ménages.",
+            "L'analyse de la baisse révèle une tendance structurelle.",
+            "Le refus de la proposition a surpris les partenaires."
+          ]
+        },
+        {
+          "id": "c1-u3-l1-grammar-02",
+          "title": "Style impersonnel",
+          "explanation": "Impersonal constructions move attention from the writer to the evidence.",
+          "examples": [
+            "Il convient de distinguer les causes.",
+            "On observe une baisse nette.",
+            "Les données ont été vérifiées."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u3-l1-vocab-v01",
+          "french": "hypothèse",
+          "english": "hypothesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v01.mp3",
+          "exampleFrench": "Cette hypothèse doit être testée.",
+          "exampleEnglish": "This hypothesis must be tested."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v02",
+          "french": "donnée",
+          "english": "data point",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v02.mp3",
+          "exampleFrench": "Chaque donnée est vérifiée.",
+          "exampleEnglish": "Each data point is checked."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v03",
+          "french": "méthode",
+          "english": "method",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v03.mp3",
+          "exampleFrench": "La méthode reste explicite.",
+          "exampleEnglish": "The method remains explicit."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v04",
+          "french": "résultat",
+          "english": "result",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v04.mp3",
+          "exampleFrench": "Le résultat confirme la tendance.",
+          "exampleEnglish": "The result confirms the trend."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v05",
+          "french": "analyse",
+          "english": "analysis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v05.mp3",
+          "exampleFrench": "L'analyse distingue les causes.",
+          "exampleEnglish": "The analysis distinguishes causes."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v06",
+          "french": "cadre",
+          "english": "framework",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v06.mp3",
+          "exampleFrench": "Le cadre théorique est clair.",
+          "exampleEnglish": "The theoretical framework is clear."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v07",
+          "french": "preuve",
+          "english": "evidence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v07.mp3",
+          "exampleFrench": "La preuve appuie l'argument.",
+          "exampleEnglish": "The evidence supports the argument."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v08",
+          "french": "corpus",
+          "english": "corpus",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v08.mp3",
+          "exampleFrench": "Le corpus comprend vingt textes.",
+          "exampleEnglish": "The corpus contains twenty texts."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v09",
+          "french": "variable",
+          "english": "variable",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v09.mp3",
+          "exampleFrench": "La variable principale est mesurable.",
+          "exampleEnglish": "The main variable is measurable."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v10",
+          "french": "biais",
+          "english": "bias",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v10.mp3",
+          "exampleFrench": "Le biais limite la conclusion.",
+          "exampleEnglish": "The bias limits the conclusion."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v11",
+          "french": "échantillon",
+          "english": "sample",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v11.mp3",
+          "exampleFrench": "L'échantillon reste restreint.",
+          "exampleEnglish": "The sample remains small."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v12",
+          "french": "validité",
+          "english": "validity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v12.mp3",
+          "exampleFrench": "La validité de l'étude est discutée.",
+          "exampleEnglish": "The validity of the study is discussed."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v13",
+          "french": "objectif",
+          "english": "objective",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v13.mp3",
+          "exampleFrench": "L'objectif de recherche est précis.",
+          "exampleEnglish": "The research objective is precise."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v14",
+          "french": "protocole",
+          "english": "protocol",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v14.mp3",
+          "exampleFrench": "Le protocole est reproductible.",
+          "exampleEnglish": "The protocol is reproducible."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v15",
+          "french": "constat",
+          "english": "finding",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v15.mp3",
+          "exampleFrench": "Le constat principal est nuancé.",
+          "exampleEnglish": "The main finding is qualified."
+        },
+        {
+          "id": "c1-u3-l1-vocab-v16",
+          "french": "interprétation",
+          "english": "interpretation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l1-vocab-v16.mp3",
+          "exampleFrench": "L'interprétation reste prudente.",
+          "exampleEnglish": "The interpretation remains cautious."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u3-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build control of academic French.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u3-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : Academic style.",
+              "english": "Objective: Academic style.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u3-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle est la différence entre une opinion et une affirmation étayée ?",
+              "english": "What is the difference between an opinion and a supported claim?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u3-l1-block-03",
+              "kind": "Explanation",
+              "title": "Nominalisation",
+              "french": "La hausse des prix inquiète les ménages.",
+              "english": "Nominalisation turns a verb or adjective into a noun so a claim can be condensed.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l1-block-03.mp3"
+            },
+            {
+              "id": "c1-u3-l1-block-04",
+              "kind": "Explanation",
+              "title": "Style impersonnel",
+              "french": "Il convient de distinguer les causes.",
+              "english": "Impersonal constructions move attention from the writer to the evidence.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l1-block-04.mp3"
+            },
+            {
+              "id": "c1-u3-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La nominalisation condense l'argument sans le simplifier.",
+              "english": "Nominalisation condenses the argument without simplifying it.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u3-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La nominalisation condense l'argument sans le simplifier.",
+              "english": "Nominalisation condenses the argument without simplifying it.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l1-block-06.mp3"
+            },
+            {
+              "id": "c1-u3-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La nominalisation condense l'argument sans le simplifier.",
+              "english": "Nominalisation condenses the argument without simplifying it.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l1-block-07.mp3"
+            },
+            {
+              "id": "c1-u3-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, reformulez la phrase en style académique.",
+              "english": "Orally reformulate the sentence in academic style.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u3-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u3-l1-ex-mc-01",
+                "c1-u3-l1-ex-mc-02",
+                "c1-u3-l1-ex-fb-01",
+                "c1-u3-l1-ex-wo-01",
+                "c1-u3-l1-ex-tr-01",
+                "c1-u3-l1-ex-dict-01",
+                "c1-u3-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u3-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le style académique, la modalisation et les sources.",
+              "english": "Today: academic style, hedging and sources.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u3-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « hypothèse ».",
+          "french": "La nominalisation condense l'argument sans le simplifier.",
+          "options": [
+            "hypothesis",
+            "data point",
+            "method",
+            "result"
+          ],
+          "answer": "hypothesis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "hypothèse means hypothesis.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La nominalisation condense l'argument sans le simplifier.",
+          "options": [
+            "La nominalisation condense l'argument sans le simplifier.",
+            "Chaque donnée est vérifiée.",
+            "La méthode reste explicite.",
+            "Le résultat confirme la tendance."
+          ],
+          "answer": "La nominalisation condense l'argument sans le simplifier.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The sentence matches the lesson topic.",
+          "audioFile": "media/audio/c1-u3-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u3-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Choose the nominalised form.",
+          "french": "La ___ des prix inquiète les ménages.",
+          "options": [
+            "hausse",
+            "hausser",
+            "haussé",
+            "haussement"
+          ],
+          "answer": "hausse",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Hausse is the noun form.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "La nominalisation condense l'argument sans le simplifier.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "nominalisation",
+            "condense",
+            "l'argument",
+            "sans",
+            "le",
+            "simplifier."
+          ],
+          "explanation": "Keep the academic word order.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La nominalisation condense l'argument sans le simplifier.",
+          "options": null,
+          "answer": "Nominalisation condenses the argument without simplifying it.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Match the academic meaning.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La nominalisation condense l'argument sans le simplifier.",
+          "acceptableAnswers": [
+            "La nominalisation condense l'argument sans le simplifier"
+          ],
+          "tokens": null,
+          "explanation": "Nominalisation condenses the argument without simplifying it.",
+          "audioFile": "media/audio/c1-u3-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u3-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write 120 words introducing a research problem. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La nominalisation condense l'argument sans le simplifier.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use precise academic language.",
+          "audioFile": null,
+          "checklist": [
+            "I stated a problem.",
+            "I used nominalisation once.",
+            "I checked the register."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u3-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La nominalisation condense l'argument sans le simplifier.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u3-l1-block-05"
+        },
+        {
+          "id": "c1-u3-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, reformulez la phrase en style académique.",
+          "englishGuidance": "Orally reformulate the sentence in academic style.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l2",
+      "unitId": "c1-u3",
+      "title": "Hedging claims",
+      "topic": "Modalisation and caution",
+      "summary": "Hedge claims without making them vague.",
+      "objectives": [
+        "Recognise academic moves.",
+        "Use the grammar accurately.",
+        "Produce a short academic text."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u3-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u3-l2-grammar-01",
+          "title": "Modalisation",
+          "explanation": "Hedging verbs and adverbs adjust the strength of a claim.",
+          "examples": [
+            "Les résultats suggèrent une corrélation.",
+            "Cette hypothèse semble plausible.",
+            "Dans une certaine mesure, le modèle tient."
+          ]
+        },
+        {
+          "id": "c1-u3-l2-grammar-02",
+          "title": "Conditionnel de prudence",
+          "explanation": "The conditional presents a finding as conditional or provisional.",
+          "examples": [
+            "Une hausse serait probable.",
+            "Les auteurs auraient sous-estimé le biais.",
+            "Ce facteur pourrait expliquer l'écart."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u3-l2-vocab-v01",
+          "french": "nuancer",
+          "english": "to qualify",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v01.mp3",
+          "exampleFrench": "Les auteurs nuancent leur conclusion.",
+          "exampleEnglish": "The authors qualify their conclusion."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v02",
+          "french": "suggérer",
+          "english": "to suggest",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v02.mp3",
+          "exampleFrench": "Les résultats suggèrent une corrélation.",
+          "exampleEnglish": "The results suggest a correlation."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v03",
+          "french": "indiquer",
+          "english": "to indicate",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v03.mp3",
+          "exampleFrench": "Les données indiquent une baisse.",
+          "exampleEnglish": "The data indicate a decline."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v04",
+          "french": "semble",
+          "english": "seems",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v04.mp3",
+          "exampleFrench": "La tendance semble stable.",
+          "exampleEnglish": "The trend seems stable."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v05",
+          "french": "probable",
+          "english": "probable",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v05.mp3",
+          "exampleFrench": "Une hausse est probable.",
+          "exampleEnglish": "An increase is probable."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v06",
+          "french": "possible",
+          "english": "possible",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v06.mp3",
+          "exampleFrench": "Une autre explication est possible.",
+          "exampleEnglish": "Another explanation is possible."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v07",
+          "french": "dans une certaine mesure",
+          "english": "to some extent",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v07.mp3",
+          "exampleFrench": "Dans une certaine mesure, le modèle tient.",
+          "exampleEnglish": "To some extent, the model holds."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v08",
+          "french": "sous réserve de",
+          "english": "subject to",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v08.mp3",
+          "exampleFrench": "Sous réserve de vérification, la thèse est solide.",
+          "exampleEnglish": "Subject to verification, the thesis is sound."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v09",
+          "french": "prudence",
+          "english": "caution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v09.mp3",
+          "exampleFrench": "La prudence reste nécessaire.",
+          "exampleEnglish": "Caution remains necessary."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v10",
+          "french": "limite",
+          "english": "limitation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v10.mp3",
+          "exampleFrench": "La limite principale est la taille de l'échantillon.",
+          "exampleEnglish": "The main limitation is sample size."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v11",
+          "french": "nuance",
+          "english": "nuance",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v11.mp3",
+          "exampleFrench": "La nuance évite la surinterprétation.",
+          "exampleEnglish": "Nuance avoids overinterpretation."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v12",
+          "french": "affirmation",
+          "english": "claim",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v12.mp3",
+          "exampleFrench": "L'affirmation doit être étayée.",
+          "exampleEnglish": "The claim must be supported."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v13",
+          "french": "certitude",
+          "english": "certainty",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v13.mp3",
+          "exampleFrench": "La certitude est excessive ici.",
+          "exampleEnglish": "Certainty is excessive here."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v14",
+          "french": "conditionnel",
+          "english": "conditional",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v14.mp3",
+          "exampleFrench": "Le conditionnel marque la prudence.",
+          "exampleEnglish": "The conditional marks caution."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v15",
+          "french": "modalisateur",
+          "english": "hedge",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v15.mp3",
+          "exampleFrench": "Le modalisateur atténue la thèse.",
+          "exampleEnglish": "The hedge softens the thesis."
+        },
+        {
+          "id": "c1-u3-l2-vocab-v16",
+          "french": "atténuer",
+          "english": "to soften",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l2-vocab-v16.mp3",
+          "exampleFrench": "Il faut atténuer la formulation.",
+          "exampleEnglish": "The wording should be softened."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u3-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build control of academic French.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u3-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : Hedging claims.",
+              "english": "Objective: Hedging claims.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u3-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle est la différence entre une opinion et une affirmation étayée ?",
+              "english": "What is the difference between an opinion and a supported claim?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u3-l2-block-03",
+              "kind": "Explanation",
+              "title": "Modalisation",
+              "french": "Les résultats suggèrent une corrélation.",
+              "english": "Hedging verbs and adverbs adjust the strength of a claim.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l2-block-03.mp3"
+            },
+            {
+              "id": "c1-u3-l2-block-04",
+              "kind": "Explanation",
+              "title": "Conditionnel de prudence",
+              "french": "Une hausse serait probable.",
+              "english": "The conditional presents a finding as conditional or provisional.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l2-block-04.mp3"
+            },
+            {
+              "id": "c1-u3-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+              "english": "The results suggest a correlation, but caution remains necessary.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u3-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+              "english": "The results suggest a correlation, but caution remains necessary.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l2-block-06.mp3"
+            },
+            {
+              "id": "c1-u3-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+              "english": "The results suggest a correlation, but caution remains necessary.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l2-block-07.mp3"
+            },
+            {
+              "id": "c1-u3-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, reformulez la phrase en style académique.",
+              "english": "Orally reformulate the sentence in academic style.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u3-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u3-l2-ex-mc-01",
+                "c1-u3-l2-ex-mc-02",
+                "c1-u3-l2-ex-fb-01",
+                "c1-u3-l2-ex-wo-01",
+                "c1-u3-l2-ex-tr-01",
+                "c1-u3-l2-ex-dict-01",
+                "c1-u3-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u3-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le style académique, la modalisation et les sources.",
+              "english": "Today: academic style, hedging and sources.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u3-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « nuancer ».",
+          "french": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+          "options": [
+            "to qualify",
+            "to suggest",
+            "to indicate",
+            "seems"
+          ],
+          "answer": "to qualify",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "nuancer means to qualify.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+          "options": [
+            "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+            "Les résultats suggèrent une corrélation.",
+            "Les données indiquent une baisse.",
+            "La tendance semble stable."
+          ],
+          "answer": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The sentence matches the lesson topic.",
+          "audioFile": "media/audio/c1-u3-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u3-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Choose the appropriate hedge.",
+          "french": "Les résultats ___ une corrélation.",
+          "options": [
+            "suggèrent",
+            "prouvent",
+            "exigent",
+            "suppriment"
+          ],
+          "answer": "suggèrent",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Suggérer is a cautious reporting verb.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Les",
+            "résultats",
+            "suggèrent",
+            "une",
+            "corrélation,",
+            "mais",
+            "la",
+            "prudence",
+            "reste",
+            "nécessaire."
+          ],
+          "explanation": "Keep the academic word order.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+          "options": null,
+          "answer": "The results suggest a correlation, but caution remains necessary.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Match the academic meaning.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+          "acceptableAnswers": [
+            "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire"
+          ],
+          "tokens": null,
+          "explanation": "The results suggest a correlation, but caution remains necessary.",
+          "audioFile": "media/audio/c1-u3-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u3-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 150-word paragraph hedging three claims. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use precise academic language.",
+          "audioFile": null,
+          "checklist": [
+            "I used two hedges.",
+            "I named one limitation.",
+            "I avoided overclaiming."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u3-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u3-l2-block-05"
+        },
+        {
+          "id": "c1-u3-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, reformulez la phrase en style académique.",
+          "englishGuidance": "Orally reformulate the sentence in academic style.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l3",
+      "unitId": "c1-u3",
+      "title": "Using sources",
+      "topic": "Reporting verbs and attribution",
+      "summary": "Integrate sources fairly and precisely.",
+      "objectives": [
+        "Recognise academic moves.",
+        "Use the grammar accurately.",
+        "Produce a short academic text."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u3-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u3-l3-grammar-01",
+          "title": "Verbes de citation",
+          "explanation": "Reporting verbs show stance: neutre, critique ou favorable.",
+          "examples": [
+            "Les auteurs affirment que la méthode est fiable.",
+            "D'autres chercheurs contestent ce constat.",
+            "Le rapport confirme la tendance."
+          ]
+        },
+        {
+          "id": "c1-u3-l3-grammar-02",
+          "title": "Passif de recherche",
+          "explanation": "The passive foregrounds the object or process rather than the researcher.",
+          "examples": [
+            "Les données ont été recueillies en 2025.",
+            "La méthode est décrite dans l'annexe.",
+            "Les limites sont discutées en conclusion."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u3-l3-vocab-v01",
+          "french": "source",
+          "english": "source",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v01.mp3",
+          "exampleFrench": "La source est citée avec précision.",
+          "exampleEnglish": "The source is cited precisely."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v02",
+          "french": "citer",
+          "english": "to cite",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v02.mp3",
+          "exampleFrench": "Les auteurs citent trois études.",
+          "exampleEnglish": "The authors cite three studies."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v03",
+          "french": "référence",
+          "english": "reference",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v03.mp3",
+          "exampleFrench": "La référence figure en note.",
+          "exampleEnglish": "The reference appears in a note."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v04",
+          "french": "auteur",
+          "english": "author",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v04.mp3",
+          "exampleFrench": "L'auteur principal est reconnu.",
+          "exampleEnglish": "The main author is recognised."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v05",
+          "french": "étude",
+          "english": "study",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v05.mp3",
+          "exampleFrench": "L'étude couvre dix ans.",
+          "exampleEnglish": "The study covers ten years."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v06",
+          "french": "rapport",
+          "english": "report",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v06.mp3",
+          "exampleFrench": "Le rapport présente les données.",
+          "exampleEnglish": "The report presents the data."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v07",
+          "french": "selon",
+          "english": "according to",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v07.mp3",
+          "exampleFrench": "Selon l'étude, la tendance s'accélère.",
+          "exampleEnglish": "According to the study, the trend is accelerating."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v08",
+          "french": "affirmer",
+          "english": "to assert",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v08.mp3",
+          "exampleFrench": "L'auteure affirme que le modèle échoue.",
+          "exampleEnglish": "The author asserts that the model fails."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v09",
+          "french": "contester",
+          "english": "to challenge",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v09.mp3",
+          "exampleFrench": "D'autres chercheurs contestent ce constat.",
+          "exampleEnglish": "Other researchers challenge this finding."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v10",
+          "french": "confirmer",
+          "english": "to confirm",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v10.mp3",
+          "exampleFrench": "Une seconde étude confirme le résultat.",
+          "exampleEnglish": "A second study confirms the result."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v11",
+          "french": "reprendre",
+          "english": "to take up",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v11.mp3",
+          "exampleFrench": "Le rapport reprend cette distinction.",
+          "exampleEnglish": "The report takes up this distinction."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v12",
+          "french": "synthèse",
+          "english": "synthesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v12.mp3",
+          "exampleFrench": "La synthèse compare les positions.",
+          "exampleEnglish": "The synthesis compares positions."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v13",
+          "french": "citation",
+          "english": "quotation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v13.mp3",
+          "exampleFrench": "La citation est courte et exacte.",
+          "exampleEnglish": "The quotation is short and exact."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v14",
+          "french": "plagiat",
+          "english": "plagiarism",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v14.mp3",
+          "exampleFrench": "Le plagiat est exclu.",
+          "exampleEnglish": "Plagiarism is excluded."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v15",
+          "french": "original",
+          "english": "original",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v15.mp3",
+          "exampleFrench": "Le texte reste original.",
+          "exampleEnglish": "The text remains original."
+        },
+        {
+          "id": "c1-u3-l3-vocab-v16",
+          "french": "attribution",
+          "english": "attribution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l3-vocab-v16.mp3",
+          "exampleFrench": "L'attribution est explicite.",
+          "exampleEnglish": "Attribution is explicit."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u3-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build control of academic French.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u3-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : Using sources.",
+              "english": "Objective: Using sources.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u3-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle est la différence entre une opinion et une affirmation étayée ?",
+              "english": "What is the difference between an opinion and a supported claim?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u3-l3-block-03",
+              "kind": "Explanation",
+              "title": "Verbes de citation",
+              "french": "Les auteurs affirment que la méthode est fiable.",
+              "english": "Reporting verbs show stance: neutre, critique ou favorable.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l3-block-03.mp3"
+            },
+            {
+              "id": "c1-u3-l3-block-04",
+              "kind": "Explanation",
+              "title": "Passif de recherche",
+              "french": "Les données ont été recueillies en 2025.",
+              "english": "The passive foregrounds the object or process rather than the researcher.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l3-block-04.mp3"
+            },
+            {
+              "id": "c1-u3-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+              "english": "According to the study, the trend is accelerating; other researchers challenge this finding.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u3-l3-block-06",
+              "kind": "Reading",
+              "title": "Extract from a methods section",
+              "french": "Cette étude examine la relation entre la précision du langage académique et la perception de crédibilité. Les données ont été recueillies auprès de quarante étudiants de niveau avancé. Chaque participant a rédigé un résumé de deux cents mots à partir du même article. Les textes ont ensuite été évalués par deux lecteurs indépendants, qui ne connaissaient ni l'hypothèse ni le groupe des participants. Les résultats suggèrent que les résumés qui modalisent leurs affirmations sont jugés plus crédibles, mais seulement lorsque la modalisation reste précise. Une prudence excessive, sans indication de la source ou de la limite, produit l'effet inverse. Les auteurs nuancent toutefois leur conclusion : l'échantillon est restreint et les lecteurs appartiennent au même établissement. Ils invitent donc à reproduire l'expérience avec des corpus plus larges et des disciplines variées.",
+              "english": "This study examines the relationship between precise academic language and perceived credibility. Data were collected from forty advanced students. Each participant wrote a 200-word abstract from the same article. Two independent readers, blind to the hypothesis and group, rated the texts. Results suggest that abstracts hedging their claims are judged more credible, but only when the hedge remains precise. Excessive caution, with no source or limitation, reverses the effect. The authors qualify their conclusion: the sample is small and the readers share one institution. They therefore call for replication with larger corpora and varied disciplines.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l3-block-06.mp3"
+            },
+            {
+              "id": "c1-u3-l3-block-07",
+              "kind": "Dialogue",
+              "title": "Supervision meeting",
+              "french": "— Votre résumé affirme que la méthode est nouvelle.\n— En effet, mais je devrais nuancer : elle est nouvelle pour ce corpus.\n— Précisez la limite et citez les travaux antérieurs.",
+              "english": "— Your abstract claims the method is new.\n— Indeed, but I should hedge: it is new for this corpus.\n— State the limitation and cite earlier work.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l3-block-07.mp3"
+            },
+            {
+              "id": "c1-u3-l3-block-08",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+              "english": "According to the study, the trend is accelerating; other researchers challenge this finding.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l3-block-08.mp3"
+            },
+            {
+              "id": "c1-u3-l3-block-09",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+              "english": "According to the study, the trend is accelerating; other researchers challenge this finding.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l3-block-09.mp3"
+            },
+            {
+              "id": "c1-u3-l3-block-10",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, reformulez la phrase en style académique.",
+              "english": "Orally reformulate the sentence in academic style.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l3-block-10.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u3-l3-block-11",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u3-l3-ex-mc-01",
+                "c1-u3-l3-ex-mc-02",
+                "c1-u3-l3-ex-fb-01",
+                "c1-u3-l3-ex-wo-01",
+                "c1-u3-l3-ex-tr-01",
+                "c1-u3-l3-ex-dict-01",
+                "c1-u3-l3-ex-read-01",
+                "c1-u3-l3-ex-read-02",
+                "c1-u3-l3-ex-read-03",
+                "c1-u3-l3-ex-dialogue-01",
+                "c1-u3-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u3-l3-block-12",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le style académique, la modalisation et les sources.",
+              "english": "Today: academic style, hedging and sources.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u3-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « source ».",
+          "french": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+          "options": [
+            "source",
+            "to cite",
+            "reference",
+            "author"
+          ],
+          "answer": "source",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "source means source.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+          "options": [
+            "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+            "Les auteurs citent trois études.",
+            "La référence figure en note.",
+            "L'auteur principal est reconnu."
+          ],
+          "answer": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The sentence matches the lesson topic.",
+          "audioFile": "media/audio/c1-u3-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u3-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Choose the reporting verb that signals disagreement.",
+          "french": "D'autres chercheurs ___ ce constat.",
+          "options": [
+            "contestent",
+            "confirment",
+            "citent",
+            "reprennent"
+          ],
+          "answer": "contestent",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Contester signals disagreement.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Selon",
+            "l'étude,",
+            "la",
+            "tendance",
+            "s'accélère",
+            ";",
+            "d'autres",
+            "chercheurs",
+            "contestent",
+            "ce",
+            "constat."
+          ],
+          "explanation": "Keep the academic word order.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+          "options": null,
+          "answer": "According to the study, the trend is accelerating; other researchers challenge this finding.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Match the academic meaning.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+          "acceptableAnswers": [
+            "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat"
+          ],
+          "tokens": null,
+          "explanation": "According to the study, the trend is accelerating; other researchers challenge this finding.",
+          "audioFile": "media/audio/c1-u3-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u3-l3-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What did the study examine?",
+          "french": "Cette étude examine la relation entre la précision du langage académique et la perception de crédibilité. Les données ont été recueillies auprès de quarante étudiants de niveau avancé. Chaque participant a rédigé un résumé de deux cents mots à partir du même article. Les textes ont ensuite été évalués par deux lecteurs indépendants, qui ne connaissaient ni l'hypothèse ni le groupe des participants. Les résultats suggèrent que les résumés qui modalisent leurs affirmations sont jugés plus crédibles, mais seulement lorsque la modalisation reste précise. Une prudence excessive, sans indication de la source ou de la limite, produit l'effet inverse. Les auteurs nuancent toutefois leur conclusion : l'échantillon est restreint et les lecteurs appartiennent au même établissement. Ils invitent donc à reproduire l'expérience avec des corpus plus larges et des disciplines variées.",
+          "options": [
+            "The link between precise academic language and credibility",
+            "The cost of academic publishing",
+            "The history of the university",
+            "The number of students in France"
+          ],
+          "answer": "The link between precise academic language and credibility",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first sentence states the relationship examined.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l3-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Why do the authors qualify their conclusion?",
+          "french": "Cette étude examine la relation entre la précision du langage académique et la perception de crédibilité. Les données ont été recueillies auprès de quarante étudiants de niveau avancé. Chaque participant a rédigé un résumé de deux cents mots à partir du même article. Les textes ont ensuite été évalués par deux lecteurs indépendants, qui ne connaissaient ni l'hypothèse ni le groupe des participants. Les résultats suggèrent que les résumés qui modalisent leurs affirmations sont jugés plus crédibles, mais seulement lorsque la modalisation reste précise. Une prudence excessive, sans indication de la source ou de la limite, produit l'effet inverse. Les auteurs nuancent toutefois leur conclusion : l'échantillon est restreint et les lecteurs appartiennent au même établissement. Ils invitent donc à reproduire l'expérience avec des corpus plus larges et des disciplines variées.",
+          "options": [
+            "The sample is small and readers share an institution",
+            "The data were lost",
+            "The students refused to participate",
+            "The article was never published"
+          ],
+          "answer": "The sample is small and readers share an institution",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passage names both limitations.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l3-ex-read-03",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What happens with excessive caution?",
+          "french": "Cette étude examine la relation entre la précision du langage académique et la perception de crédibilité. Les données ont été recueillies auprès de quarante étudiants de niveau avancé. Chaque participant a rédigé un résumé de deux cents mots à partir du même article. Les textes ont ensuite été évalués par deux lecteurs indépendants, qui ne connaissaient ni l'hypothèse ni le groupe des participants. Les résultats suggèrent que les résumés qui modalisent leurs affirmations sont jugés plus crédibles, mais seulement lorsque la modalisation reste précise. Une prudence excessive, sans indication de la source ou de la limite, produit l'effet inverse. Les auteurs nuancent toutefois leur conclusion : l'échantillon est restreint et les lecteurs appartiennent au même établissement. Ils invitent donc à reproduire l'expérience avec des corpus plus larges et des disciplines variées.",
+          "options": [
+            "It reverses the effect",
+            "It always increases credibility",
+            "It removes the method",
+            "It shortens the abstract"
+          ],
+          "answer": "It reverses the effect",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passage says excessive caution produces the opposite effect.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l3-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the hedge that fits the supervision meeting.",
+          "french": "Je devrais ___ : cette méthode est nouvelle pour ce corpus.",
+          "options": [
+            "nuancer",
+            "supprimer",
+            "ignorer",
+            "accélérer"
+          ],
+          "answer": "nuancer",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In this academic supervision register, nuancer introduces a precise qualification.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write 180 words integrating two sources with one disagreement. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use precise academic language.",
+          "audioFile": null,
+          "checklist": [
+            "I cited two sources.",
+            "I used a reporting verb.",
+            "I distinguished claim from evidence."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u3-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Selon l'étude, la tendance s'accélère ; d'autres chercheurs contestent ce constat.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u3-l3-block-05"
+        },
+        {
+          "id": "c1-u3-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, reformulez la phrase en style académique.",
+          "englishGuidance": "Orally reformulate the sentence in academic style.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "c1-u3-l3-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "Minimal pair: source / sourde",
+          "french": "source / sourde",
+          "englishGuidance": "Distinguish the voiced and voiceless s.",
+          "checklist": [
+            "I heard the difference.",
+            "I repeated both.",
+            "I used source in a phrase."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "c1-u3-l3-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Academic sentence rhythm",
+          "french": "Les données ont été recueillies auprès de quarante étudiants.",
+          "englishGuidance": "Stress the final groups and keep a steady pace.",
+          "checklist": [
+            "I kept the rhythm.",
+            "I linked the words.",
+            "I finished clearly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l4",
+      "unitId": "c1-u3",
+      "title": "The abstract",
+      "topic": "Context, question, method, result, contribution",
+      "summary": "Condense a study into a precise abstract.",
+      "objectives": [
+        "Recognise academic moves.",
+        "Use the grammar accurately.",
+        "Produce a short academic text."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u3-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u3-l4-grammar-01",
+          "title": "Connecteurs de synthèse",
+          "explanation": "Synthesis connectors organise several sources into one argument.",
+          "examples": [
+            "D'une part, les études convergent ; d'autre part, elles divergent sur la méthode.",
+            "En revanche, la portée reste limitée.",
+            "Par conséquent, une nouvelle étude est nécessaire."
+          ]
+        },
+        {
+          "id": "c1-u3-l4-grammar-02",
+          "title": "Structure du résumé",
+          "explanation": "An abstract moves from context to question, method, result and contribution.",
+          "examples": [
+            "Le résumé annonce le contexte, la question et l'apport.",
+            "La méthode est condensée en une phrase.",
+            "La conclusion reste mesurée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u3-l4-vocab-v01",
+          "french": "résumé",
+          "english": "abstract",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v01.mp3",
+          "exampleFrench": "Le résumé annonce la thèse.",
+          "exampleEnglish": "The abstract states the thesis."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v02",
+          "french": "contexte",
+          "english": "context",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v02.mp3",
+          "exampleFrench": "Le contexte justifie l'étude.",
+          "exampleEnglish": "The context justifies the study."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v03",
+          "french": "question",
+          "english": "question",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v03.mp3",
+          "exampleFrench": "La question de recherche est étroite.",
+          "exampleEnglish": "The research question is narrow."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v04",
+          "french": "approche",
+          "english": "approach",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v04.mp3",
+          "exampleFrench": "L'approche combine deux méthodes.",
+          "exampleEnglish": "The approach combines two methods."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v05",
+          "french": "conclusion",
+          "english": "conclusion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v05.mp3",
+          "exampleFrench": "La conclusion reste mesurée.",
+          "exampleEnglish": "The conclusion remains measured."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v06",
+          "french": "portée",
+          "english": "scope",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v06.mp3",
+          "exampleFrench": "La portée de l'étude est limitée.",
+          "exampleEnglish": "The scope of the study is limited."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v07",
+          "french": "apport",
+          "english": "contribution",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v07.mp3",
+          "exampleFrench": "L'apport principal est méthodologique.",
+          "exampleEnglish": "The main contribution is methodological."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v08",
+          "french": "démarche",
+          "english": "procedure",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v08.mp3",
+          "exampleFrench": "La démarche est transparente.",
+          "exampleEnglish": "The procedure is transparent."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v09",
+          "french": "objet",
+          "english": "object",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v09.mp3",
+          "exampleFrench": "L'objet de l'article est clair.",
+          "exampleEnglish": "The object of the article is clear."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v10",
+          "french": "enjeu",
+          "english": "stake",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v10.mp3",
+          "exampleFrench": "L'enjeu dépasse le cas étudié.",
+          "exampleEnglish": "The stake goes beyond the case studied."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v11",
+          "french": "structure",
+          "english": "structure",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v11.mp3",
+          "exampleFrench": "La structure suit quatre étapes.",
+          "exampleEnglish": "The structure follows four steps."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v12",
+          "french": "annoncer",
+          "english": "to announce",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v12.mp3",
+          "exampleFrench": "Le résumé annonce trois résultats.",
+          "exampleEnglish": "The abstract announces three results."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v13",
+          "french": "condenser",
+          "english": "to condense",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v13.mp3",
+          "exampleFrench": "Il faut condenser sans trahir.",
+          "exampleEnglish": "One must condense without distorting."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v14",
+          "french": "explicite",
+          "english": "explicit",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v14.mp3",
+          "exampleFrench": "La thèse est explicite.",
+          "exampleEnglish": "The thesis is explicit."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v15",
+          "french": "mesuré",
+          "english": "measured",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v15.mp3",
+          "exampleFrench": "Le ton reste mesuré.",
+          "exampleEnglish": "The tone remains measured."
+        },
+        {
+          "id": "c1-u3-l4-vocab-v16",
+          "french": "problématique",
+          "english": "research problem",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l4-vocab-v16.mp3",
+          "exampleFrench": "La problématique guide l'analyse.",
+          "exampleEnglish": "The research problem guides the analysis."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u3-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build control of academic French.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u3-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : The abstract.",
+              "english": "Objective: The abstract.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u3-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle est la différence entre une opinion et une affirmation étayée ?",
+              "english": "What is the difference between an opinion and a supported claim?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u3-l4-block-03",
+              "kind": "Explanation",
+              "title": "Connecteurs de synthèse",
+              "french": "D'une part, les études convergent ; d'autre part, elles divergent sur la méthode.",
+              "english": "Synthesis connectors organise several sources into one argument.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l4-block-03.mp3"
+            },
+            {
+              "id": "c1-u3-l4-block-04",
+              "kind": "Explanation",
+              "title": "Structure du résumé",
+              "french": "Le résumé annonce le contexte, la question et l'apport.",
+              "english": "An abstract moves from context to question, method, result and contribution.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l4-block-04.mp3"
+            },
+            {
+              "id": "c1-u3-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+              "english": "The abstract states the context, question, method and contribution.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u3-l4-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+              "english": "The abstract states the context, question, method and contribution.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l4-block-06.mp3"
+            },
+            {
+              "id": "c1-u3-l4-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+              "english": "The abstract states the context, question, method and contribution.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l4-block-07.mp3"
+            },
+            {
+              "id": "c1-u3-l4-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, reformulez la phrase en style académique.",
+              "english": "Orally reformulate the sentence in academic style.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l4-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u3-l4-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u3-l4-ex-mc-01",
+                "c1-u3-l4-ex-mc-02",
+                "c1-u3-l4-ex-fb-01",
+                "c1-u3-l4-ex-wo-01",
+                "c1-u3-l4-ex-tr-01",
+                "c1-u3-l4-ex-dict-01",
+                "c1-u3-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u3-l4-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le style académique, la modalisation et les sources.",
+              "english": "Today: academic style, hedging and sources.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u3-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « résumé ».",
+          "french": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+          "options": [
+            "abstract",
+            "context",
+            "question",
+            "approach"
+          ],
+          "answer": "abstract",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "résumé means abstract.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+          "options": [
+            "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+            "Le contexte justifie l'étude.",
+            "La question de recherche est étroite.",
+            "L'approche combine deux méthodes."
+          ],
+          "answer": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The sentence matches the lesson topic.",
+          "audioFile": "media/audio/c1-u3-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u3-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Choose the move that belongs in an abstract.",
+          "french": "Le résumé ___ la question de recherche.",
+          "options": [
+            "annonce",
+            "raconte",
+            "chante",
+            "cache"
+          ],
+          "answer": "annonce",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Annoncer is the standard verb for stating the research question.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "résumé",
+            "annonce",
+            "le",
+            "contexte,",
+            "la",
+            "question,",
+            "la",
+            "méthode",
+            "et",
+            "l'apport."
+          ],
+          "explanation": "Keep the academic word order.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+          "options": null,
+          "answer": "The abstract states the context, question, method and contribution.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Match the academic meaning.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+          "acceptableAnswers": [
+            "Le résumé annonce le contexte, la question, la méthode et l'apport"
+          ],
+          "tokens": null,
+          "explanation": "The abstract states the context, question, method and contribution.",
+          "audioFile": "media/audio/c1-u3-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u3-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 200-word abstract for a study you know. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use precise academic language.",
+          "audioFile": null,
+          "checklist": [
+            "I stated context and question.",
+            "I named method and result.",
+            "I stated one contribution."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u3-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u3-l4-block-05"
+        },
+        {
+          "id": "c1-u3-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, reformulez la phrase en style académique.",
+          "englishGuidance": "Orally reformulate the sentence in academic style.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l5",
+      "unitId": "c1-u3",
+      "title": "The literature review",
+      "topic": "Synthesis and critical evaluation",
+      "summary": "Synthesise sources into a critical review.",
+      "objectives": [
+        "Recognise academic moves.",
+        "Use the grammar accurately.",
+        "Produce a short academic text."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u3-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u3-l5-grammar-01",
+          "title": "Évaluation des sources",
+          "explanation": "Critical evaluation compares evidence, method and scope.",
+          "examples": [
+            "Cette étude est solide mais sa portée est limitée.",
+            "Les preuves restent indirectes.",
+            "La méthode est reproductible."
+          ]
+        },
+        {
+          "id": "c1-u3-l5-grammar-02",
+          "title": "Cohérence",
+          "explanation": "Cohesion links claims, evidence and transitions.",
+          "examples": [
+            "La transition annonce l'étape suivante.",
+            "Chaque paragraphe défend une idée.",
+            "La conclusion reprend la thèse sans la répéter."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u3-l5-vocab-v01",
+          "french": "littérature",
+          "english": "literature",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v01.mp3",
+          "exampleFrench": "La littérature sur ce sujet est vaste.",
+          "exampleEnglish": "The literature on this topic is vast."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v02",
+          "french": "revue",
+          "english": "review",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v02.mp3",
+          "exampleFrench": "La revue organise les travaux.",
+          "exampleEnglish": "The review organises the work."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v03",
+          "french": "courant",
+          "english": "school of thought",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v03.mp3",
+          "exampleFrench": "Ce courant domine le débat.",
+          "exampleEnglish": "This school of thought dominates the debate."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v04",
+          "french": "débat",
+          "english": "debate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v04.mp3",
+          "exampleFrench": "Le débat oppose deux lectures.",
+          "exampleEnglish": "The debate opposes two readings."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v05",
+          "french": "consensus",
+          "english": "consensus",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v05.mp3",
+          "exampleFrench": "Le consensus reste partiel.",
+          "exampleEnglish": "The consensus remains partial."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v06",
+          "french": "divergence",
+          "english": "divergence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v06.mp3",
+          "exampleFrench": "La divergence porte sur la méthode.",
+          "exampleEnglish": "The divergence concerns method."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v07",
+          "french": "lacune",
+          "english": "gap",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v07.mp3",
+          "exampleFrench": "La lacune justifie une nouvelle étude.",
+          "exampleEnglish": "The gap justifies a new study."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v08",
+          "french": "appuyer",
+          "english": "to support",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v08.mp3",
+          "exampleFrench": "Ces travaux appuient la thèse.",
+          "exampleEnglish": "This work supports the thesis."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v09",
+          "french": "contredire",
+          "english": "to contradict",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v09.mp3",
+          "exampleFrench": "Les résultats contredisent l'hypothèse.",
+          "exampleEnglish": "The results contradict the hypothesis."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v10",
+          "french": "prolonger",
+          "english": "to extend",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v10.mp3",
+          "exampleFrench": "Cette étude prolonge le débat.",
+          "exampleEnglish": "This study extends the debate."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v11",
+          "french": "articuler",
+          "english": "to articulate",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v11.mp3",
+          "exampleFrench": "La revue articule trois approches.",
+          "exampleEnglish": "The review articulates three approaches."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v12",
+          "french": "comparer",
+          "english": "to compare",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v12.mp3",
+          "exampleFrench": "Il faut comparer les méthodes.",
+          "exampleEnglish": "One must compare the methods."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v13",
+          "french": "évaluer",
+          "english": "to evaluate",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v13.mp3",
+          "exampleFrench": "La revue évalue la solidité des preuves.",
+          "exampleEnglish": "The review evaluates the strength of evidence."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v14",
+          "french": "critique",
+          "english": "critical",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v14.mp3",
+          "exampleFrench": "Une lecture critique est attendue.",
+          "exampleEnglish": "A critical reading is expected."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v15",
+          "french": "synthétiser",
+          "english": "to synthesise",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v15.mp3",
+          "exampleFrench": "La conclusion synthétise les apports.",
+          "exampleEnglish": "The conclusion synthesises the contributions."
+        },
+        {
+          "id": "c1-u3-l5-vocab-v16",
+          "french": "état de l'art",
+          "english": "state of the art",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l5-vocab-v16.mp3",
+          "exampleFrench": "L'état de l'art situe la recherche.",
+          "exampleEnglish": "The state of the art situates the research."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u3-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build control of academic French.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u3-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : The literature review.",
+              "english": "Objective: The literature review.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u3-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle est la différence entre une opinion et une affirmation étayée ?",
+              "english": "What is the difference between an opinion and a supported claim?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u3-l5-block-03",
+              "kind": "Explanation",
+              "title": "Évaluation des sources",
+              "french": "Cette étude est solide mais sa portée est limitée.",
+              "english": "Critical evaluation compares evidence, method and scope.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l5-block-03.mp3"
+            },
+            {
+              "id": "c1-u3-l5-block-04",
+              "kind": "Explanation",
+              "title": "Cohérence",
+              "french": "La transition annonce l'étape suivante.",
+              "english": "Cohesion links claims, evidence and transitions.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l5-block-04.mp3"
+            },
+            {
+              "id": "c1-u3-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La revue articule trois approches et signale une lacune.",
+              "english": "The review articulates three approaches and identifies a gap.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u3-l5-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La revue articule trois approches et signale une lacune.",
+              "english": "The review articulates three approaches and identifies a gap.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l5-block-06.mp3"
+            },
+            {
+              "id": "c1-u3-l5-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La revue articule trois approches et signale une lacune.",
+              "english": "The review articulates three approaches and identifies a gap.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l5-block-07.mp3"
+            },
+            {
+              "id": "c1-u3-l5-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, reformulez la phrase en style académique.",
+              "english": "Orally reformulate the sentence in academic style.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l5-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u3-l5-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u3-l5-ex-mc-01",
+                "c1-u3-l5-ex-mc-02",
+                "c1-u3-l5-ex-fb-01",
+                "c1-u3-l5-ex-wo-01",
+                "c1-u3-l5-ex-tr-01",
+                "c1-u3-l5-ex-dict-01",
+                "c1-u3-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u3-l5-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le style académique, la modalisation et les sources.",
+              "english": "Today: academic style, hedging and sources.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u3-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « littérature ».",
+          "french": "La revue articule trois approches et signale une lacune.",
+          "options": [
+            "literature",
+            "review",
+            "school of thought",
+            "debate"
+          ],
+          "answer": "literature",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "littérature means literature.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La revue articule trois approches et signale une lacune.",
+          "options": [
+            "La revue articule trois approches et signale une lacune.",
+            "La revue organise les travaux.",
+            "Ce courant domine le débat.",
+            "Le débat oppose deux lectures."
+          ],
+          "answer": "La revue articule trois approches et signale une lacune.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The sentence matches the lesson topic.",
+          "audioFile": "media/audio/c1-u3-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u3-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Choose the verb that means to articulate approaches.",
+          "french": "La revue ___ trois approches.",
+          "options": [
+            "articule",
+            "achète",
+            "oublie",
+            "répète"
+          ],
+          "answer": "articule",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Articuler means to connect approaches into a coherent whole.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "La revue articule trois approches et signale une lacune.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "revue",
+            "articule",
+            "trois",
+            "approches",
+            "et",
+            "signale",
+            "une",
+            "lacune."
+          ],
+          "explanation": "Keep the academic word order.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La revue articule trois approches et signale une lacune.",
+          "options": null,
+          "answer": "The review articulates three approaches and identifies a gap.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Match the academic meaning.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La revue articule trois approches et signale une lacune.",
+          "acceptableAnswers": [
+            "La revue articule trois approches et signale une lacune"
+          ],
+          "tokens": null,
+          "explanation": "The review articulates three approaches and identifies a gap.",
+          "audioFile": "media/audio/c1-u3-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u3-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 250-word literature review section. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La revue articule trois approches et signale une lacune.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use precise academic language.",
+          "audioFile": null,
+          "checklist": [
+            "I grouped sources by approach.",
+            "I evaluated evidence.",
+            "I named a gap."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u3-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La revue articule trois approches et signale une lacune.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u3-l5-block-05"
+        },
+        {
+          "id": "c1-u3-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, reformulez la phrase en style académique.",
+          "englishGuidance": "Orally reformulate the sentence in academic style.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l6",
+      "unitId": "c1-u3",
+      "title": "Consolidation: write and revise",
+      "topic": "Revision and cohesion",
+      "summary": "Revise an academic text for clarity and precision.",
+      "objectives": [
+        "Recognise academic moves.",
+        "Use the grammar accurately.",
+        "Produce a short academic text."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u3-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u3-l6-grammar-01",
+          "title": "Révision",
+          "explanation": "Revision checks clarity, concision and reference accuracy.",
+          "examples": [
+            "Raccourcissez les phrases et vérifiez les références.",
+            "La version finale clarifie la thèse.",
+            "Le style concis renforce l'argument."
+          ]
+        },
+        {
+          "id": "c1-u3-l6-grammar-02",
+          "title": "Voix académique",
+          "explanation": "Academic voice is precise, measured and impersonal.",
+          "examples": [
+            "Le vocabulaire doit être précis et mesuré.",
+            "Évitez les généralisations non étayées.",
+            "La formulation reste explicite."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u3-l6-vocab-v01",
+          "french": "réviser",
+          "english": "to revise",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v01.mp3",
+          "exampleFrench": "Il faut réviser la formulation.",
+          "exampleEnglish": "The wording must be revised."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v02",
+          "french": "clarifier",
+          "english": "to clarify",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v02.mp3",
+          "exampleFrench": "Clarifiez la thèse dès l'introduction.",
+          "exampleEnglish": "Clarify the thesis in the introduction."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v03",
+          "french": "raccourcir",
+          "english": "to shorten",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v03.mp3",
+          "exampleFrench": "Raccourcissez les phrases longues.",
+          "exampleEnglish": "Shorten long sentences."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v04",
+          "french": "enchaîner",
+          "english": "to link",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v04.mp3",
+          "exampleFrench": "Enchaînez les idées avec précision.",
+          "exampleEnglish": "Link ideas precisely."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v05",
+          "french": "cohérence",
+          "english": "coherence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v05.mp3",
+          "exampleFrench": "La cohérence guide le lecteur.",
+          "exampleEnglish": "Coherence guides the reader."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v06",
+          "french": "transition",
+          "english": "transition",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v06.mp3",
+          "exampleFrench": "Chaque transition annonce l'étape suivante.",
+          "exampleEnglish": "Each transition announces the next step."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v07",
+          "french": "reformuler",
+          "english": "to reformulate",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v07.mp3",
+          "exampleFrench": "Reformulez la thèse sans la changer.",
+          "exampleEnglish": "Reformulate the thesis without changing it."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v08",
+          "french": "vérifier",
+          "english": "to check",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v08.mp3",
+          "exampleFrench": "Vérifiez chaque référence.",
+          "exampleEnglish": "Check every reference."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v09",
+          "french": "précis",
+          "english": "precise",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v09.mp3",
+          "exampleFrench": "Le vocabulaire doit être précis.",
+          "exampleEnglish": "The vocabulary must be precise."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v10",
+          "french": "concis",
+          "english": "concise",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v10.mp3",
+          "exampleFrench": "Un style concis renforce l'argument.",
+          "exampleEnglish": "A concise style strengthens the argument."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v11",
+          "french": "structurel",
+          "english": "structural",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v11.mp3",
+          "exampleFrench": "Le défaut est structurel.",
+          "exampleEnglish": "The flaw is structural."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v12",
+          "french": "argument",
+          "english": "argument",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v12.mp3",
+          "exampleFrench": "L'argument central est identifiable.",
+          "exampleEnglish": "The central argument is identifiable."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v13",
+          "french": "thèse",
+          "english": "thesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v13.mp3",
+          "exampleFrench": "La thèse répond à la question.",
+          "exampleEnglish": "The thesis answers the question."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v14",
+          "french": "preuve",
+          "english": "proof",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v14.mp3",
+          "exampleFrench": "La preuve doit être vérifiable.",
+          "exampleEnglish": "The proof must be verifiable."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v15",
+          "french": "révision",
+          "english": "revision",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v15.mp3",
+          "exampleFrench": "La révision améliore la clarté.",
+          "exampleEnglish": "Revision improves clarity."
+        },
+        {
+          "id": "c1-u3-l6-vocab-v16",
+          "french": "version",
+          "english": "version",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u3-l6-vocab-v16.mp3",
+          "exampleFrench": "La version finale est plus courte.",
+          "exampleEnglish": "The final version is shorter."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u3-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build control of academic French.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u3-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : Consolidation: write and revise.",
+              "english": "Objective: Consolidation: write and revise.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u3-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle est la différence entre une opinion et une affirmation étayée ?",
+              "english": "What is the difference between an opinion and a supported claim?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u3-l6-block-03",
+              "kind": "Explanation",
+              "title": "Révision",
+              "french": "Raccourcissez les phrases et vérifiez les références.",
+              "english": "Revision checks clarity, concision and reference accuracy.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l6-block-03.mp3"
+            },
+            {
+              "id": "c1-u3-l6-block-04",
+              "kind": "Explanation",
+              "title": "Voix académique",
+              "french": "Le vocabulaire doit être précis et mesuré.",
+              "english": "Academic voice is precise, measured and impersonal.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l6-block-04.mp3"
+            },
+            {
+              "id": "c1-u3-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La version finale clarifie la thèse et vérifie chaque référence.",
+              "english": "The final version clarifies the thesis and checks every reference.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u3-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La version finale clarifie la thèse et vérifie chaque référence.",
+              "english": "The final version clarifies the thesis and checks every reference.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l6-block-06.mp3"
+            },
+            {
+              "id": "c1-u3-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La version finale clarifie la thèse et vérifie chaque référence.",
+              "english": "The final version clarifies the thesis and checks every reference.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l6-block-07.mp3"
+            },
+            {
+              "id": "c1-u3-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, reformulez la phrase en style académique.",
+              "english": "Orally reformulate the sentence in academic style.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u3-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u3-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u3-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u3-l6-ex-mc-01",
+                "c1-u3-l6-ex-mc-02",
+                "c1-u3-l6-ex-fb-01",
+                "c1-u3-l6-ex-wo-01",
+                "c1-u3-l6-ex-tr-01",
+                "c1-u3-l6-ex-dict-01",
+                "c1-u3-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u3-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le style académique, la modalisation et les sources.",
+              "english": "Today: academic style, hedging and sources.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u3-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « réviser ».",
+          "french": "La version finale clarifie la thèse et vérifie chaque référence.",
+          "options": [
+            "to revise",
+            "to clarify",
+            "to shorten",
+            "to link"
+          ],
+          "answer": "to revise",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "réviser means to revise.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La version finale clarifie la thèse et vérifie chaque référence.",
+          "options": [
+            "La version finale clarifie la thèse et vérifie chaque référence.",
+            "Clarifiez la thèse dès l'introduction.",
+            "Raccourcissez les phrases longues.",
+            "Enchaînez les idées avec précision."
+          ],
+          "answer": "La version finale clarifie la thèse et vérifie chaque référence.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The sentence matches the lesson topic.",
+          "audioFile": "media/audio/c1-u3-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u3-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Choose the revision verb.",
+          "french": "Il faut ___ les phrases longues.",
+          "options": [
+            "raccourcir",
+            "allonger",
+            "ignorer",
+            "traduire"
+          ],
+          "answer": "raccourcir",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Raccourcir means to shorten.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "La version finale clarifie la thèse et vérifie chaque référence.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "version",
+            "finale",
+            "clarifie",
+            "la",
+            "thèse",
+            "et",
+            "vérifie",
+            "chaque",
+            "référence."
+          ],
+          "explanation": "Keep the academic word order.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La version finale clarifie la thèse et vérifie chaque référence.",
+          "options": null,
+          "answer": "The final version clarifies the thesis and checks every reference.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Match the academic meaning.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u3-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La version finale clarifie la thèse et vérifie chaque référence.",
+          "acceptableAnswers": [
+            "La version finale clarifie la thèse et vérifie chaque référence"
+          ],
+          "tokens": null,
+          "explanation": "The final version clarifies the thesis and checks every reference.",
+          "audioFile": "media/audio/c1-u3-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u3-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Revise your abstract to 200 words and add a revision note. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La version finale clarifie la thèse et vérifie chaque référence.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use precise academic language.",
+          "audioFile": null,
+          "checklist": [
+            "I shortened three sentences.",
+            "I checked every reference.",
+            "I clarified the thesis."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u3-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La version finale clarifie la thèse et vérifie chaque référence.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u3-l6-block-05"
+        },
+        {
+          "id": "c1-u3-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, reformulez la phrase en style académique.",
+          "englishGuidance": "Orally reformulate the sentence in academic style.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "c1-u3-can-01",
+      "level": "C1",
+      "mode": "Reception",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Identify the structure, scope and hedging of a C1 academic text.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u3-can-02",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Grammar",
+        "Production"
+      ],
+      "text": "Condense clauses with nominalisation and impersonal constructions.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u3-can-03",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Grammar",
+        "Production"
+      ],
+      "text": "Hedge claims precisely without making them vague.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u3-can-04",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Meaning",
+        "Production"
+      ],
+      "text": "Integrate and attribute sources with a clear critical stance.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u3-can-05",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a structured abstract with context, question, method, result and contribution.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u3-can-06",
+      "level": "C1",
+      "mode": "Mediation",
+      "skills": [
+        "Meaning",
+        "Production"
+      ],
+      "text": "Explain an academic abstract clearly to a non-specialist reader.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "c1-u3-edge-01",
+      "fromId": "c1-u3-l1",
+      "toId": "c1-u3-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u3-edge-02",
+      "fromId": "c1-u3-l2",
+      "toId": "c1-u3-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u3-edge-03",
+      "fromId": "c1-u3-l3",
+      "toId": "c1-u3-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u3-edge-04",
+      "fromId": "c1-u3-l4",
+      "toId": "c1-u3-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u3-edge-05",
+      "fromId": "c1-u3-l5",
+      "toId": "c1-u3-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u3-edge-06",
+      "fromId": "c1-u3-l6",
+      "toId": "c1-u3-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u3-edge-07",
+      "fromId": "c1-u3-in-01-check-01",
+      "toId": "c1-u3-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u3-edge-08",
+      "fromId": "c1-u3-in-02-check-01",
+      "toId": "c1-u3-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u3-edge-09",
+      "fromId": "c1-u3-in-03-check-01",
+      "toId": "c1-u3-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u3-edge-10",
+      "fromId": "c1-u3-in-04-check-01",
+      "toId": "c1-u3-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u3-edge-11",
+      "fromId": "c1-u3-in-05-check-01",
+      "toId": "c1-u3-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u3-edge-12",
+      "fromId": "c1-u3-in-06-check-01",
+      "toId": "c1-u3-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u3-edge-13",
+      "fromId": "c1-u3-task-01",
+      "toId": "c1-u3-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u3-edge-14",
+      "fromId": "c1-u3-l2-ex-fb-01",
+      "toId": "c1-u3-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "c1-u3-edge-15",
+      "fromId": "c1-u3-l2-ex-writ-01",
+      "toId": "c1-u3-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u3-edge-16",
+      "fromId": "c1-u3-l4-ex-writ-01",
+      "toId": "c1-u3-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u3-edge-17",
+      "fromId": "c1-u3-l5-ex-writ-01",
+      "toId": "c1-u3-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u3-edge-18",
+      "fromId": "c1-u3-l6-ex-writ-01",
+      "toId": "c1-u3-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "c1-u3-in-01",
+      "lessonId": "c1-u3-l1",
+      "title": "La nominalisation condense l'argument sa",
+      "mode": "Reading",
+      "french": "La nominalisation condense l'argument sans le simplifier.",
+      "english": "Nominalisation condenses the argument without simplifying it.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u3-l1-vocab-v01",
+        "c1-u3-l1-vocab-v02",
+        "c1-u3-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u3-l1-grammar-01",
+        "c1-u3-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u3-can-01"
+      ],
+      "checks": [
+        {
+          "id": "c1-u3-in-01-check-01",
+          "prompt": "What is the main claim?",
+          "options": [
+            "The main claim",
+            "A definition",
+            "A greeting",
+            "A price"
+          ],
+          "answer": "The main claim",
+          "explanation": "The passage states a claim.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key claim to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    },
+    {
+      "id": "c1-u3-in-02",
+      "lessonId": "c1-u3-l2",
+      "title": "Les résultats suggèrent une corrélation,",
+      "mode": "Reading",
+      "french": "Les résultats suggèrent une corrélation, mais la prudence reste nécessaire.",
+      "english": "The results suggest a correlation, but caution remains necessary.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u3-l2-vocab-v01",
+        "c1-u3-l2-vocab-v02",
+        "c1-u3-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u3-l2-grammar-01",
+        "c1-u3-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u3-can-02"
+      ],
+      "checks": [
+        {
+          "id": "c1-u3-in-02-check-01",
+          "prompt": "What is the main claim?",
+          "options": [
+            "The main claim",
+            "A definition",
+            "A greeting",
+            "A price"
+          ],
+          "answer": "The main claim",
+          "explanation": "The passage states a claim.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key claim to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    },
+    {
+      "id": "c1-u3-in-03",
+      "lessonId": "c1-u3-l3",
+      "title": "Selon une étude récente, la modalisation",
+      "mode": "Reading",
+      "french": "Selon une étude récente, la modalisation précise renforce la crédibilité d'un résumé. Une prudence excessive, sans source ni limite, produit l'effet inverse.",
+      "english": "According to a recent study, precise hedging strengthens an abstract's credibility. Excessive caution, without source or limitation, reverses the effect.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u3-l3-vocab-v01",
+        "c1-u3-l3-vocab-v02",
+        "c1-u3-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u3-l3-grammar-01",
+        "c1-u3-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u3-can-03"
+      ],
+      "checks": [
+        {
+          "id": "c1-u3-in-03-check-01",
+          "prompt": "What strengthens credibility?",
+          "options": [
+            "Precise hedging",
+            "Longer sentences",
+            "More adjectives",
+            "No sources"
+          ],
+          "answer": "Precise hedging",
+          "explanation": "The passage says precise hedging strengthens credibility.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u3-in-03-check-02",
+          "prompt": "What weakens the effect?",
+          "options": [
+            "Excessive caution without a source",
+            "A clear limitation",
+            "A cited study",
+            "A precise claim"
+          ],
+          "answer": "Excessive caution without a source",
+          "explanation": "The passage says this produces the opposite effect.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key claim to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    },
+    {
+      "id": "c1-u3-in-04",
+      "lessonId": "c1-u3-l4",
+      "title": "Le résumé annonce le contexte, la questi",
+      "mode": "Reading",
+      "french": "Le résumé annonce le contexte, la question, la méthode et l'apport.",
+      "english": "The abstract states the context, question, method and contribution.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u3-l4-vocab-v01",
+        "c1-u3-l4-vocab-v02",
+        "c1-u3-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u3-l4-grammar-01",
+        "c1-u3-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u3-can-04"
+      ],
+      "checks": [
+        {
+          "id": "c1-u3-in-04-check-01",
+          "prompt": "What is the main claim?",
+          "options": [
+            "The main claim",
+            "A definition",
+            "A greeting",
+            "A price"
+          ],
+          "answer": "The main claim",
+          "explanation": "The passage states a claim.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key claim to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    },
+    {
+      "id": "c1-u3-in-05",
+      "lessonId": "c1-u3-l5",
+      "title": "La revue articule trois approches et sig",
+      "mode": "Reading",
+      "french": "La revue articule trois approches et signale une lacune.",
+      "english": "The review articulates three approaches and identifies a gap.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u3-l5-vocab-v01",
+        "c1-u3-l5-vocab-v02",
+        "c1-u3-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u3-l5-grammar-01",
+        "c1-u3-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u3-can-05"
+      ],
+      "checks": [
+        {
+          "id": "c1-u3-in-05-check-01",
+          "prompt": "What is the main claim?",
+          "options": [
+            "The main claim",
+            "A definition",
+            "A greeting",
+            "A price"
+          ],
+          "answer": "The main claim",
+          "explanation": "The passage states a claim.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key claim to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    },
+    {
+      "id": "c1-u3-in-06",
+      "lessonId": "c1-u3-l6",
+      "title": "La version finale clarifie la thèse et v",
+      "mode": "Reading",
+      "french": "La version finale clarifie la thèse et vérifie chaque référence.",
+      "english": "The final version clarifies the thesis and checks every reference.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u3-l6-vocab-v01",
+        "c1-u3-l6-vocab-v02",
+        "c1-u3-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u3-l6-grammar-01",
+        "c1-u3-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u3-can-06"
+      ],
+      "checks": [
+        {
+          "id": "c1-u3-in-06-check-01",
+          "prompt": "What is the main claim?",
+          "options": [
+            "The main claim",
+            "A definition",
+            "A greeting",
+            "A price"
+          ],
+          "answer": "The main claim",
+          "explanation": "The passage states a claim.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key claim to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "c1-u3-task-01",
+      "lessonId": "c1-u3-l6",
+      "title": "Write an abstract",
+      "scenarioEnglish": "You have completed a small study on academic hedging. Write an abstract for a university journal.",
+      "inputIds": [
+        "c1-u3-in-01",
+        "c1-u3-in-03"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez un résumé de 180 à 220 mots : contexte, question, méthode, résultat principal, limite et apport. Utilisez la nominalisation et au moins deux modalisateurs.",
+      "modelText": "Cette étude examine la relation entre la modalisation et la crédibilité perçue d'un résumé académique. La question est de savoir si une prudence précise renforce cette crédibilité. Quarante étudiants avancés ont rédigé un résumé à partir du même article ; deux lecteurs indépendants ont évalué les textes. Les résultats suggèrent qu'une modalisation précise améliore la crédibilité, tandis qu'une prudence excessive produit l'effet inverse. L'échantillon reste restreint et les lecteurs partagent un même établissement. Une réplication avec des corpus plus larges est donc nécessaire. Cette étude apporte une distinction opérationnelle entre prudence précise et prudence vague.",
+      "rubric": [
+        {
+          "id": "c1-u3-task-01-rub-01",
+          "text": "The abstract states context and research question.",
+          "guidance": "Check the first two moves."
+        },
+        {
+          "id": "c1-u3-task-01-rub-02",
+          "text": "The method and main result are condensed accurately.",
+          "guidance": "Look for a clear method sentence and one result."
+        },
+        {
+          "id": "c1-u3-task-01-rub-03",
+          "text": "The limitation and contribution are explicit.",
+          "guidance": "Check the final two moves."
+        },
+        {
+          "id": "c1-u3-task-01-rub-04",
+          "text": "Nominalisation and hedging are used precisely.",
+          "guidance": "Check noun forms and cautious verbs."
+        }
+      ],
+      "canDoIds": [
+        "c1-u3-can-06"
+      ],
+      "reflectionPrompt": "Which sentence changed most between your first and final version?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "c1-u3-spiral-01",
+      "fromLessonId": "c1-u3-l1",
+      "toLessonId": "b2-u5-l5",
+      "itemIds": [
+        "b2-u5-l5-ex-read-01"
+      ],
+      "note": "Reuse formal argument structure while nominalising claims."
+    },
+    {
+      "id": "c1-u3-spiral-02",
+      "fromLessonId": "c1-u3-l6",
+      "toLessonId": "b1-u3-l5",
+      "itemIds": [
+        "b1-u3-l5-ex-read-01"
+      ],
+      "note": "Revisit study-plan language while revising an academic text."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "c1-u3-cumcheck-01",
+    "title": "Academic writing cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "c1-u3-l1-ex-mc-01",
+      "c1-u3-l1-ex-mc-02",
+      "c1-u3-l1-ex-fb-01",
+      "c1-u3-l1-ex-wo-01",
+      "c1-u3-l1-ex-tr-01",
+      "c1-u3-l1-ex-dict-01",
+      "c1-u3-l2-ex-mc-01",
+      "c1-u3-l2-ex-mc-02",
+      "c1-u3-l2-ex-fb-01",
+      "c1-u3-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "c1-u3-can-01",
+      "c1-u3-can-02",
+      "c1-u3-can-03",
+      "c1-u3-can-04",
+      "c1-u3-can-05",
+      "c1-u3-can-06"
+    ]
+  }
+}

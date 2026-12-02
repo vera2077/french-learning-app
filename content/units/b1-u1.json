@@ -1,0 +1,2439 @@
+{
+  "id": "b1-u1",
+  "title": "Weekend plans and past experiences",
+  "description": "Recount a recent weekend, describe what happened and how it felt, and make simple near-future plans.",
+  "canDo": [
+    "Recount what you did last weekend in a short, connected story.",
+    "Use the passé composé with avoir and être, including basic agreement, to talk about finished actions.",
+    "Make near-future plans with aller plus an infinitive.",
+    "Understand the main events of a short weekend narrative when you hear it.",
+    "Shadow a short dialogue and self-assess your clarity and pronunciation.",
+    "Write a short paragraph about a past weekend and a plan for the next one.",
+    "Tell a short story with passé composé for events and imparfait for background, linked with d'abord, puis and enfin.",
+    "Give an opinion with à mon avis and support it with parce que or car, using adjectives that agree.",
+    "Discuss work and study schedules with devoir, pouvoir and simple time questions.",
+    "Give gentle advice with il faut and place le, la, les, y and en correctly before an infinitive.",
+    "Understand a short original passage and answer factual questions about it.",
+    "Write an informal email that combines a past story, an opinion with reasons and a near-future plan."
+  ],
+  "lessons": [
+    {
+      "id": "b1-u1-l1",
+      "unitId": "b1-u1",
+      "title": "A weekend to remember",
+      "topic": "Weekend stories and near-future plans",
+      "summary": "Follow Camille's rainy but memorable weekend in Lyon, revisit the passé composé and the futur proche, then tell and write your own weekend story.",
+      "grammar": [
+        {
+          "id": "b1-u1-l1-grammar-01",
+          "title": "Passé composé with avoir and être",
+          "explanation": "To talk about a finished action, French often uses the passé composé: an auxiliary in the present tense plus a past participle. Most verbs use avoir: j'ai visité, tu as mangé, nous avons marché. A smaller group of movement verbs and all reflexive verbs use être: je suis allé, elle est allée, je me suis reposé. With être, the past participle agrees with the subject, so allée takes an extra e for a female speaker. Time markers such as samedi and le week-end dernier help your listener place the story in the past.",
+          "examples": [
+            "J'ai visité le musée samedi.",
+            "Nous avons fait une randonnée le week-end dernier.",
+            "Elle est allée à Paris.",
+            "Je me suis reposé dimanche."
+          ]
+        },
+        {
+          "id": "b1-u1-l1-grammar-02",
+          "title": "Futur proche: aller plus an infinitive",
+          "explanation": "For something you are going to do soon, use the present tense of aller followed by the infinitive of the main verb: je vais visiter, tu vas faire, on va rendre visite. It is a simple way to talk about plans without a new verb ending. Contrast le week-end dernier with ce week-end or le week-end prochain so your reader or listener knows whether you mean the past or the future.",
+          "examples": [
+            "Ce week-end, je vais rendre visite à ma sœur.",
+            "On va faire une randonnée demain.",
+            "Je vais visiter la ville avec Léa."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u1-l1-vocab-week-end",
+          "french": "le week-end",
+          "english": "the weekend",
+          "gender": "masculine",
+          "ipa": "/lə wɛk.ɛnd/",
+          "audioFile": "media/audio/b1-u1-l1-vocab-week-end.mp3",
+          "exampleFrench": "Le week-end dernier, j'ai voyagé.",
+          "exampleEnglish": "Last weekend, I travelled."
+        },
+        {
+          "id": "b1-u1-l1-vocab-visiter",
+          "french": "visiter",
+          "english": "to visit (a place)",
+          "gender": null,
+          "ipa": "/vi.zi.te/",
+          "audioFile": "media/audio/b1-u1-l1-vocab-visiter.mp3",
+          "exampleFrench": "J'ai visité le musée samedi.",
+          "exampleEnglish": "I visited the museum on Saturday."
+        },
+        {
+          "id": "b1-u1-l1-vocab-randonnee",
+          "french": "la randonnée",
+          "english": "the hike; the walking trip",
+          "gender": "feminine",
+          "ipa": "/la ʁɑ̃.dɔ.ne/",
+          "audioFile": "media/audio/b1-u1-l1-vocab-randonnee.mp3",
+          "exampleFrench": "Nous avons fait une randonnée avec Léa.",
+          "exampleEnglish": "We went for a hike with Léa."
+        },
+        {
+          "id": "b1-u1-l1-vocab-aller",
+          "french": "aller",
+          "english": "to go; to be going to (with an infinitive)",
+          "gender": null,
+          "ipa": "/a.le/",
+          "audioFile": "media/audio/b1-u1-l1-vocab-aller.mp3",
+          "exampleFrench": "Je vais visiter la ville demain.",
+          "exampleEnglish": "I am going to visit the city tomorrow."
+        },
+        {
+          "id": "b1-u1-l1-vocab-musee",
+          "french": "le musée",
+          "english": "the museum",
+          "gender": "masculine",
+          "ipa": "/lə my.ze/",
+          "audioFile": "media/audio/b1-u1-l1-vocab-musee.mp3",
+          "exampleFrench": "J'ai visité le musée avec Léa.",
+          "exampleEnglish": "I visited the museum with Léa."
+        },
+        {
+          "id": "b1-u1-l1-vocab-pluie",
+          "french": "la pluie",
+          "english": "the rain",
+          "gender": "feminine",
+          "ipa": "/la plɥi/",
+          "audioFile": "media/audio/b1-u1-l1-vocab-pluie.mp3",
+          "exampleFrench": "Il a plu samedi après-midi.",
+          "exampleEnglish": "It rained on Saturday afternoon."
+        },
+        {
+          "id": "b1-u1-l1-vocab-se-reposer",
+          "french": "se reposer",
+          "english": "to rest; to relax",
+          "gender": null,
+          "ipa": "/sə ʁə.po.ze/",
+          "audioFile": "media/audio/b1-u1-l1-vocab-se-reposer.mp3",
+          "exampleFrench": "Je me suis reposé dimanche.",
+          "exampleEnglish": "I rested on Sunday."
+        },
+        {
+          "id": "b1-u1-l1-vocab-prochain",
+          "french": "prochain",
+          "english": "next (prochaine for a feminine noun)",
+          "gender": "masculine",
+          "ipa": "/pʁɔ.ʃɛ̃/",
+          "audioFile": "media/audio/b1-u1-l1-vocab-prochain.mp3",
+          "exampleFrench": "On se retrouve le week-end prochain ?",
+          "exampleEnglish": "Shall we meet next weekend?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u1-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen to the audio. What did Camille do on Saturday?",
+          "french": "Samedi, j'ai visité le musée.",
+          "options": [
+            "She visited a museum.",
+            "She went for a hike.",
+            "She stayed at home.",
+            "She met her sister."
+          ],
+          "answer": "She visited a museum.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The audio says j'ai visité le musée, so Camille visited a museum. Listen again for the place word.",
+          "audioFile": "media/audio/b1-u1-l1-ex-mc-01.mp3"
+        },
+        {
+          "id": "b1-u1-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Read the four lines and listen. Which one uses être in the passé composé?",
+          "french": "Elle est allée à Paris.",
+          "options": [
+            "J'ai visité le musée.",
+            "Elle est allée à Paris.",
+            "Nous avons mangé au café.",
+            "Il a plu samedi."
+          ],
+          "answer": "Elle est allée à Paris.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Aller uses être in the passé composé: elle est allée. The other three lines use avoir.",
+          "audioFile": "media/audio/b1-u1-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u1-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the passé composé: 'Elle … allée à Paris.'",
+          "french": "Elle est allée à Paris.",
+          "options": null,
+          "answer": "est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Aller takes être in the passé composé: elle est allée, with an extra e on allée for a female subject.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l1-ex-fb-02",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the near-future plan: 'Je … visiter la ville demain.'",
+          "french": "Je vais visiter la ville demain.",
+          "options": null,
+          "answer": "vais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Futur proche uses the present tense of aller plus the infinitive: je vais visiter.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say what you did on Saturday.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai visité le musée",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "visité",
+            "le",
+            "musée"
+          ],
+          "explanation": "Subject and auxiliary come first as j'ai, then the past participle visité, then the place.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l1-ex-wo-02",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to describe next weekend's plan.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais rendre visite à ma sœur",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "vais",
+            "rendre",
+            "visite",
+            "à",
+            "ma",
+            "sœur"
+          ],
+          "explanation": "Je vais is followed by the infinitive phrase rendre visite à ma sœur.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Production",
+          "prompt": "Write in French: 'Last weekend I went for a hike.'",
+          "french": null,
+          "options": null,
+          "answer": "Le week-end dernier, j'ai fait une randonnée.",
+          "acceptableAnswers": [
+            "Le week-end dernier, j'ai fait une randonnée"
+          ],
+          "tokens": null,
+          "explanation": "Use le week-end dernier, then j'ai fait une randonnée. Faire is irregular, so keep fait.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l1-ex-tr-02",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: 'Ce week-end, je vais rendre visite à ma sœur.'",
+          "french": "Ce week-end, je vais rendre visite à ma sœur.",
+          "options": null,
+          "answer": "This weekend, I'm going to visit my sister.",
+          "acceptableAnswers": [
+            "This weekend, I am going to visit my sister.",
+            "This weekend I'm going to visit my sister."
+          ],
+          "tokens": null,
+          "explanation": "Ce week-end signals the future; je vais rendre visite means I am going to visit. The audio lets you check the rhythm.",
+          "audioFile": "media/audio/b1-u1-l1-ex-tr-02.mp3"
+        },
+        {
+          "id": "b1-u1-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Samedi, j'ai visité le musée avec Léa.",
+          "acceptableAnswers": [
+            "Samedi, j'ai visité le musée avec Léa",
+            "Samedi, j’ai visité le musée avec Léa."
+          ],
+          "tokens": null,
+          "explanation": "The audio says Saturday, visited and the museum; both apostrophes are accepted.",
+          "audioFile": "media/audio/b1-u1-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u1-l1-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the account. What did the speaker do on Saturday?",
+          "french": "Le week-end dernier, j'ai fait une randonnée avec Léa. La pluie est arrivée à midi, mais on a continué. Dimanche, je me suis reposé.",
+          "options": [
+            "They visited a museum",
+            "They went for a hike",
+            "They stayed at home",
+            "They went to Paris"
+          ],
+          "answer": "They went for a hike",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "J'ai fait une randonnée means I went for a hike; Sunday was the rest day.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write about 80 words: what you did last weekend and what you will do next weekend. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le week-end dernier, j'ai visité le musée avec Léa. Il a plu, mais nous avons mangé dans un café. Dimanche, je me suis reposé. Ce week-end, je vais rendre visite à ma sœur.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your paragraph with the model and check your own work.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use the passé composé for last weekend?",
+            "Did I use je vais for next weekend?",
+            "Did I include a time marker?",
+            "Did I read my text aloud?"
+          ]
+        },
+        {
+          "id": "b1-u1-l1-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Meaning",
+          "prompt": "Complete the missing reply.",
+          "french": "— Qu'as-tu fait samedi ?\n— ___\n— Et dimanche ?",
+          "options": [
+            "J'ai visité le musée avec Léa.",
+            "Je vais visiter le musée.",
+            "Je me lève à sept heures.",
+            "Il a plu."
+          ],
+          "answer": "J'ai visité le musée avec Léa.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a friendly conversation about a finished weekend; the passé composé answers Qu'as-tu fait ?",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u1-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow a weekend sentence",
+          "french": "Samedi, j'ai visité le musée, mais il a plu toute la journée.",
+          "englishGuidance": "Play the model and repeat the past-tense sentence, keeping j'ai as one unit.",
+          "checklist": [
+            "Did I say j'ai smoothly?",
+            "Did I stress visité?",
+            "Did I keep the time word samedi clear?"
+          ],
+          "guidance": "Uses the existing lecture block audio.",
+          "modelItemId": "b1-u1-l1-block-01"
+        },
+        {
+          "id": "b1-u1-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Recount your weekend aloud",
+          "french": "Le week-end dernier, j'ai visité le musée avec Léa. Dimanche, je me suis reposé.",
+          "englishGuidance": "Tell your weekend in two sentences: one event and one ending.",
+          "checklist": [
+            "Did I use the passé composé?",
+            "Did I give a day or time marker?",
+            "Did I say both sentences clearly?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u1-l1-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "Which auxiliary?",
+          "french": "j'ai / elle est",
+          "englishGuidance": "Compare the two auxiliaries: j'ai goes with visité; elle est goes with allée and agrees with the subject.",
+          "checklist": [
+            "Did I hear the difference between ai and est?",
+            "Did I match avoir with visité?",
+            "Did I choose être for allée?"
+          ],
+          "guidance": "Text-only contrast.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u1-l1-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Pause and link in a story",
+          "french": "Samedi, j'ai visité le musée. Il a plu, alors nous avons mangé dans un café.",
+          "englishGuidance": "Pause after Samedi, then link il a plu and alors nous avons.",
+          "checklist": [
+            "Did I pause after Samedi?",
+            "Did I link alors nous avons?",
+            "Did my voice fall at the end?"
+          ],
+          "guidance": "Repeat twice.",
+          "modelItemId": null
+        }
+      ],
+      "objectives": [
+        "Recount what you did last weekend in a short, connected story.",
+        "Use the passé composé with avoir and être, including basic agreement, to talk about finished actions.",
+        "Make near-future plans with aller plus an infinitive."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [],
+      "sections": [
+        {
+          "id": "b1-u1-l1-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Notice the topic and activate what you already know.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u1-l1-block-01",
+              "kind": "Explanation",
+              "english": "Listening comprehension first. Play the French line twice without reading. The first time, note where Camille went; the second time, note what the weather was like. Only then read the transcript to check your notes.",
+              "french": "Samedi, j'ai visité le musée, mais il a plu toute la journée.",
+              "ipa": "/sa.medi, ʒe vi.zi.te lə my.ze, mɛz‿il a ply tut la ʒuʁ.ne/",
+              "audioFile": "media/audio/b1-u1-l1-block-01.mp3"
+            },
+            {
+              "id": "b1-u1-l1-block-02",
+              "kind": "Explanation",
+              "english": "The passé composé has two parts. Most verbs take avoir, as in j'ai visité and nous avons mangé. A small group of movement verbs and every reflexive verb take être, as in elle est allée and je me suis reposé. With être, the participle agrees with the subject: allée gains an e for a female speaker. Read the three examples aloud while the audio plays.",
+              "french": "J'ai visité le musée. Elle est allée à Paris. Je me suis reposé dimanche.",
+              "ipa": "/ʒe vi.zi.te lə my.ze/ /ɛl ɛ.t‿a.le a pa.ʁi/ /ʒə mə sɥi ʁə.po.ze di.mɑ̃ʃ/",
+              "audioFile": "media/audio/b1-u1-l1-block-02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l1-section-02",
+          "kind": "Presentation",
+          "title": "Model language",
+          "objective": "See the key language in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l1-block-03",
+              "kind": "Example",
+              "english": "A short weekend story in three steps: what happened, what went wrong, and how it ended. Notice how samedi and dimanche frame the events.",
+              "french": "Samedi, j'ai visité le musée. Il a plu, alors nous avons mangé dans un café. Dimanche, je me suis reposé.",
+              "ipa": "/sa.medi, ʒe vi.zi.te lə my.ze/ /il a ply, a.lɔʁ nu.z‿a.vɔ̃ mɑ̃.ʒe dɑ̃z‿œ̃ ka.fe/ /di.mɑ̃ʃ, ʒə mə sɥi ʁə.po.ze/",
+              "audioFile": "media/audio/b1-u1-l1-block-03.mp3"
+            },
+            {
+              "id": "b1-u1-l1-block-04",
+              "kind": "Example",
+              "english": "Reading practice: here is a short message from Camille. Underline the past-tense verbs and circle the time markers. Then read the message aloud once with the audio.",
+              "french": "Salut ! Le week-end dernier, j'ai fait une randonnée avec Léa. La pluie est arrivée à midi, mais on a continué. On a ri !",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l1-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l1-section-03",
+          "kind": "Communication",
+          "title": "In conversation",
+          "objective": "Follow a model exchange and notice how it works.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l1-block-05",
+              "kind": "Dialogue",
+              "english": "Shadowing and self-assessment: listen to each turn, then repeat it aloud with the same rhythm. Check your own list: Can I say j'ai visité clearly? Did I link j'ai to the verb? Did I sound settled, not rushed? There is no recording, score, or judgement here.",
+              "french": "— Qu'as-tu fait samedi ? — J'ai visité le musée avec Léa. — Et dimanche ? — Je me suis reposé, puis on va faire une randonnée le week-end prochain.",
+              "ipa": "— /k‿a.ty fɛ sa.medi/ — /ʒe vi.zi.te lə my.ze a.vɛk le.a/ — /e di.mɑ̃ʃ/ — /ʒə mə sɥi ʁə.po.ze, pɥiz‿ɔ̃ va fɛʁ yn ʁɑ̃.dɔ.ne lə wɛk.ɛnd pʁɔ.ʃɛ̃/",
+              "audioFile": "media/audio/b1-u1-l1-block-05.mp3"
+            },
+            {
+              "id": "b1-u1-l1-block-06",
+              "kind": "Dialogue",
+              "english": "A second exchange about next weekend. Listen once for the past event and once for the plan. Then retell both in your own words, starting with Le week-end dernier and Ce week-end.",
+              "french": "— Le week-end dernier, j'ai mangé dans un café près du Rhône. — Et ce week-end ? — Je vais rendre visite à ma sœur à Paris.",
+              "ipa": "— /lə wɛk.ɛnd dɛʁ.nje, ʒe mɑ̃.ʒe dɑ̃z‿œ̃ ka.fe pʁɛ dy ʁo.n/ — /e sə wɛk.ɛnd/ — /ʒə vɛ ʁɑ̃dʁ vi.zit a ma sœʁ a pa.ʁi/",
+              "audioFile": "media/audio/b1-u1-l1-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Try it yourself",
+          "objective": "Use the language in a short guided task.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "b1-u1-l1-block-07",
+              "kind": "PracticePrompt",
+              "english": "Writing with a self-check: write five sentences, two about last weekend, two about next weekend, and one about how you felt. Read them aloud and check your own work: did you use ai or est for the past, and vais for the plan? This is self-assessment, not a test.",
+              "french": "Le week-end dernier, j'ai … Ce week-end, je vais … J'ai aimé …",
+              "ipa": "/lə wɛk.ɛnd dɛʁ.nje, ʒe …/ /sə wɛk.ɛnd, ʒə vɛ …/ /ʒe e.me …/",
+              "audioFile": "media/audio/b1-u1-l1-block-07.mp3"
+            },
+            {
+              "id": "b1-u1-l1-block-08",
+              "kind": "PracticePrompt",
+              "english": "Pronunciation note: the -é ending stays a steady /e/, and j'ai is said as one short unit. Listen for liaison in nous avons into nous-avons. Review by replaying blocks 1 to 4 and retelling the weekend in three sentences: where, what went wrong, and how it ended. IPA is a rough guide, not a score.",
+              "french": "J'ai visité. Nous avons ri. Je vais partir.",
+              "ipa": "/ʒe vi.zi.te/ /nu.z‿a.vɔ̃ ʁi/ /ʒə vɛ paʁ.tiʁ/",
+              "audioFile": "media/audio/b1-u1-l1-block-08.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1-u1-l2",
+      "unitId": "b1-u1",
+      "title": "Telling a story",
+      "topic": "Passé composé and imparfait in a short story",
+      "summary": "Tell a short past episode: set the scene with the imparfait, report events with the passé composé, and add a natural reaction.",
+      "objectives": [
+        "Narrate a short past episode with passé composé for events and imparfait for background.",
+        "Link events with d'abord, puis and enfin so the story is easy to follow.",
+        "React to someone's story with a short comment of surprise or relief."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "b1-u1-l1"
+      ],
+      "grammar": [
+        {
+          "id": "b1-u1-l2-grammar-01",
+          "title": "Passé composé for events, imparfait for background",
+          "explanation": "In a past story, the imparfait paints the background: what the weather was like, what people were doing or how they felt. The passé composé moves the story forward with single, finished events. Compare il pleuvait (it was raining) with nous sommes sortis (we went out).",
+          "examples": [
+            "Il pleuvait quand nous sommes sortis.",
+            "Je lisais quand Léa est arrivée.",
+            "D'abord nous avons marché, puis il a commencé à pleuvoir."
+          ]
+        },
+        {
+          "id": "b1-u1-l2-grammar-02",
+          "title": "Connectors and reactions",
+          "explanation": "Use d'abord, puis, ensuite and enfin to put events in order. To react, add a short comment such as heureusement or à ma surprise. These small phrases make a story sound connected instead of like a list.",
+          "examples": [
+            "D'abord, nous avons marché. Puis, nous avons mangé.",
+            "Heureusement, un voisin nous a aidés.",
+            "À ma surprise, tout était fermé."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u1-l2-vocab-raconter",
+          "french": "raconter",
+          "english": "to tell; to recount",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l2-vocab-raconter.mp3",
+          "exampleFrench": "Raconte-moi ton week-end !",
+          "exampleEnglish": "Tell me about your weekend!"
+        },
+        {
+          "id": "b1-u1-l2-vocab-histoire",
+          "french": "une histoire",
+          "english": "a story",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l2-vocab-histoire.mp3",
+          "exampleFrench": "C'est une histoire drôle.",
+          "exampleEnglish": "It's a funny story."
+        },
+        {
+          "id": "b1-u1-l2-vocab-dabord",
+          "french": "d'abord",
+          "english": "first",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l2-vocab-dabord.mp3",
+          "exampleFrench": "D'abord, j'ai fait les courses.",
+          "exampleEnglish": "First, I did the shopping."
+        },
+        {
+          "id": "b1-u1-l2-vocab-ensuite",
+          "french": "ensuite",
+          "english": "then; afterwards",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l2-vocab-ensuite.mp3",
+          "exampleFrench": "Ensuite, nous avons pris un café.",
+          "exampleEnglish": "Then we had a coffee."
+        },
+        {
+          "id": "b1-u1-l2-vocab-pendant-que",
+          "french": "pendant que",
+          "english": "while",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l2-vocab-pendant-que.mp3",
+          "exampleFrench": "Pendant que je cuisinais, Léa lisait.",
+          "exampleEnglish": "While I was cooking, Léa was reading."
+        },
+        {
+          "id": "b1-u1-l2-vocab-soudain",
+          "french": "soudain",
+          "english": "suddenly",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l2-vocab-soudain.mp3",
+          "exampleFrench": "Soudain, la porte s'est ouverte.",
+          "exampleEnglish": "Suddenly, the door opened."
+        },
+        {
+          "id": "b1-u1-l2-vocab-soulage",
+          "french": "soulagé",
+          "english": "relieved",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l2-vocab-soulage.mp3",
+          "exampleFrench": "J'étais soulagé à la fin.",
+          "exampleEnglish": "I was relieved at the end."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u1-l2-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u1-l2-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson, you can tell a short past story with events in the passé composé and background in the imparfait.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u1-l2-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Recall a short story you told recently and think about how you set the scene before the events.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l2-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l2-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "A past story has two layers. The imparfait sets the scene: il pleuvait, je lisais. The passé composé moves it forward: nous sommes sortis, Léa est arrivée. Listen for the contrast, then read the French line.",
+              "french": "Il pleuvait quand nous sommes sortis. Je portais un manteau, mais Léa avait oublié le sien.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l2-block-03.mp3"
+            },
+            {
+              "id": "b1-u1-l2-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A story in three steps: a finished event, a change in the weather, and a reaction with nous avons ri. Notice how d'abord, puis and enfin guide the listener.",
+              "french": "D'abord, nous avons marché jusqu'au café. Puis il a commencé à pleuvoir. Enfin, nous avons couru sous un auvent et nous avons ri.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l2-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l2-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read or listen, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "b1-u1-l2-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen twice without reading. The first time, note who is telling the story; the second time, note what made her laugh.",
+              "french": "Hier, je racontais ma journée à Léa. Il pleuvait, mais nous étions contentes. Soudain, elle a ri et elle a dit : « Raconte encore ! »",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l2-block-05.mp3"
+            },
+            {
+              "id": "b1-u1-l2-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Tell a short episode of your own with d'abord, puis and a short reaction. Use the passé composé for the events.",
+              "french": "D'abord, je suis allé au marché. Puis j'ai perdu mon portefeuille. Heureusement, un voisin l'a trouvé.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l2-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skills and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l2-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Choose the checkpoint to review the five skills of this lesson in order.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u1-l2-ex-mc-01",
+                "b1-u1-l2-ex-fb-01",
+                "b1-u1-l2-ex-wo-01",
+                "b1-u1-l2-ex-dict-01",
+                "b1-u1-l2-ex-read-01"
+              ]
+            },
+            {
+              "id": "b1-u1-l2-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now set a scene with the imparfait, report events with the passé composé, and link them with d'abord, puis and enfin.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u1-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line contains an imparfait background clause?",
+          "french": null,
+          "options": [
+            "Il pleuvait quand nous sommes sortis.",
+            "Nous sommes sortis à midi.",
+            "Léa a oublié son parapluie.",
+            "Nous avons couru sous un auvent."
+          ],
+          "answer": "Il pleuvait quand nous sommes sortis.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In the answer, il pleuvait is the imparfait background clause and quand nous sommes sortis is the finished event it surrounds. That combination is what makes this line a scene rather than a single event.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the background clause: 'Il … quand nous sommes sortis.'",
+          "french": "Il pleuvait quand nous sommes sortis.",
+          "options": null,
+          "answer": "pleuvait",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The imparfait pleuvait describes rain in progress around the event.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to begin a story.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord, nous avons marché jusqu'au café",
+          "acceptableAnswers": null,
+          "tokens": [
+            "D'abord,",
+            "nous",
+            "avons",
+            "marché",
+            "jusqu'au",
+            "café"
+          ],
+          "explanation": "The connector comes first, then the subject and the passé composé, then the place.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: « Soudain, elle a ri et elle a dit : Raconte encore ! »",
+          "french": null,
+          "options": null,
+          "answer": "Suddenly, she laughed and said: Tell me again!",
+          "acceptableAnswers": [
+            "Suddenly, she laughed and said, Tell me again",
+            "Suddenly she laughed and said Tell me again!"
+          ],
+          "tokens": null,
+          "explanation": "Soudain means suddenly; a ri and a dit are two quick finished events.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord, nous avons marché jusqu'au café.",
+          "acceptableAnswers": [
+            "D'abord, nous avons marché jusqu'au café",
+            "D’abord, nous avons marché jusqu'au café."
+          ],
+          "tokens": null,
+          "explanation": "The audio begins with d'abord and names the café.",
+          "audioFile": "media/audio/b1-u1-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u1-l2-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the account. What does Léa want?",
+          "french": "Hier soir, je racontais mon week-end à Léa. Il pleuvait depuis le matin, mais nous étions contentes. Soudain, elle a dit : « Raconte la fin ! »",
+          "options": [
+            "She wants to hear the end of the story",
+            "She has fallen asleep",
+            "They are bored by the rain",
+            "The rain has just stopped"
+          ],
+          "answer": "She wants to hear the end of the story",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« Raconte la fin ! » shows that Léa wants the ending.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l2-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the reply about a finished weekend.",
+          "french": "— Tu as passé un bon week-end ?\n— Oui, ___, mais il a plu samedi.",
+          "options": [
+            "j'ai fait une randonnée",
+            "je vais faire une randonnée",
+            "je faisais une randonnée",
+            "je ferai une randonnée"
+          ],
+          "answer": "j'ai fait une randonnée",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a friendly chat about a finished weekend; the passé composé answers the question about what happened.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u1-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model line",
+          "french": "D'abord, nous avons marché jusqu'au café. Puis il a commencé à pleuvoir. Enfin, nous avons couru sous un auvent et nous avons ri.",
+          "englishGuidance": "Play the model audio and repeat the short story, keeping the order of the three events.",
+          "checklist": [
+            "Did I say d'abord clearly?",
+            "Did I link nous avons marché smoothly?",
+            "Did I keep the final reaction light?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u1-l2-block-04"
+        },
+        {
+          "id": "b1-u1-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Tell your own short episode",
+          "french": "Samedi, j'ai visité un village. Il faisait beau, alors nous avons mangé dehors.",
+          "englishGuidance": "Tell a short episode of your own: one event, one detail and one reaction.",
+          "checklist": [
+            "Did I use the passé composé?",
+            "Did I add one background detail?",
+            "Did I finish with a reaction?"
+          ],
+          "guidance": "Self-assessment only; no automatic scoring.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u1-l3",
+      "unitId": "b1-u1",
+      "title": "Giving opinions and reasons",
+      "topic": "Opinions, reasons and adjective agreement",
+      "summary": "Express an opinion, give a reason with parce que or car, and choose adjectives that agree with the person or place you describe.",
+      "objectives": [
+        "Give an opinion with à mon avis and find expressions such as je trouve.",
+        "Link an opinion to a reason with parce que or car.",
+        "Check adjective agreement when describing a person or a place."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "b1-u1-l2"
+      ],
+      "grammar": [
+        {
+          "id": "b1-u1-l3-grammar-01",
+          "title": "parce que and car for reasons",
+          "explanation": "Both connectors mean because. Parce que is the everyday choice and is followed by a subject and a verb: je l'aime parce qu'il est clair. Car sounds a little more formal and often appears in written comments. Before a vowel or a silent h, parce que drops its final e: parce qu'il, parce qu'elle.",
+          "examples": [
+            "J'aime ce quartier parce qu'il est vivant.",
+            "Je préfère ce livre car il est clair.",
+            "Elle est contente parce qu'elle a fini."
+          ]
+        },
+        {
+          "id": "b1-u1-l3-grammar-02",
+          "title": "à mon avis and adjective agreement",
+          "explanation": "À mon avis means in my opinion and introduces a judgement. With je trouve, the adjective must agree with the noun it describes: cette ville est agréable, ces rues sont calmes, les gens sont sympathiques. Listen for the -s on plural adjectives.",
+          "examples": [
+            "À mon avis, cette ville est agréable.",
+            "Je trouve ce film intéressant.",
+            "Les rues sont calmes et les gens sont sympathiques."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u1-l3-vocab-a-mon-avis",
+          "french": "à mon avis",
+          "english": "in my opinion",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l3-vocab-a-mon-avis.mp3",
+          "exampleFrench": "À mon avis, ce film est bon.",
+          "exampleEnglish": "In my opinion, this film is good."
+        },
+        {
+          "id": "b1-u1-l3-vocab-parce-que",
+          "french": "parce que",
+          "english": "because",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l3-vocab-parce-que.mp3",
+          "exampleFrench": "Je reste parce que je suis fatigué.",
+          "exampleEnglish": "I'm staying because I'm tired."
+        },
+        {
+          "id": "b1-u1-l3-vocab-car",
+          "french": "car",
+          "english": "because; for",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l3-vocab-car.mp3",
+          "exampleFrench": "Je pars, car il est tard.",
+          "exampleEnglish": "I'm leaving, for it's late."
+        },
+        {
+          "id": "b1-u1-l3-vocab-preferer",
+          "french": "préférer",
+          "english": "to prefer",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l3-vocab-preferer.mp3",
+          "exampleFrench": "Je préfère les villes calmes.",
+          "exampleEnglish": "I prefer quiet towns."
+        },
+        {
+          "id": "b1-u1-l3-vocab-trouver",
+          "french": "trouver",
+          "english": "to find; to think",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l3-vocab-trouver.mp3",
+          "exampleFrench": "Je trouve cette ville agréable.",
+          "exampleEnglish": "I find this town pleasant."
+        },
+        {
+          "id": "b1-u1-l3-vocab-interessant",
+          "french": "intéressant",
+          "english": "interesting",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l3-vocab-interessant.mp3",
+          "exampleFrench": "C'est un livre intéressant.",
+          "exampleEnglish": "It's an interesting book."
+        },
+        {
+          "id": "b1-u1-l3-vocab-daccord",
+          "french": "d'accord",
+          "english": "I agree; OK",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l3-vocab-daccord.mp3",
+          "exampleFrench": "D'accord, c'est une bonne idée.",
+          "exampleEnglish": "Agreed, it's a good idea."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u1-l3-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u1-l3-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson, you can give an opinion with à mon avis and support it with a reason.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u1-l3-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a place or a film you like and one reason why you like it.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l3-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l3-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "To give an opinion, start with à mon avis or je trouve. Then add a reason: parce que in conversation, car in a slightly more careful style. Adjectives change their ending to match the noun.",
+              "french": "À mon avis, ce film est intéressant, parce qu'il raconte une vraie histoire. Je préfère les films calmes.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l3-block-03.mp3"
+            },
+            {
+              "id": "b1-u1-l3-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "Notice the adjective endings: cette ville est agréable, les gens sont sympathiques, les rues sont calmes. The reason with car adds a clear explanation.",
+              "french": "À mon avis, cette ville est agréable, car les gens sont sympathiques et les rues sont calmes.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l3-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l3-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read or listen, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "b1-u1-l3-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen twice without reading. The first time, note the place they discuss; the second time, note who prefers quiet places.",
+              "french": "— Tu aimes ce quartier ? — Oui, à mon avis il est très vivant, parce qu'il y a beaucoup de cafés. — Moi, je préfère les endroits calmes.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l3-block-05.mp3"
+            },
+            {
+              "id": "b1-u1-l3-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Give your own opinion about a book or a town, and add one reason with car or parce que.",
+              "french": "À mon avis, ce livre est utile, car il explique la grammaire simplement.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l3-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skills and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l3-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Choose the checkpoint to review the five skills of this lesson in order.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u1-l3-ex-mc-01",
+                "b1-u1-l3-ex-fb-01",
+                "b1-u1-l3-ex-wo-01",
+                "b1-u1-l3-ex-dict-01",
+                "b1-u1-l3-ex-read-01"
+              ]
+            },
+            {
+              "id": "b1-u1-l3-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now give an opinion, add a reason with parce que or car, and choose adjectives that agree.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u1-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which French phrase means in my opinion?",
+          "french": null,
+          "options": [
+            "À mon avis",
+            "Parce que",
+            "Car",
+            "Ensuite"
+          ],
+          "answer": "À mon avis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "À mon avis introduces a judgement; parce que and car introduce reasons.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: 'À mon … , ce film est intéressant.'",
+          "french": "À mon avis, ce film est intéressant.",
+          "options": null,
+          "answer": "avis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The fixed opinion phrase is à mon avis.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to give an opinion.",
+          "french": null,
+          "options": null,
+          "answer": "À mon avis, cette ville est agréable",
+          "acceptableAnswers": null,
+          "tokens": [
+            "À",
+            "mon",
+            "avis,",
+            "cette",
+            "ville",
+            "est",
+            "agréable"
+          ],
+          "explanation": "The opinion phrase comes first, then a description with a feminine singular adjective.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three lines giving your opinion about a place or a film, with two reasons. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "À mon avis, cette ville est agréable, car les rues sont calmes. Je préfère les quartiers tranquilles, parce qu'on peut se promener sans bruit. J'aime aussi le petit marché du dimanche matin.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your lines with the model and check your own adjective endings.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use à mon avis or je trouve?",
+            "Did I give two reasons with parce que or car?",
+            "Did I check the adjective endings?",
+            "Did I read my lines aloud?"
+          ]
+        },
+        {
+          "id": "b1-u1-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Cette ville est agréable, car les gens sont sympathiques.",
+          "acceptableAnswers": [
+            "Cette ville est agréable, car les gens sont sympathiques",
+            "Cette ville est agréable car les gens sont sympathiques."
+          ],
+          "tokens": null,
+          "explanation": "The audio gives one opinion and one reason with car.",
+          "audioFile": "media/audio/b1-u1-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u1-l3-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the short text. What does the writer think?",
+          "french": "J'habite dans un petit quartier. À mon avis, il est agréable, parce que les rues sont calmes et les voisins sont sympathiques. Mais mon frère préfère le centre-ville, car il aime les cafés et les magasins.",
+          "options": [
+            "The writer likes a calm neighbourhood",
+            "The writer lives in the city centre",
+            "The brother dislikes cafés",
+            "The neighbours are unfriendly"
+          ],
+          "answer": "The writer likes a calm neighbourhood",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« À mon avis, il est agréable » refers to the writer's calm neighbourhood; the brother prefers the centre.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l3-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the short exchange about a film.",
+          "french": "— Tu as aimé le film ?\n— Oui, ___, parce que l'histoire est claire.",
+          "options": [
+            "à mon avis, il est intéressant",
+            "à mon avis, ils sont intéressants",
+            "à mon avis, il est intéressants",
+            "à mon avis, elle est intéressant"
+          ],
+          "answer": "à mon avis, il est intéressant",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a relaxed conversation; à mon avis gives the opinion, and the singular masculine film needs il est intéressant, not a plural or mismatched form.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u1-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model line",
+          "french": "À mon avis, cette ville est agréable, car les gens sont sympathiques et les rues sont calmes.",
+          "englishGuidance": "Play the model audio and repeat the opinion, keeping the two adjective endings clear.",
+          "checklist": [
+            "Did I say à mon avis clearly?",
+            "Did I keep car as a short word?",
+            "Did I use the plural endings in sont sympathiques?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u1-l3-block-04"
+        },
+        {
+          "id": "b1-u1-l3-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "parce que or car",
+          "french": "parce que / car",
+          "englishGuidance": "Both give a reason. Parce que is the everyday spoken choice; car sounds a little more careful and written. Notice the linking in parce qu'il.",
+          "checklist": [
+            "Did I notice the difference between parce que and car?",
+            "Did I notice how parce qu'il links before a vowel?",
+            "Did I choose the connector that fits my sentence?"
+          ],
+          "guidance": "Text-only contrast; no new model audio.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u1-l4",
+      "unitId": "b1-u1",
+      "title": "Work and study",
+      "topic": "Work, study and short professional exchanges",
+      "summary": "Talk about duties and abilities with devoir and pouvoir, ask about schedules, and take part in a brief work or study exchange.",
+      "objectives": [
+        "Use devoir and pouvoir to say what you must do and what you can do.",
+        "Ask and answer simple questions about a schedule or a meeting.",
+        "Take part in a short, polite professional exchange."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "b1-u1-l3"
+      ],
+      "grammar": [
+        {
+          "id": "b1-u1-l4-grammar-01",
+          "title": "devoir and pouvoir",
+          "explanation": "Devoir expresses an obligation: je dois finir, tu dois venir. Pouvoir expresses ability or possibility: je peux aider, nous pouvons commencer. Both are followed directly by an infinitive and take no preposition.",
+          "examples": [
+            "Je dois finir mon rapport avant vendredi.",
+            "Je peux travailler à la maison demain.",
+            "Nous pouvons commencer à neuf heures."
+          ]
+        },
+        {
+          "id": "b1-u1-l4-grammar-02",
+          "title": "Questions about schedules",
+          "explanation": "To ask about time, use à quelle heure or quand with est-ce que or inversion: À quelle heure commence la réunion ? Est-ce que tu peux venir ? In a short professional exchange, a clear oui, je peux or non, je ne peux pas is enough before you add a reason.",
+          "examples": [
+            "À quelle heure commence la réunion ?",
+            "Est-ce que tu peux venir à dix heures ?",
+            "Non, je ne peux pas, je dois finir un cours."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u1-l4-vocab-travail",
+          "french": "le travail",
+          "english": "work; job",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l4-vocab-travail.mp3",
+          "exampleFrench": "J'aime mon travail.",
+          "exampleEnglish": "I like my job."
+        },
+        {
+          "id": "b1-u1-l4-vocab-collegue",
+          "french": "un collègue",
+          "english": "a colleague",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l4-vocab-collegue.mp3",
+          "exampleFrench": "Mon collègue est gentil.",
+          "exampleEnglish": "My colleague is kind."
+        },
+        {
+          "id": "b1-u1-l4-vocab-etudes",
+          "french": "les études",
+          "english": "studies",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l4-vocab-etudes.mp3",
+          "exampleFrench": "Je continue mes études.",
+          "exampleEnglish": "I'm continuing my studies."
+        },
+        {
+          "id": "b1-u1-l4-vocab-emploi-du-temps",
+          "french": "un emploi du temps",
+          "english": "a timetable; a schedule",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l4-vocab-emploi-du-temps.mp3",
+          "exampleFrench": "Mon emploi du temps est chargé.",
+          "exampleEnglish": "My schedule is busy."
+        },
+        {
+          "id": "b1-u1-l4-vocab-devoir",
+          "french": "devoir",
+          "english": "to have to; must",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l4-vocab-devoir.mp3",
+          "exampleFrench": "Je dois partir tôt.",
+          "exampleEnglish": "I have to leave early."
+        },
+        {
+          "id": "b1-u1-l4-vocab-pouvoir",
+          "french": "pouvoir",
+          "english": "to be able to; can",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l4-vocab-pouvoir.mp3",
+          "exampleFrench": "Je peux t'aider.",
+          "exampleEnglish": "I can help you."
+        },
+        {
+          "id": "b1-u1-l4-vocab-reunion",
+          "french": "une réunion",
+          "english": "a meeting",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l4-vocab-reunion.mp3",
+          "exampleFrench": "La réunion commence à neuf heures.",
+          "exampleEnglish": "The meeting starts at nine."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u1-l4-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u1-l4-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson, you can talk about duties and abilities at work or in your studies.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u1-l4-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think about one thing you must do today and one thing you are free to do.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l4-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l4-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "Devoir says what is necessary; pouvoir says what is possible. Both take an infinitive with no preposition. Listen to the two auxiliaries in the French line.",
+              "french": "Je dois finir mon rapport avant vendredi, mais je peux travailler à la maison demain.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l4-block-03.mp3"
+            },
+            {
+              "id": "b1-u1-l4-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A short professional exchange: a time question, a clear answer, and one detail about what the speaker can prepare.",
+              "french": "— À quelle heure commence la réunion ? — À neuf heures. Je peux préparer les documents avant.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l4-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l4-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read or listen, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "b1-u1-l4-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen twice without reading. The first time, note the meeting time; the second time, note why the speaker arrives late.",
+              "french": "— Tu peux venir à la réunion de dix heures ? — Oui, je peux, mais je dois d'abord finir un exercice pour mon cours. J'arrive à dix heures et demie.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l4-block-05.mp3"
+            },
+            {
+              "id": "b1-u1-l4-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Say one duty and one possibility about your own day with dois and peux.",
+              "french": "Je dois étudier ce soir, mais je peux téléphoner à mon collègue demain matin.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l4-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skills and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l4-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Choose the checkpoint to review the five skills of this lesson in order.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u1-l4-ex-mc-01",
+                "b1-u1-l4-ex-fb-01",
+                "b1-u1-l4-ex-wo-01",
+                "b1-u1-l4-ex-dict-01",
+                "b1-u1-l4-ex-read-01"
+              ]
+            },
+            {
+              "id": "b1-u1-l4-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now say what you must do with devoir, what you can do with pouvoir, and ask about a schedule.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u1-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which sentence expresses an obligation?",
+          "french": null,
+          "options": [
+            "Je dois finir mon rapport.",
+            "Je peux finir mon rapport.",
+            "Je finis mon rapport.",
+            "Je vais finir mon rapport."
+          ],
+          "answer": "Je dois finir mon rapport.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Devoir expresses obligation; pouvoir expresses possibility.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: 'Je … finir mon rapport avant vendredi.'",
+          "french": "Je dois finir mon rapport avant vendredi.",
+          "options": null,
+          "answer": "dois",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The obligation is expressed by je dois plus the infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say what you can do.",
+          "french": null,
+          "options": null,
+          "answer": "Je peux préparer les documents avant",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "peux",
+            "préparer",
+            "les",
+            "documents",
+            "avant"
+          ],
+          "explanation": "Pouvoir is followed directly by the infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: « Je dois étudier ce soir, mais je peux voir un collègue demain. »",
+          "french": null,
+          "options": null,
+          "answer": "I have to study tonight, but I can see a colleague tomorrow.",
+          "acceptableAnswers": [
+            "I have to study tonight, but I can see a colleague tomorrow",
+            "I have to study tonight but I can see a colleague tomorrow."
+          ],
+          "tokens": null,
+          "explanation": "Dois expresses an obligation and peux expresses what is possible.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je peux préparer les documents avant la réunion.",
+          "acceptableAnswers": [
+            "Je peux préparer les documents avant la réunion",
+            "Je peux préparer les documents avant la réunion!"
+          ],
+          "tokens": null,
+          "explanation": "The audio says that the speaker can prepare the documents before the meeting.",
+          "audioFile": "media/audio/b1-u1-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u1-l4-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the schedule note. When is the meeting?",
+          "french": "Le matin, je consulte mon emploi du temps. À neuf heures, j'ai une réunion avec un collègue. Je dois préparer trois documents avant, mais je peux en expliquer un seul pendant la réunion. L'après-midi, je continue mes études.",
+          "options": [
+            "At nine o'clock",
+            "At three o'clock",
+            "In the afternoon",
+            "There is no meeting"
+          ],
+          "answer": "At nine o'clock",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« À neuf heures, j'ai une réunion » gives the time directly.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l4-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the answer about a meeting.",
+          "french": "— Tu peux venir à la réunion ?\n— ___, mais je dois finir mon cours.",
+          "options": [
+            "Oui, je peux",
+            "Oui, je suis",
+            "Non, je suis",
+            "Je vais"
+          ],
+          "answer": "Oui, je peux",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a brief workplace exchange; pouvoir answers the question about availability.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u1-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model line",
+          "french": "— À quelle heure commence la réunion ? — À neuf heures. Je peux préparer les documents avant.",
+          "englishGuidance": "Play the model audio and repeat the exchange, keeping the question and the answer distinct.",
+          "checklist": [
+            "Did my question rise at the end?",
+            "Did I say à neuf heures clearly?",
+            "Did I keep je peux as one unit?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u1-l4-block-04"
+        },
+        {
+          "id": "b1-u1-l4-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Rhythm of a short work exchange",
+          "french": "À quelle heure commence la réunion ? Je peux préparer les documents avant.",
+          "englishGuidance": "Let the question rise slightly at the end, then keep the answer in one smooth phrase with je peux linked to préparer.",
+          "checklist": [
+            "Did my question rise at the end?",
+            "Did I link je peux préparer?",
+            "Did I keep the professional tone calm?",
+            "Did I pause before the last detail?"
+          ],
+          "guidance": "Text-only rhythm practice; no new model audio.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u1-l5",
+      "unitId": "b1-u1",
+      "title": "Advice and obligations",
+      "topic": "Health and life advice with il faut",
+      "summary": "Give gentle advice with il faut and devoir, place object pronouns correctly, and respond to a friend's concern.",
+      "objectives": [
+        "Give simple advice with il faut plus an infinitive.",
+        "Place le, la, les, y and en correctly before an infinitive after il faut.",
+        "Read and write a short set of advice for a friend."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "b1-u1-l4"
+      ],
+      "grammar": [
+        {
+          "id": "b1-u1-l5-grammar-01",
+          "title": "il faut and devoir for advice",
+          "explanation": "Il faut means it is necessary and is followed by an infinitive: il faut dormir, il faut voir un médecin. It sounds softer than tu dois, which puts the obligation directly on the listener. For gentle advice, il faut is usually the better choice.",
+          "examples": [
+            "Il faut dormir suffisamment.",
+            "Il faut voir un médecin si la douleur continue.",
+            "Tu dois prendre ce médicament deux fois par jour."
+          ]
+        },
+        {
+          "id": "b1-u1-l5-grammar-02",
+          "title": "Pronouns after il faut",
+          "explanation": "When the action has an object, place le, la or les directly before the infinitive: il faut le faire, il faut la prendre. Use y for places and en for quantities or ideas: il faut y aller, il faut en parler. The pronoun stays before the infinitive, not after it.",
+          "examples": [
+            "Il faut le faire aujourd'hui.",
+            "Il faut y aller demain.",
+            "Il faut en parler avec ton collègue."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u1-l5-vocab-il-faut",
+          "french": "il faut",
+          "english": "it is necessary; one must",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l5-vocab-il-faut.mp3",
+          "exampleFrench": "Il faut partir maintenant.",
+          "exampleEnglish": "We must leave now."
+        },
+        {
+          "id": "b1-u1-l5-vocab-conseil",
+          "french": "un conseil",
+          "english": "a piece of advice",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l5-vocab-conseil.mp3",
+          "exampleFrench": "Merci pour ton conseil.",
+          "exampleEnglish": "Thanks for your advice."
+        },
+        {
+          "id": "b1-u1-l5-vocab-sante",
+          "french": "la santé",
+          "english": "health",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l5-vocab-sante.mp3",
+          "exampleFrench": "La santé est importante.",
+          "exampleEnglish": "Health is important."
+        },
+        {
+          "id": "b1-u1-l5-vocab-se-reposer",
+          "french": "se reposer",
+          "english": "to rest",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l5-vocab-se-reposer.mp3",
+          "exampleFrench": "Il faut se reposer ce soir.",
+          "exampleEnglish": "You should rest tonight."
+        },
+        {
+          "id": "b1-u1-l5-vocab-dormir",
+          "french": "dormir",
+          "english": "to sleep",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l5-vocab-dormir.mp3",
+          "exampleFrench": "Je dors huit heures.",
+          "exampleEnglish": "I sleep eight hours."
+        },
+        {
+          "id": "b1-u1-l5-vocab-rendez-vous",
+          "french": "un rendez-vous",
+          "english": "an appointment",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l5-vocab-rendez-vous.mp3",
+          "exampleFrench": "J'ai un rendez-vous chez le médecin.",
+          "exampleEnglish": "I have an appointment with the doctor."
+        },
+        {
+          "id": "b1-u1-l5-vocab-medecin",
+          "french": "le médecin",
+          "english": "the doctor",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l5-vocab-medecin.mp3",
+          "exampleFrench": "Le médecin est gentil.",
+          "exampleEnglish": "The doctor is kind."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u1-l5-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u1-l5-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson, you can give gentle health and life advice with il faut.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u1-l5-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a piece of advice you would give a friend who is very tired.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l5-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l5-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "For gentle advice, il faut is followed by an infinitive. When there is an object, the pronoun goes just before that infinitive: il faut le faire, il faut y aller.",
+              "french": "Il faut dormir suffisamment. Si tu es malade, il faut voir un médecin et il faut le faire vite.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l5-block-03.mp3"
+            },
+            {
+              "id": "b1-u1-l5-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A friend gives two pieces of advice: rest tonight and make an appointment tomorrow if the pain continues.",
+              "french": "Il faut te reposer ce soir, et il faut prendre rendez-vous demain si la douleur continue.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l5-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l5-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read or listen, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "b1-u1-l5-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read the short advice note. Underline each il faut and notice the pronoun in the last sentence.",
+              "french": "Vous êtes fatigué ? Il faut dormir huit heures, il faut manger lentement et il faut marcher un peu chaque jour. Si la douleur continue, il faut voir un médecin. Le conseil est simple, mais il faut le suivre.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l5-block-05.mp3"
+            },
+            {
+              "id": "b1-u1-l5-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Give your own advice with il faut, using y or en once.",
+              "french": "Il faut y aller demain, et il faut en parler avec ton collègue.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l5-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skills and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l5-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Choose the checkpoint to review the five skills of this lesson in order.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u1-l5-ex-mc-01",
+                "b1-u1-l5-ex-fb-01",
+                "b1-u1-l5-ex-wo-01",
+                "b1-u1-l5-ex-dict-01",
+                "b1-u1-l5-ex-read-01"
+              ]
+            },
+            {
+              "id": "b1-u1-l5-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now advise someone with il faut plus an infinitive and place le, y or en correctly before it.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u1-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line gives gentle advice?",
+          "french": null,
+          "options": [
+            "Il faut te reposer ce soir.",
+            "Tu es reposé.",
+            "Je me suis reposé.",
+            "Nous allons nous reposer."
+          ],
+          "answer": "Il faut te reposer ce soir.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il faut plus an infinitive gives advice without sounding like a direct order.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the advice: '… dormir suffisamment.'",
+          "french": "Il faut dormir suffisamment.",
+          "options": null,
+          "answer": "Il faut",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The impersonal phrase il faut introduces the infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to give advice with a pronoun.",
+          "french": null,
+          "options": null,
+          "answer": "Il faut le faire vite",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Il",
+            "faut",
+            "le",
+            "faire",
+            "vite"
+          ],
+          "explanation": "The pronoun le sits directly before the infinitive faire.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four lines of advice for a tired friend. Use il faut at least twice. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Il faut te reposer ce soir. Il faut dormir huit heures et manger lentement. Si tu es toujours fatigué demain, il faut voir un médecin. Il faut en parler avec ta famille.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your advice with the model and check your pronoun placement.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use il faut at least twice?",
+            "Did I place le, y or en before the infinitive?",
+            "Did I keep the tone friendly?",
+            "Did I read my advice aloud?"
+          ]
+        },
+        {
+          "id": "b1-u1-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Il faut prendre rendez-vous demain.",
+          "acceptableAnswers": [
+            "Il faut prendre rendez-vous demain",
+            "Il faut prendre rendez-vous demain!"
+          ],
+          "tokens": null,
+          "explanation": "The audio advises making an appointment tomorrow.",
+          "audioFile": "media/audio/b1-u1-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u1-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the advice note. What should the reader do?",
+          "french": "Vous êtes fatigué ? Il faut dormir huit heures et il faut manger lentement. Si la douleur continue, il faut voir un médecin et il faut le faire cette semaine. Le conseil est simple, mais il faut le suivre.",
+          "options": [
+            "See a doctor if the pain continues",
+            "Stop eating entirely",
+            "Sleep only four hours",
+            "Ignore the pain"
+          ],
+          "answer": "See a doctor if the pain continues",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« Si la douleur continue, il faut voir un médecin » gives that advice directly.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l5-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the reply to a tired friend.",
+          "french": "— Je suis très fatigué.\n— ___",
+          "options": [
+            "Il faut te reposer ce soir.",
+            "Je me repose souvent.",
+            "Tu as dormi hier.",
+            "Il a plu ce matin."
+          ],
+          "answer": "Il faut te reposer ce soir.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a friendly exchange; il faut gives gentle advice rather than an order.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u1-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model line",
+          "french": "Il faut te reposer ce soir, et il faut prendre rendez-vous demain si la douleur continue.",
+          "englishGuidance": "Play the model audio and repeat the advice, keeping il faut linked to the infinitive.",
+          "checklist": [
+            "Did I say il faut clearly?",
+            "Did I link prendre rendez-vous?",
+            "Did I keep the tone supportive?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u1-l5-block-04"
+        },
+        {
+          "id": "b1-u1-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Give your own advice",
+          "french": "Il faut te reposer ce soir et prendre rendez-vous demain si la douleur continue.",
+          "englishGuidance": "Give two pieces of advice to a friend, using il faut once with a pronoun such as le or y.",
+          "checklist": [
+            "Did I use il faut clearly?",
+            "Did I place the pronoun before the infinitive?",
+            "Did I sound supportive rather than bossy?"
+          ],
+          "guidance": "Self-assessment only; no automatic scoring.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u1-l6",
+      "unitId": "b1-u1",
+      "title": "Plans, stories, and opinions lab",
+      "topic": "Integrated past, opinion and near-future plans in an email",
+      "summary": "Bring the unit together: tell a short story, give an opinion with reasons, and write an informal email with a near-future plan.",
+      "objectives": [
+        "Recount a short past episode with passé composé and imparfait.",
+        "Give an opinion with reasons using à mon avis, parce que or car.",
+        "Announce a near-future plan with aller plus an infinitive.",
+        "Write a short informal email that combines a story, an opinion and a plan."
+      ],
+      "estimatedMinutes": 25,
+      "prerequisiteLessonIds": [
+        "b1-u1-l1",
+        "b1-u1-l2",
+        "b1-u1-l3",
+        "b1-u1-l4",
+        "b1-u1-l5"
+      ],
+      "grammar": [
+        {
+          "id": "b1-u1-l6-grammar-01",
+          "title": "Review: past, present opinion and near future",
+          "explanation": "A connected message moves between three time frames. The imparfait sets the scene (il pleuvait), the passé composé reports events (j'ai visité), and the present gives your opinion (à mon avis, elle est belle). For a plan, use the present of aller plus an infinitive: on va organiser. A connector marks each change of time.",
+          "examples": [
+            "Samedi, j'ai visité le musée ; il pleuvait, mais les salles étaient calmes.",
+            "À mon avis, l'exposition était excellente.",
+            "Dimanche, on va organiser une sortie au parc."
+          ]
+        },
+        {
+          "id": "b1-u1-l6-grammar-02",
+          "title": "Connectors in an informal email",
+          "explanation": "In a friendly message, d'abord, puis and enfin order the story. À mon avis marks the opinion, parce que or car adds a reason, and finalement introduces the plan. A short question such as Tu peux venir ? invites a reply without sounding formal.",
+          "examples": [
+            "D'abord, j'ai visité le musée. Puis, nous avons mangé.",
+            "À mon avis, c'était intéressant, parce que les photos étaient superbes.",
+            "Finalement, on va faire une sortie. Tu peux venir ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u1-l6-vocab-message",
+          "french": "un message",
+          "english": "a message",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l6-vocab-message.mp3",
+          "exampleFrench": "J'ai reçu ton message.",
+          "exampleEnglish": "I received your message."
+        },
+        {
+          "id": "b1-u1-l6-vocab-projet",
+          "french": "un projet",
+          "english": "a plan; a project",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l6-vocab-projet.mp3",
+          "exampleFrench": "On a un projet pour dimanche.",
+          "exampleEnglish": "We have a plan for Sunday."
+        },
+        {
+          "id": "b1-u1-l6-vocab-raconter",
+          "french": "raconter",
+          "english": "to tell; to recount",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l6-vocab-raconter.mp3",
+          "exampleFrench": "Je vais te raconter mon week-end.",
+          "exampleEnglish": "I'll tell you about my weekend."
+        },
+        {
+          "id": "b1-u1-l6-vocab-a-mon-avis",
+          "french": "à mon avis",
+          "english": "in my opinion",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l6-vocab-a-mon-avis.mp3",
+          "exampleFrench": "À mon avis, c'était superbe.",
+          "exampleEnglish": "In my opinion, it was superb."
+        },
+        {
+          "id": "b1-u1-l6-vocab-organiser",
+          "french": "organiser",
+          "english": "to organise",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l6-vocab-organiser.mp3",
+          "exampleFrench": "On va organiser une sortie.",
+          "exampleEnglish": "We're going to organise an outing."
+        },
+        {
+          "id": "b1-u1-l6-vocab-sortie",
+          "french": "une sortie",
+          "english": "an outing",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l6-vocab-sortie.mp3",
+          "exampleFrench": "La sortie est samedi.",
+          "exampleEnglish": "The outing is on Saturday."
+        },
+        {
+          "id": "b1-u1-l6-vocab-enfin",
+          "french": "enfin",
+          "english": "finally",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l6-vocab-enfin.mp3",
+          "exampleFrench": "Enfin, nous sommes rentrés.",
+          "exampleEnglish": "Finally, we went home."
+        },
+        {
+          "id": "b1-u1-l6-vocab-prochain",
+          "french": "prochain",
+          "english": "next",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u1-l6-vocab-prochain.mp3",
+          "exampleFrench": "Le week-end prochain, on va voyager.",
+          "exampleEnglish": "Next weekend, we're going to travel."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u1-l6-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u1-l6-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson, you can write an informal email that tells a story, gives an opinion and announces a plan.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u1-l6-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Recall three things from this unit: a past story, an opinion and a near-future plan.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l6-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "b1-u1-l6-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "One message can do three jobs: tell what happened, say what you think, and propose what to do next. Notice how the time changes without a new paragraph.",
+              "french": "Samedi, j'ai visité la ville. À mon avis, elle est belle, et dimanche on va faire une sortie.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l6-block-03.mp3"
+            },
+            {
+              "id": "b1-u1-l6-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A model message with a story, an opinion and a plan. The shadowing line keeps all three parts in one smooth sequence.",
+              "french": "D'abord, j'ai visité le musée samedi. À mon avis, il était intéressant. Puis dimanche, on va organiser une sortie au parc.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l6-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l6-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read or listen, then try the language yourself.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u1-l6-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read Camille's message. Mark the past events, the opinion and the plan, then answer after the text.",
+              "french": "Salut Léa ! Samedi, j'ai visité le musée avec Thomas. Il pleuvait, mais les salles étaient calmes. À mon avis, l'exposition était excellente, parce que les photos étaient superbes. Dimanche, on va organiser une sortie au parc. Tu peux venir ? Écris-moi vite !",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l6-block-05.mp3"
+            },
+            {
+              "id": "b1-u1-l6-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Build your own three-part message: one past event, one opinion with a reason, and one near-future plan.",
+              "french": "Samedi, j'ai marché en ville. À mon avis, la ville est agréable. Ce week-end, je vais organiser une sortie avec des amis.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u1-l6-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u1-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skills and see what you can now do.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "b1-u1-l6-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Choose the checkpoint to review the five skills of this lesson in order.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u1-l6-ex-mc-01",
+                "b1-u1-l6-ex-fb-01",
+                "b1-u1-l6-ex-wo-01",
+                "b1-u1-l6-ex-dict-01",
+                "b1-u1-l6-ex-read-01"
+              ]
+            },
+            {
+              "id": "b1-u1-l6-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now combine past events, a reasoned opinion and a near-future plan in one connected email.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u1-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line combines a past event and a near-future plan?",
+          "french": null,
+          "options": [
+            "Samedi, j'ai visité le musée et dimanche on va sortir.",
+            "Samedi, je visite le musée.",
+            "Dimanche, j'ai visité le musée.",
+            "Il pleuvait samedi."
+          ],
+          "answer": "Samedi, j'ai visité le musée et dimanche on va sortir.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "J'ai visité reports a finished event and on va sortir gives a near-future plan.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: 'Samedi, j'… visité le musée.'",
+          "french": "Samedi, j'ai visité le musée.",
+          "options": null,
+          "answer": "ai",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Visiter takes avoir in the passé composé: j'ai visité.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to announce a plan.",
+          "french": null,
+          "options": null,
+          "answer": "Dimanche, on va organiser une sortie au parc",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Dimanche,",
+            "on",
+            "va",
+            "organiser",
+            "une",
+            "sortie",
+            "au",
+            "parc"
+          ],
+          "explanation": "On va is followed by the infinitive organiser and the place phrase.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: « À mon avis, l'exposition était excellente, parce que les photos étaient superbes. »",
+          "french": null,
+          "options": null,
+          "answer": "In my opinion, the exhibition was excellent because the photos were superb.",
+          "acceptableAnswers": [
+            "In my opinion, the exhibition was excellent, because the photos were superb",
+            "In my opinion the exhibition was excellent because the photos were superb."
+          ],
+          "tokens": null,
+          "explanation": "À mon avis gives the opinion and parce que adds the reason.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord, j'ai visité le musée samedi.",
+          "acceptableAnswers": [
+            "D'abord, j'ai visité le musée samedi",
+            "D’abord, j’ai visité le musée samedi."
+          ],
+          "tokens": null,
+          "explanation": "The audio starts a story with d'abord and a finished event.",
+          "audioFile": "media/audio/b1-u1-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u1-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write an informal email of about 80 words: one past event, an opinion with a reason, and a plan for next weekend. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Salut Léa ! Samedi, j'ai visité le musée avec Thomas. Il pleuvait quand nous sommes arrivés, mais les salles étaient calmes et nous avons pris notre temps. À mon avis, l'exposition était excellente, parce que les photos étaient superbes et les panneaux expliquaient bien le projet. Puis nous avons mangé dans un petit café près du musée. Le week-end prochain, on va organiser une sortie au parc avec quelques amis. Tu peux venir ? Écris-moi vite pour me le dire. Bisous, Camille",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your email with the model and check your own use of the three time frames.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use the passé composé for the event?",
+            "Did I give an opinion with à mon avis and a reason?",
+            "Did I use aller plus an infinitive for the plan?",
+            "Did I read my email aloud?"
+          ]
+        },
+        {
+          "id": "b1-u1-l6-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the message. What is the plan for Sunday?",
+          "french": "Salut ! Samedi, j'ai visité le musée avec Thomas. Il pleuvait, mais les salles étaient calmes. À mon avis, l'exposition était excellente, parce que les photos étaient superbes. Dimanche, on va organiser une sortie au parc. Tu peux venir ?",
+          "options": [
+            "An outing in the park",
+            "A day at home",
+            "A trip to Paris",
+            "A meeting at work"
+          ],
+          "answer": "An outing in the park",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« Dimanche, on va organiser une sortie au parc » states the plan.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u1-l6-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the informal message.",
+          "french": "— Salut ! Samedi, j'ai visité le musée.\n— Génial ! ___\n— Oui, et dimanche on va faire une sortie.",
+          "options": [
+            "À mon avis, il était intéressant",
+            "Tu peux venir ?",
+            "Il faut te reposer.",
+            "Je dois travailler demain."
+          ],
+          "answer": "À mon avis, il était intéressant",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: an informal message between friends; à mon avis gives a personal reaction before the plan.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u1-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model line",
+          "french": "D'abord, j'ai visité le musée samedi. À mon avis, il était intéressant. Puis dimanche, on va organiser une sortie au parc.",
+          "englishGuidance": "Play the model audio and repeat the three-part message, keeping each connector clear.",
+          "checklist": [
+            "Did I say d'abord and puis clearly?",
+            "Did I keep j'ai visité as one unit?",
+            "Did the final plan sound settled?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u1-l6-block-04"
+        },
+        {
+          "id": "b1-u1-l6-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Rhythm of a three-part message",
+          "french": "D'abord, j'ai visité le musée samedi. À mon avis, il était intéressant. Puis dimanche, on va organiser une sortie au parc.",
+          "englishGuidance": "Pause after each connector, keep j'ai visité as one unit, and let the final plan land with a falling tone.",
+          "checklist": [
+            "Did I pause after each connector?",
+            "Did I link j'ai visité smoothly?",
+            "Did my opinion sound personal?",
+            "Did the final plan fall gently at the end?"
+          ],
+          "guidance": "Text-only rhythm practice; no new model audio.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ]
+}

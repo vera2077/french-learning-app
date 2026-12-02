@@ -1,0 +1,3642 @@
+{
+  "id": "b2-u4",
+  "title": "Science, health and technology",
+  "description": "Explain discoveries, test claims and discuss the ethics of research in clear B2 French.",
+  "canDo": [
+    "Understand a science podcast about a discovery and its limits.",
+    "Understand the method, result and limitation in a short science article.",
+    "Formulate a testable hypothesis with appropriate caution.",
+    "Explain a mechanism and its consequences in clear written French.",
+    "Write an explainer that defines terms and qualifies the evidence.",
+    "Explain a scientific or ethical issue to a non-specialist audience."
+  ],
+  "lessons": [
+    {
+      "id": "b2-u4-l1",
+      "unitId": "b2-u4",
+      "title": "Discoveries",
+      "topic": "science and evidence",
+      "summary": "A discovery becomes knowledge only after verification.",
+      "objectives": [
+        "A discovery becomes knowledge only after verification.",
+        "Identify the main claim.",
+        "Use the target language in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u4-l1-grammar-01",
+          "title": "Scientific vocabulary",
+          "explanation": "Use discovery words precisely.",
+          "examples": [
+            "Une découverte doit être vérifiée avant d'être acceptée."
+          ]
+        },
+        {
+          "id": "b2-u4-l1-grammar-02",
+          "title": "Passive voice",
+          "explanation": "The passive highlights the process or result.",
+          "examples": [
+            "La méthode a été testée par deux équipes."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u4-l1-vocab-v01",
+          "french": "découverte",
+          "english": "discovery",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v01.mp3",
+          "exampleFrench": "Une découverte peut changer une méthode.",
+          "exampleEnglish": "A discovery can change a method."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v02",
+          "french": "recherche",
+          "english": "research",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v02.mp3",
+          "exampleFrench": "La recherche demande du temps.",
+          "exampleEnglish": "Research takes time."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v03",
+          "french": "chercheur",
+          "english": "researcher",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v03.mp3",
+          "exampleFrench": "Le chercheur présente ses résultats.",
+          "exampleEnglish": "The researcher presents the results."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v04",
+          "french": "laboratoire",
+          "english": "laboratory",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v04.mp3",
+          "exampleFrench": "Le laboratoire est équipé.",
+          "exampleEnglish": "The laboratory is equipped."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v05",
+          "french": "expérience",
+          "english": "experiment",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v05.mp3",
+          "exampleFrench": "L'expérience a été reproduite.",
+          "exampleEnglish": "The experiment was reproduced."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v06",
+          "french": "résultat",
+          "english": "result",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v06.mp3",
+          "exampleFrench": "Le résultat est clair.",
+          "exampleEnglish": "The result is clear."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v07",
+          "french": "preuve",
+          "english": "evidence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v07.mp3",
+          "exampleFrench": "La preuve reste limitée.",
+          "exampleEnglish": "The evidence remains limited."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v08",
+          "french": "hypothèse",
+          "english": "hypothesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v08.mp3",
+          "exampleFrench": "L'hypothèse doit être testée.",
+          "exampleEnglish": "The hypothesis must be tested."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v09",
+          "french": "théorie",
+          "english": "theory",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v09.mp3",
+          "exampleFrench": "La théorie explique plusieurs cas.",
+          "exampleEnglish": "The theory explains several cases."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v10",
+          "french": "méthode",
+          "english": "method",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v10.mp3",
+          "exampleFrench": "La méthode est décrite.",
+          "exampleEnglish": "The method is described."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v11",
+          "french": "données",
+          "english": "data",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v11.mp3",
+          "exampleFrench": "Les données sont anonymisées.",
+          "exampleEnglish": "The data are anonymised."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v12",
+          "french": "analyse",
+          "english": "analysis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v12.mp3",
+          "exampleFrench": "L'analyse confirme la tendance.",
+          "exampleEnglish": "The analysis confirms the trend."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v13",
+          "french": "publication",
+          "english": "publication",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v13.mp3",
+          "exampleFrench": "La publication est accessible.",
+          "exampleEnglish": "The publication is accessible."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v14",
+          "french": "revue",
+          "english": "journal",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v14.mp3",
+          "exampleFrench": "La revue a évalué l'article.",
+          "exampleEnglish": "The journal reviewed the article."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v15",
+          "french": "équipe",
+          "english": "team",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v15.mp3",
+          "exampleFrench": "L'équipe travaille ensemble.",
+          "exampleEnglish": "The team works together."
+        },
+        {
+          "id": "b2-u4-l1-vocab-v16",
+          "french": "progrès",
+          "english": "progress",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l1-vocab-v16.mp3",
+          "exampleFrench": "Le progrès dépend de la vérification.",
+          "exampleEnglish": "Progress depends on verification."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u4-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet discovery vocabulary and the passive voice.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u4-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Découvrir une étude et son résultat.",
+              "english": "Understand a study and its result.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u4-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez ces titres de revues.",
+              "english": "Look at these journal headlines.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u4-l1-block-03",
+              "kind": "Explanation",
+              "title": "Scientific vocabulary",
+              "french": "Une découverte doit être vérifiée avant d'être acceptée.",
+              "english": "Use discovery words precisely.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l1-block-03.mp3"
+            },
+            {
+              "id": "b2-u4-l1-block-04",
+              "kind": "Explanation",
+              "title": "Passive voice",
+              "french": "La méthode a été testée par deux équipes.",
+              "english": "The passive highlights the process or result.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l1-block-04.mp3"
+            },
+            {
+              "id": "b2-u4-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La découverte a été confirmée par une équipe indépendante.",
+              "english": "The discovery was confirmed by an independent team.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u4-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Une équipe a reproduit l'expérience et obtenu le même résultat.",
+              "english": "A team reproduced the experiment and obtained the same result.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l1-block-06.mp3"
+            },
+            {
+              "id": "b2-u4-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Une équipe a reproduit l'expérience et obtenu le même résultat.",
+              "english": "A team reproduced the experiment and obtained the same result.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l1-block-07.mp3"
+            },
+            {
+              "id": "b2-u4-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Résumez la découverte en deux phrases.",
+              "english": "Summarise the discovery in two sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u4-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u4-l1-ex-mc-01",
+                "b2-u4-l1-ex-mc-02",
+                "b2-u4-l1-ex-fb-01",
+                "b2-u4-l1-ex-wo-01",
+                "b2-u4-l1-ex-tr-01",
+                "b2-u4-l1-ex-dict-01",
+                "b2-u4-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u4-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : une découverte, une preuve et une méthode.",
+              "english": "Today: a discovery, evidence and a method.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u4-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « découverte ».",
+          "french": "La découverte a été confirmée par une équipe indépendante.",
+          "options": [
+            "discovery",
+            "debate",
+            "decision",
+            "delay"
+          ],
+          "answer": "discovery",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Découverte means discovery.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Une équipe a reproduit l'expérience et obtenu le même résultat.",
+          "options": [
+            "La découverte a été confirmée par une équipe indépendante.",
+            "La découverte a été refusée par le laboratoire.",
+            "La méthode a été oubliée par l'équipe.",
+            "La revue a été fermée pour l'été.",
+            "Une équipe a reproduit l'expérience et obtenu le même résultat."
+          ],
+          "answer": "Une équipe a reproduit l'expérience et obtenu le même résultat.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear découverte, confirmée and équipe indépendante.",
+          "audioFile": "media/audio/b2-u4-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u4-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct passive form.",
+          "french": "La méthode ___ testée par deux équipes.",
+          "options": [
+            "a été",
+            "est été",
+            "a être",
+            "avait été"
+          ],
+          "answer": "a été",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Passé composé passive: a été + past participle.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The study was published'.",
+          "french": null,
+          "options": null,
+          "answer": "L'étude a été publiée",
+          "acceptableAnswers": null,
+          "tokens": [
+            "L'étude",
+            "a",
+            "été",
+            "publiée"
+          ],
+          "explanation": "L'étude + a été + publiée.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La preuve reste limitée.",
+          "options": null,
+          "answer": "The evidence remains limited.",
+          "acceptableAnswers": [
+            "The evidence remains limited",
+            "The proof remains limited"
+          ],
+          "tokens": null,
+          "explanation": "Preuve can be evidence or proof.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La preuve reste limitée mais utile.",
+          "acceptableAnswers": [
+            "La preuve reste limitée mais utile"
+          ],
+          "tokens": null,
+          "explanation": "The evidence remains limited but useful.",
+          "audioFile": "media/audio/b2-u4-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u4-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short research note: state one discovery, the method and the result. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La découverte a été confirmée par une équipe indépendante.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use passive forms and precise science vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I named the discovery.",
+            "I described the method.",
+            "I stated the result."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u4-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La découverte a été confirmée par une équipe indépendante.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u4-l1-block-05"
+        },
+        {
+          "id": "b2-u4-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Résumez la découverte en deux phrases.",
+          "englishGuidance": "Summarise the discovery in two sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u4-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "recherche / revêche",
+          "french": "recherche — revêche",
+          "englishGuidance": "Listen for the clear /ʃ/ in recherche and the sharper contrast in revêche.",
+          "checklist": [
+            "I heard the difference.",
+            "I repeated both words.",
+            "I kept the final consonant clear."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l2",
+      "unitId": "b2-u4",
+      "title": "Hypothesis",
+      "topic": "testing claims",
+      "summary": "A hypothesis is useful when it can be tested and possibly refuted.",
+      "objectives": [
+        "A hypothesis is useful when it can be tested and possibly refuted.",
+        "Identify the main claim.",
+        "Use the target language in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u4-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u4-l2-grammar-01",
+          "title": "Conditional hypothesis",
+          "explanation": "Use si + present for a real possibility.",
+          "examples": [
+            "Si les données sont fiables, le modèle prédit la tendance."
+          ]
+        },
+        {
+          "id": "b2-u4-l2-grammar-02",
+          "title": "Certainty and caution",
+          "explanation": "Qualify claims with probable, possible and uncertain.",
+          "examples": [
+            "Un effet probable n'est pas une certitude."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u4-l2-vocab-v01",
+          "french": "supposer",
+          "english": "to suppose",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v01.mp3",
+          "exampleFrench": "On suppose que le phénomène est stable.",
+          "exampleEnglish": "We suppose the phenomenon is stable."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v02",
+          "french": "vérifier",
+          "english": "to check",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v02.mp3",
+          "exampleFrench": "Il faut vérifier chaque mesure.",
+          "exampleEnglish": "Each measurement must be checked."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v03",
+          "french": "tester",
+          "english": "to test",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v03.mp3",
+          "exampleFrench": "Les chercheurs testent le modèle.",
+          "exampleEnglish": "The researchers test the model."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v04",
+          "french": "prédire",
+          "english": "to predict",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v04.mp3",
+          "exampleFrench": "Le modèle peut prédire la tendance.",
+          "exampleEnglish": "The model can predict the trend."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v05",
+          "french": "confirmer",
+          "english": "to confirm",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v05.mp3",
+          "exampleFrench": "Les essais confirment l'effet.",
+          "exampleEnglish": "The trials confirm the effect."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v06",
+          "french": "réfuter",
+          "english": "to refute",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v06.mp3",
+          "exampleFrench": "Une seule erreur peut réfuter la thèse.",
+          "exampleEnglish": "A single error can refute the thesis."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v07",
+          "french": "observé",
+          "english": "observed",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v07.mp3",
+          "exampleFrench": "L'effet observé est faible.",
+          "exampleEnglish": "The observed effect is weak."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v08",
+          "french": "mesurer",
+          "english": "to measure",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v08.mp3",
+          "exampleFrench": "Nous mesurons la variation.",
+          "exampleEnglish": "We measure the variation."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v09",
+          "french": "échantillon",
+          "english": "sample",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v09.mp3",
+          "exampleFrench": "L'échantillon reste petit.",
+          "exampleEnglish": "The sample remains small."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v10",
+          "french": "variable",
+          "english": "variable",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v10.mp3",
+          "exampleFrench": "La variable principale est la température.",
+          "exampleEnglish": "The main variable is temperature."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v11",
+          "french": "corrélation",
+          "english": "correlation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v11.mp3",
+          "exampleFrench": "La corrélation n'est pas une preuve.",
+          "exampleEnglish": "Correlation is not proof."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v12",
+          "french": "causalité",
+          "english": "causality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v12.mp3",
+          "exampleFrench": "La causalité exige un mécanisme.",
+          "exampleEnglish": "Causality requires a mechanism."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v13",
+          "french": "incertitude",
+          "english": "uncertainty",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v13.mp3",
+          "exampleFrench": "L'incertitude est indiquée.",
+          "exampleEnglish": "The uncertainty is stated."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v14",
+          "french": "biais",
+          "english": "bias",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v14.mp3",
+          "exampleFrench": "Le biais peut fausser le résultat.",
+          "exampleEnglish": "Bias can distort the result."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v15",
+          "french": "contrôle",
+          "english": "control",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v15.mp3",
+          "exampleFrench": "Le groupe de contrôle est comparé.",
+          "exampleEnglish": "The control group is compared."
+        },
+        {
+          "id": "b2-u4-l2-vocab-v16",
+          "french": "reproduire",
+          "english": "to reproduce",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l2-vocab-v16.mp3",
+          "exampleFrench": "Une autre équipe doit reproduire l'étude.",
+          "exampleEnglish": "Another team must reproduce the study."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u4-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Practise conditional hypotheses and cautious claims.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u4-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Formuler une hypothèse testable.",
+              "english": "Formulate a testable hypothesis.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u4-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Lisez cette question de recherche.",
+              "english": "Read this research question.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u4-l2-block-03",
+              "kind": "Explanation",
+              "title": "Conditional hypothesis",
+              "french": "Si les données sont fiables, le modèle prédit la tendance.",
+              "english": "Use si + present for a real possibility.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l2-block-03.mp3"
+            },
+            {
+              "id": "b2-u4-l2-block-04",
+              "kind": "Explanation",
+              "title": "Certainty and caution",
+              "french": "Un effet probable n'est pas une certitude.",
+              "english": "Qualify claims with probable, possible and uncertain.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l2-block-04.mp3"
+            },
+            {
+              "id": "b2-u4-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Si l'échantillon est plus large, le résultat sera plus fiable.",
+              "english": "If the sample is larger, the result will be more reliable.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u4-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Les chercheurs supposent que la variable principale explique l'écart.",
+              "english": "The researchers suppose the main variable explains the gap.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l2-block-06.mp3"
+            },
+            {
+              "id": "b2-u4-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Les chercheurs supposent que la variable principale explique l'écart.",
+              "english": "The researchers suppose the main variable explains the gap.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l2-block-07.mp3"
+            },
+            {
+              "id": "b2-u4-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Transformez la question en hypothèse.",
+              "english": "Turn the question into a hypothesis.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u4-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u4-l2-ex-mc-01",
+                "b2-u4-l2-ex-mc-02",
+                "b2-u4-l2-ex-fb-01",
+                "b2-u4-l2-ex-wo-01",
+                "b2-u4-l2-ex-tr-01",
+                "b2-u4-l2-ex-dict-01",
+                "b2-u4-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u4-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : supposer, tester et réfuter.",
+              "english": "Today: suppose, test and refute.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u4-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « supposer ».",
+          "french": "Si l'échantillon est plus large, le résultat sera plus fiable.",
+          "options": [
+            "to suppose",
+            "to refuse",
+            "to measure",
+            "to publish"
+          ],
+          "answer": "to suppose",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Supposer means to suppose.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Les chercheurs supposent que la variable principale explique l'écart.",
+          "options": [
+            "Les chercheurs supposent que la variable explique l'écart.",
+            "Les chercheurs refusent de mesurer la variable.",
+            "Les chercheurs publient un échantillon plus petit.",
+            "Les chercheurs ignorent le groupe de contrôle.",
+            "Les chercheurs supposent que la variable principale explique l'écart."
+          ],
+          "answer": "Les chercheurs supposent que la variable principale explique l'écart.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear supposent, variable and écart.",
+          "audioFile": "media/audio/b2-u4-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u4-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the conditional sentence.",
+          "french": "Si l'échantillon est plus large, le résultat ___ plus fiable.",
+          "options": [
+            "sera",
+            "est",
+            "était",
+            "serait"
+          ],
+          "answer": "sera",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Si + present takes the future in the main clause for a real possibility.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The hypothesis must be tested'.",
+          "french": null,
+          "options": null,
+          "answer": "L'hypothèse doit être testée",
+          "acceptableAnswers": null,
+          "tokens": [
+            "L'hypothèse",
+            "doit",
+            "être",
+            "testée"
+          ],
+          "explanation": "Devoir + infinitive expresses obligation.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La corrélation n'est pas une preuve.",
+          "options": null,
+          "answer": "Correlation is not proof.",
+          "acceptableAnswers": [
+            "Correlation is not proof",
+            "A correlation is not proof"
+          ],
+          "tokens": null,
+          "explanation": "Corrélation means correlation.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Une seule erreur peut réfuter la thèse.",
+          "acceptableAnswers": [
+            "Une seule erreur peut réfuter la thèse"
+          ],
+          "tokens": null,
+          "explanation": "A single error can refute the thesis.",
+          "audioFile": "media/audio/b2-u4-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u4-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a testable hypothesis and one way to check it. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Si l'échantillon est plus large, le résultat sera plus fiable.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use si and cautious language.",
+          "audioFile": null,
+          "checklist": [
+            "I stated a clear hypothesis.",
+            "I named the variable.",
+            "I described a check."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u4-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Si l'échantillon est plus large, le résultat sera plus fiable.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u4-l2-block-05"
+        },
+        {
+          "id": "b2-u4-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Transformez la question en hypothèse.",
+          "englishGuidance": "Turn the question into a hypothesis.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l3",
+      "unitId": "b2-u4",
+      "title": "The conditional",
+      "topic": "hypothetical consequences",
+      "summary": "The conditional lets you explore consequences without claiming they are certain.",
+      "objectives": [
+        "The conditional lets you explore consequences without claiming they are certain.",
+        "Identify the main claim.",
+        "Use the target language in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u4-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u4-l3-grammar-01",
+          "title": "Conditional present",
+          "explanation": "Use the conditional for a hypothetical result.",
+          "examples": [
+            "Si le seuil était plus bas, le risque augmenterait."
+          ]
+        },
+        {
+          "id": "b2-u4-l3-grammar-02",
+          "title": "Cause and consequence",
+          "explanation": "Link conditions to consequences precisely.",
+          "examples": [
+            "Une hausse des coûts entraînerait une baisse de la demande."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u4-l3-vocab-v01",
+          "french": "condition",
+          "english": "condition",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v01.mp3",
+          "exampleFrench": "La condition doit être précisée.",
+          "exampleEnglish": "The condition must be specified."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v02",
+          "french": "conséquence",
+          "english": "consequence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v02.mp3",
+          "exampleFrench": "La conséquence est mesurable.",
+          "exampleEnglish": "The consequence is measurable."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v03",
+          "french": "probable",
+          "english": "probable",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v03.mp3",
+          "exampleFrench": "Un effet probable reste incertain.",
+          "exampleEnglish": "A probable effect remains uncertain."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v04",
+          "french": "improbable",
+          "english": "unlikely",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v04.mp3",
+          "exampleFrench": "Ce scénario est improbable.",
+          "exampleEnglish": "This scenario is unlikely."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v05",
+          "french": "éventuel",
+          "english": "possible",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v05.mp3",
+          "exampleFrench": "Un risque éventuel doit être signalé.",
+          "exampleEnglish": "A possible risk must be reported."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v06",
+          "french": "dépendre",
+          "english": "to depend",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v06.mp3",
+          "exampleFrench": "Le résultat dépend du contexte.",
+          "exampleEnglish": "The result depends on context."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v07",
+          "french": "entraîner",
+          "english": "to lead to",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v07.mp3",
+          "exampleFrench": "Une hausse peut entraîner des coûts.",
+          "exampleEnglish": "An increase can lead to costs."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v08",
+          "french": "provoquer",
+          "english": "to cause",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v08.mp3",
+          "exampleFrench": "La chaleur provoque une réaction.",
+          "exampleEnglish": "Heat causes a reaction."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v09",
+          "french": "réduire",
+          "english": "to reduce",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v09.mp3",
+          "exampleFrench": "La mesure réduit l'exposition.",
+          "exampleEnglish": "The measure reduces exposure."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v10",
+          "french": "augmenter",
+          "english": "to increase",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v10.mp3",
+          "exampleFrench": "Le risque augmente avec l'âge.",
+          "exampleEnglish": "Risk increases with age."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v11",
+          "french": "risque",
+          "english": "risk",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v11.mp3",
+          "exampleFrench": "Le risque est faible mais réel.",
+          "exampleEnglish": "The risk is low but real."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v12",
+          "french": "scénario",
+          "english": "scenario",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v12.mp3",
+          "exampleFrench": "Le scénario optimiste est retenu.",
+          "exampleEnglish": "The optimistic scenario is retained."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v13",
+          "french": "projection",
+          "english": "projection",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v13.mp3",
+          "exampleFrench": "La projection couvre dix ans.",
+          "exampleEnglish": "The projection covers ten years."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v14",
+          "french": "seuil",
+          "english": "threshold",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v14.mp3",
+          "exampleFrench": "Le seuil est dépassé.",
+          "exampleEnglish": "The threshold is exceeded."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v15",
+          "french": "hypothétique",
+          "english": "hypothetical",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v15.mp3",
+          "exampleFrench": "Un cas hypothétique sert d'exemple.",
+          "exampleEnglish": "A hypothetical case serves as an example."
+        },
+        {
+          "id": "b2-u4-l3-vocab-v16",
+          "french": "sinon",
+          "english": "otherwise",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l3-vocab-v16.mp3",
+          "exampleFrench": "Sinon, la conclusion change.",
+          "exampleEnglish": "Otherwise, the conclusion changes."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u4-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Practise conditional consequences and risk language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u4-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Explorer les conséquences d'un scénario.",
+              "english": "Explore the consequences of a scenario.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u4-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Imaginez un scénario différent.",
+              "english": "Imagine a different scenario.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u4-l3-block-03",
+              "kind": "Explanation",
+              "title": "Conditional present",
+              "french": "Si le seuil était plus bas, le risque augmenterait.",
+              "english": "Use the conditional for a hypothetical result.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l3-block-03.mp3"
+            },
+            {
+              "id": "b2-u4-l3-block-04",
+              "kind": "Explanation",
+              "title": "Cause and consequence",
+              "french": "Une hausse des coûts entraînerait une baisse de la demande.",
+              "english": "Link conditions to consequences precisely.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l3-block-04.mp3"
+            },
+            {
+              "id": "b2-u4-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Si la mesure était appliquée, l'exposition diminuerait.",
+              "english": "If the measure were applied, exposure would fall.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u4-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le scénario optimiste dépend d'une baisse rapide.",
+              "english": "The optimistic scenario depends on a rapid decline.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l3-block-06.mp3"
+            },
+            {
+              "id": "b2-u4-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le scénario optimiste dépend d'une baisse rapide.",
+              "english": "The optimistic scenario depends on a rapid decline.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l3-block-07.mp3"
+            },
+            {
+              "id": "b2-u4-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez une conséquence possible.",
+              "english": "Describe one possible consequence.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u4-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u4-l3-ex-mc-01",
+                "b2-u4-l3-ex-mc-02",
+                "b2-u4-l3-ex-fb-01",
+                "b2-u4-l3-ex-wo-01",
+                "b2-u4-l3-ex-tr-01",
+                "b2-u4-l3-ex-dict-01",
+                "b2-u4-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u4-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : conditions, conséquences et seuils.",
+              "english": "Today: conditions, consequences and thresholds.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u4-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « conséquence ».",
+          "french": "Si la mesure était appliquée, l'exposition diminuerait.",
+          "options": [
+            "consequence",
+            "condition",
+            "cause",
+            "conclusion"
+          ],
+          "answer": "consequence",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Conséquence means consequence.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le scénario optimiste dépend d'une baisse rapide.",
+          "options": [
+            "Le scénario optimiste dépend d'une baisse rapide.",
+            "Le scénario pessimiste dépend d'une hausse rapide.",
+            "Le seuil est déjà dépassé.",
+            "La projection couvre deux mois."
+          ],
+          "answer": "Le scénario optimiste dépend d'une baisse rapide.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear scénario optimiste, dépend and baisse rapide.",
+          "audioFile": "media/audio/b2-u4-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u4-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the conditional form.",
+          "french": "Si le seuil était plus bas, le risque ___.",
+          "options": [
+            "augmenterait",
+            "augmente",
+            "a augmenté",
+            "augmentera"
+          ],
+          "answer": "augmenterait",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Si + imparfait takes the conditional in the main clause.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'Heat causes a reaction'.",
+          "french": null,
+          "options": null,
+          "answer": "La chaleur provoque une réaction",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "chaleur",
+            "provoque",
+            "une",
+            "réaction"
+          ],
+          "explanation": "Provoquer means to cause.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le risque est faible mais réel.",
+          "options": null,
+          "answer": "The risk is low but real.",
+          "acceptableAnswers": [
+            "The risk is low but real"
+          ],
+          "tokens": null,
+          "explanation": "Faible means low or weak.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Une hausse peut entraîner des coûts.",
+          "acceptableAnswers": [
+            "Une hausse peut entraîner des coûts"
+          ],
+          "tokens": null,
+          "explanation": "An increase can lead to costs.",
+          "audioFile": "media/audio/b2-u4-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u4-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short scenario: one condition, one consequence and one uncertainty. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Si la mesure était appliquée, l'exposition diminuerait.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use si and the conditional present.",
+          "audioFile": null,
+          "checklist": [
+            "I used a conditional.",
+            "I named a consequence.",
+            "I qualified the certainty."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u4-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Si la mesure était appliquée, l'exposition diminuerait.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u4-l3-block-05"
+        },
+        {
+          "id": "b2-u4-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez une conséquence possible.",
+          "englishGuidance": "Describe one possible consequence.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u4-l3-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Conditional rhythm",
+          "french": "Si le seuil était plus bas, le risque augmenterait.",
+          "englishGuidance": "Stress the two clauses evenly and pause lightly before the result.",
+          "checklist": [
+            "I kept both clauses clear.",
+            "I stressed the result.",
+            "I did not rush the ending."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l4",
+      "unitId": "b2-u4",
+      "title": "Ethics",
+      "topic": "values and responsibility",
+      "summary": "Research decisions must balance benefit, risk and consent.",
+      "objectives": [
+        "Research decisions must balance benefit, risk and consent.",
+        "Identify the main claim.",
+        "Use the target language in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u4-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u4-l4-grammar-01",
+          "title": "Obligation and permission",
+          "explanation": "Use devoir, pouvoir and falloir to discuss duties.",
+          "examples": [
+            "Le comité doit protéger les participants."
+          ]
+        },
+        {
+          "id": "b2-u4-l4-grammar-02",
+          "title": "Nominalisation",
+          "explanation": "Nominalisation makes ethical language more formal.",
+          "examples": [
+            "La protection des données exige le consentement."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u4-l4-vocab-v01",
+          "french": "éthique",
+          "english": "ethics",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v01.mp3",
+          "exampleFrench": "L'éthique guide la décision.",
+          "exampleEnglish": "Ethics guides the decision."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v02",
+          "french": "consentement",
+          "english": "consent",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v02.mp3",
+          "exampleFrench": "Le consentement est recueilli.",
+          "exampleEnglish": "Consent is collected."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v03",
+          "french": "confidentialité",
+          "english": "confidentiality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v03.mp3",
+          "exampleFrench": "La confidentialité protège les participants.",
+          "exampleEnglish": "Confidentiality protects participants."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v04",
+          "french": "danger",
+          "english": "danger",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v04.mp3",
+          "exampleFrench": "Le danger doit être expliqué.",
+          "exampleEnglish": "The danger must be explained."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v05",
+          "french": "bénéfice",
+          "english": "benefit",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v05.mp3",
+          "exampleFrench": "Le bénéfice attendu est élevé.",
+          "exampleEnglish": "The expected benefit is high."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v06",
+          "french": "responsabilité",
+          "english": "responsibility",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v06.mp3",
+          "exampleFrench": "La responsabilité est partagée.",
+          "exampleEnglish": "Responsibility is shared."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v07",
+          "french": "transparence",
+          "english": "transparency",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v07.mp3",
+          "exampleFrench": "La transparence renforce la confiance.",
+          "exampleEnglish": "Transparency builds trust."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v08",
+          "french": "intégrité",
+          "english": "integrity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v08.mp3",
+          "exampleFrench": "L'intégrité scientifique est exigée.",
+          "exampleEnglish": "Scientific integrity is required."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v09",
+          "french": "comité",
+          "english": "committee",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v09.mp3",
+          "exampleFrench": "Le comité examine le projet.",
+          "exampleEnglish": "The committee reviews the project."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v10",
+          "french": "participant",
+          "english": "participant",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v10.mp3",
+          "exampleFrench": "Chaque participant reçoit l'information.",
+          "exampleEnglish": "Each participant receives the information."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v11",
+          "french": "protéger",
+          "english": "to protect",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v11.mp3",
+          "exampleFrench": "Il faut protéger les données.",
+          "exampleEnglish": "The data must be protected."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v12",
+          "french": "informer",
+          "english": "to inform",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v12.mp3",
+          "exampleFrench": "Le médecin informe le patient.",
+          "exampleEnglish": "The doctor informs the patient."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v13",
+          "french": "autoriser",
+          "english": "to authorise",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v13.mp3",
+          "exampleFrench": "Le comité autorise l'étude.",
+          "exampleEnglish": "The committee authorises the study."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v14",
+          "french": "refuser",
+          "english": "to refuse",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v14.mp3",
+          "exampleFrench": "Le participant peut refuser.",
+          "exampleEnglish": "The participant can refuse."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v15",
+          "french": "équilibrer",
+          "english": "to balance",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v15.mp3",
+          "exampleFrench": "Il faut équilibrer risques et bénéfices.",
+          "exampleEnglish": "Risks and benefits must be balanced."
+        },
+        {
+          "id": "b2-u4-l4-vocab-v16",
+          "french": "précaution",
+          "english": "precaution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l4-vocab-v16.mp3",
+          "exampleFrench": "Par précaution, l'étude est suspendue.",
+          "exampleEnglish": "As a precaution, the study is suspended."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u4-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Practise obligation, permission and ethical vocabulary.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u4-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Discuter une décision éthique.",
+              "english": "Discuss an ethical decision.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u4-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Lisez ce cas de comité.",
+              "english": "Read this committee case.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u4-l4-block-03",
+              "kind": "Explanation",
+              "title": "Obligation and permission",
+              "french": "Le comité doit protéger les participants.",
+              "english": "Use devoir, pouvoir and falloir to discuss duties.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l4-block-03.mp3"
+            },
+            {
+              "id": "b2-u4-l4-block-04",
+              "kind": "Explanation",
+              "title": "Nominalisation",
+              "french": "La protection des données exige le consentement.",
+              "english": "Nominalisation makes ethical language more formal.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l4-block-04.mp3"
+            },
+            {
+              "id": "b2-u4-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le comité a suspendu l'étude par précaution.",
+              "english": "The committee suspended the study as a precaution.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u4-l4-block-06",
+              "kind": "Dialogue",
+              "title": "Committee exchange",
+              "french": "— Le bénéfice est réel, mais le risque reste mal mesuré.\n— Alors nous devons suspendre l'étude jusqu'à nouvel examen.\n— Je propose de recueillir un consentement écrit plus détaillé.\n— D'accord, mais les participants doivent pouvoir se retirer à tout moment.",
+              "english": "A committee discusses a study.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l4-block-06.mp3"
+            },
+            {
+              "id": "b2-u4-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Les participants doivent être informés avant l'étude.",
+              "english": "Participants must be informed before the study.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l4-block-07.mp3"
+            },
+            {
+              "id": "b2-u4-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Les participants doivent être informés avant l'étude.",
+              "english": "Participants must be informed before the study.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l4-block-08.mp3"
+            },
+            {
+              "id": "b2-u4-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez la décision en deux phrases.",
+              "english": "Explain the decision in two sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u4-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u4-l4-ex-mc-01",
+                "b2-u4-l4-ex-mc-02",
+                "b2-u4-l4-ex-fb-01",
+                "b2-u4-l4-ex-wo-01",
+                "b2-u4-l4-ex-tr-01",
+                "b2-u4-l4-ex-dict-01",
+                "b2-u4-l4-ex-dialogue-01",
+                "b2-u4-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u4-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : consentement, risque et responsabilité.",
+              "english": "Today: consent, risk and responsibility.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u4-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « consentement ».",
+          "french": "Le comité a suspendu l'étude par précaution.",
+          "options": [
+            "consent",
+            "committee",
+            "risk",
+            "benefit"
+          ],
+          "answer": "consent",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Consentement means consent.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Les participants doivent être informés avant l'étude.",
+          "options": [
+            "Les participants doivent être informés avant l'étude.",
+            "Les participants peuvent refuser l'information.",
+            "Le comité doit cacher les risques.",
+            "Le chercheur peut ignorer le consentement."
+          ],
+          "answer": "Les participants doivent être informés avant l'étude.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear participants, doivent, informés and étude.",
+          "audioFile": "media/audio/b2-u4-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u4-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct obligation phrase.",
+          "french": "Le comité ___ protéger les participants.",
+          "options": [
+            "doit",
+            "peut",
+            "veut",
+            "finit"
+          ],
+          "answer": "doit",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Devoir expresses obligation.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The data must be protected'.",
+          "french": null,
+          "options": null,
+          "answer": "Les données doivent être protégées",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Les",
+            "données",
+            "doivent",
+            "être",
+            "protégées"
+          ],
+          "explanation": "Devoir + passive infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La responsabilité est partagée.",
+          "options": null,
+          "answer": "Responsibility is shared.",
+          "acceptableAnswers": [
+            "Responsibility is shared"
+          ],
+          "tokens": null,
+          "explanation": "Partagée means shared.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Il faut équilibrer risques et bénéfices.",
+          "acceptableAnswers": [
+            "Il faut équilibrer risques et bénéfices"
+          ],
+          "tokens": null,
+          "explanation": "Risks and benefits must be balanced.",
+          "audioFile": "media/audio/b2-u4-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u4-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the phrase that introduces a safeguard.",
+          "french": "Je propose de recueillir un consentement ___ plus détaillé.",
+          "options": [
+            "écrit",
+            "oral",
+            "secret",
+            "tardif"
+          ],
+          "answer": "écrit",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In this formal committee context, written consent is the appropriate safeguard.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short committee recommendation: state the benefit, the risk and one safeguard. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le comité a suspendu l'étude par précaution.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use obligation language and nominalisation.",
+          "audioFile": null,
+          "checklist": [
+            "I named a benefit.",
+            "I named a risk.",
+            "I proposed a safeguard."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u4-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le comité a suspendu l'étude par précaution.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u4-l4-block-05"
+        },
+        {
+          "id": "b2-u4-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez la décision en deux phrases.",
+          "englishGuidance": "Explain the decision in two sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l5",
+      "unitId": "b2-u4",
+      "title": "The explainer",
+      "topic": "explaining complexity",
+      "summary": "A good explainer connects evidence to a clear mechanism without distorting it.",
+      "objectives": [
+        "A good explainer connects evidence to a clear mechanism without distorting it.",
+        "Identify the main claim.",
+        "Use the target language in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u4-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u4-l5-grammar-01",
+          "title": "Cause and effect",
+          "explanation": "Use cause, effect and mechanism to explain.",
+          "examples": [
+            "La chaleur provoque une réaction qui modifie la structure."
+          ]
+        },
+        {
+          "id": "b2-u4-l5-grammar-02",
+          "title": "Defining terms",
+          "explanation": "Define the key term before developing the explanation.",
+          "examples": [
+            "On appelle effet de serre le piégeage de la chaleur."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u4-l5-vocab-v01",
+          "french": "expliquer",
+          "english": "to explain",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v01.mp3",
+          "exampleFrench": "L'article explique le mécanisme.",
+          "exampleEnglish": "The article explains the mechanism."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v02",
+          "french": "clarifier",
+          "english": "to clarify",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v02.mp3",
+          "exampleFrench": "Un exemple clarifie la notion.",
+          "exampleEnglish": "An example clarifies the concept."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v03",
+          "french": "illustrer",
+          "english": "to illustrate",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v03.mp3",
+          "exampleFrench": "Le schéma illustre le processus.",
+          "exampleEnglish": "The diagram illustrates the process."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v04",
+          "french": "simplifier",
+          "english": "to simplify",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v04.mp3",
+          "exampleFrench": "Il faut simplifier sans trahir.",
+          "exampleEnglish": "One must simplify without distorting."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v05",
+          "french": "définir",
+          "english": "to define",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v05.mp3",
+          "exampleFrench": "Définissez le terme dès le début.",
+          "exampleEnglish": "Define the term from the start."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v06",
+          "french": "comparer",
+          "english": "to compare",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v06.mp3",
+          "exampleFrench": "Comparez les deux résultats.",
+          "exampleEnglish": "Compare the two results."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v07",
+          "french": "cause",
+          "english": "cause",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v07.mp3",
+          "exampleFrench": "La cause probable est identifiée.",
+          "exampleEnglish": "The likely cause is identified."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v08",
+          "french": "effet",
+          "english": "effect",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v08.mp3",
+          "exampleFrench": "L'effet est modeste.",
+          "exampleEnglish": "The effect is modest."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v09",
+          "french": "mécanisme",
+          "english": "mechanism",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v09.mp3",
+          "exampleFrench": "Le mécanisme reste discuté.",
+          "exampleEnglish": "The mechanism remains debated."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v10",
+          "french": "exemple",
+          "english": "example",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v10.mp3",
+          "exampleFrench": "Un exemple concret aide le lecteur.",
+          "exampleEnglish": "A concrete example helps the reader."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v11",
+          "french": "schéma",
+          "english": "diagram",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v11.mp3",
+          "exampleFrench": "Le schéma résume les étapes.",
+          "exampleEnglish": "The diagram summarises the steps."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v12",
+          "french": "lecteur",
+          "english": "reader",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v12.mp3",
+          "exampleFrench": "Le lecteur doit pouvoir suivre.",
+          "exampleEnglish": "The reader must be able to follow."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v13",
+          "french": "vulgarisation",
+          "english": "science communication",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v13.mp3",
+          "exampleFrench": "La vulgarisation exige de la précision.",
+          "exampleEnglish": "Science communication requires precision."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v14",
+          "french": "accessible",
+          "english": "accessible",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v14.mp3",
+          "exampleFrench": "Le texte reste accessible.",
+          "exampleEnglish": "The text remains accessible."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v15",
+          "french": "complexe",
+          "english": "complex",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v15.mp3",
+          "exampleFrench": "Le sujet est complexe.",
+          "exampleEnglish": "The subject is complex."
+        },
+        {
+          "id": "b2-u4-l5-vocab-v16",
+          "french": "conclusion",
+          "english": "conclusion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l5-vocab-v16.mp3",
+          "exampleFrench": "La conclusion répond à la question.",
+          "exampleEnglish": "The conclusion answers the question."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u4-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Practise explanation, definition and cause-effect language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u4-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Rédiger une explication accessible.",
+              "english": "Write an accessible explanation.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u4-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Lisez ce début d'article.",
+              "english": "Read this article opening.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u4-l5-block-03",
+              "kind": "Explanation",
+              "title": "Cause and effect",
+              "french": "La chaleur provoque une réaction qui modifie la structure.",
+              "english": "Use cause, effect and mechanism to explain.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l5-block-03.mp3"
+            },
+            {
+              "id": "b2-u4-l5-block-04",
+              "kind": "Explanation",
+              "title": "Defining terms",
+              "french": "On appelle effet de serre le piégeage de la chaleur.",
+              "english": "Define the key term before developing the explanation.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l5-block-04.mp3"
+            },
+            {
+              "id": "b2-u4-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le schéma illustre le mécanisme sans simplifier à l'excès.",
+              "english": "The diagram illustrates the mechanism without oversimplifying.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u4-l5-block-06",
+              "kind": "Reading",
+              "title": "Why trees cool cities",
+              "french": "Les arbres rafraîchissent les villes par plusieurs mécanismes. D'abord, leurs feuilles libèrent de la vapeur d'eau: c'est l'évapotranspiration. Ce processus consomme de l'énergie et réduit la température de l'air autour du feuillage. Ensuite, l'ombre diminue la chaleur stockée par le béton et l'asphalte. Un quartier planté peut être plusieurs degrés plus frais qu'une place minérale.\n\nCependant, l'effet dépend du contexte. Une espèce adaptée à un climat sec survivra mal dans une zone humide. Les jeunes arbres demandent de l'eau et des soins pendant plusieurs années. Si le sol est compacté, les racines ne se développent pas et l'ombre reste faible. Les chercheurs mesurent donc la température, l'humidité et la croissance avant de conclure.\n\nLa plantation ne suffit pas à elle seule. Les transports, les bâtiments et l'organisation de l'espace produisent aussi de la chaleur. Une politique efficace combine arbres, ombre architecturale et réduction du trafic. L'article ne promet pas une solution unique: il montre comment plusieurs mesures se renforcent.",
+              "english": "An article explaining how trees cool cities.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l5-block-06.mp3"
+            },
+            {
+              "id": "b2-u4-l5-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "L'article explique la cause probable et reconnaît l'incertitude.",
+              "english": "The article explains the likely cause and acknowledges uncertainty.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l5-block-07.mp3"
+            },
+            {
+              "id": "b2-u4-l5-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "L'article explique la cause probable et reconnaît l'incertitude.",
+              "english": "The article explains the likely cause and acknowledges uncertainty.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l5-block-08.mp3"
+            },
+            {
+              "id": "b2-u4-l5-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez le mécanisme à un ami.",
+              "english": "Explain the mechanism to a friend.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l5-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u4-l5-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u4-l5-ex-mc-01",
+                "b2-u4-l5-ex-mc-02",
+                "b2-u4-l5-ex-fb-01",
+                "b2-u4-l5-ex-wo-01",
+                "b2-u4-l5-ex-tr-01",
+                "b2-u4-l5-ex-dict-01",
+                "b2-u4-l5-ex-read-01",
+                "b2-u4-l5-ex-read-02",
+                "b2-u4-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u4-l5-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : expliquer, illustrer et nuancer.",
+              "english": "Today: explain, illustrate and qualify.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u4-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « mécanisme ».",
+          "french": "Le schéma illustre le mécanisme sans simplifier à l'excès.",
+          "options": [
+            "mechanism",
+            "method",
+            "measure",
+            "media"
+          ],
+          "answer": "mechanism",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Mécanisme means mechanism.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "L'article explique la cause probable et reconnaît l'incertitude.",
+          "options": [
+            "Le schéma illustre le mécanisme sans simplifier à l'excès.",
+            "Le schéma cache le mécanisme et simplifie trop.",
+            "Le lecteur refuse le schéma scientifique.",
+            "La conclusion supprime l'incertitude.",
+            "L'article explique la cause probable et reconnaît l'incertitude."
+          ],
+          "answer": "L'article explique la cause probable et reconnaît l'incertitude.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear schéma, illustre, mécanisme and simplifier.",
+          "audioFile": "media/audio/b2-u4-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u4-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the explanation phrase.",
+          "french": "La chaleur ___ une réaction chimique.",
+          "options": [
+            "provoque",
+            "prévoit",
+            "protège",
+            "public"
+          ],
+          "answer": "provoque",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Provoquer means to cause.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The effect is modest'.",
+          "french": null,
+          "options": null,
+          "answer": "L'effet est modeste",
+          "acceptableAnswers": null,
+          "tokens": [
+            "L'effet",
+            "est",
+            "modeste"
+          ],
+          "explanation": "Effet is masculine.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Un exemple concret aide le lecteur.",
+          "options": null,
+          "answer": "A concrete example helps the reader.",
+          "acceptableAnswers": [
+            "A concrete example helps the reader"
+          ],
+          "tokens": null,
+          "explanation": "Concret means concrete.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La conclusion répond à la question initiale.",
+          "acceptableAnswers": [
+            "La conclusion répond à la question initiale"
+          ],
+          "tokens": null,
+          "explanation": "The conclusion answers the initial question.",
+          "audioFile": "media/audio/b2-u4-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u4-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What is evapotranspiration?",
+          "french": "Les arbres rafraîchissent les villes par plusieurs mécanismes. D'abord, leurs feuilles libèrent de la vapeur d'eau: c'est l'évapotranspiration. Ce processus consomme de l'énergie et réduit la température de l'air autour du feuillage. Ensuite, l'ombre diminue la chaleur stockée par le béton et l'asphalte. Un quartier planté peut être plusieurs degrés plus frais qu'une place minérale.\n\nCependant, l'effet dépend du contexte. Une espèce adaptée à un climat sec survivra mal dans une zone humide. Les jeunes arbres demandent de l'eau et des soins pendant plusieurs années. Si le sol est compacté, les racines ne se développent pas et l'ombre reste faible. Les chercheurs mesurent donc la température, l'humidité et la croissance avant de conclure.\n\nLa plantation ne suffit pas à elle seule. Les transports, les bâtiments et l'organisation de l'espace produisent aussi de la chaleur. Une politique efficace combine arbres, ombre architecturale et réduction du trafic. L'article ne promet pas une solution unique: il montre comment plusieurs mesures se renforcent.",
+          "options": [
+            "Water vapour released by leaves",
+            "Heat stored in concrete",
+            "A transport policy",
+            "A type of soil"
+          ],
+          "answer": "Water vapour released by leaves",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first paragraph defines it as leaves releasing water vapour.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Why can a young tree fail?",
+          "french": "Les arbres rafraîchissent les villes par plusieurs mécanismes. D'abord, leurs feuilles libèrent de la vapeur d'eau: c'est l'évapotranspiration. Ce processus consomme de l'énergie et réduit la température de l'air autour du feuillage. Ensuite, l'ombre diminue la chaleur stockée par le béton et l'asphalte. Un quartier planté peut être plusieurs degrés plus frais qu'une place minérale.\n\nCependant, l'effet dépend du contexte. Une espèce adaptée à un climat sec survivra mal dans une zone humide. Les jeunes arbres demandent de l'eau et des soins pendant plusieurs années. Si le sol est compacté, les racines ne se développent pas et l'ombre reste faible. Les chercheurs mesurent donc la température, l'humidité et la croissance avant de conclure.\n\nLa plantation ne suffit pas à elle seule. Les transports, les bâtiments et l'organisation de l'espace produisent aussi de la chaleur. Une politique efficace combine arbres, ombre architecturale et réduction du trafic. L'article ne promet pas une solution unique: il montre comment plusieurs mesures se renforcent.",
+          "options": [
+            "It needs water and care",
+            "It produces too much shade",
+            "It cools the city too quickly",
+            "It blocks the roots"
+          ],
+          "answer": "It needs water and care",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text says young trees need water and care for years.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write one explainer paragraph with a definition, a mechanism and one limitation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le schéma illustre le mécanisme sans simplifier à l'excès.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use cause/effect connectors and cautious language.",
+          "audioFile": null,
+          "checklist": [
+            "I defined the key term.",
+            "I explained the mechanism.",
+            "I named a limitation."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u4-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le schéma illustre le mécanisme sans simplifier à l'excès.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u4-l5-block-05"
+        },
+        {
+          "id": "b2-u4-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez le mécanisme à un ami.",
+          "englishGuidance": "Explain the mechanism to a friend.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u4-l5-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "cause / case",
+          "french": "cause — case",
+          "englishGuidance": "Keep the vowel in cause long and the final consonant in case clear.",
+          "checklist": [
+            "I heard the difference.",
+            "I repeated both words.",
+            "I kept the meaning clear."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l6",
+      "unitId": "b2-u4",
+      "title": "Review",
+      "topic": "synthesis and limits",
+      "summary": "A strong conclusion separates evidence, interpretation and limitation.",
+      "objectives": [
+        "A strong conclusion separates evidence, interpretation and limitation.",
+        "Identify the main claim.",
+        "Use the target language in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u4-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u4-l6-grammar-01",
+          "title": "Synthesis language",
+          "explanation": "Use synthesis phrases to connect evidence.",
+          "examples": [
+            "Dans l'ensemble, les données soutiennent une baisse modérée."
+          ]
+        },
+        {
+          "id": "b2-u4-l6-grammar-02",
+          "title": "Qualifying conclusions",
+          "explanation": "Nuance conclusions with scope and limitation.",
+          "examples": [
+            "Les résultats sont encourageants, mais leur portée reste limitée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u4-l6-vocab-v01",
+          "french": "synthèse",
+          "english": "synthesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v01.mp3",
+          "exampleFrench": "La synthèse reprend les preuves.",
+          "exampleEnglish": "The synthesis restates the evidence."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v02",
+          "french": "démarche",
+          "english": "approach",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v02.mp3",
+          "exampleFrench": "La démarche est expliquée.",
+          "exampleEnglish": "The approach is explained."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v03",
+          "french": "limite",
+          "english": "limitation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v03.mp3",
+          "exampleFrench": "La limite principale est la taille.",
+          "exampleEnglish": "The main limitation is size."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v04",
+          "french": "perspective",
+          "english": "perspective",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v04.mp3",
+          "exampleFrench": "Une perspective plus large est utile.",
+          "exampleEnglish": "A broader perspective is useful."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v05",
+          "french": "enjeu",
+          "english": "stake",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v05.mp3",
+          "exampleFrench": "L'enjeu est politique et éthique.",
+          "exampleEnglish": "The stake is political and ethical."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v06",
+          "french": "argument",
+          "english": "argument",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v06.mp3",
+          "exampleFrench": "L'argument repose sur une preuve.",
+          "exampleEnglish": "The argument rests on evidence."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v07",
+          "french": "objection",
+          "english": "objection",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v07.mp3",
+          "exampleFrench": "L'objection est prise au sérieux.",
+          "exampleEnglish": "The objection is taken seriously."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v08",
+          "french": "réponse",
+          "english": "response",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v08.mp3",
+          "exampleFrench": "La réponse reconnaît la limite.",
+          "exampleEnglish": "The response acknowledges the limitation."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v09",
+          "french": "évaluation",
+          "english": "assessment",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v09.mp3",
+          "exampleFrench": "L'évaluation distingue fait et opinion.",
+          "exampleEnglish": "The assessment distinguishes fact and opinion."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v10",
+          "french": "rigueur",
+          "english": "rigour",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v10.mp3",
+          "exampleFrench": "La rigueur soutient la crédibilité.",
+          "exampleEnglish": "Rigour supports credibility."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v11",
+          "french": "clarté",
+          "english": "clarity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v11.mp3",
+          "exampleFrench": "La clarté aide la décision.",
+          "exampleEnglish": "Clarity helps decision-making."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v12",
+          "french": "cohérence",
+          "english": "coherence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v12.mp3",
+          "exampleFrench": "La cohérence relie les parties.",
+          "exampleEnglish": "Coherence links the parts."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v13",
+          "french": "portée",
+          "english": "scope",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v13.mp3",
+          "exampleFrench": "La portée de l'étude est limitée.",
+          "exampleEnglish": "The scope of the study is limited."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v14",
+          "french": "discuter",
+          "english": "to discuss",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v14.mp3",
+          "exampleFrench": "Les auteurs discutent des limites.",
+          "exampleEnglish": "The authors discuss limitations."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v15",
+          "french": "nuancer",
+          "english": "to qualify",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v15.mp3",
+          "exampleFrench": "Il faut nuancer la conclusion.",
+          "exampleEnglish": "The conclusion must be qualified."
+        },
+        {
+          "id": "b2-u4-l6-vocab-v16",
+          "french": "recul",
+          "english": "perspective",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u4-l6-vocab-v16.mp3",
+          "exampleFrench": "Avec du recul, le résultat paraît fragile.",
+          "exampleEnglish": "With perspective, the result seems fragile."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u4-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate evidence, qualification and conclusion.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u4-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Synthétiser une étude et ses limites.",
+              "english": "Synthesise a study and its limitations.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u4-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Relisez vos notes de recherche.",
+              "english": "Review your research notes.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u4-l6-block-03",
+              "kind": "Explanation",
+              "title": "Synthesis language",
+              "french": "Dans l'ensemble, les données soutiennent une baisse modérée.",
+              "english": "Use synthesis phrases to connect evidence.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l6-block-03.mp3"
+            },
+            {
+              "id": "b2-u4-l6-block-04",
+              "kind": "Explanation",
+              "title": "Qualifying conclusions",
+              "french": "Les résultats sont encourageants, mais leur portée reste limitée.",
+              "english": "Nuance conclusions with scope and limitation.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l6-block-04.mp3"
+            },
+            {
+              "id": "b2-u4-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Dans l'ensemble, la preuve est solide mais incomplète.",
+              "english": "Overall, the evidence is strong but incomplete.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u4-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La conclusion distingue le fait observé de l'interprétation.",
+              "english": "The conclusion separates the observed fact from interpretation.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l6-block-06.mp3"
+            },
+            {
+              "id": "b2-u4-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La conclusion distingue le fait observé de l'interprétation.",
+              "english": "The conclusion separates the observed fact from interpretation.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l6-block-07.mp3"
+            },
+            {
+              "id": "b2-u4-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Rédigez une conclusion de trois phrases.",
+              "english": "Write a three-sentence conclusion.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u4-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u4-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u4-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u4-l6-ex-mc-01",
+                "b2-u4-l6-ex-mc-02",
+                "b2-u4-l6-ex-fb-01",
+                "b2-u4-l6-ex-wo-01",
+                "b2-u4-l6-ex-tr-01",
+                "b2-u4-l6-ex-dict-01",
+                "b2-u4-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u4-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : synthèse, limites et perspective.",
+              "english": "Today: synthesis, limitations and perspective.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u4-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « synthèse ».",
+          "french": "Dans l'ensemble, la preuve est solide mais incomplète.",
+          "options": [
+            "synthesis",
+            "summary of a novel",
+            "hypothesis",
+            "sample"
+          ],
+          "answer": "synthesis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Synthèse means synthesis.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La conclusion distingue le fait observé de l'interprétation.",
+          "options": [
+            "Dans l'ensemble, la preuve est solide mais incomplète.",
+            "Dans l'ensemble, la preuve est faible et inutile.",
+            "La conclusion ignore toutes les limites.",
+            "La synthèse refuse de discuter les preuves.",
+            "La conclusion distingue le fait observé de l'interprétation."
+          ],
+          "answer": "La conclusion distingue le fait observé de l'interprétation.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear dans l'ensemble, preuve, solide and incomplète.",
+          "audioFile": "media/audio/b2-u4-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u4-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct qualification.",
+          "french": "Les résultats sont encourageants, ___ leur portée reste limitée.",
+          "options": [
+            "mais",
+            "donc",
+            "car",
+            "si"
+          ],
+          "answer": "mais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Mais introduces a contrast.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The scope is limited'.",
+          "french": null,
+          "options": null,
+          "answer": "La portée est limitée",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "portée",
+            "est",
+            "limitée"
+          ],
+          "explanation": "Portée is feminine.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Il faut nuancer la conclusion.",
+          "options": null,
+          "answer": "The conclusion must be qualified.",
+          "acceptableAnswers": [
+            "The conclusion must be qualified",
+            "One must qualify the conclusion"
+          ],
+          "tokens": null,
+          "explanation": "Nuancer means to qualify or nuance.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u4-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La rigueur soutient la crédibilité.",
+          "acceptableAnswers": [
+            "La rigueur soutient la crédibilité"
+          ],
+          "tokens": null,
+          "explanation": "Rigour supports credibility.",
+          "audioFile": "media/audio/b2-u4-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u4-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a conclusion for a science explainer: restate the finding, name one limitation and give one implication. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Dans l'ensemble, la preuve est solide mais incomplète.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use synthesis and qualification phrases.",
+          "audioFile": null,
+          "checklist": [
+            "I restated the finding.",
+            "I named a limitation.",
+            "I gave an implication."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u4-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Dans l'ensemble, la preuve est solide mais incomplète.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u4-l6-block-05"
+        },
+        {
+          "id": "b2-u4-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Rédigez une conclusion de trois phrases.",
+          "englishGuidance": "Write a three-sentence conclusion.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "b2-u4-can-01",
+      "level": "B2",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Understand a science podcast about a discovery and its limits.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u4-can-02",
+      "level": "B2",
+      "mode": "Reception",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Understand the method, result and limitation in a short science article.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u4-can-03",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Formulate a testable hypothesis with appropriate caution.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u4-can-04",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a mechanism and its consequences in clear written French.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u4-can-05",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write an explainer that defines terms and qualifies the evidence.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u4-can-06",
+      "level": "B2",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a scientific or ethical issue to a non-specialist audience.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "b2-u4-edge-01",
+      "fromId": "b2-u4-l1",
+      "toId": "b2-u4-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u4-edge-02",
+      "fromId": "b2-u4-l2",
+      "toId": "b2-u4-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u4-edge-03",
+      "fromId": "b2-u4-l3",
+      "toId": "b2-u4-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u4-edge-04",
+      "fromId": "b2-u4-l4",
+      "toId": "b2-u4-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u4-edge-05",
+      "fromId": "b2-u4-l5",
+      "toId": "b2-u4-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u4-edge-06",
+      "fromId": "b2-u4-l6",
+      "toId": "b2-u4-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u4-edge-07",
+      "fromId": "b2-u4-in-01-check-01",
+      "toId": "b2-u4-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u4-edge-08",
+      "fromId": "b2-u4-in-02-check-01",
+      "toId": "b2-u4-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u4-edge-09",
+      "fromId": "b2-u4-in-03-check-01",
+      "toId": "b2-u4-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u4-edge-10",
+      "fromId": "b2-u4-in-04-check-01",
+      "toId": "b2-u4-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u4-edge-11",
+      "fromId": "b2-u4-in-05-check-01",
+      "toId": "b2-u4-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u4-edge-12",
+      "fromId": "b2-u4-in-06-check-01",
+      "toId": "b2-u4-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u4-edge-13",
+      "fromId": "b2-u4-task-01",
+      "toId": "b2-u4-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u4-edge-14",
+      "fromId": "b2-u4-l2-ex-fb-01",
+      "toId": "b2-u4-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "b2-u4-edge-15",
+      "fromId": "b2-u4-l2-ex-writ-01",
+      "toId": "b2-u4-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u4-edge-16",
+      "fromId": "b2-u4-l4-ex-writ-01",
+      "toId": "b2-u4-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u4-edge-17",
+      "fromId": "b2-u4-l5-ex-writ-01",
+      "toId": "b2-u4-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u4-edge-18",
+      "fromId": "b2-u4-l6-ex-writ-01",
+      "toId": "b2-u4-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "b2-u4-in-01",
+      "lessonId": "b2-u4-l1",
+      "title": "Study abstract",
+      "mode": "Reading",
+      "french": "Cette étude examine la qualité de l'air dans trois écoles. Les chercheurs ont mesuré les particules pendant six semaines. Les données montrent une baisse après l'installation de filtres. L'équipe reconnaît que l'échantillon reste petit.",
+      "english": "A short study abstract about air quality.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u4-l1-vocab-v01",
+        "b2-u4-l1-vocab-v02",
+        "b2-u4-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u4-l1-grammar-01",
+        "b2-u4-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u4-can-01"
+      ],
+      "checks": [
+        {
+          "id": "b2-u4-in-01-check-01",
+          "prompt": "What did the researchers measure?",
+          "options": [
+            "Air particles",
+            "Water levels",
+            "Noise",
+            "Temperature"
+          ],
+          "answer": "Air particles",
+          "explanation": "The text says they measured particles.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u4-in-01-check-02",
+          "prompt": "What limits the study?",
+          "options": [
+            "A small sample",
+            "A long period",
+            "Too many schools",
+            "No data"
+          ],
+          "answer": "A small sample",
+          "explanation": "The team acknowledges the sample is small.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the result to a classmate in one sentence.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 400-600"
+    },
+    {
+      "id": "b2-u4-in-02",
+      "lessonId": "b2-u4-l2",
+      "title": "Trial note",
+      "mode": "Reading",
+      "french": "Le laboratoire teste un nouveau filtre. L'hypothèse est que le filtre réduit les particules de vingt pour cent. L'échantillon comprend quarante salles. Une équipe indépendante vérifiera les mesures.",
+      "english": "A short note about a trial.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u4-l2-vocab-v01",
+        "b2-u4-l2-vocab-v02",
+        "b2-u4-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u4-l2-grammar-01",
+        "b2-u4-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u4-can-02"
+      ],
+      "checks": [
+        {
+          "id": "b2-u4-in-02-check-01",
+          "prompt": "What is the hypothesis?",
+          "options": [
+            "The filter reduces particles",
+            "The filter increases noise",
+            "The sample is too large",
+            "The team refuses to measure"
+          ],
+          "answer": "The filter reduces particles",
+          "explanation": "The text states this hypothesis.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Tell a partner what would make the hypothesis stronger.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 400-600"
+    },
+    {
+      "id": "b2-u4-in-03",
+      "lessonId": "b2-u4-l3",
+      "title": "Risk projection",
+      "mode": "Reading",
+      "french": "La projection couvre dix ans. Si la consommation reste stable, les émissions diminueront lentement. Si elle augmente, le seuil sera dépassé. Les auteurs signalent une incertitude sur les données locales.",
+      "english": "A short risk projection.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u4-l3-vocab-v01",
+        "b2-u4-l3-vocab-v02",
+        "b2-u4-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u4-l3-grammar-01",
+        "b2-u4-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u4-can-03"
+      ],
+      "checks": [
+        {
+          "id": "b2-u4-in-03-check-01",
+          "prompt": "What happens if consumption rises?",
+          "options": [
+            "The threshold is exceeded",
+            "Emissions fall quickly",
+            "The data become local",
+            "The projection stops"
+          ],
+          "answer": "The threshold is exceeded",
+          "explanation": "The text says the threshold will be exceeded.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the projection without overstating certainty.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 400-600"
+    },
+    {
+      "id": "b2-u4-in-04",
+      "lessonId": "b2-u4-l4",
+      "title": "Ethics memo",
+      "mode": "Reading",
+      "french": "Le comité examine une étude sur le sommeil. Les bénéfices attendus sont importants, mais les participants sont vulnérables. Le consentement doit être recueilli par écrit. Les données seront anonymisées et conservées pendant deux ans.",
+      "english": "A short ethics memo.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u4-l4-vocab-v01",
+        "b2-u4-l4-vocab-v02",
+        "b2-u4-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u4-l4-grammar-01",
+        "b2-u4-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u4-can-04"
+      ],
+      "checks": [
+        {
+          "id": "b2-u4-in-04-check-01",
+          "prompt": "How is consent collected?",
+          "options": [
+            "In writing",
+            "By phone",
+            "At the end",
+            "Not at all"
+          ],
+          "answer": "In writing",
+          "explanation": "The memo says consent must be collected in writing.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise the safeguard for a non-specialist.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 400-600"
+    },
+    {
+      "id": "b2-u4-in-05",
+      "lessonId": "b2-u4-l5",
+      "title": "Explainer excerpt",
+      "mode": "Reading",
+      "french": "Le texte explique comment les arbres rafraîchissent les villes. Les feuilles libèrent de la vapeur d'eau, ce qui réduit la température locale. L'effet dépend de l'humidité et de la taille des arbres. L'auteur conclut que la plantation aide, mais ne remplace pas une politique de transport.",
+      "english": "An excerpt from a science explainer.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u4-l5-vocab-v01",
+        "b2-u4-l5-vocab-v02",
+        "b2-u4-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u4-l5-grammar-01",
+        "b2-u4-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u4-can-05"
+      ],
+      "checks": [
+        {
+          "id": "b2-u4-in-05-check-01",
+          "prompt": "How do leaves reduce temperature?",
+          "options": [
+            "By releasing water vapour",
+            "By blocking all sunlight",
+            "By increasing traffic",
+            "By storing heat"
+          ],
+          "answer": "By releasing water vapour",
+          "explanation": "The text says leaves release water vapour.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u4-in-05-check-02",
+          "prompt": "What does the author say planting cannot replace?",
+          "options": [
+            "A transport policy",
+            "A weather forecast",
+            "A tree nursery",
+            "A building"
+          ],
+          "answer": "A transport policy",
+          "explanation": "Planting helps but does not replace transport policy.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the main idea to someone who has not read the text.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 400-600"
+    },
+    {
+      "id": "b2-u4-in-06",
+      "lessonId": "b2-u4-l6",
+      "title": "Conclusion draft",
+      "mode": "Reading",
+      "french": "Cette étude montre que les filtres réduisent les particules dans les écoles. La baisse est nette mais variable selon les bâtiments. L'échantillon reste limité à trois écoles. Une politique plus large devrait donc être évaluée avant généralisation.",
+      "english": "A draft conclusion.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u4-l6-vocab-v01",
+        "b2-u4-l6-vocab-v02",
+        "b2-u4-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u4-l6-grammar-01",
+        "b2-u4-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u4-can-06"
+      ],
+      "checks": [
+        {
+          "id": "b2-u4-in-06-check-01",
+          "prompt": "What is the main limitation?",
+          "options": [
+            "Only three schools",
+            "Too many filters",
+            "No measurements",
+            "A very long period"
+          ],
+          "answer": "Only three schools",
+          "explanation": "The text says the sample is limited to three schools.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain why the result should not be generalised yet.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 400-600"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "b2-u4-task-01",
+      "lessonId": "b2-u4-l6",
+      "title": "Science explainer",
+      "scenarioEnglish": "A local magazine asks you to explain a scientific issue to general readers.",
+      "inputIds": [
+        "b2-u4-in-01",
+        "b2-u4-in-05"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez un texte de 300 à 350 mots qui explique un mécanisme, présente une preuve et reconnaît une limite. Utilisez un exemple concret.",
+      "modelText": "Les arbres rafraîchissent les villes grâce à l'évapotranspiration. Les feuilles libèrent de la vapeur d'eau, ce qui réduit la température locale. L'ombre diminue aussi la chaleur stockée par le béton. Cependant, l'effet dépend du sol, de l'eau et de l'espèce choisie. Une plantation ne remplace donc pas une politique de transport. Les études disponibles sont encourageantes, mais leur portée reste limitée.",
+      "rubric": [
+        {
+          "id": "b2-u4-task-01-rub-01",
+          "text": "The text defines the key term.",
+          "guidance": "Check that the mechanism is explained, not only named."
+        },
+        {
+          "id": "b2-u4-task-01-rub-02",
+          "text": "The text presents evidence and an example.",
+          "guidance": "Look for a concrete case or measurement."
+        },
+        {
+          "id": "b2-u4-task-01-rub-03",
+          "text": "The text names a limitation.",
+          "guidance": "Check that the conclusion is qualified."
+        },
+        {
+          "id": "b2-u4-task-01-rub-04",
+          "text": "The style is clear and appropriate for general readers.",
+          "guidance": "Check sentence length and jargon."
+        }
+      ],
+      "canDoIds": [
+        "b2-u4-can-06"
+      ],
+      "reflectionPrompt": "Which limitation was hardest to explain without weakening your argument?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "b2-u4-spiral-01",
+      "fromLessonId": "b2-u4-l1",
+      "toLessonId": "b1-u5-l1",
+      "itemIds": [
+        "b1-u5-l1-ex-mc-01"
+      ],
+      "note": "Recycle media and evidence vocabulary."
+    },
+    {
+      "id": "b2-u4-spiral-02",
+      "fromLessonId": "b2-u4-l6",
+      "toLessonId": "b1-u3-l1",
+      "itemIds": [
+        "b1-u3-l1-ex-mc-01"
+      ],
+      "note": "Recycle learning and evaluation language."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "b2-u4-cumcheck-01",
+    "title": "Science and evidence cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "b2-u4-l1-ex-mc-01",
+      "b2-u4-l1-ex-mc-02",
+      "b2-u4-l1-ex-fb-01",
+      "b2-u4-l1-ex-wo-01",
+      "b2-u4-l1-ex-tr-01",
+      "b2-u4-l1-ex-dict-01",
+      "b2-u4-l2-ex-mc-01",
+      "b2-u4-l2-ex-mc-02",
+      "b2-u4-l2-ex-fb-01",
+      "b2-u4-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "b2-u4-can-01",
+      "b2-u4-can-02",
+      "b2-u4-can-03",
+      "b2-u4-can-04",
+      "b2-u4-can-05",
+      "b2-u4-can-06"
+    ]
+  }
+}

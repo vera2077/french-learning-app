@@ -1,0 +1,3703 @@
+{
+  "id": "a1-u3",
+  "title": "Home and everyday objects",
+  "description": "Describe rooms, furniture, objects and where things are in a French home.",
+  "canDo": [
+    "Understand a short description of rooms in a home.",
+    "Say what there is in a home with il y a.",
+    "Recognise common furniture and everyday objects.",
+    "Ask and say where an object is.",
+    "Describe a room in writing with adjectives.",
+    "Describe a home and a routine in a short spoken exchange."
+  ],
+  "lessons": [
+    {
+      "id": "a1-u3-l1",
+      "unitId": "a1-u3",
+      "title": "Rooms in my home",
+      "topic": "Rooms and definite articles",
+      "summary": "Name the rooms in a home and use le, la and les.",
+      "objectives": [
+        "Name six rooms.",
+        "Use le, la and les.",
+        "Say where a room is."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u3-l1-grammar-01",
+          "title": "Le, la, les",
+          "explanation": "French nouns have a gender. Use le before a masculine singular noun, la before a feminine singular noun, and les before a plural noun.",
+          "examples": [
+            "le salon",
+            "la cuisine",
+            "les toilettes"
+          ]
+        },
+        {
+          "id": "a1-u3-l1-grammar-02",
+          "title": "Chez moi",
+          "explanation": "Chez moi means 'at my home'. Use chez with a person or pronoun: chez moi, chez toi, chez nous.",
+          "examples": [
+            "Chez moi, il y a un jardin.",
+            "Chez toi, le salon est grand ?",
+            "Chez nous, la cuisine est petite."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u3-l1-vocab-v01",
+          "french": "salon",
+          "english": "living room",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v01.mp3",
+          "exampleFrench": "Le salon est clair.",
+          "exampleEnglish": "The living room is bright."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v02",
+          "french": "cuisine",
+          "english": "kitchen",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v02.mp3",
+          "exampleFrench": "La cuisine est petite.",
+          "exampleEnglish": "The kitchen is small."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v03",
+          "french": "chambre",
+          "english": "bedroom",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v03.mp3",
+          "exampleFrench": "Ma chambre est calme.",
+          "exampleEnglish": "My bedroom is quiet."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v04",
+          "french": "salle de bains",
+          "english": "bathroom",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v04.mp3",
+          "exampleFrench": "La salle de bains est à gauche.",
+          "exampleEnglish": "The bathroom is on the left."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v05",
+          "french": "toilettes",
+          "english": "toilet",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v05.mp3",
+          "exampleFrench": "Les toilettes sont au fond.",
+          "exampleEnglish": "The toilet is at the back."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v06",
+          "french": "entrée",
+          "english": "entrance hall",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v06.mp3",
+          "exampleFrench": "L'entrée est étroite.",
+          "exampleEnglish": "The entrance hall is narrow."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v07",
+          "french": "couloir",
+          "english": "corridor",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v07.mp3",
+          "exampleFrench": "Le couloir est long.",
+          "exampleEnglish": "The corridor is long."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v08",
+          "french": "bureau",
+          "english": "study; desk",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v08.mp3",
+          "exampleFrench": "Mon bureau est près de la fenêtre.",
+          "exampleEnglish": "My desk is near the window."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v09",
+          "french": "jardin",
+          "english": "garden",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v09.mp3",
+          "exampleFrench": "Le jardin est vert.",
+          "exampleEnglish": "The garden is green."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v10",
+          "french": "garage",
+          "english": "garage",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v10.mp3",
+          "exampleFrench": "La voiture est dans le garage.",
+          "exampleEnglish": "The car is in the garage."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v11",
+          "french": "escalier",
+          "english": "stairs",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v11.mp3",
+          "exampleFrench": "L'escalier est à droite.",
+          "exampleEnglish": "The stairs are on the right."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v12",
+          "french": "mur",
+          "english": "wall",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v12.mp3",
+          "exampleFrench": "Le mur est blanc.",
+          "exampleEnglish": "The wall is white."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v13",
+          "french": "sol",
+          "english": "floor",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v13.mp3",
+          "exampleFrench": "Le sol est propre.",
+          "exampleEnglish": "The floor is clean."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v14",
+          "french": "plafond",
+          "english": "ceiling",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v14.mp3",
+          "exampleFrench": "Le plafond est haut.",
+          "exampleEnglish": "The ceiling is high."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v15",
+          "french": "fenêtre",
+          "english": "window",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v15.mp3",
+          "exampleFrench": "La fenêtre est ouverte.",
+          "exampleEnglish": "The window is open."
+        },
+        {
+          "id": "a1-u3-l1-vocab-v16",
+          "french": "porte",
+          "english": "door",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l1-vocab-v16.mp3",
+          "exampleFrench": "La porte est fermée.",
+          "exampleEnglish": "The door is closed."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u3-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet rooms and notice noun gender.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u3-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : les pièces de la maison.",
+              "english": "Name rooms and use definite articles.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u3-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Bienvenue chez moi !",
+              "english": "Welcome to my home!",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u3-l1-block-03",
+              "kind": "Explanation",
+              "title": "Le, la, les",
+              "french": "le salon",
+              "english": "French nouns have a gender. Use le before a masculine singular noun, la before a feminine singular noun, and les before a plural noun.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l1-block-03.mp3"
+            },
+            {
+              "id": "a1-u3-l1-block-04",
+              "kind": "Explanation",
+              "title": "Chez moi",
+              "french": "Chez moi, il y a un jardin.",
+              "english": "Chez moi means 'at my home'. Use chez with a person or pronoun: chez moi, chez toi, chez nous.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l1-block-04.mp3"
+            },
+            {
+              "id": "a1-u3-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Dans mon appartement, il y a un salon, une cuisine et deux chambres.",
+              "english": "In my flat, there is a living room, a kitchen and two bedrooms.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u3-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Chez moi, la cuisine est à côté du salon.",
+              "english": "At my home, the kitchen is next to the living room.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l1-block-06.mp3"
+            },
+            {
+              "id": "a1-u3-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le salon est clair. La chambre est petite. Les toilettes sont au fond.",
+              "english": "The living room is bright. The bedroom is small. The toilet is at the back.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l1-block-07.mp3"
+            },
+            {
+              "id": "a1-u3-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Nommez trois pièces de votre maison.",
+              "english": "Name three rooms in your home.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u3-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u3-l1-ex-mc-01",
+                "a1-u3-l1-ex-mc-02",
+                "a1-u3-l1-ex-fb-01",
+                "a1-u3-l1-ex-wo-01",
+                "a1-u3-l1-ex-tr-01",
+                "a1-u3-l1-ex-dict-01",
+                "a1-u3-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u3-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le salon, la cuisine, les chambres.",
+              "english": "Today: the living room, the kitchen, the bedrooms.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u3-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « cuisine ».",
+          "french": "La cuisine est petite.",
+          "options": [
+            "kitchen",
+            "bedroom",
+            "garden",
+            "door"
+          ],
+          "answer": "kitchen",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "La cuisine means kitchen.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Chez moi, la cuisine est à côté du salon.",
+          "options": [
+            "Chez moi, la cuisine est à côté du salon.",
+            "Chez moi, la chambre est à côté du bureau.",
+            "Chez moi, le jardin est derrière la maison.",
+            "Chez moi, les toilettes sont au fond."
+          ],
+          "answer": "Chez moi, la cuisine est à côté du salon.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear la cuisine and le salon.",
+          "audioFile": "media/audio/a1-u3-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u3-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct definite article.",
+          "french": "___ chambre est calme.",
+          "options": [
+            "La",
+            "Le",
+            "Les",
+            "Un"
+          ],
+          "answer": "La",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Chambre is feminine singular, so use la.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The kitchen is small'.",
+          "french": null,
+          "options": null,
+          "answer": "La cuisine est petite",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "cuisine",
+            "est",
+            "petite"
+          ],
+          "explanation": "La cuisine, then est petite.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le salon est clair.",
+          "options": null,
+          "answer": "The living room is bright.",
+          "acceptableAnswers": [
+            "The living room is bright"
+          ],
+          "tokens": null,
+          "explanation": "Le salon is the living room.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La chambre est petite et calme.",
+          "acceptableAnswers": [
+            "La chambre est petite et calme"
+          ],
+          "tokens": null,
+          "explanation": "The bedroom is small and quiet.",
+          "audioFile": "media/audio/a1-u3-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u3-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences about the rooms in your home. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Dans mon appartement, il y a un salon, une cuisine et deux chambres.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use rooms from this lesson and a simple adjective.",
+          "audioFile": null,
+          "checklist": [
+            "I named three rooms.",
+            "I used le, la or les.",
+            "I added one adjective.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u3-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Dans mon appartement, il y a un salon, une cuisine et deux chambres.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u3-l1-block-05"
+        },
+        {
+          "id": "a1-u3-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Nommez trois pièces de votre maison.",
+          "englishGuidance": "Name three rooms in your home.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l2",
+      "unitId": "a1-u3",
+      "title": "There is, there are",
+      "topic": "Il y a and quantity",
+      "summary": "Say what is in a home with il y a and its negative.",
+      "objectives": [
+        "Use il y a.",
+        "Make the negative il n'y a pas.",
+        "Use beaucoup de and peu de."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u3-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u3-l2-grammar-01",
+          "title": "Il y a",
+          "explanation": "Il y a means 'there is' or 'there are'. The form does not change for singular or plural.",
+          "examples": [
+            "Il y a une table.",
+            "Il y a des chaises.",
+            "Il y a beaucoup de lumière."
+          ]
+        },
+        {
+          "id": "a1-u3-l2-grammar-02",
+          "title": "Il n'y a pas",
+          "explanation": "To say there is not or there are not, use il n'y a pas. De changes to de after a negative quantity.",
+          "examples": [
+            "Il n'y a pas de table.",
+            "Il n'y a pas de chaises.",
+            "Il n'y a pas beaucoup de place."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u3-l2-vocab-v01",
+          "french": "il y a",
+          "english": "there is; there are",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v01.mp3",
+          "exampleFrench": "Il y a une table.",
+          "exampleEnglish": "There is a table."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v02",
+          "french": "un",
+          "english": "a; one (masculine)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v02.mp3",
+          "exampleFrench": "Il y a un lit.",
+          "exampleEnglish": "There is a bed."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v03",
+          "french": "une",
+          "english": "a; one (feminine)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v03.mp3",
+          "exampleFrench": "Il y a une chaise.",
+          "exampleEnglish": "There is a chair."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v04",
+          "french": "des",
+          "english": "some (plural)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v04.mp3",
+          "exampleFrench": "Il y a des livres.",
+          "exampleEnglish": "There are some books."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v05",
+          "french": "beaucoup de",
+          "english": "a lot of",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v05.mp3",
+          "exampleFrench": "Il y a beaucoup de lumière.",
+          "exampleEnglish": "There is a lot of light."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v06",
+          "french": "peu de",
+          "english": "little; few",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v06.mp3",
+          "exampleFrench": "Il y a peu de place.",
+          "exampleEnglish": "There is little space."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v07",
+          "french": "quelques",
+          "english": "a few",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v07.mp3",
+          "exampleFrench": "Il y a quelques chaises.",
+          "exampleEnglish": "There are a few chairs."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v08",
+          "french": "meuble",
+          "english": "piece of furniture",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v08.mp3",
+          "exampleFrench": "Ce meuble est ancien.",
+          "exampleEnglish": "This piece of furniture is old."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v09",
+          "french": "table",
+          "english": "table",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v09.mp3",
+          "exampleFrench": "La table est au milieu.",
+          "exampleEnglish": "The table is in the middle."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v10",
+          "french": "chaise",
+          "english": "chair",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v10.mp3",
+          "exampleFrench": "La chaise est près de la table.",
+          "exampleEnglish": "The chair is near the table."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v11",
+          "french": "lit",
+          "english": "bed",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v11.mp3",
+          "exampleFrench": "Le lit est grand.",
+          "exampleEnglish": "The bed is big."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v12",
+          "french": "canapé",
+          "english": "sofa",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v12.mp3",
+          "exampleFrench": "Le canapé est confortable.",
+          "exampleEnglish": "The sofa is comfortable."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v13",
+          "french": "armoire",
+          "english": "wardrobe",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v13.mp3",
+          "exampleFrench": "L'armoire est dans la chambre.",
+          "exampleEnglish": "The wardrobe is in the bedroom."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v14",
+          "french": "lampe",
+          "english": "lamp",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v14.mp3",
+          "exampleFrench": "La lampe est sur la table.",
+          "exampleEnglish": "The lamp is on the table."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v15",
+          "french": "tapis",
+          "english": "rug",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v15.mp3",
+          "exampleFrench": "Le tapis est rouge.",
+          "exampleEnglish": "The rug is red."
+        },
+        {
+          "id": "a1-u3-l2-vocab-v16",
+          "french": "rideau",
+          "english": "curtain",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l2-vocab-v16.mp3",
+          "exampleFrench": "Le rideau est bleu.",
+          "exampleEnglish": "The curtain is blue."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u3-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Learn to state what exists.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u3-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : il y a et il n'y a pas.",
+              "english": "Say what exists and what does not.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u3-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Voici mon salon.",
+              "english": "Here is my living room.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u3-l2-block-03",
+              "kind": "Explanation",
+              "title": "Il y a",
+              "french": "Il y a une table.",
+              "english": "Il y a means 'there is' or 'there are'. The form does not change for singular or plural.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l2-block-03.mp3"
+            },
+            {
+              "id": "a1-u3-l2-block-04",
+              "kind": "Explanation",
+              "title": "Il n'y a pas",
+              "french": "Il n'y a pas de table.",
+              "english": "To say there is not or there are not, use il n'y a pas. De changes to de after a negative quantity.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l2-block-04.mp3"
+            },
+            {
+              "id": "a1-u3-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Dans le salon, il y a un canapé et deux chaises. Il n'y a pas de télévision.",
+              "english": "In the living room, there is a sofa and two chairs. There is no television.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u3-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Il y a beaucoup de meubles dans la chambre.",
+              "english": "There is a lot of furniture in the bedroom.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l2-block-06.mp3"
+            },
+            {
+              "id": "a1-u3-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Il y a une table, mais il n'y a pas de lampe.",
+              "english": "There is a table, but there is no lamp.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l2-block-07.mp3"
+            },
+            {
+              "id": "a1-u3-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Dites ce qu'il y a dans votre salon.",
+              "english": "Say what there is in your living room.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u3-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u3-l2-ex-mc-01",
+                "a1-u3-l2-ex-mc-02",
+                "a1-u3-l2-ex-fb-01",
+                "a1-u3-l2-ex-wo-01",
+                "a1-u3-l2-ex-tr-01",
+                "a1-u3-l2-ex-dict-01",
+                "a1-u3-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u3-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : il y a, il n'y a pas, beaucoup de.",
+              "english": "Today: there is, there is not, a lot of.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u3-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « il y a ».",
+          "french": "Il y a une table.",
+          "options": [
+            "there is",
+            "there is not",
+            "where is",
+            "how many"
+          ],
+          "answer": "there is",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il y a introduces what exists.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Il y a beaucoup de meubles dans la chambre.",
+          "options": [
+            "Il y a beaucoup de meubles dans la chambre.",
+            "Il n'y a pas de meubles dans la chambre.",
+            "Il y a peu de lumière dans le salon.",
+            "Il y a une table dans la cuisine."
+          ],
+          "answer": "Il y a beaucoup de meubles dans la chambre.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear beaucoup de meubles.",
+          "audioFile": "media/audio/a1-u3-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u3-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the negative sentence.",
+          "french": "Il n'y a pas ___ table.",
+          "options": [
+            "de",
+            "une",
+            "des",
+            "la"
+          ],
+          "answer": "de",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "After il n'y a pas, use de before the noun.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'There are some chairs'.",
+          "french": null,
+          "options": null,
+          "answer": "Il y a des chaises",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Il",
+            "y",
+            "a",
+            "des",
+            "chaises"
+          ],
+          "explanation": "Il y a, then des chaises.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Il y a beaucoup de lumière.",
+          "options": null,
+          "answer": "There is a lot of light.",
+          "acceptableAnswers": [
+            "There is a lot of light"
+          ],
+          "tokens": null,
+          "explanation": "Beaucoup de means a lot of.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Il y a un lit et une table.",
+          "acceptableAnswers": [
+            "Il y a un lit et une table"
+          ],
+          "tokens": null,
+          "explanation": "There is a bed and a table.",
+          "audioFile": "media/audio/a1-u3-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u3-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences saying what there is and is not in your home. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Dans le salon, il y a un canapé et deux chaises. Il n'y a pas de télévision.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use il y a and il n'y a pas with home objects.",
+          "audioFile": null,
+          "checklist": [
+            "I used il y a.",
+            "I used il n'y a pas.",
+            "I named real objects.",
+            "I checked articles."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u3-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Dans le salon, il y a un canapé et deux chaises. Il n'y a pas de télévision.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u3-l2-block-05"
+        },
+        {
+          "id": "a1-u3-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Dites ce qu'il y a dans votre salon.",
+          "englishGuidance": "Say what there is in your living room.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u3-l2-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "Hear y a and n'y a pas",
+          "french": "Il y a une table. Il n'y a pas de table.",
+          "englishGuidance": "Say the positive and negative sentences and listen for the extra syllable in n'y a pas.",
+          "checklist": [
+            "Did I hear the difference?",
+            "Did I say de after the negative?",
+            "Did I keep a steady rhythm?"
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l3",
+      "unitId": "a1-u3",
+      "title": "Furniture and objects",
+      "topic": "Everyday objects",
+      "summary": "Name furniture and kitchen objects with indefinite articles.",
+      "objectives": [
+        "Name six objects.",
+        "Use un, une and des.",
+        "Use c'est and ce sont."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u3-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u3-l3-grammar-01",
+          "title": "Un, une, des",
+          "explanation": "Use un before a masculine singular noun, une before a feminine singular noun, and des before a plural noun.",
+          "examples": [
+            "un four",
+            "une assiette",
+            "des couteaux"
+          ]
+        },
+        {
+          "id": "a1-u3-l3-grammar-02",
+          "title": "C'est and ce sont",
+          "explanation": "Use c'est before a singular noun and ce sont before a plural noun. These expressions identify an object.",
+          "examples": [
+            "C'est un four.",
+            "C'est une assiette.",
+            "Ce sont des verres."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u3-l3-vocab-v01",
+          "french": "réfrigérateur",
+          "english": "fridge",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v01.mp3",
+          "exampleFrench": "Le réfrigérateur est dans la cuisine.",
+          "exampleEnglish": "The fridge is in the kitchen."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v02",
+          "french": "four",
+          "english": "oven",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v02.mp3",
+          "exampleFrench": "Le four est chaud.",
+          "exampleEnglish": "The oven is hot."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v03",
+          "french": "machine à laver",
+          "english": "washing machine",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v03.mp3",
+          "exampleFrench": "La machine à laver est neuve.",
+          "exampleEnglish": "The washing machine is new."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v04",
+          "french": "évier",
+          "english": "sink",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v04.mp3",
+          "exampleFrench": "L'évier est sous la fenêtre.",
+          "exampleEnglish": "The sink is under the window."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v05",
+          "french": "douche",
+          "english": "shower",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v05.mp3",
+          "exampleFrench": "La douche est dans la salle de bains.",
+          "exampleEnglish": "The shower is in the bathroom."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v06",
+          "french": "lavabo",
+          "english": "washbasin",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v06.mp3",
+          "exampleFrench": "Le lavabo est petit.",
+          "exampleEnglish": "The washbasin is small."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v07",
+          "french": "oreiller",
+          "english": "pillow",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v07.mp3",
+          "exampleFrench": "L'oreiller est doux.",
+          "exampleEnglish": "The pillow is soft."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v08",
+          "french": "couverture",
+          "english": "blanket",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v08.mp3",
+          "exampleFrench": "La couverture est chaude.",
+          "exampleEnglish": "The blanket is warm."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v09",
+          "french": "assiette",
+          "english": "plate",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v09.mp3",
+          "exampleFrench": "L'assiette est sur la table.",
+          "exampleEnglish": "The plate is on the table."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v10",
+          "french": "verre",
+          "english": "glass",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v10.mp3",
+          "exampleFrench": "Le verre est vide.",
+          "exampleEnglish": "The glass is empty."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v11",
+          "french": "couteau",
+          "english": "knife",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v11.mp3",
+          "exampleFrench": "Le couteau est dans le tiroir.",
+          "exampleEnglish": "The knife is in the drawer."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v12",
+          "french": "fourchette",
+          "english": "fork",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v12.mp3",
+          "exampleFrench": "La fourchette est à côté de l'assiette.",
+          "exampleEnglish": "The fork is next to the plate."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v13",
+          "french": "cuillère",
+          "english": "spoon",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v13.mp3",
+          "exampleFrench": "La cuillère est petite.",
+          "exampleEnglish": "The spoon is small."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v14",
+          "french": "casserole",
+          "english": "saucepan",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v14.mp3",
+          "exampleFrench": "La casserole est sur le four.",
+          "exampleEnglish": "The saucepan is on the oven."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v15",
+          "french": "balai",
+          "english": "broom",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v15.mp3",
+          "exampleFrench": "Le balai est derrière la porte.",
+          "exampleEnglish": "The broom is behind the door."
+        },
+        {
+          "id": "a1-u3-l3-vocab-v16",
+          "french": "panier",
+          "english": "basket",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l3-vocab-v16.mp3",
+          "exampleFrench": "Le panier est plein.",
+          "exampleEnglish": "The basket is full."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u3-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet furniture and object vocabulary.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u3-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : les meubles et les objets.",
+              "english": "Identify everyday objects.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u3-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Voici la cuisine.",
+              "english": "Here is the kitchen.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u3-l3-block-03",
+              "kind": "Explanation",
+              "title": "Un, une, des",
+              "french": "un four",
+              "english": "Use un before a masculine singular noun, une before a feminine singular noun, and des before a plural noun.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l3-block-03.mp3"
+            },
+            {
+              "id": "a1-u3-l3-block-04",
+              "kind": "Explanation",
+              "title": "C'est and ce sont",
+              "french": "C'est un four.",
+              "english": "Use c'est before a singular noun and ce sont before a plural noun. These expressions identify an object.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l3-block-04.mp3"
+            },
+            {
+              "id": "a1-u3-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Dans la cuisine, il y a un réfrigérateur, un four et une machine à laver.",
+              "english": "In the kitchen, there is a fridge, an oven and a washing machine.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u3-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Les assiettes sont sur la table et les verres sont à côté.",
+              "english": "The plates are on the table and the glasses are next to them.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l3-block-06.mp3"
+            },
+            {
+              "id": "a1-u3-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "C'est une casserole. Ce sont des couteaux.",
+              "english": "This is a saucepan. These are knives.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l3-block-07.mp3"
+            },
+            {
+              "id": "a1-u3-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Nommez cinq objets dans votre cuisine.",
+              "english": "Name five objects in your kitchen.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u3-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u3-l3-ex-mc-01",
+                "a1-u3-l3-ex-mc-02",
+                "a1-u3-l3-ex-fb-01",
+                "a1-u3-l3-ex-wo-01",
+                "a1-u3-l3-ex-tr-01",
+                "a1-u3-l3-ex-dict-01",
+                "a1-u3-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u3-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : un, une, des, c'est, ce sont.",
+              "english": "Today: a, some, this is, these are.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u3-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « réfrigérateur ».",
+          "french": "Le réfrigérateur est dans la cuisine.",
+          "options": [
+            "fridge",
+            "oven",
+            "sink",
+            "shower"
+          ],
+          "answer": "fridge",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le réfrigérateur means fridge.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Les assiettes sont sur la table.",
+          "options": [
+            "Les assiettes sont sur la table.",
+            "Les verres sont sous la table.",
+            "Les couteaux sont dans le tiroir.",
+            "Les casseroles sont sur le four."
+          ],
+          "answer": "Les assiettes sont sur la table.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear les assiettes and sur la table.",
+          "audioFile": "media/audio/a1-u3-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u3-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct indefinite article.",
+          "french": "C'est ___ assiette.",
+          "options": [
+            "une",
+            "un",
+            "des",
+            "la"
+          ],
+          "answer": "une",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Assiette is feminine singular, so use une.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'These are knives'.",
+          "french": null,
+          "options": null,
+          "answer": "Ce sont des couteaux",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Ce",
+            "sont",
+            "des",
+            "couteaux"
+          ],
+          "explanation": "Ce sont, then des couteaux.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le four est chaud.",
+          "options": null,
+          "answer": "The oven is hot.",
+          "acceptableAnswers": [
+            "The oven is hot"
+          ],
+          "tokens": null,
+          "explanation": "Le four means the oven.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Il y a une assiette et un verre.",
+          "acceptableAnswers": [
+            "Il y a une assiette et un verre"
+          ],
+          "tokens": null,
+          "explanation": "There is a plate and a glass.",
+          "audioFile": "media/audio/a1-u3-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u3-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences naming objects in your kitchen. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Dans la cuisine, il y a un réfrigérateur, un four et une machine à laver.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use object words and indefinite articles.",
+          "audioFile": null,
+          "checklist": [
+            "I named four objects.",
+            "I used un, une or des.",
+            "I used c'est or ce sont.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u3-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Dans la cuisine, il y a un réfrigérateur, un four et une machine à laver.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u3-l3-block-05"
+        },
+        {
+          "id": "a1-u3-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Nommez cinq objets dans votre cuisine.",
+          "englishGuidance": "Name five objects in your kitchen.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l4",
+      "unitId": "a1-u3",
+      "title": "Where is it?",
+      "topic": "Prepositions of place",
+      "summary": "Ask where something is and locate objects in a room.",
+      "objectives": [
+        "Ask où est...?",
+        "Use sur, sous and dans.",
+        "Use à côté de and entre."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u3-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u3-l4-grammar-01",
+          "title": "Où est...?",
+          "explanation": "Où est...? means 'Where is...?'. Answer with il est or elle est plus a place: il est sur la table.",
+          "examples": [
+            "Où est la lampe ?",
+            "Elle est sur la table.",
+            "Où sont les clés ?"
+          ]
+        },
+        {
+          "id": "a1-u3-l4-grammar-02",
+          "title": "Sur, sous, dans",
+          "explanation": "Sur means on, sous means under, and dans means in. These prepositions describe where an object is.",
+          "examples": [
+            "Le livre est sur la table.",
+            "Le chat est sous le lit.",
+            "Les clés sont dans le sac."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u3-l4-vocab-v01",
+          "french": "où",
+          "english": "where",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v01.mp3",
+          "exampleFrench": "Où est la lampe ?",
+          "exampleEnglish": "Where is the lamp?"
+        },
+        {
+          "id": "a1-u3-l4-vocab-v02",
+          "french": "sur",
+          "english": "on",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v02.mp3",
+          "exampleFrench": "Le livre est sur la table.",
+          "exampleEnglish": "The book is on the table."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v03",
+          "french": "sous",
+          "english": "under",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v03.mp3",
+          "exampleFrench": "Le chat est sous le lit.",
+          "exampleEnglish": "The cat is under the bed."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v04",
+          "french": "dans",
+          "english": "in",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v04.mp3",
+          "exampleFrench": "Les clés sont dans le sac.",
+          "exampleEnglish": "The keys are in the bag."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v05",
+          "french": "devant",
+          "english": "in front of",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v05.mp3",
+          "exampleFrench": "La voiture est devant la maison.",
+          "exampleEnglish": "The car is in front of the house."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v06",
+          "french": "derrière",
+          "english": "behind",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v06.mp3",
+          "exampleFrench": "Le jardin est derrière la maison.",
+          "exampleEnglish": "The garden is behind the house."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v07",
+          "french": "à côté de",
+          "english": "next to",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v07.mp3",
+          "exampleFrench": "La chaise est à côté de la table.",
+          "exampleEnglish": "The chair is next to the table."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v08",
+          "french": "entre",
+          "english": "between",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v08.mp3",
+          "exampleFrench": "La lampe est entre les deux lits.",
+          "exampleEnglish": "The lamp is between the two beds."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v09",
+          "french": "contre",
+          "english": "against",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v09.mp3",
+          "exampleFrench": "Le vélo est contre le mur.",
+          "exampleEnglish": "The bike is against the wall."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v10",
+          "french": "au-dessus de",
+          "english": "above",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v10.mp3",
+          "exampleFrench": "La photo est au-dessus du canapé.",
+          "exampleEnglish": "The photo is above the sofa."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v11",
+          "french": "au-dessous de",
+          "english": "below",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v11.mp3",
+          "exampleFrench": "Le tapis est au-dessous de la table.",
+          "exampleEnglish": "The rug is below the table."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v12",
+          "french": "près de",
+          "english": "near",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v12.mp3",
+          "exampleFrench": "La cuisine est près de l'entrée.",
+          "exampleEnglish": "The kitchen is near the entrance."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v13",
+          "french": "loin de",
+          "english": "far from",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v13.mp3",
+          "exampleFrench": "Le garage est loin de la chambre.",
+          "exampleEnglish": "The garage is far from the bedroom."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v14",
+          "french": "ici",
+          "english": "here",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v14.mp3",
+          "exampleFrench": "Mes clés sont ici.",
+          "exampleEnglish": "My keys are here."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v15",
+          "french": "là",
+          "english": "there",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v15.mp3",
+          "exampleFrench": "Ton sac est là.",
+          "exampleEnglish": "Your bag is there."
+        },
+        {
+          "id": "a1-u3-l4-vocab-v16",
+          "french": "partout",
+          "english": "everywhere",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l4-vocab-v16.mp3",
+          "exampleFrench": "Il y a des livres partout.",
+          "exampleEnglish": "There are books everywhere."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u3-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Learn to locate objects.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u3-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : où est ? sur, sous, dans.",
+              "english": "Locate objects and ask where they are.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u3-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Où sont mes clés ?",
+              "english": "Where are my keys?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u3-l4-block-03",
+              "kind": "Explanation",
+              "title": "Où est...?",
+              "french": "Où est la lampe ?",
+              "english": "Où est...? means 'Where is...?'. Answer with il est or elle est plus a place: il est sur la table.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l4-block-03.mp3"
+            },
+            {
+              "id": "a1-u3-l4-block-04",
+              "kind": "Explanation",
+              "title": "Sur, sous, dans",
+              "french": "Le livre est sur la table.",
+              "english": "Sur means on, sous means under, and dans means in. These prepositions describe where an object is.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l4-block-04.mp3"
+            },
+            {
+              "id": "a1-u3-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La lampe est sur la table, à côté du livre. Le tapis est sous la table.",
+              "english": "The lamp is on the table, next to the book. The rug is under the table.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u3-l4-block-06",
+              "kind": "Dialogue",
+              "title": "Où sont les clés ?",
+              "french": "— Où sont les clés ?\n— Elles sont sur la table, à côté du sac.\n— Merci ! Et mon vélo ?\n— Il est contre le mur, devant la porte.",
+              "english": "— Where are the keys?\n— They are on the table, next to the bag.\n— Thanks! And my bike?\n— It is against the wall, in front of the door.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l4-block-06.mp3"
+            },
+            {
+              "id": "a1-u3-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le chat est sous le lit et le vélo est contre le mur.",
+              "english": "The cat is under the bed and the bike is against the wall.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l4-block-07.mp3"
+            },
+            {
+              "id": "a1-u3-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Où est la chaise ? Elle est entre la table et le mur.",
+              "english": "Where is the chair? It is between the table and the wall.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l4-block-08.mp3"
+            },
+            {
+              "id": "a1-u3-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez où sont trois objets dans votre chambre.",
+              "english": "Describe where three objects are in your bedroom.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u3-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u3-l4-ex-mc-01",
+                "a1-u3-l4-ex-mc-02",
+                "a1-u3-l4-ex-fb-01",
+                "a1-u3-l4-ex-wo-01",
+                "a1-u3-l4-ex-tr-01",
+                "a1-u3-l4-ex-dict-01",
+                "a1-u3-l4-ex-dialogue-01",
+                "a1-u3-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u3-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : où est ? sur, sous, dans, à côté de.",
+              "english": "Today: where is it? on, under, in, next to.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u3-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « sous ».",
+          "french": "Le chat est sous le lit.",
+          "options": [
+            "under",
+            "on",
+            "in",
+            "behind"
+          ],
+          "answer": "under",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Sous means under.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le chat est sous le lit.",
+          "options": [
+            "Le chat est sous le lit.",
+            "Le chat est sur le lit.",
+            "Le chat est devant la porte.",
+            "Le chat est dans le jardin."
+          ],
+          "answer": "Le chat est sous le lit.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear sous le lit.",
+          "audioFile": "media/audio/a1-u3-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u3-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct preposition.",
+          "french": "Les clés sont ___ le sac.",
+          "options": [
+            "dans",
+            "sur",
+            "sous",
+            "entre"
+          ],
+          "answer": "dans",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keys inside a bag use dans.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The lamp is on the table'.",
+          "french": null,
+          "options": null,
+          "answer": "La lampe est sur la table",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "lampe",
+            "est",
+            "sur",
+            "la",
+            "table"
+          ],
+          "explanation": "La lampe, est, sur la table.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le tapis est sous la table.",
+          "options": null,
+          "answer": "The rug is under the table.",
+          "acceptableAnswers": [
+            "The rug is under the table"
+          ],
+          "tokens": null,
+          "explanation": "Sous means under.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La lampe est sur la table.",
+          "acceptableAnswers": [
+            "La lampe est sur la table"
+          ],
+          "tokens": null,
+          "explanation": "The lamp is on the table.",
+          "audioFile": "media/audio/a1-u3-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u3-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the question that asks where the keys are.",
+          "french": "___ ? Elles sont sur la table.",
+          "options": [
+            "Où sont les clés",
+            "Qui est là",
+            "Comment ça va",
+            "Quelle heure est-il"
+          ],
+          "answer": "Où sont les clés",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The reply gives a place, so the question asks where the keys are in this informal context.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences locating objects in your room. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La lampe est sur la table, à côté du livre. Le tapis est sous la table.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use sur, sous, dans, à côté de or entre.",
+          "audioFile": null,
+          "checklist": [
+            "I named the objects.",
+            "I used a preposition.",
+            "I used il est or elle est.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u3-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La lampe est sur la table, à côté du livre. Le tapis est sous la table.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u3-l4-block-05"
+        },
+        {
+          "id": "a1-u3-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez où sont trois objets dans votre chambre.",
+          "englishGuidance": "Describe where three objects are in your bedroom.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l5",
+      "unitId": "a1-u3",
+      "title": "My room",
+      "topic": "Describing a room",
+      "summary": "Describe a room with adjectives and say what you like about it.",
+      "objectives": [
+        "Agree adjectives with nouns.",
+        "Use très and trop.",
+        "Describe your room in four sentences."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u3-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u3-l5-grammar-01",
+          "title": "Adjective agreement",
+          "explanation": "French adjectives agree with the noun. Add -e for a feminine singular noun and -s for a plural noun when the adjective follows the regular pattern.",
+          "examples": [
+            "un salon lumineux",
+            "une chambre lumineuse",
+            "des murs blancs"
+          ]
+        },
+        {
+          "id": "a1-u3-l5-grammar-02",
+          "title": "Très and trop",
+          "explanation": "Très means 'very'. Trop means 'too much' or 'too'. Use trop when something is excessive.",
+          "examples": [
+            "La chambre est très calme.",
+            "Le salon est trop sombre.",
+            "C'est trop petit pour moi."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u3-l5-vocab-v01",
+          "french": "confortable",
+          "english": "comfortable",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v01.mp3",
+          "exampleFrench": "Ma chambre est confortable.",
+          "exampleEnglish": "My bedroom is comfortable."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v02",
+          "french": "lumineux",
+          "english": "bright",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v02.mp3",
+          "exampleFrench": "Le salon est lumineux.",
+          "exampleEnglish": "The living room is bright."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v03",
+          "french": "sombre",
+          "english": "dark",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v03.mp3",
+          "exampleFrench": "Le couloir est sombre.",
+          "exampleEnglish": "The corridor is dark."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v04",
+          "french": "calme",
+          "english": "quiet",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v04.mp3",
+          "exampleFrench": "Ma chambre est calme.",
+          "exampleEnglish": "My bedroom is quiet."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v05",
+          "french": "bruyant",
+          "english": "noisy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v05.mp3",
+          "exampleFrench": "La rue est bruyante.",
+          "exampleEnglish": "The street is noisy."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v06",
+          "french": "propre",
+          "english": "clean",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v06.mp3",
+          "exampleFrench": "La cuisine est propre.",
+          "exampleEnglish": "The kitchen is clean."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v07",
+          "french": "sale",
+          "english": "dirty",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v07.mp3",
+          "exampleFrench": "Le sol est sale.",
+          "exampleEnglish": "The floor is dirty."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v08",
+          "french": "rangé",
+          "english": "tidy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v08.mp3",
+          "exampleFrench": "Mon bureau est rangé.",
+          "exampleEnglish": "My desk is tidy."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v09",
+          "french": "désordonné",
+          "english": "untidy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v09.mp3",
+          "exampleFrench": "La chambre est désordonnée.",
+          "exampleEnglish": "The bedroom is untidy."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v10",
+          "french": "ancien",
+          "english": "old; former",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v10.mp3",
+          "exampleFrench": "La maison est ancienne.",
+          "exampleEnglish": "The house is old."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v11",
+          "french": "moderne",
+          "english": "modern",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v11.mp3",
+          "exampleFrench": "L'appartement est moderne.",
+          "exampleEnglish": "The flat is modern."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v12",
+          "french": "personnel",
+          "english": "personal",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v12.mp3",
+          "exampleFrench": "C'est mon espace personnel.",
+          "exampleEnglish": "It is my personal space."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v13",
+          "french": "agréable",
+          "english": "pleasant",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v13.mp3",
+          "exampleFrench": "Le jardin est agréable.",
+          "exampleEnglish": "The garden is pleasant."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v14",
+          "french": "pratique",
+          "english": "practical",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v14.mp3",
+          "exampleFrench": "La cuisine est pratique.",
+          "exampleEnglish": "The kitchen is practical."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v15",
+          "french": "très",
+          "english": "very",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v15.mp3",
+          "exampleFrench": "La chambre est très petite.",
+          "exampleEnglish": "The bedroom is very small."
+        },
+        {
+          "id": "a1-u3-l5-vocab-v16",
+          "french": "trop",
+          "english": "too much; too",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l5-vocab-v16.mp3",
+          "exampleFrench": "Le salon est trop sombre.",
+          "exampleEnglish": "The living room is too dark."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u3-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Learn to describe a room.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u3-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : décrire ma chambre.",
+              "english": "Describe a room with adjectives.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u3-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Voici ma chambre.",
+              "english": "Here is my bedroom.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u3-l5-block-03",
+              "kind": "Explanation",
+              "title": "Adjective agreement",
+              "french": "un salon lumineux",
+              "english": "French adjectives agree with the noun. Add -e for a feminine singular noun and -s for a plural noun when the adjective follows the regular pattern.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l5-block-03.mp3"
+            },
+            {
+              "id": "a1-u3-l5-block-04",
+              "kind": "Explanation",
+              "title": "Très and trop",
+              "french": "La chambre est très calme.",
+              "english": "Très means 'very'. Trop means 'too much' or 'too'. Use trop when something is excessive.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l5-block-04.mp3"
+            },
+            {
+              "id": "a1-u3-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Ma chambre est petite mais confortable. Elle est très calme et lumineuse.",
+              "english": "My bedroom is small but comfortable. It is very quiet and bright.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u3-l5-block-06",
+              "kind": "Reading",
+              "title": "Ma chambre",
+              "french": "Ma chambre est petite mais confortable. Il y a un lit, une table et une chaise. La table est près de la fenêtre. Il y a une lampe sur la table et un tapis sous le lit. Mon bureau est à côté de l'armoire. Il y a beaucoup de livres, mais peu de place. Le mur est blanc et le sol est propre. Ma chambre est calme le matin. J'aime cet espace : c'est mon endroit personnel.",
+              "english": "My bedroom is small but comfortable. There is a bed, a table and a chair. The table is near the window. There is a lamp on the table and a rug under the bed. My desk is next to the wardrobe. There are a lot of books, but little space. The wall is white and the floor is clean. My bedroom is quiet in the morning. I like this space: it is my personal place.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l5-block-06.mp3"
+            },
+            {
+              "id": "a1-u3-l5-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Mon bureau est rangé, mais mon lit est trop près de la fenêtre.",
+              "english": "My desk is tidy, but my bed is too close to the window.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l5-block-07.mp3"
+            },
+            {
+              "id": "a1-u3-l5-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La cuisine est moderne et pratique. Le couloir est sombre et étroit.",
+              "english": "The kitchen is modern and practical. The corridor is dark and narrow.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l5-block-08.mp3"
+            },
+            {
+              "id": "a1-u3-l5-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez votre chambre en quatre phrases.",
+              "english": "Describe your bedroom in four sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l5-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u3-l5-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u3-l5-ex-mc-01",
+                "a1-u3-l5-ex-mc-02",
+                "a1-u3-l5-ex-fb-01",
+                "a1-u3-l5-ex-wo-01",
+                "a1-u3-l5-ex-tr-01",
+                "a1-u3-l5-ex-dict-01",
+                "a1-u3-l5-ex-read-01",
+                "a1-u3-l5-ex-read-02",
+                "a1-u3-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u3-l5-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les adjectifs, très et trop.",
+              "english": "Today: adjectives, very and too.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u3-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « confortable ».",
+          "french": "Ma chambre est confortable.",
+          "options": [
+            "comfortable",
+            "dark",
+            "noisy",
+            "dirty"
+          ],
+          "answer": "comfortable",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Confortable means comfortable.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Ma chambre est petite mais très calme.",
+          "options": [
+            "Ma chambre est petite mais très calme.",
+            "Ma chambre est grande et très bruyante.",
+            "Ma chambre est sombre et sale.",
+            "Ma chambre est moderne et pratique."
+          ],
+          "answer": "Ma chambre est petite mais très calme.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear petite and très calme.",
+          "audioFile": "media/audio/a1-u3-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u3-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct adjective form.",
+          "french": "La chambre est ___.",
+          "options": [
+            "lumineuse",
+            "lumineux",
+            "lumineuses",
+            "lumineuse(s)"
+          ],
+          "answer": "lumineuse",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Chambre is feminine singular, so use lumineuse.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The living room is too dark'.",
+          "french": null,
+          "options": null,
+          "answer": "Le salon est trop sombre",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "salon",
+            "est",
+            "trop",
+            "sombre"
+          ],
+          "explanation": "Le salon, est, trop sombre.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Ma chambre est très calme.",
+          "options": null,
+          "answer": "My bedroom is very quiet.",
+          "acceptableAnswers": [
+            "My bedroom is very quiet"
+          ],
+          "tokens": null,
+          "explanation": "Très means very.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Ma chambre est petite et confortable.",
+          "acceptableAnswers": [
+            "Ma chambre est petite et confortable"
+          ],
+          "tokens": null,
+          "explanation": "The bedroom is small and comfortable.",
+          "audioFile": "media/audio/a1-u3-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u3-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Why does the writer like the room?",
+          "french": "Ma chambre est petite mais confortable. Il y a un lit, une table et une chaise. La table est près de la fenêtre. Il y a une lampe sur la table et un tapis sous le lit. Mon bureau est à côté de l'armoire. Il y a beaucoup de livres, mais peu de place. Le mur est blanc et le sol est propre. Ma chambre est calme le matin. J'aime cet espace : c'est mon endroit personnel.",
+          "options": [
+            "It is personal and quiet",
+            "It is very big",
+            "It has a television",
+            "It is near the kitchen"
+          ],
+          "answer": "It is personal and quiet",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text says ma chambre est calme and c'est mon endroit personnel.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Where is the desk?",
+          "french": "Ma chambre est petite mais confortable. Il y a un lit, une table et une chaise. La table est près de la fenêtre. Il y a une lampe sur la table et un tapis sous le lit. Mon bureau est à côté de l'armoire. Il y a beaucoup de livres, mais peu de place. Le mur est blanc et le sol est propre. Ma chambre est calme le matin. J'aime cet espace : c'est mon endroit personnel.",
+          "options": [
+            "Next to the wardrobe",
+            "Under the bed",
+            "On the table",
+            "Behind the door"
+          ],
+          "answer": "Next to the wardrobe",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Mon bureau est à côté de l'armoire.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write five sentences describing your bedroom with adjectives. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Ma chambre est petite mais confortable. Elle est très calme et lumineuse.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use adjectives from this lesson and check feminine forms.",
+          "audioFile": null,
+          "checklist": [
+            "I described the size.",
+            "I used two adjectives.",
+            "I used très or trop.",
+            "I checked agreement."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u3-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Ma chambre est petite mais confortable. Elle est très calme et lumineuse.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u3-l5-block-05"
+        },
+        {
+          "id": "a1-u3-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez votre chambre en quatre phrases.",
+          "englishGuidance": "Describe your bedroom in four sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u3-l5-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Describe with a steady rhythm",
+          "french": "Ma chambre est petite, calme et lumineuse.",
+          "englishGuidance": "Say the description in groups and keep an even rhythm across the adjectives.",
+          "checklist": [
+            "Did I group the words?",
+            "Did I keep the rhythm?",
+            "Did I pronounce the adjectives clearly?"
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l6",
+      "unitId": "a1-u3",
+      "title": "Home review",
+      "topic": "Review and home routines",
+      "summary": "Review rooms, objects, prepositions and home verbs.",
+      "objectives": [
+        "Review il y a and prepositions.",
+        "Use home verbs.",
+        "Describe a home in a short text."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u3-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u3-l6-grammar-01",
+          "title": "Regular -er verbs",
+          "explanation": "Many French verbs end in -er. For je, drop -er and add -e: habiter becomes j'habite. For nous, add -ons: nous habitons.",
+          "examples": [
+            "J'habite ici.",
+            "Tu ranges la chambre.",
+            "Nous nettoyons la cuisine."
+          ]
+        },
+        {
+          "id": "a1-u3-l6-grammar-02",
+          "title": "Review: il y a and place",
+          "explanation": "Use il y a to say what exists, then add a place with dans, sur, sous, à côté de or entre.",
+          "examples": [
+            "Il y a une table dans la cuisine.",
+            "Le tapis est sous la table.",
+            "Les clés sont entre le sac et la lampe."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u3-l6-vocab-v01",
+          "french": "habiter",
+          "english": "to live",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v01.mp3",
+          "exampleFrench": "J'habite dans un appartement.",
+          "exampleEnglish": "I live in a flat."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v02",
+          "french": "ranger",
+          "english": "to tidy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v02.mp3",
+          "exampleFrench": "Je range ma chambre.",
+          "exampleEnglish": "I tidy my bedroom."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v03",
+          "french": "nettoyer",
+          "english": "to clean",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v03.mp3",
+          "exampleFrench": "Nous nettoyons la cuisine.",
+          "exampleEnglish": "We clean the kitchen."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v04",
+          "french": "décorer",
+          "english": "to decorate",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v04.mp3",
+          "exampleFrench": "Elle décore le salon.",
+          "exampleEnglish": "She decorates the living room."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v05",
+          "french": "réparer",
+          "english": "to repair",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v05.mp3",
+          "exampleFrench": "Il répare la porte.",
+          "exampleEnglish": "He repairs the door."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v06",
+          "french": "inviter",
+          "english": "to invite",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v06.mp3",
+          "exampleFrench": "J'invite mes amis.",
+          "exampleEnglish": "I invite my friends."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v07",
+          "french": "partager",
+          "english": "to share",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v07.mp3",
+          "exampleFrench": "Nous partageons la cuisine.",
+          "exampleEnglish": "We share the kitchen."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v08",
+          "french": "déménager",
+          "english": "to move house",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v08.mp3",
+          "exampleFrench": "Ils déménagent en mai.",
+          "exampleEnglish": "They move house in May."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v09",
+          "french": "louer",
+          "english": "to rent",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v09.mp3",
+          "exampleFrench": "Nous louons un appartement.",
+          "exampleEnglish": "We rent a flat."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v10",
+          "french": "acheter",
+          "english": "to buy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v10.mp3",
+          "exampleFrench": "Elle achète une table.",
+          "exampleEnglish": "She buys a table."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v11",
+          "french": "loyer",
+          "english": "rent",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v11.mp3",
+          "exampleFrench": "Le loyer est raisonnable.",
+          "exampleEnglish": "The rent is reasonable."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v12",
+          "french": "propriétaire",
+          "english": "landlord; owner",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v12.mp3",
+          "exampleFrench": "Le propriétaire est gentil.",
+          "exampleEnglish": "The landlord is kind."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v13",
+          "french": "locataire",
+          "english": "tenant",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v13.mp3",
+          "exampleFrench": "Le locataire a les clés.",
+          "exampleEnglish": "The tenant has the keys."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v14",
+          "french": "déménagement",
+          "english": "move (house move)",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v14.mp3",
+          "exampleFrench": "Le déménagement est demain.",
+          "exampleEnglish": "The move is tomorrow."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v15",
+          "french": "voisin",
+          "english": "neighbour",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v15.mp3",
+          "exampleFrench": "Mon voisin est calme.",
+          "exampleEnglish": "My neighbour is quiet."
+        },
+        {
+          "id": "a1-u3-l6-vocab-v16",
+          "french": "quartier",
+          "english": "neighbourhood",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u3-l6-vocab-v16.mp3",
+          "exampleFrench": "Le quartier est agréable.",
+          "exampleEnglish": "The neighbourhood is pleasant."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u3-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Review the unit and connect home to routines.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u3-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : réviser la maison.",
+              "english": "Review the home unit and describe a home.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u3-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Bienvenue dans mon quartier.",
+              "english": "Welcome to my neighbourhood.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u3-l6-block-03",
+              "kind": "Explanation",
+              "title": "Regular -er verbs",
+              "french": "J'habite ici.",
+              "english": "Many French verbs end in -er. For je, drop -er and add -e: habiter becomes j'habite. For nous, add -ons: nous habitons.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l6-block-03.mp3"
+            },
+            {
+              "id": "a1-u3-l6-block-04",
+              "kind": "Explanation",
+              "title": "Review: il y a and place",
+              "french": "Il y a une table dans la cuisine.",
+              "english": "Use il y a to say what exists, then add a place with dans, sur, sous, à côté de or entre.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l6-block-04.mp3"
+            },
+            {
+              "id": "a1-u3-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "J'habite dans un appartement au centre. Il y a deux chambres et une cuisine moderne. Je range ma chambre le samedi.",
+              "english": "I live in a flat in the centre. There are two bedrooms and a modern kitchen. I tidy my bedroom on Saturdays.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u3-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Nous louons un appartement. Le loyer est raisonnable et le quartier est agréable.",
+              "english": "We rent a flat. The rent is reasonable and the neighbourhood is pleasant.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l6-block-06.mp3"
+            },
+            {
+              "id": "a1-u3-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je nettoie la cuisine, je range le salon et j'invite mes amis.",
+              "english": "I clean the kitchen, I tidy the living room and I invite my friends.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l6-block-07.mp3"
+            },
+            {
+              "id": "a1-u3-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez votre maison et une routine.",
+              "english": "Describe your home and one routine.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u3-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u3-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u3-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u3-l6-ex-mc-01",
+                "a1-u3-l6-ex-mc-02",
+                "a1-u3-l6-ex-fb-01",
+                "a1-u3-l6-ex-wo-01",
+                "a1-u3-l6-ex-tr-01",
+                "a1-u3-l6-ex-dict-01",
+                "a1-u3-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u3-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : révision de la maison.",
+              "english": "Today: home review.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u3-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « loyer ».",
+          "french": "Le loyer est raisonnable.",
+          "options": [
+            "rent",
+            "landlord",
+            "tenant",
+            "move"
+          ],
+          "answer": "rent",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le loyer means rent.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Nous louons un appartement dans un quartier agréable.",
+          "options": [
+            "Nous louons un appartement dans un quartier agréable.",
+            "Nous achetons une maison dans un quartier calme.",
+            "Nous rangeons l'appartement le samedi.",
+            "Nous invitons nos voisins dimanche."
+          ],
+          "answer": "Nous louons un appartement dans un quartier agréable.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear louons, appartement and quartier agréable.",
+          "audioFile": "media/audio/a1-u3-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u3-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct -er verb form.",
+          "french": "J'___ dans un appartement.",
+          "options": [
+            "habite",
+            "habites",
+            "habiteons",
+            "habiter"
+          ],
+          "answer": "habite",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "For je, habiter becomes habite.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I tidy my bedroom'.",
+          "french": null,
+          "options": null,
+          "answer": "Je range ma chambre",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "range",
+            "ma",
+            "chambre"
+          ],
+          "explanation": "Je range, then ma chambre.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le quartier est agréable.",
+          "options": null,
+          "answer": "The neighbourhood is pleasant.",
+          "acceptableAnswers": [
+            "The neighbourhood is pleasant",
+            "The neighborhood is pleasant"
+          ],
+          "tokens": null,
+          "explanation": "Le quartier means the neighbourhood.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u3-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'habite dans un appartement au centre.",
+          "acceptableAnswers": [
+            "J'habite dans un appartement au centre"
+          ],
+          "tokens": null,
+          "explanation": "I live in a flat in the centre.",
+          "audioFile": "media/audio/a1-u3-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u3-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short text about your home, one room and one routine. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'habite dans un appartement au centre. Il y a deux chambres et une cuisine moderne. Je range ma chambre le samedi.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Combine home vocabulary, il y a and a routine verb.",
+          "audioFile": null,
+          "checklist": [
+            "I described my home.",
+            "I named one room.",
+            "I used a home verb.",
+            "I checked articles and spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u3-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "J'habite dans un appartement au centre. Il y a deux chambres et une cuisine moderne. Je range ma chambre le samedi.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u3-l6-block-05"
+        },
+        {
+          "id": "a1-u3-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez votre maison et une routine.",
+          "englishGuidance": "Describe your home and one routine.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "a1-u3-can-01",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Listening",
+        "Recognition"
+      ],
+      "text": "Understand a short description of rooms in a home.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u3-can-02",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Grammar",
+        "Production"
+      ],
+      "text": "Say what there is in a home with il y a.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u3-can-03",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Recognition",
+        "Meaning"
+      ],
+      "text": "Recognise common furniture and everyday objects.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u3-can-04",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Meaning",
+        "Production"
+      ],
+      "text": "Ask and say where an object is.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u3-can-05",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe a room in writing with adjectives.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u3-can-06",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe a home and a routine in a short spoken exchange.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "a1-u3-edge-01",
+      "fromId": "a1-u3-l1",
+      "toId": "a1-u3-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u3-edge-02",
+      "fromId": "a1-u3-l2",
+      "toId": "a1-u3-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u3-edge-03",
+      "fromId": "a1-u3-l3",
+      "toId": "a1-u3-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u3-edge-04",
+      "fromId": "a1-u3-l4",
+      "toId": "a1-u3-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u3-edge-05",
+      "fromId": "a1-u3-l5",
+      "toId": "a1-u3-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u3-edge-06",
+      "fromId": "a1-u3-l6",
+      "toId": "a1-u3-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u3-edge-07",
+      "fromId": "a1-u3-in-01-check-01",
+      "toId": "a1-u3-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u3-edge-08",
+      "fromId": "a1-u3-in-02-check-01",
+      "toId": "a1-u3-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u3-edge-09",
+      "fromId": "a1-u3-in-03-check-01",
+      "toId": "a1-u3-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u3-edge-10",
+      "fromId": "a1-u3-in-04-check-01",
+      "toId": "a1-u3-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u3-edge-11",
+      "fromId": "a1-u3-in-05-check-01",
+      "toId": "a1-u3-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u3-edge-12",
+      "fromId": "a1-u3-in-06-check-01",
+      "toId": "a1-u3-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u3-edge-13",
+      "fromId": "a1-u3-task-01",
+      "toId": "a1-u3-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u3-edge-14",
+      "fromId": "a1-u3-l2-ex-fb-01",
+      "toId": "a1-u3-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "a1-u3-edge-15",
+      "fromId": "a1-u3-l2-ex-writ-01",
+      "toId": "a1-u3-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u3-edge-16",
+      "fromId": "a1-u3-l4-ex-writ-01",
+      "toId": "a1-u3-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u3-edge-17",
+      "fromId": "a1-u3-l5-ex-writ-01",
+      "toId": "a1-u3-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u3-edge-18",
+      "fromId": "a1-u3-l6-ex-writ-01",
+      "toId": "a1-u3-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "a1-u3-in-01",
+      "lessonId": "a1-u3-l1",
+      "title": "Mon appartement",
+      "mode": "Reading",
+      "french": "J'habite dans un appartement. Il y a un salon, une cuisine et une chambre. La cuisine est petite. Le salon est clair.",
+      "english": "I live in a flat. There is a living room, a kitchen and a bedroom. The kitchen is small. The living room is bright.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u3-l1-vocab-v01",
+        "a1-u3-l1-vocab-v02",
+        "a1-u3-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u3-l1-grammar-01",
+        "a1-u3-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u3-can-01"
+      ],
+      "checks": [
+        {
+          "id": "a1-u3-in-01-check-01",
+          "prompt": "How many bedrooms are there?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "None"
+          ],
+          "answer": "One",
+          "explanation": "The text says une chambre.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u3-in-01-check-02",
+          "prompt": "Which room is bright?",
+          "options": [
+            "The living room",
+            "The kitchen",
+            "The bedroom",
+            "The bathroom"
+          ],
+          "answer": "The living room",
+          "explanation": "Le salon est clair.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Tell a partner which rooms are in the flat.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u3-in-02",
+      "lessonId": "a1-u3-l2",
+      "title": "Le salon",
+      "mode": "Reading",
+      "french": "Dans mon salon, il y a un canapé, une table et deux chaises. Il y a beaucoup de lumière. Il n'y a pas de télévision.",
+      "english": "In my living room, there is a sofa, a table and two chairs. There is a lot of light. There is no television.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u3-l2-vocab-v01",
+        "a1-u3-l2-vocab-v02",
+        "a1-u3-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u3-l2-grammar-01",
+        "a1-u3-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u3-can-02"
+      ],
+      "checks": [
+        {
+          "id": "a1-u3-in-02-check-01",
+          "prompt": "How many chairs are there?",
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "None"
+          ],
+          "answer": "Two",
+          "explanation": "The text says deux chaises.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u3-in-02-check-02",
+          "prompt": "What is missing?",
+          "options": [
+            "A television",
+            "A sofa",
+            "A table",
+            "Light"
+          ],
+          "answer": "A television",
+          "explanation": "Il n'y a pas de télévision.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Describe the living room to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u3-in-03",
+      "lessonId": "a1-u3-l3",
+      "title": "Dans la cuisine",
+      "mode": "Listening",
+      "french": "Dans la cuisine, il y a un réfrigérateur et un four. Les assiettes sont sur la table. Il y a aussi une casserole.",
+      "english": "In the kitchen, there is a fridge and an oven. The plates are on the table. There is also a saucepan.",
+      "audioFile": "media/audio/a1-u3-in-03.mp3",
+      "vocabularyIds": [
+        "a1-u3-l3-vocab-v01",
+        "a1-u3-l3-vocab-v02",
+        "a1-u3-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u3-l3-grammar-01",
+        "a1-u3-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u3-can-03"
+      ],
+      "checks": [
+        {
+          "id": "a1-u3-in-03-check-01",
+          "prompt": "What is on the table?",
+          "options": [
+            "The plates",
+            "The fridge",
+            "The oven",
+            "The broom"
+          ],
+          "answer": "The plates",
+          "explanation": "Les assiettes sont sur la table.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u3-in-03-check-02",
+          "prompt": "Which object is also mentioned?",
+          "options": [
+            "A saucepan",
+            "A shower",
+            "A pillow",
+            "A basket"
+          ],
+          "answer": "A saucepan",
+          "explanation": "The text mentions une casserole.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "List the objects you heard.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u3-in-04",
+      "lessonId": "a1-u3-l4",
+      "title": "Ma chambre",
+      "mode": "Reading",
+      "french": "Dans ma chambre, le lit est à côté de la fenêtre. La lampe est sur la table. Le tapis est sous le lit. Mon sac est entre la chaise et l'armoire.",
+      "english": "In my bedroom, the bed is next to the window. The lamp is on the table. The rug is under the bed. My bag is between the chair and the wardrobe.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u3-l4-vocab-v01",
+        "a1-u3-l4-vocab-v02",
+        "a1-u3-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u3-l4-grammar-01",
+        "a1-u3-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u3-can-04"
+      ],
+      "checks": [
+        {
+          "id": "a1-u3-in-04-check-01",
+          "prompt": "Where is the lamp?",
+          "options": [
+            "On the table",
+            "Under the bed",
+            "Next to the window",
+            "Behind the door"
+          ],
+          "answer": "On the table",
+          "explanation": "La lampe est sur la table.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u3-in-04-check-02",
+          "prompt": "Where is the bag?",
+          "options": [
+            "Between the chair and the wardrobe",
+            "Under the bed",
+            "On the table",
+            "Next to the window"
+          ],
+          "answer": "Between the chair and the wardrobe",
+          "explanation": "Mon sac est entre la chaise et l'armoire.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Describe the room to a partner without looking.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u3-in-05",
+      "lessonId": "a1-u3-l5",
+      "title": "Ma chambre",
+      "mode": "Reading",
+      "french": "Ma chambre est petite mais confortable. Le mur est blanc et le sol est propre. J'aime ma chambre parce qu'elle est calme.",
+      "english": "My bedroom is small but comfortable. The wall is white and the floor is clean. I like my bedroom because it is quiet.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u3-l5-vocab-v01",
+        "a1-u3-l5-vocab-v02",
+        "a1-u3-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u3-l5-grammar-01",
+        "a1-u3-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u3-can-05"
+      ],
+      "checks": [
+        {
+          "id": "a1-u3-in-05-check-01",
+          "prompt": "How is the bedroom?",
+          "options": [
+            "Small but comfortable",
+            "Big and noisy",
+            "Dark and dirty",
+            "Modern but cold"
+          ],
+          "answer": "Small but comfortable",
+          "explanation": "The text says petite mais confortable.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u3-in-05-check-02",
+          "prompt": "Why does the writer like it?",
+          "options": [
+            "Because it is quiet",
+            "Because it is big",
+            "Because it is near the kitchen",
+            "Because it has a garden"
+          ],
+          "answer": "Because it is quiet",
+          "explanation": "Elle est calme.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Describe your own room in three sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u3-in-06",
+      "lessonId": "a1-u3-l6",
+      "title": "Notre appartement",
+      "mode": "Reading",
+      "french": "Nous louons un appartement au centre. Il y a un salon, une cuisine et deux chambres. Le loyer est raisonnable. Le quartier est agréable. Le samedi, nous nettoyons la cuisine et nous rangeons le salon.",
+      "english": "We rent a flat in the centre. There is a living room, a kitchen and two bedrooms. The rent is reasonable. The neighbourhood is pleasant. On Saturdays, we clean the kitchen and tidy the living room.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u3-l6-vocab-v01",
+        "a1-u3-l6-vocab-v02",
+        "a1-u3-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u3-l6-grammar-01",
+        "a1-u3-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u3-can-06"
+      ],
+      "checks": [
+        {
+          "id": "a1-u3-in-06-check-01",
+          "prompt": "How many bedrooms are there?",
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "None"
+          ],
+          "answer": "Two",
+          "explanation": "The text says deux chambres.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u3-in-06-check-02",
+          "prompt": "What do they do on Saturdays?",
+          "options": [
+            "Clean and tidy",
+            "Move house",
+            "Buy furniture",
+            "Visit the landlord"
+          ],
+          "answer": "Clean and tidy",
+          "explanation": "Nous nettoyons la cuisine et nous rangeons le salon.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Summarise the home and routine to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "a1-u3-task-01",
+      "lessonId": "a1-u3-l6",
+      "title": "Describe your room",
+      "scenarioEnglish": "A language partner asks about your home. Write a short description of your room and one routine.",
+      "inputIds": [
+        "a1-u3-in-05",
+        "a1-u3-in-06"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Décrivez votre chambre en cinq phrases : les meubles, où ils sont et ce que vous aimez. Ajoutez une routine.",
+      "modelText": "Ma chambre est petite mais confortable. Il y a un lit, une table et une lampe. La lampe est sur la table, à côté du lit. Le tapis est sous le lit. J'aime ma chambre parce qu'elle est calme. Le samedi, je range ma chambre.",
+      "rubric": [
+        {
+          "id": "a1-u3-task-01-rub-01",
+          "text": "The text names at least three objects.",
+          "guidance": "Check for room and furniture words."
+        },
+        {
+          "id": "a1-u3-task-01-rub-02",
+          "text": "The text says where the objects are.",
+          "guidance": "Look for sur, sous, dans, à côté de or entre."
+        },
+        {
+          "id": "a1-u3-task-01-rub-03",
+          "text": "The text includes one routine.",
+          "guidance": "Check for a verb such as ranger or nettoyer."
+        },
+        {
+          "id": "a1-u3-task-01-rub-04",
+          "text": "The description is clear and checked.",
+          "guidance": "Read it aloud and check articles."
+        }
+      ],
+      "canDoIds": [
+        "a1-u3-can-06"
+      ],
+      "reflectionPrompt": "Which object was hardest to describe, and why?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "a1-u3-spiral-01",
+      "fromLessonId": "a1-u3-l2",
+      "toLessonId": "a1-u2-l2",
+      "itemIds": [
+        "a1-u2-l2-ex-mc-01"
+      ],
+      "note": "Reuse possessive forms while describing a home."
+    },
+    {
+      "id": "a1-u3-spiral-02",
+      "fromLessonId": "a1-u3-l6",
+      "toLessonId": "a1-u1-l1",
+      "itemIds": [
+        "a1-u1-l1-ex-mc-01"
+      ],
+      "note": "Recycle greeting and introduction language in a home visit."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "a1-u3-cumcheck-01",
+    "title": "Home and objects cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "a1-u3-l1-ex-mc-01",
+      "a1-u3-l1-ex-mc-02",
+      "a1-u3-l1-ex-fb-01",
+      "a1-u3-l1-ex-wo-01",
+      "a1-u3-l1-ex-tr-01",
+      "a1-u3-l1-ex-dict-01",
+      "a1-u3-l2-ex-mc-01",
+      "a1-u3-l2-ex-mc-02",
+      "a1-u3-l2-ex-fb-01",
+      "a1-u3-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "a1-u3-can-01",
+      "a1-u3-can-02",
+      "a1-u3-can-03",
+      "a1-u3-can-04",
+      "a1-u3-can-05",
+      "a1-u3-can-06"
+    ]
+  }
+}

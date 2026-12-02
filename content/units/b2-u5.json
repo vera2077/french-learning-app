@@ -1,0 +1,3727 @@
+{
+  "id": "b2-u5",
+  "title": "Politics, law and justice",
+  "description": "Institutions, rights and public argument at B2.",
+  "canDo": [
+    "Understand how a bill becomes law in France.",
+    "Follow the main positions in a structured debate.",
+    "Explain rights, duties and remedies with modal nuance.",
+    "Take part in a debate by conceding and reformulating.",
+    "Write an open letter with a precise, measured request.",
+    "Summarise a policy issue and recommend a priority."
+  ],
+  "lessons": [
+    {
+      "id": "b2-u5-l1",
+      "unitId": "b2-u5",
+      "title": "Institutions",
+      "topic": "How institutions make law",
+      "summary": "Identify the main institutions and their roles in a bill's journey.",
+      "objectives": [
+        "Name the main institutions.",
+        "Order the stages of a bill.",
+        "Use the passive to describe procedure."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u5-l1-grammar-01",
+          "title": "Institutional roles",
+          "explanation": "Use the present tense to describe permanent roles and the passive to focus on the text rather than the actor.",
+          "examples": [
+            "Le Parlement vote la loi.",
+            "La loi est votée par le Parlement.",
+            "Le texte est examiné en commission."
+          ]
+        },
+        {
+          "id": "b2-u5-l1-grammar-02",
+          "title": "Sequencing a procedure",
+          "explanation": "Use d'abord, ensuite, puis and enfin to order institutional stages.",
+          "examples": [
+            "D'abord, le texte est déposé.",
+            "Ensuite, il est examiné en commission.",
+            "Enfin, la loi est promulguée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u5-l1-vocab-v01",
+          "french": "institution",
+          "english": "institution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v01.mp3",
+          "exampleFrench": "Cette institution garantit l'égalité devant la loi.",
+          "exampleEnglish": "This institution guarantees equality before the law."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v02",
+          "french": "assemblée",
+          "english": "assembly",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v02.mp3",
+          "exampleFrench": "L'assemblée débat du projet de loi.",
+          "exampleEnglish": "The assembly debates the bill."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v03",
+          "french": "gouvernement",
+          "english": "government",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v03.mp3",
+          "exampleFrench": "Le gouvernement présente ses priorités.",
+          "exampleEnglish": "The government presents its priorities."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v04",
+          "french": "ministre",
+          "english": "minister",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v04.mp3",
+          "exampleFrench": "La ministre répond aux questions.",
+          "exampleEnglish": "The minister answers questions."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v05",
+          "french": "député",
+          "english": "deputy",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v05.mp3",
+          "exampleFrench": "Le député représente sa circonscription.",
+          "exampleEnglish": "The deputy represents his constituency."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v06",
+          "french": "sénat",
+          "english": "senate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v06.mp3",
+          "exampleFrench": "Le Sénat examine le texte.",
+          "exampleEnglish": "The Senate examines the text."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v07",
+          "french": "tribunal",
+          "english": "court",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v07.mp3",
+          "exampleFrench": "Le tribunal rendra sa décision demain.",
+          "exampleEnglish": "The court will give its decision tomorrow."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v08",
+          "french": "loi",
+          "english": "law",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v08.mp3",
+          "exampleFrench": "La loi protège les citoyens.",
+          "exampleEnglish": "The law protects citizens."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v09",
+          "french": "citoyen",
+          "english": "citizen",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v09.mp3",
+          "exampleFrench": "Chaque citoyen peut voter.",
+          "exampleEnglish": "Every citizen can vote."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v10",
+          "french": "élection",
+          "english": "election",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v10.mp3",
+          "exampleFrench": "L'élection a lieu au printemps.",
+          "exampleEnglish": "The election takes place in spring."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v11",
+          "french": "scrutin",
+          "english": "ballot",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v11.mp3",
+          "exampleFrench": "Le scrutin est secret.",
+          "exampleEnglish": "The ballot is secret."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v12",
+          "french": "pouvoir",
+          "english": "power",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v12.mp3",
+          "exampleFrench": "Le pouvoir législatif vote les lois.",
+          "exampleEnglish": "Legislative power votes on laws."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v13",
+          "french": "opposition",
+          "english": "opposition",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v13.mp3",
+          "exampleFrench": "L'opposition critique le budget.",
+          "exampleEnglish": "The opposition criticises the budget."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v14",
+          "french": "réforme",
+          "english": "reform",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v14.mp3",
+          "exampleFrench": "La réforme vise à simplifier les démarches.",
+          "exampleEnglish": "The reform aims to simplify procedures."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v15",
+          "french": "débat",
+          "english": "debate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v15.mp3",
+          "exampleFrench": "Le débat porte sur la fiscalité.",
+          "exampleEnglish": "The debate concerns taxation."
+        },
+        {
+          "id": "b2-u5-l1-vocab-v16",
+          "french": "décision",
+          "english": "decision",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l1-vocab-v16.mp3",
+          "exampleFrench": "La décision sera publiée demain.",
+          "exampleEnglish": "The decision will be published tomorrow."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u5-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet institutional vocabulary and the passive.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u5-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Identifier les institutions qui participent à l'élaboration de la loi.",
+              "english": "Identify the institutions involved in making law.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u5-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelles institutions connaissez-vous ?",
+              "english": "Which institutions do you know?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u5-l1-block-03",
+              "kind": "Explanation",
+              "title": "Institutional roles",
+              "french": "Le Parlement vote la loi.",
+              "english": "Use the present tense to describe permanent roles and the passive to focus on the text rather than the actor.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l1-block-03.mp3"
+            },
+            {
+              "id": "b2-u5-l1-block-04",
+              "kind": "Explanation",
+              "title": "Sequencing a procedure",
+              "french": "D'abord, le texte est déposé.",
+              "english": "Use d'abord, ensuite, puis and enfin to order institutional stages.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l1-block-04.mp3"
+            },
+            {
+              "id": "b2-u5-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le projet de loi est examiné par la commission, puis débattu à l'Assemblée.",
+              "english": "The bill is examined by the committee, then debated in the Assembly.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u5-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le Sénat examine le texte avant le vote.",
+              "english": "The Senate examines the text before the vote.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l1-block-06.mp3"
+            },
+            {
+              "id": "b2-u5-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le Sénat examine le texte avant le vote.",
+              "english": "The Senate examines the text before the vote.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l1-block-07.mp3"
+            },
+            {
+              "id": "b2-u5-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez en trois phrases comment un texte devient loi.",
+              "english": "Explain in three sentences how a text becomes law.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u5-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u5-l1-ex-mc-01",
+                "b2-u5-l1-ex-mc-02",
+                "b2-u5-l1-ex-fb-01",
+                "b2-u5-l1-ex-wo-01",
+                "b2-u5-l1-ex-tr-01",
+                "b2-u5-l1-ex-dict-01",
+                "b2-u5-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u5-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les institutions et les étapes de la loi.",
+              "english": "Today: institutions and the stages of a law.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u5-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « assemblée ».",
+          "french": "Le projet de loi est examiné par la commission, puis débattu à l'Assemblée.",
+          "options": [
+            "assembly",
+            "court",
+            "minister",
+            "election"
+          ],
+          "answer": "assembly",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une assemblée is an assembly.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le Sénat examine le texte avant le vote.",
+          "options": [
+            "L'assemblée débat du projet de loi.",
+            "Le tribunal rend sa décision.",
+            "Le gouvernement présente le budget.",
+            "Les citoyens votent au printemps.",
+            "Le Sénat examine le texte avant le vote."
+          ],
+          "answer": "Le Sénat examine le texte avant le vote.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear assemblée and projet de loi.",
+          "audioFile": "media/audio/b2-u5-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u5-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct passive form.",
+          "french": "La loi ___ par le Parlement.",
+          "options": [
+            "est votée",
+            "vote",
+            "a voté",
+            "votera"
+          ],
+          "answer": "est votée",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Passive: être + past participle; la loi is feminine.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The law is examined by the court'.",
+          "french": null,
+          "options": null,
+          "answer": "La loi est examinée par le tribunal",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "loi",
+            "est",
+            "examinée",
+            "par",
+            "le",
+            "tribunal"
+          ],
+          "explanation": "Passive construction: est examinée par.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le gouvernement est critiqué par l'opposition.",
+          "options": null,
+          "answer": "The government is criticised by the opposition.",
+          "acceptableAnswers": [
+            "The government is criticised by the opposition"
+          ],
+          "tokens": null,
+          "explanation": "Passive with par.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le Sénat examine le texte avant le vote.",
+          "acceptableAnswers": [
+            "Le Sénat examine le texte avant le vote"
+          ],
+          "tokens": null,
+          "explanation": "The Senate examines the text before the vote.",
+          "audioFile": "media/audio/b2-u5-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u5-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short neutral paragraph explaining how a bill becomes law. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le projet de loi est examiné par la commission, puis débattu à l'Assemblée.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the passive and stage markers.",
+          "audioFile": null,
+          "checklist": [
+            "I used the passive once.",
+            "I named two institutions.",
+            "I ordered the stages.",
+            "I checked agreements."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u5-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le projet de loi est examiné par la commission, puis débattu à l'Assemblée.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u5-l1-block-05"
+        },
+        {
+          "id": "b2-u5-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez en trois phrases comment un texte devient loi.",
+          "englishGuidance": "Explain in three sentences how a text becomes law.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l2",
+      "unitId": "b2-u5",
+      "title": "Rights",
+      "topic": "Rights, duties and remedies",
+      "summary": "Distinguish rights, duties and remedies and use modal nuance.",
+      "objectives": [
+        "Name rights and duties.",
+        "Use devoir, pouvoir and devoir au conditionnel.",
+        "Explain a remedy."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u5-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u5-l2-grammar-01",
+          "title": "Modal nuance",
+          "explanation": "Devoir expresses obligation, pouvoir permission or possibility, and the conditional softens a demand.",
+          "examples": [
+            "Les citoyens doivent respecter la loi.",
+            "Ils peuvent déposer un recours.",
+            "Vous devriez demander conseil."
+          ]
+        },
+        {
+          "id": "b2-u5-l2-grammar-02",
+          "title": "Right to + infinitive",
+          "explanation": "Use avoir le droit de + infinitive and être autorisé à + infinitive.",
+          "examples": [
+            "Elle a le droit de consulter un avocat.",
+            "Il est autorisé à rester."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u5-l2-vocab-v01",
+          "french": "droit",
+          "english": "right",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v01.mp3",
+          "exampleFrench": "Le droit de vote est fondamental.",
+          "exampleEnglish": "The right to vote is fundamental."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v02",
+          "french": "devoir",
+          "english": "duty",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v02.mp3",
+          "exampleFrench": "Le devoir de réserve s'applique aux fonctionnaires.",
+          "exampleEnglish": "The duty of discretion applies to civil servants."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v03",
+          "french": "liberté",
+          "english": "freedom",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v03.mp3",
+          "exampleFrench": "La liberté d'expression a des limites.",
+          "exampleEnglish": "Freedom of expression has limits."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v04",
+          "french": "égalité",
+          "english": "equality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v04.mp3",
+          "exampleFrench": "L'égalité devant la loi est garantie.",
+          "exampleEnglish": "Equality before the law is guaranteed."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v05",
+          "french": "justice",
+          "english": "justice",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v05.mp3",
+          "exampleFrench": "La justice doit être accessible.",
+          "exampleEnglish": "Justice must be accessible."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v06",
+          "french": "protection",
+          "english": "protection",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v06.mp3",
+          "exampleFrench": "La protection des données est essentielle.",
+          "exampleEnglish": "Data protection is essential."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v07",
+          "french": "obligation",
+          "english": "obligation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v07.mp3",
+          "exampleFrench": "Cette obligation figure dans le contrat.",
+          "exampleEnglish": "This obligation appears in the contract."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v08",
+          "french": "interdit",
+          "english": "forbidden",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v08.mp3",
+          "exampleFrench": "Il est interdit de fumer ici.",
+          "exampleEnglish": "Smoking is forbidden here."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v09",
+          "french": "autorisé",
+          "english": "authorised",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v09.mp3",
+          "exampleFrench": "Le port du badge est autorisé.",
+          "exampleEnglish": "Wearing the badge is authorised."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v10",
+          "french": "permis",
+          "english": "permitted",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v10.mp3",
+          "exampleFrench": "Le stationnement est permis le dimanche.",
+          "exampleEnglish": "Parking is permitted on Sundays."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v11",
+          "french": "recours",
+          "english": "appeal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v11.mp3",
+          "exampleFrench": "Un recours est possible sous deux mois.",
+          "exampleEnglish": "An appeal is possible within two months."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v12",
+          "french": "plainte",
+          "english": "complaint",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v12.mp3",
+          "exampleFrench": "Elle a déposé une plainte.",
+          "exampleEnglish": "She filed a complaint."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v13",
+          "french": "avocat",
+          "english": "lawyer",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v13.mp3",
+          "exampleFrench": "L'avocat conseille son client.",
+          "exampleEnglish": "The lawyer advises his client."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v14",
+          "french": "preuve",
+          "english": "evidence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v14.mp3",
+          "exampleFrench": "La preuve doit être recevable.",
+          "exampleEnglish": "The evidence must be admissible."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v15",
+          "french": "témoin",
+          "english": "witness",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v15.mp3",
+          "exampleFrench": "Le témoin a été entendu.",
+          "exampleEnglish": "The witness was heard."
+        },
+        {
+          "id": "b2-u5-l2-vocab-v16",
+          "french": "sanction",
+          "english": "penalty",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l2-vocab-v16.mp3",
+          "exampleFrench": "La sanction doit être proportionnée.",
+          "exampleEnglish": "The penalty must be proportionate."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u5-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Use modal nuance to discuss rights.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u5-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Distinguer droits, devoirs et recours.",
+              "english": "Distinguish rights, duties and remedies.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u5-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quels droits connaissez-vous ?",
+              "english": "Which rights do you know?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u5-l2-block-03",
+              "kind": "Explanation",
+              "title": "Modal nuance",
+              "french": "Les citoyens doivent respecter la loi.",
+              "english": "Devoir expresses obligation, pouvoir permission or possibility, and the conditional softens a demand.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l2-block-03.mp3"
+            },
+            {
+              "id": "b2-u5-l2-block-04",
+              "kind": "Explanation",
+              "title": "Right to + infinitive",
+              "french": "Elle a le droit de consulter un avocat.",
+              "english": "Use avoir le droit de + infinitive and être autorisé à + infinitive.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l2-block-04.mp3"
+            },
+            {
+              "id": "b2-u5-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Toute personne a le droit de déposer une plainte et d'être entendue.",
+              "english": "Everyone has the right to file a complaint and be heard.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u5-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La sanction doit rester proportionnée.",
+              "english": "The penalty must remain proportionate.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l2-block-06.mp3"
+            },
+            {
+              "id": "b2-u5-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La sanction doit rester proportionnée.",
+              "english": "The penalty must remain proportionate.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l2-block-07.mp3"
+            },
+            {
+              "id": "b2-u5-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Rédigez deux droits et deux devoirs pour une charte de classe.",
+              "english": "Write two rights and two duties for a class charter.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u5-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u5-l2-ex-mc-01",
+                "b2-u5-l2-ex-mc-02",
+                "b2-u5-l2-ex-fb-01",
+                "b2-u5-l2-ex-wo-01",
+                "b2-u5-l2-ex-tr-01",
+                "b2-u5-l2-ex-dict-01",
+                "b2-u5-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u5-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : droits, devoirs et recours.",
+              "english": "Today: rights, duties and remedies.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u5-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « droit ».",
+          "french": "Toute personne a le droit de déposer une plainte et d'être entendue.",
+          "options": [
+            "right",
+            "duty",
+            "law",
+            "court"
+          ],
+          "answer": "right",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un droit is a right.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La sanction doit rester proportionnée.",
+          "options": [
+            "Le droit de vote est fondamental.",
+            "Le devoir de réserve s'applique.",
+            "La preuve doit être recevable.",
+            "La sanction doit être proportionnée.",
+            "La sanction doit rester proportionnée."
+          ],
+          "answer": "La sanction doit rester proportionnée.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear droit de vote.",
+          "audioFile": "media/audio/b2-u5-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u5-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Choose the correct modal nuance.",
+          "french": "Les citoyens ___ respecter la loi.",
+          "options": [
+            "doivent",
+            "peuvent",
+            "pourraient",
+            "devraient"
+          ],
+          "answer": "doivent",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Obligation: devoir in the present.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'Freedom of expression has limits'.",
+          "french": null,
+          "options": null,
+          "answer": "La liberté d'expression a des limites",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "liberté",
+            "d'expression",
+            "a",
+            "des",
+            "limites"
+          ],
+          "explanation": "Subject + avoir + object.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Chaque citoyen a le droit de déposer une plainte.",
+          "options": null,
+          "answer": "Every citizen has the right to file a complaint.",
+          "acceptableAnswers": [
+            "Every citizen has the right to file a complaint",
+            "Every citizen has the right to lodge a complaint"
+          ],
+          "tokens": null,
+          "explanation": "avoir le droit de + infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La protection des données est une obligation légale.",
+          "acceptableAnswers": [
+            "La protection des données est une obligation légale"
+          ],
+          "tokens": null,
+          "explanation": "Data protection is a legal obligation.",
+          "audioFile": "media/audio/b2-u5-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u5-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short charter paragraph listing two rights and two duties. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Toute personne a le droit de déposer une plainte et d'être entendue.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use droit, devoir and modal verbs.",
+          "audioFile": null,
+          "checklist": [
+            "I used two rights.",
+            "I used two duties.",
+            "I used a modal.",
+            "I checked gender."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u5-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Toute personne a le droit de déposer une plainte et d'être entendue.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u5-l2-block-05"
+        },
+        {
+          "id": "b2-u5-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Rédigez deux droits et deux devoirs pour une charte de classe.",
+          "englishGuidance": "Write two rights and two duties for a class charter.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l3",
+      "unitId": "b2-u5",
+      "title": "The law",
+      "topic": "From bill to statute",
+      "summary": "Describe the legislative process with the passive and gerund.",
+      "objectives": [
+        "Use the gerund.",
+        "Describe law-making.",
+        "Explain amendment and promulgation."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u5-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u5-l3-grammar-01",
+          "title": "The gerund",
+          "explanation": "Use en + present participle to express simultaneity or means.",
+          "examples": [
+            "En examinant le texte, la commission relève une ambiguïté.",
+            "Les députés amendent le texte en séance."
+          ]
+        },
+        {
+          "id": "b2-u5-l3-grammar-02",
+          "title": "Passive and agent",
+          "explanation": "Use par when the agent matters, and omit it when the process matters more.",
+          "examples": [
+            "Le texte est adopté par l'Assemblée.",
+            "La loi est promulguée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u5-l3-vocab-v01",
+          "french": "projet de loi",
+          "english": "bill",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v01.mp3",
+          "exampleFrench": "Le projet de loi est examiné en commission.",
+          "exampleEnglish": "The bill is examined in committee."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v02",
+          "french": "adopter",
+          "english": "to adopt",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v02.mp3",
+          "exampleFrench": "Le Parlement peut adopter le texte.",
+          "exampleEnglish": "Parliament can adopt the text."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v03",
+          "french": "voter",
+          "english": "to vote",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v03.mp3",
+          "exampleFrench": "Les députés votent ce soir.",
+          "exampleEnglish": "The deputies vote tonight."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v04",
+          "french": "amender",
+          "english": "to amend",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v04.mp3",
+          "exampleFrench": "La commission propose d'amender l'article.",
+          "exampleEnglish": "The committee proposes to amend the article."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v05",
+          "french": "promulguer",
+          "english": "to enact",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v05.mp3",
+          "exampleFrench": "Le président promulgue la loi.",
+          "exampleEnglish": "The president enacts the law."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v06",
+          "french": "abroger",
+          "english": "to repeal",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v06.mp3",
+          "exampleFrench": "Le texte abroge une règle ancienne.",
+          "exampleEnglish": "The text repeals an old rule."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v07",
+          "french": "entrer en vigueur",
+          "english": "to come into force",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v07.mp3",
+          "exampleFrench": "La loi entre en vigueur en janvier.",
+          "exampleEnglish": "The law comes into force in January."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v08",
+          "french": "disposition",
+          "english": "provision",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v08.mp3",
+          "exampleFrench": "Cette disposition protège les locataires.",
+          "exampleEnglish": "This provision protects tenants."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v09",
+          "french": "article",
+          "english": "article",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v09.mp3",
+          "exampleFrench": "L'article 5 précise la procédure.",
+          "exampleEnglish": "Article 5 specifies the procedure."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v10",
+          "french": "amendement",
+          "english": "amendment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v10.mp3",
+          "exampleFrench": "Un amendement a été adopté.",
+          "exampleEnglish": "An amendment was adopted."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v11",
+          "french": "commission",
+          "english": "committee",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v11.mp3",
+          "exampleFrench": "La commission rend son rapport.",
+          "exampleEnglish": "The committee issues its report."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v12",
+          "french": "majorité",
+          "english": "majority",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v12.mp3",
+          "exampleFrench": "La majorité soutient le texte.",
+          "exampleEnglish": "The majority supports the text."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v13",
+          "french": "abstention",
+          "english": "abstention",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v13.mp3",
+          "exampleFrench": "Trois députés ont choisi l'abstention.",
+          "exampleEnglish": "Three deputies chose abstention."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v14",
+          "french": "contrôle",
+          "english": "scrutiny",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v14.mp3",
+          "exampleFrench": "Le contrôle parlementaire est nécessaire.",
+          "exampleEnglish": "Parliamentary scrutiny is necessary."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v15",
+          "french": "application",
+          "english": "implementation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v15.mp3",
+          "exampleFrench": "L'application de la loi prend du temps.",
+          "exampleEnglish": "Implementation of the law takes time."
+        },
+        {
+          "id": "b2-u5-l3-vocab-v16",
+          "french": "règlement",
+          "english": "regulation",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l3-vocab-v16.mp3",
+          "exampleFrench": "Le règlement précise les détails.",
+          "exampleEnglish": "The regulation specifies the details."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u5-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Describe legislation with gerunds.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u5-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Décrire le parcours d'un projet de loi.",
+              "english": "Describe the path of a bill.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u5-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Que fait une commission ?",
+              "english": "What does a committee do?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u5-l3-block-03",
+              "kind": "Explanation",
+              "title": "The gerund",
+              "french": "En examinant le texte, la commission relève une ambiguïté.",
+              "english": "Use en + present participle to express simultaneity or means.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l3-block-03.mp3"
+            },
+            {
+              "id": "b2-u5-l3-block-04",
+              "kind": "Explanation",
+              "title": "Passive and agent",
+              "french": "Le texte est adopté par l'Assemblée.",
+              "english": "Use par when the agent matters, and omit it when the process matters more.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l3-block-04.mp3"
+            },
+            {
+              "id": "b2-u5-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "En examinant le texte, la commission propose deux amendements.",
+              "english": "Examining the text, the committee proposes two amendments.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u5-l3-block-06",
+              "kind": "Dialogue",
+              "title": "A committee exchange",
+              "french": "— La commission a relevé une ambiguïté dans l'article 4.\n— Faut-il un amendement ou un nouveau texte ?\n— Un amendement suffira, à condition de préciser le délai.\n— Je propose de le rédiger avant la séance.",
+              "english": "A short committee exchange about an amendment.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l3-block-06.mp3"
+            },
+            {
+              "id": "b2-u5-l3-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le Parlement adopte le texte après le débat.",
+              "english": "Parliament adopts the text after the debate.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l3-block-07.mp3"
+            },
+            {
+              "id": "b2-u5-l3-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le Parlement adopte le texte après le débat.",
+              "english": "Parliament adopts the text after the debate.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l3-block-08.mp3"
+            },
+            {
+              "id": "b2-u5-l3-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez deux étapes du parcours législatif.",
+              "english": "Explain two stages of the legislative process.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l3-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u5-l3-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u5-l3-ex-mc-01",
+                "b2-u5-l3-ex-mc-02",
+                "b2-u5-l3-ex-fb-01",
+                "b2-u5-l3-ex-wo-01",
+                "b2-u5-l3-ex-tr-01",
+                "b2-u5-l3-ex-dict-01",
+                "b2-u5-l3-ex-dialogue-01",
+                "b2-u5-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u5-l3-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : projet de loi, amendements et promulgation.",
+              "english": "Today: bill, amendments and enactment.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u5-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « projet de loi ».",
+          "french": "En examinant le texte, la commission propose deux amendements.",
+          "options": [
+            "bill",
+            "amendment",
+            "court",
+            "election"
+          ],
+          "answer": "bill",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un projet de loi is a bill.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le Parlement adopte le texte après le débat.",
+          "options": [
+            "Les députés votent le texte ce soir.",
+            "La commission rend son rapport.",
+            "Le président promulgue la loi.",
+            "Le règlement précise les détails.",
+            "Le Parlement adopte le texte après le débat."
+          ],
+          "answer": "Le Parlement adopte le texte après le débat.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear the deputies vote.",
+          "audioFile": "media/audio/b2-u5-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u5-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the gerund.",
+          "french": "___ le texte, les députés proposent des amendements.",
+          "options": [
+            "En examinant",
+            "Examiner",
+            "Examiné",
+            "Examine"
+          ],
+          "answer": "En examinant",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Gerund: en + present participle.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The law comes into force in January'.",
+          "french": null,
+          "options": null,
+          "answer": "La loi entre en vigueur en janvier",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "loi",
+            "entre",
+            "en",
+            "vigueur",
+            "en",
+            "janvier"
+          ],
+          "explanation": "Entre en vigueur is the fixed expression.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La commission propose d'amender l'article avant le vote.",
+          "options": null,
+          "answer": "The committee proposes to amend the article before the vote.",
+          "acceptableAnswers": [
+            "The committee proposes to amend the article before the vote"
+          ],
+          "tokens": null,
+          "explanation": "proposer de + infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le Parlement adopte le texte après le débat.",
+          "acceptableAnswers": [
+            "Le Parlement adopte le texte après le débat"
+          ],
+          "tokens": null,
+          "explanation": "Parliament adopts the text after the debate.",
+          "audioFile": "media/audio/b2-u5-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u5-l3-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the reformulation that moves the discussion forward.",
+          "french": "___ un amendement, à condition de préciser le délai.",
+          "options": [
+            "Je propose",
+            "Je refuse",
+            "Je doute",
+            "Je conteste"
+          ],
+          "answer": "Je propose",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In this committee context, je propose is the constructive register for moving a discussion forward.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short procedural note explaining two stages of a bill. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "En examinant le texte, la commission propose deux amendements.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use en + participle and passive forms.",
+          "audioFile": null,
+          "checklist": [
+            "I used a gerund.",
+            "I named two stages.",
+            "I used the passive once.",
+            "I checked articles."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u5-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "En examinant le texte, la commission propose deux amendements.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u5-l3-block-05"
+        },
+        {
+          "id": "b2-u5-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez deux étapes du parcours législatif.",
+          "englishGuidance": "Explain two stages of the legislative process.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l4",
+      "unitId": "b2-u5",
+      "title": "The debate",
+      "topic": "Concede, challenge and qualify",
+      "summary": "Take part in a structured debate using concession and reformulation.",
+      "objectives": [
+        "Concede a valid point.",
+        "Reformulate an objection.",
+        "Qualify a claim with evidence."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u5-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u5-l4-grammar-01",
+          "title": "Concession",
+          "explanation": "Use certes, il est vrai que and néanmoins to concede without abandoning your thesis.",
+          "examples": [
+            "Certes, le coût est élevé.",
+            "Il est vrai que le délai pose problème.",
+            "Néanmoins, la réforme reste nécessaire."
+          ]
+        },
+        {
+          "id": "b2-u5-l4-grammar-02",
+          "title": "Qualifying evidence",
+          "explanation": "Use dans la mesure où, à condition que and sous réserve que to limit a claim.",
+          "examples": [
+            "Nous soutenons le projet dans la mesure où les garanties sont maintenues.",
+            "Le dispositif fonctionne à condition que les moyens suivent."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u5-l4-vocab-v01",
+          "french": "défendre",
+          "english": "to defend",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v01.mp3",
+          "exampleFrench": "Je défends une position nuancée.",
+          "exampleEnglish": "I defend a nuanced position."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v02",
+          "french": "contester",
+          "english": "to challenge",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v02.mp3",
+          "exampleFrench": "Elle conteste l'argument central.",
+          "exampleEnglish": "She challenges the central argument."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v03",
+          "french": "concéder",
+          "english": "to concede",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v03.mp3",
+          "exampleFrench": "On peut concéder un point sans abandonner sa thèse.",
+          "exampleEnglish": "One can concede a point without abandoning one's thesis."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v04",
+          "french": "reformuler",
+          "english": "to reformulate",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v04.mp3",
+          "exampleFrench": "Permettez-moi de reformuler votre objection.",
+          "exampleEnglish": "Allow me to reformulate your objection."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v05",
+          "french": "nuancer",
+          "english": "to qualify",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v05.mp3",
+          "exampleFrench": "Il faut nuancer cette affirmation.",
+          "exampleEnglish": "This statement needs qualifying."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v06",
+          "french": "preuve",
+          "english": "evidence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v06.mp3",
+          "exampleFrench": "Cette preuve reste contestable.",
+          "exampleEnglish": "This evidence remains contestable."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v07",
+          "french": "source",
+          "english": "source",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v07.mp3",
+          "exampleFrench": "La source est-elle fiable ?",
+          "exampleEnglish": "Is the source reliable?"
+        },
+        {
+          "id": "b2-u5-l4-vocab-v08",
+          "french": "hypothèse",
+          "english": "hypothesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v08.mp3",
+          "exampleFrench": "L'hypothèse n'a pas été testée.",
+          "exampleEnglish": "The hypothesis has not been tested."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v09",
+          "french": "corrélation",
+          "english": "correlation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v09.mp3",
+          "exampleFrench": "Corrélation ne signifie pas causalité.",
+          "exampleEnglish": "Correlation does not mean causation."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v10",
+          "french": "proportionné",
+          "english": "proportionate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v10.mp3",
+          "exampleFrench": "La mesure doit être proportionnée.",
+          "exampleEnglish": "The measure must be proportionate."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v11",
+          "french": "légitime",
+          "english": "legitimate",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v11.mp3",
+          "exampleFrench": "L'objectif est légitime, la méthode moins.",
+          "exampleEnglish": "The aim is legitimate, the method less so."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v12",
+          "french": "en revanche",
+          "english": "on the other hand",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v12.mp3",
+          "exampleFrench": "En revanche, le coût reste élevé.",
+          "exampleEnglish": "On the other hand, the cost remains high."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v13",
+          "french": "par conséquent",
+          "english": "therefore",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v13.mp3",
+          "exampleFrench": "Par conséquent, la réforme doit être revue.",
+          "exampleEnglish": "Therefore, the reform must be reviewed."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v14",
+          "french": "néanmoins",
+          "english": "nevertheless",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v14.mp3",
+          "exampleFrench": "Néanmoins, le texte progresse.",
+          "exampleEnglish": "Nevertheless, the text progresses."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v15",
+          "french": "à condition que",
+          "english": "provided that",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v15.mp3",
+          "exampleFrench": "Le dispositif fonctionne à condition que les moyens suivent.",
+          "exampleEnglish": "The scheme works provided that resources follow."
+        },
+        {
+          "id": "b2-u5-l4-vocab-v16",
+          "french": "dans la mesure où",
+          "english": "insofar as",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l4-vocab-v16.mp3",
+          "exampleFrench": "Dans la mesure où les faits le permettent, nous soutenons le projet.",
+          "exampleEnglish": "Insofar as the facts allow, we support the project."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u5-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Debate with concession and qualification.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u5-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Débattre en concédant et en reformulant.",
+              "english": "Debate by conceding and reformulating.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u5-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Comment reconnaître un bon argument ?",
+              "english": "How do you recognise a good argument?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u5-l4-block-03",
+              "kind": "Explanation",
+              "title": "Concession",
+              "french": "Certes, le coût est élevé.",
+              "english": "Use certes, il est vrai que and néanmoins to concede without abandoning your thesis.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l4-block-03.mp3"
+            },
+            {
+              "id": "b2-u5-l4-block-04",
+              "kind": "Explanation",
+              "title": "Qualifying evidence",
+              "french": "Nous soutenons le projet dans la mesure où les garanties sont maintenues.",
+              "english": "Use dans la mesure où, à condition que and sous réserve que to limit a claim.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l4-block-04.mp3"
+            },
+            {
+              "id": "b2-u5-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Certes, le coût est élevé ; néanmoins, l'accès à la justice reste prioritaire.",
+              "english": "Admittedly the cost is high; nevertheless, access to justice remains a priority.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u5-l4-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "On peut concéder un point sans abandonner sa thèse.",
+              "english": "One can concede a point without abandoning one's thesis.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l4-block-06.mp3"
+            },
+            {
+              "id": "b2-u5-l4-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "On peut concéder un point sans abandonner sa thèse.",
+              "english": "One can concede a point without abandoning one's thesis.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l4-block-07.mp3"
+            },
+            {
+              "id": "b2-u5-l4-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez votre position en concédant un point à l'opposition.",
+              "english": "Present your position while conceding one point to the opposition.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l4-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u5-l4-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u5-l4-ex-mc-01",
+                "b2-u5-l4-ex-mc-02",
+                "b2-u5-l4-ex-fb-01",
+                "b2-u5-l4-ex-wo-01",
+                "b2-u5-l4-ex-tr-01",
+                "b2-u5-l4-ex-dict-01",
+                "b2-u5-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u5-l4-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : concéder, reformuler et nuancer.",
+              "english": "Today: concede, reformulate and qualify.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u5-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « concéder ».",
+          "french": "Certes, le coût est élevé ; néanmoins, l'accès à la justice reste prioritaire.",
+          "options": [
+            "to concede",
+            "to contest",
+            "to reformulate",
+            "to vote"
+          ],
+          "answer": "to concede",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Concéder means to concede.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "On peut concéder un point sans abandonner sa thèse.",
+          "options": [
+            "On peut concéder un point sans abandonner sa thèse.",
+            "La preuve reste contestable.",
+            "Le dispositif fonctionne à condition que les moyens suivent.",
+            "La mesure doit être proportionnée."
+          ],
+          "answer": "On peut concéder un point sans abandonner sa thèse.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear concéder and thèse.",
+          "audioFile": "media/audio/b2-u5-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u5-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct connector.",
+          "french": "Le coût est élevé ; ___, la mesure reste nécessaire.",
+          "options": [
+            "néanmoins",
+            "donc",
+            "parce que",
+            "si"
+          ],
+          "answer": "néanmoins",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Néanmoins marks concession.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The aim is legitimate, the method less so'.",
+          "french": null,
+          "options": null,
+          "answer": "L'objectif est légitime, la méthode moins",
+          "acceptableAnswers": null,
+          "tokens": [
+            "L'objectif",
+            "est",
+            "légitime,",
+            "la",
+            "méthode",
+            "moins"
+          ],
+          "explanation": "Comparison with moins.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Dans la mesure où les faits le permettent, nous soutenons le projet.",
+          "options": null,
+          "answer": "Insofar as the facts allow, we support the project.",
+          "acceptableAnswers": [
+            "Insofar as the facts allow, we support the project"
+          ],
+          "tokens": null,
+          "explanation": "dans la mesure où = insofar as.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Corrélation ne signifie pas causalité.",
+          "acceptableAnswers": [
+            "Corrélation ne signifie pas causalité"
+          ],
+          "tokens": null,
+          "explanation": "Correlation does not mean causation.",
+          "audioFile": "media/audio/b2-u5-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u5-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a debate contribution that concedes one point and rejects another. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Certes, le coût est élevé ; néanmoins, l'accès à la justice reste prioritaire.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use concéder, en revanche and a clear thesis.",
+          "audioFile": null,
+          "checklist": [
+            "I conceded one point.",
+            "I rejected another.",
+            "I used a connector.",
+            "I named my evidence."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u5-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Certes, le coût est élevé ; néanmoins, l'accès à la justice reste prioritaire.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u5-l4-block-05"
+        },
+        {
+          "id": "b2-u5-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez votre position en concédant un point à l'opposition.",
+          "englishGuidance": "Present your position while conceding one point to the opposition.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u5-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "nuance / nuisance",
+          "french": "nuance — nuisance",
+          "englishGuidance": "Keep the vowel short in nuance and avoid the English /s/ in nuisance.",
+          "checklist": [
+            "I heard two syllables.",
+            "I kept the vowels distinct.",
+            "I repeated both words."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u5-l4-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Concession rhythm",
+          "french": "Certes, le coût est élevé ; néanmoins, la réforme reste nécessaire.",
+          "englishGuidance": "Pause briefly after certes; stress élevé and nécessaire.",
+          "checklist": [
+            "I paused after certes.",
+            "I stressed the two adjectives.",
+            "I kept the final group together."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l5",
+      "unitId": "b2-u5",
+      "title": "The open letter",
+      "topic": "Public argument and precise request",
+      "summary": "Analyse and write an open letter with a measured tone.",
+      "objectives": [
+        "Identify the parts of an open letter.",
+        "Use passive and gerund forms.",
+        "Formulate a precise request."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u5-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u5-l5-grammar-01",
+          "title": "Passive in formal argument",
+          "explanation": "Use the passive to foreground the problem and the decision rather than the author.",
+          "examples": [
+            "Le logement est devenu inaccessible.",
+            "Une réponse est attendue sous quinze jours."
+          ]
+        },
+        {
+          "id": "b2-u5-l5-grammar-02",
+          "title": "Gerund for means",
+          "explanation": "Use en + present participle to explain how the signatories act.",
+          "examples": [
+            "En signant cette lettre, nous demandons un engagement.",
+            "En citant nos sources, nous clarifions le débat."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u5-l5-vocab-v01",
+          "french": "lettre ouverte",
+          "english": "open letter",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v01.mp3",
+          "exampleFrench": "La lettre ouverte s'adresse au ministre.",
+          "exampleEnglish": "The open letter is addressed to the minister."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v02",
+          "french": "destinataire",
+          "english": "recipient",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v02.mp3",
+          "exampleFrench": "Le destinataire est le préfet.",
+          "exampleEnglish": "The recipient is the prefect."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v03",
+          "french": "expéditeur",
+          "english": "sender",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v03.mp3",
+          "exampleFrench": "L'expéditeur signe la lettre.",
+          "exampleEnglish": "The sender signs the letter."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v04",
+          "french": "objet",
+          "english": "subject",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v04.mp3",
+          "exampleFrench": "L'objet annonce la demande.",
+          "exampleEnglish": "The subject announces the request."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v05",
+          "french": "formule",
+          "english": "formula",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v05.mp3",
+          "exampleFrench": "La formule de politesse clôt la lettre.",
+          "exampleEnglish": "The polite formula closes the letter."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v06",
+          "french": "demande",
+          "english": "request",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v06.mp3",
+          "exampleFrench": "La demande est précise et argumentée.",
+          "exampleEnglish": "The request is precise and argued."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v07",
+          "french": "argument",
+          "english": "argument",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v07.mp3",
+          "exampleFrench": "Chaque argument appelle une preuve.",
+          "exampleEnglish": "Each argument calls for evidence."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v08",
+          "french": "exemple",
+          "english": "example",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v08.mp3",
+          "exampleFrench": "Un exemple concret renforce la thèse.",
+          "exampleEnglish": "A concrete example strengthens the thesis."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v09",
+          "french": "ton",
+          "english": "tone",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v09.mp3",
+          "exampleFrench": "Le ton reste ferme mais courtois.",
+          "exampleEnglish": "The tone remains firm but courteous."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v10",
+          "french": "courtoisie",
+          "english": "courtesy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v10.mp3",
+          "exampleFrench": "La courtoisie n'affaiblit pas le propos.",
+          "exampleEnglish": "Courtesy does not weaken the point."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v11",
+          "french": "signataire",
+          "english": "signatory",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v11.mp3",
+          "exampleFrench": "Les signataires représentent plusieurs associations.",
+          "exampleEnglish": "The signatories represent several associations."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v12",
+          "french": "engagement",
+          "english": "commitment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v12.mp3",
+          "exampleFrench": "Nous demandons un engagement écrit.",
+          "exampleEnglish": "We request a written commitment."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v13",
+          "french": "réponse",
+          "english": "response",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v13.mp3",
+          "exampleFrench": "Une réponse est attendue sous quinze jours.",
+          "exampleEnglish": "A response is expected within fifteen days."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v14",
+          "french": "pièce jointe",
+          "english": "attachment",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v14.mp3",
+          "exampleFrench": "La pièce jointe contient les données.",
+          "exampleEnglish": "The attachment contains the data."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v15",
+          "french": "copie",
+          "english": "copy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v15.mp3",
+          "exampleFrench": "Une copie est adressée au médiateur.",
+          "exampleEnglish": "A copy is sent to the mediator."
+        },
+        {
+          "id": "b2-u5-l5-vocab-v16",
+          "french": "signature",
+          "english": "signature",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l5-vocab-v16.mp3",
+          "exampleFrench": "La signature engage l'association.",
+          "exampleEnglish": "The signature commits the association."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u5-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Write a public argument with a precise request.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u5-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Analyser et rédiger une lettre ouverte.",
+              "english": "Analyse and write an open letter.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u5-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "À qui adresseriez-vous une lettre ouverte ?",
+              "english": "To whom would you address an open letter?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u5-l5-block-03",
+              "kind": "Explanation",
+              "title": "Passive in formal argument",
+              "french": "Le logement est devenu inaccessible.",
+              "english": "Use the passive to foreground the problem and the decision rather than the author.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l5-block-03.mp3"
+            },
+            {
+              "id": "b2-u5-l5-block-04",
+              "kind": "Explanation",
+              "title": "Gerund for means",
+              "french": "En signant cette lettre, nous demandons un engagement.",
+              "english": "Use en + present participle to explain how the signatories act.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l5-block-04.mp3"
+            },
+            {
+              "id": "b2-u5-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "En signant cette lettre, nous demandons une réponse écrite sous quinze jours.",
+              "english": "By signing this letter, we request a written response within fifteen days.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u5-l5-block-06",
+              "kind": "Reading",
+              "title": "Open letter: housing",
+              "french": "La lettre ouverte est un genre argumentatif adressé à une autorité identifiable. Elle rend public un désaccord tout en formulant une demande précise. Sa force vient de la clarté du destinataire, de la solidité des faits et de la mesure du ton. Une lettre efficace commence par situer le problème, puis expose les conséquences concrètes pour les personnes concernées. Elle cite des sources vérifiables et distingue ce qui est établi de ce qui reste incertain.",
+              "english": "The problem and its consequences.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l5-block-06.mp3"
+            },
+            {
+              "id": "b2-u5-l5-block-07",
+              "kind": "Reading",
+              "title": "Open letter: the request",
+              "french": "La suite formule une demande réalisable, avec un délai et un destinataire responsable. Les signataires peuvent représenter des associations, des collectifs ou des professionnels. La courtoisie n'affaiblit pas le propos : elle oblige l'interlocuteur à répondre sur le fond. Une copie peut être adressée à un médiateur ou à un élu. Enfin, la lettre annonce le suivi attendu et précise les pièces jointes.",
+              "english": "The request, signatories and follow-up.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l5-block-07.mp3"
+            },
+            {
+              "id": "b2-u5-l5-block-08",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La lettre ouverte s'adresse au ministre.",
+              "english": "The open letter is addressed to the minister.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l5-block-08.mp3"
+            },
+            {
+              "id": "b2-u5-l5-block-09",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La lettre ouverte s'adresse au ministre.",
+              "english": "The open letter is addressed to the minister.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l5-block-09.mp3"
+            },
+            {
+              "id": "b2-u5-l5-block-10",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Rédigez l'introduction d'une lettre ouverte sur le logement.",
+              "english": "Write the introduction of an open letter on housing.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l5-block-10.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u5-l5-block-11",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u5-l5-ex-mc-01",
+                "b2-u5-l5-ex-mc-02",
+                "b2-u5-l5-ex-fb-01",
+                "b2-u5-l5-ex-wo-01",
+                "b2-u5-l5-ex-tr-01",
+                "b2-u5-l5-ex-dict-01",
+                "b2-u5-l5-ex-read-01",
+                "b2-u5-l5-ex-read-02",
+                "b2-u5-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u5-l5-block-12",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : structure, ton et demande d'une lettre ouverte.",
+              "english": "Today: structure, tone and request in an open letter.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u5-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « lettre ouverte ».",
+          "french": "En signant cette lettre, nous demandons une réponse écrite sous quinze jours.",
+          "options": [
+            "open letter",
+            "report",
+            "memo",
+            "contract"
+          ],
+          "answer": "open letter",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une lettre ouverte is an open letter.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La lettre ouverte s'adresse au ministre.",
+          "options": [
+            "La lettre ouverte s'adresse au ministre.",
+            "La réponse est attendue sous quinze jours.",
+            "La signature engage l'association.",
+            "La pièce jointe contient les données."
+          ],
+          "answer": "La lettre ouverte s'adresse au ministre.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear lettre ouverte and ministre.",
+          "audioFile": "media/audio/b2-u5-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u5-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct passive or gerund form.",
+          "french": "___ la lettre, les signataires demandent un engagement écrit.",
+          "options": [
+            "En signant",
+            "Signer",
+            "Signé",
+            "Signe"
+          ],
+          "answer": "En signant",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Gerund: en + present participle.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'A response is expected within fifteen days'.",
+          "french": null,
+          "options": null,
+          "answer": "Une réponse est attendue sous quinze jours",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Une",
+            "réponse",
+            "est",
+            "attendue",
+            "sous",
+            "quinze",
+            "jours"
+          ],
+          "explanation": "Passive with sous + deadline.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La courtoisie n'affaiblit pas le propos.",
+          "options": null,
+          "answer": "Courtesy does not weaken the point.",
+          "acceptableAnswers": [
+            "Courtesy does not weaken the point"
+          ],
+          "tokens": null,
+          "explanation": "affaiblir = to weaken.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Les signataires demandent une réponse écrite sous quinze jours.",
+          "acceptableAnswers": [
+            "Les signataires demandent une réponse écrite sous quinze jours"
+          ],
+          "tokens": null,
+          "explanation": "The signatories request a written response within fifteen days.",
+          "audioFile": "media/audio/b2-u5-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u5-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What gives an open letter its force?",
+          "french": "La lettre ouverte est un genre argumentatif adressé à une autorité identifiable. Elle rend public un désaccord tout en formulant une demande précise. Sa force vient de la clarté du destinataire, de la solidité des faits et de la mesure du ton. Une lettre efficace commence par situer le problème, puis expose les conséquences concrètes pour les personnes concernées. Elle cite des sources vérifiables et distingue ce qui est établi de ce qui reste incertain.",
+          "options": [
+            "A clear recipient and verifiable facts",
+            "A long bibliography",
+            "A private channel",
+            "An aggressive tone"
+          ],
+          "answer": "A clear recipient and verifiable facts",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first paragraph names clarity, facts and tone.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What should the request include?",
+          "french": "La lettre ouverte est un genre argumentatif adressé à une autorité identifiable. Elle rend public un désaccord tout en formulant une demande précise. Sa force vient de la clarté du destinataire, de la solidité des faits et de la mesure du ton. Une lettre efficace commence par situer le problème, puis expose les conséquences concrètes pour les personnes concernées. Elle cite des sources vérifiables et distingue ce qui est établi de ce qui reste incertain.",
+          "options": [
+            "A deadline and a responsible recipient",
+            "A vague aspiration",
+            "A list of names",
+            "A legal threat"
+          ],
+          "answer": "A deadline and a responsible recipient",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The second paragraph asks for a feasible request with a deadline.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write the opening of an open letter to a local authority about housing. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "En signant cette lettre, nous demandons une réponse écrite sous quinze jours.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the addressee, the facts and a clear request.",
+          "audioFile": null,
+          "checklist": [
+            "I named the recipient.",
+            "I stated the problem.",
+            "I used a measured tone.",
+            "I announced a request."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u5-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "En signant cette lettre, nous demandons une réponse écrite sous quinze jours.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u5-l5-block-05"
+        },
+        {
+          "id": "b2-u5-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Rédigez l'introduction d'une lettre ouverte sur le logement.",
+          "englishGuidance": "Write the introduction of an open letter on housing.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l6",
+      "unitId": "b2-u5",
+      "title": "Review",
+      "topic": "Consolidate politics, law and argument",
+      "summary": "Consolidate institutions, rights, law and public argument.",
+      "objectives": [
+        "Recall key institutions and rights.",
+        "Use passive, gerund and modal nuance.",
+        "Write a measured recommendation."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u5-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u5-l6-grammar-01",
+          "title": "Passive, gerund and modality",
+          "explanation": "Combine the passive for procedure, the gerund for means and modals for obligation and nuance.",
+          "examples": [
+            "La loi est adoptée après le débat.",
+            "En publiant les données, la commission clarifie le débat.",
+            "Les autorités doivent rendre des comptes."
+          ]
+        },
+        {
+          "id": "b2-u5-l6-grammar-02",
+          "title": "Cohesion in argument",
+          "explanation": "Use donc, néanmoins, en revanche and par conséquent to mark logical relations.",
+          "examples": [
+            "Le délai est court ; néanmoins, la réforme est nécessaire.",
+            "Les moyens manquent ; par conséquent, le suivi doit être renforcé."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u5-l6-vocab-v01",
+          "french": "synthèse",
+          "english": "synthesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v01.mp3",
+          "exampleFrench": "La synthèse reprend les points essentiels.",
+          "exampleEnglish": "The synthesis summarises the key points."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v02",
+          "french": "bilan",
+          "english": "assessment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v02.mp3",
+          "exampleFrench": "Le bilan reste mitigé.",
+          "exampleEnglish": "The assessment remains mixed."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v03",
+          "french": "recommandation",
+          "english": "recommendation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v03.mp3",
+          "exampleFrench": "La recommandation est argumentée.",
+          "exampleEnglish": "The recommendation is argued."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v04",
+          "french": "priorité",
+          "english": "priority",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v04.mp3",
+          "exampleFrench": "La priorité est l'accès à la justice.",
+          "exampleEnglish": "The priority is access to justice."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v05",
+          "french": "mise en œuvre",
+          "english": "implementation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v05.mp3",
+          "exampleFrench": "La mise en œuvre exige des moyens.",
+          "exampleEnglish": "Implementation requires resources."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v06",
+          "french": "suivi",
+          "english": "follow-up",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v06.mp3",
+          "exampleFrench": "Le suivi sera assuré par la commission.",
+          "exampleEnglish": "Follow-up will be ensured by the committee."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v07",
+          "french": "évaluation",
+          "english": "evaluation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v07.mp3",
+          "exampleFrench": "L'évaluation aura lieu dans un an.",
+          "exampleEnglish": "The evaluation will take place in a year."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v08",
+          "french": "indicateur",
+          "english": "indicator",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v08.mp3",
+          "exampleFrench": "Cet indicateur mesure l'accès au droit.",
+          "exampleEnglish": "This indicator measures access to the law."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v09",
+          "french": "délai",
+          "english": "deadline",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v09.mp3",
+          "exampleFrench": "Le délai est trop court.",
+          "exampleEnglish": "The deadline is too short."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v10",
+          "french": "moyen",
+          "english": "resource",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v10.mp3",
+          "exampleFrench": "Les moyens disponibles sont limités.",
+          "exampleEnglish": "Available resources are limited."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v11",
+          "french": "garantie",
+          "english": "guarantee",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v11.mp3",
+          "exampleFrench": "La garantie d'indépendance est centrale.",
+          "exampleEnglish": "The guarantee of independence is central."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v12",
+          "french": "transparence",
+          "english": "transparency",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v12.mp3",
+          "exampleFrench": "La transparence renforce la confiance.",
+          "exampleEnglish": "Transparency strengthens trust."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v13",
+          "french": "responsabilité",
+          "english": "responsibility",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v13.mp3",
+          "exampleFrench": "La responsabilité doit être clairement établie.",
+          "exampleEnglish": "Responsibility must be clearly established."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v14",
+          "french": "équilibre",
+          "english": "balance",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v14.mp3",
+          "exampleFrench": "L'équilibre entre droits et devoirs est délicat.",
+          "exampleEnglish": "The balance between rights and duties is delicate."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v15",
+          "french": "perspective",
+          "english": "perspective",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v15.mp3",
+          "exampleFrench": "Cette perspective complète l'analyse.",
+          "exampleEnglish": "This perspective completes the analysis."
+        },
+        {
+          "id": "b2-u5-l6-vocab-v16",
+          "french": "conclusion",
+          "english": "conclusion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u5-l6-vocab-v16.mp3",
+          "exampleFrench": "La conclusion formule une demande claire.",
+          "exampleEnglish": "The conclusion states a clear request."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u5-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate formal argument and recommendation.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u5-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Consolider les institutions, les droits et l'argumentation.",
+              "english": "Consolidate institutions, rights and argument.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u5-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel point de la loi vous semble le plus difficile ?",
+              "english": "Which point of law seems hardest?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u5-l6-block-03",
+              "kind": "Explanation",
+              "title": "Passive, gerund and modality",
+              "french": "La loi est adoptée après le débat.",
+              "english": "Combine the passive for procedure, the gerund for means and modals for obligation and nuance.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l6-block-03.mp3"
+            },
+            {
+              "id": "b2-u5-l6-block-04",
+              "kind": "Explanation",
+              "title": "Cohesion in argument",
+              "french": "Le délai est court ; néanmoins, la réforme est nécessaire.",
+              "english": "Use donc, néanmoins, en revanche and par conséquent to mark logical relations.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l6-block-04.mp3"
+            },
+            {
+              "id": "b2-u5-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La loi est adoptée après le débat ; néanmoins, son application reste incertaine.",
+              "english": "The law is adopted after the debate; nevertheless, its implementation remains uncertain.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u5-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La synthèse reprend les points essentiels.",
+              "english": "The synthesis summarises the key points.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l6-block-06.mp3"
+            },
+            {
+              "id": "b2-u5-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La synthèse reprend les points essentiels.",
+              "english": "The synthesis summarises the key points.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l6-block-07.mp3"
+            },
+            {
+              "id": "b2-u5-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Résumez un débat et recommandez une priorité.",
+              "english": "Summarise a debate and recommend one priority.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u5-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u5-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u5-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u5-l6-ex-mc-01",
+                "b2-u5-l6-ex-mc-02",
+                "b2-u5-l6-ex-fb-01",
+                "b2-u5-l6-ex-wo-01",
+                "b2-u5-l6-ex-tr-01",
+                "b2-u5-l6-ex-dict-01",
+                "b2-u5-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u5-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : synthèse et recommandation.",
+              "english": "Today: synthesis and recommendation.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u5-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « synthèse ».",
+          "french": "La loi est adoptée après le débat ; néanmoins, son application reste incertaine.",
+          "options": [
+            "synthesis",
+            "deadline",
+            "penalty",
+            "witness"
+          ],
+          "answer": "synthesis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une synthèse is a synthesis.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La synthèse reprend les points essentiels.",
+          "options": [
+            "La synthèse reprend les points essentiels.",
+            "Le bilan reste mitigé.",
+            "La mise en œuvre exige des moyens.",
+            "La conclusion formule une demande claire."
+          ],
+          "answer": "La synthèse reprend les points essentiels.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear synthèse and points essentiels.",
+          "audioFile": "media/audio/b2-u5-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u5-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct modal nuance.",
+          "french": "Les autorités ___ rendre des comptes.",
+          "options": [
+            "doivent",
+            "peuvent",
+            "pourraient",
+            "devraient"
+          ],
+          "answer": "doivent",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Obligation: devoir in the present.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The evaluation will take place in a year'.",
+          "french": null,
+          "options": null,
+          "answer": "L'évaluation aura lieu dans un an",
+          "acceptableAnswers": null,
+          "tokens": [
+            "L'évaluation",
+            "aura",
+            "lieu",
+            "dans",
+            "un",
+            "an"
+          ],
+          "explanation": "avoir lieu = to take place.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La transparence renforce la confiance.",
+          "options": null,
+          "answer": "Transparency strengthens trust.",
+          "acceptableAnswers": [
+            "Transparency strengthens trust"
+          ],
+          "tokens": null,
+          "explanation": "renforcer = to strengthen.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u5-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La mise en œuvre exige des moyens et un suivi régulier.",
+          "acceptableAnswers": [
+            "La mise en œuvre exige des moyens et un suivi régulier"
+          ],
+          "tokens": null,
+          "explanation": "Implementation requires resources and regular follow-up.",
+          "audioFile": "media/audio/b2-u5-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u5-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a conclusion recommending one priority and one indicator. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La loi est adoptée après le débat ; néanmoins, son application reste incertaine.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "End with a feasible recommendation.",
+          "audioFile": null,
+          "checklist": [
+            "I named one priority.",
+            "I named one indicator.",
+            "I used a modal.",
+            "I kept the tone measured."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u5-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La loi est adoptée après le débat ; néanmoins, son application reste incertaine.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u5-l6-block-05"
+        },
+        {
+          "id": "b2-u5-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Résumez un débat et recommandez une priorité.",
+          "englishGuidance": "Summarise a debate and recommend one priority.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "b2-u5-can-01",
+      "level": "B2",
+      "mode": "Reception",
+      "skills": [
+        "Recognition"
+      ],
+      "text": "Understand how a bill becomes law in France.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u5-can-02",
+      "level": "B2",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Follow the main positions in a structured debate.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u5-can-03",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain rights, duties and remedies with modal nuance.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u5-can-04",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Take part in a debate by conceding and reformulating.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u5-can-05",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write an open letter with a precise, measured request.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u5-can-06",
+      "level": "B2",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Summarise a policy issue and recommend a priority.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "b2-u5-edge-01",
+      "fromId": "b2-u5-l1",
+      "toId": "b2-u5-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u5-edge-02",
+      "fromId": "b2-u5-l2",
+      "toId": "b2-u5-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u5-edge-03",
+      "fromId": "b2-u5-l3",
+      "toId": "b2-u5-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u5-edge-04",
+      "fromId": "b2-u5-l4",
+      "toId": "b2-u5-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u5-edge-05",
+      "fromId": "b2-u5-l5",
+      "toId": "b2-u5-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u5-edge-06",
+      "fromId": "b2-u5-l6",
+      "toId": "b2-u5-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u5-edge-07",
+      "fromId": "b2-u5-in-01-check-01",
+      "toId": "b2-u5-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u5-edge-08",
+      "fromId": "b2-u5-in-02-check-01",
+      "toId": "b2-u5-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u5-edge-09",
+      "fromId": "b2-u5-in-03-check-01",
+      "toId": "b2-u5-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u5-edge-10",
+      "fromId": "b2-u5-in-04-check-01",
+      "toId": "b2-u5-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u5-edge-11",
+      "fromId": "b2-u5-in-05-check-01",
+      "toId": "b2-u5-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u5-edge-12",
+      "fromId": "b2-u5-in-06-check-01",
+      "toId": "b2-u5-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u5-edge-13",
+      "fromId": "b2-u5-task-01",
+      "toId": "b2-u5-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u5-edge-14",
+      "fromId": "b2-u5-l2-ex-fb-01",
+      "toId": "b2-u5-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "b2-u5-edge-15",
+      "fromId": "b2-u5-l2-ex-writ-01",
+      "toId": "b2-u5-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u5-edge-16",
+      "fromId": "b2-u5-l4-ex-writ-01",
+      "toId": "b2-u5-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u5-edge-17",
+      "fromId": "b2-u5-l5-ex-writ-01",
+      "toId": "b2-u5-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u5-edge-18",
+      "fromId": "b2-u5-l6-ex-writ-01",
+      "toId": "b2-u5-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "b2-u5-in-01",
+      "lessonId": "b2-u5-l1",
+      "title": "How a bill passes",
+      "mode": "Reading",
+      "french": "Un projet de loi est d'abord examiné en commission, puis débattu à l'Assemblée. Les députés peuvent l'amender avant le vote. Le Sénat examine ensuite le texte. En cas de désaccord, une commission mixte paritaire cherche un compromis. La loi est promulguée par le président et entre en vigueur après publication.",
+      "english": "A short account of the legislative process.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u5-l1-vocab-v01",
+        "b2-u5-l1-vocab-v02",
+        "b2-u5-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u5-l1-grammar-01",
+        "b2-u5-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u5-can-01"
+      ],
+      "checks": [
+        {
+          "id": "b2-u5-in-01-check-01",
+          "prompt": "What happens before the debate in the Assembly?",
+          "options": [
+            "Committee examination",
+            "Presidential signature",
+            "Publication",
+            "Referendum"
+          ],
+          "answer": "Committee examination",
+          "explanation": "The text is first examined in committee.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u5-in-01-check-02",
+          "prompt": "Who promulgates the law?",
+          "options": [
+            "The president",
+            "The Senate",
+            "The committee",
+            "The opposition"
+          ],
+          "answer": "The president",
+          "explanation": "The president promulgates the law.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the stages to a fellow student in three sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2"
+    },
+    {
+      "id": "b2-u5-in-02",
+      "lessonId": "b2-u5-l2",
+      "title": "Rights and duties notice",
+      "mode": "Reading",
+      "french": "La liberté d'expression est garantie, mais elle s'accompagne de devoirs. Nul ne peut porter atteinte à la réputation d'autrui. Toute personne a le droit de déposer une plainte et d'être entendue. La sanction doit rester proportionnée et un recours est possible.",
+      "english": "A notice on rights, duties and remedies.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u5-l2-vocab-v01",
+        "b2-u5-l2-vocab-v02",
+        "b2-u5-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u5-l2-grammar-01",
+        "b2-u5-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u5-can-02"
+      ],
+      "checks": [
+        {
+          "id": "b2-u5-in-02-check-01",
+          "prompt": "What limits freedom of expression?",
+          "options": [
+            "The duty not to harm reputation",
+            "The right to vote",
+            "The obligation to pay tax",
+            "The role of the Senate"
+          ],
+          "answer": "The duty not to harm reputation",
+          "explanation": "The text mentions reputation.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u5-in-02-check-02",
+          "prompt": "What must a penalty remain?",
+          "options": [
+            "Proportionate",
+            "Secret",
+            "Automatic",
+            "Final"
+          ],
+          "answer": "Proportionate",
+          "explanation": "La sanction doit rester proportionnée.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise the notice for someone who has just arrived in France.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2"
+    },
+    {
+      "id": "b2-u5-in-03",
+      "lessonId": "b2-u5-l3",
+      "title": "Law-making briefing",
+      "mode": "Reading",
+      "french": "Le projet de loi est déposé au bureau de l'Assemblée. Il est ensuite examiné par une commission, qui peut proposer des amendements. Le texte est débattu en séance publique. Après le vote, il est transmis au Sénat. Une commission mixte paritaire peut être convoquée en cas de désaccord. La promulgation intervient après le contrôle de constitutionnalité.",
+      "english": "A procedural briefing on law-making.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u5-l3-vocab-v01",
+        "b2-u5-l3-vocab-v02",
+        "b2-u5-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u5-l3-grammar-01",
+        "b2-u5-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u5-can-03"
+      ],
+      "checks": [
+        {
+          "id": "b2-u5-in-03-check-01",
+          "prompt": "Who can propose amendments?",
+          "options": [
+            "The committee",
+            "The president",
+            "The court",
+            "The voters"
+          ],
+          "answer": "The committee",
+          "explanation": "The committee examines the text and can propose amendments.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u5-in-03-check-02",
+          "prompt": "What happens after disagreement?",
+          "options": [
+            "A joint committee is convened",
+            "The law is repealed",
+            "The court votes",
+            "The bill is published"
+          ],
+          "answer": "A joint committee is convened",
+          "explanation": "A commission mixte paritaire is convened.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Present the law-making stages on a simple diagram.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2"
+    },
+    {
+      "id": "b2-u5-in-04",
+      "lessonId": "b2-u5-l4",
+      "title": "Debate notes: a proposed reform",
+      "mode": "Reading",
+      "french": "Le gouvernement propose de réduire le délai de recours. L'objectif annoncé est d'accélérer les procédures. Les associations contestent la méthode : selon elles, un délai plus court pénaliserait les personnes mal informées. Le ministre concède que l'accompagnement doit être renforcé, mais il juge la réforme nécessaire. Les données disponibles ne permettent pas encore de trancher.",
+      "english": "Debate notes on a proposed procedural reform.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u5-l4-vocab-v01",
+        "b2-u5-l4-vocab-v02",
+        "b2-u5-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u5-l4-grammar-01",
+        "b2-u5-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u5-can-04"
+      ],
+      "checks": [
+        {
+          "id": "b2-u5-in-04-check-01",
+          "prompt": "What does the government want to reduce?",
+          "options": [
+            "The appeal deadline",
+            "The number of courts",
+            "The budget",
+            "The role of lawyers"
+          ],
+          "answer": "The appeal deadline",
+          "explanation": "The text mentions réduire le délai de recours.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u5-in-04-check-02",
+          "prompt": "What does the minister concede?",
+          "options": [
+            "Support must be strengthened",
+            "The reform is useless",
+            "The data are complete",
+            "The associations are right"
+          ],
+          "answer": "Support must be strengthened",
+          "explanation": "Il concède que l'accompagnement doit être renforcé.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise both sides in two sentences, without taking a side.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2"
+    },
+    {
+      "id": "b2-u5-in-05",
+      "lessonId": "b2-u5-l5",
+      "title": "Open letter on housing",
+      "mode": "Reading",
+      "french": "La lettre ouverte est un genre argumentatif adressé à une autorité identifiable. Elle rend public un désaccord tout en formulant une demande précise. Sa force vient de la clarté du destinataire, de la solidité des faits et de la mesure du ton. Une lettre efficace commence par situer le problème, puis expose les conséquences concrètes pour les personnes concernées. Elle cite des sources vérifiables et distingue ce qui est établi de ce qui reste incertain.\n\nLa suite formule une demande réalisable, avec un délai et un destinataire responsable. Les signataires peuvent représenter des associations, des collectifs ou des professionnels. La courtoisie n'affaiblit pas le propos : elle oblige l'interlocuteur à répondre sur le fond. Une copie peut être adressée à un médiateur ou à un élu. Enfin, la lettre annonce le suivi attendu et précise les pièces jointes.",
+      "english": "An open letter explaining a housing problem and a precise request.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u5-l5-vocab-v01",
+        "b2-u5-l5-vocab-v02",
+        "b2-u5-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u5-l5-grammar-01",
+        "b2-u5-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u5-can-05"
+      ],
+      "checks": [
+        {
+          "id": "b2-u5-in-05-check-01",
+          "prompt": "What gives an open letter its force?",
+          "options": [
+            "A clear recipient and verifiable facts",
+            "A long bibliography",
+            "A private channel",
+            "An aggressive tone"
+          ],
+          "answer": "A clear recipient and verifiable facts",
+          "explanation": "The first paragraph names clarity, facts and tone.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u5-in-05-check-02",
+          "prompt": "What should the request include?",
+          "options": [
+            "A deadline and a responsible recipient",
+            "A vague aspiration",
+            "A list of names",
+            "A legal threat"
+          ],
+          "answer": "A deadline and a responsible recipient",
+          "explanation": "The second paragraph asks for a feasible request with a deadline.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain to a neighbour why an open letter can be more effective than a private complaint.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2"
+    },
+    {
+      "id": "b2-u5-in-06",
+      "lessonId": "b2-u5-l6",
+      "title": "Policy briefing summary",
+      "mode": "Reading",
+      "french": "La réforme vise à réduire les délais de recours. Les moyens disponibles restent limités. La commission recommande de renforcer l'accompagnement des usagers et de publier un indicateur annuel. Un suivi indépendant est proposé. La réussite dépendra de la mise en œuvre locale et de la clarté des responsabilités.",
+      "english": "A short policy briefing summary.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u5-l6-vocab-v01",
+        "b2-u5-l6-vocab-v02",
+        "b2-u5-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u5-l6-grammar-01",
+        "b2-u5-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u5-can-06"
+      ],
+      "checks": [
+        {
+          "id": "b2-u5-in-06-check-01",
+          "prompt": "What does the commission recommend?",
+          "options": [
+            "Stronger support and an annual indicator",
+            "A shorter deadline only",
+            "A new court",
+            "A referendum"
+          ],
+          "answer": "Stronger support and an annual indicator",
+          "explanation": "The text names accompaniment and an indicator.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u5-in-06-check-02",
+          "prompt": "What does success depend on?",
+          "options": [
+            "Local implementation and clear responsibilities",
+            "A larger budget alone",
+            "A change of government",
+            "Publicity"
+          ],
+          "answer": "Local implementation and clear responsibilities",
+          "explanation": "The final sentence names both.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Give a 60-second briefing recommending one priority.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "b2-u5-task-01",
+      "lessonId": "b2-u5-l6",
+      "title": "Open letter on a local housing problem",
+      "scenarioEnglish": "A local authority has delayed a housing support scheme. Write an open letter that states the problem, cites the facts and requests a precise response.",
+      "inputIds": [
+        "b2-u5-in-05",
+        "b2-u5-in-06"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez une lettre ouverte de 300 à 350 mots : exposez le problème, citez un fait vérifiable et formulez une demande précise avec un délai.",
+      "modelText": "Madame la Maire,\n\nNous vous écrivons au sujet du retard du dispositif d'aide au logement. Selon le rapport municipal de mars, 240 demandes restent sans réponse. Ce retard a des conséquences concrètes pour les familles concernées.\n\nNous comprenons les contraintes budgétaires. Néanmoins, la transparence et un calendrier public sont nécessaires. Nous demandons la publication d'un échéancier sous quinze jours et la désignation d'un responsable du suivi.\n\nNous restons disponibles pour contribuer au dialogue.\n\nVeuillez agréer, Madame la Maire, l'expression de notre considération respectueuse.",
+      "rubric": [
+        {
+          "id": "b2-u5-task-01-rub-01",
+          "text": "The letter names a precise recipient.",
+          "guidance": "Check the opening address."
+        },
+        {
+          "id": "b2-u5-task-01-rub-02",
+          "text": "The problem is supported by a verifiable fact.",
+          "guidance": "Look for a figure, date or source."
+        },
+        {
+          "id": "b2-u5-task-01-rub-03",
+          "text": "The request includes a deadline and responsible party.",
+          "guidance": "Check the demand."
+        },
+        {
+          "id": "b2-u5-task-01-rub-04",
+          "text": "The tone is firm but courteous.",
+          "guidance": "Check the closing formula and modal nuance."
+        }
+      ],
+      "canDoIds": [
+        "b2-u5-can-06"
+      ],
+      "reflectionPrompt": "Which fact did you choose, and why is it verifiable?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "b2-u5-spiral-01",
+      "fromLessonId": "b2-u5-l4",
+      "toLessonId": "b2-u2-l4",
+      "itemIds": [
+        "b2-u2-l4-ex-mc-01"
+      ],
+      "note": "Recycle debate and concession moves."
+    },
+    {
+      "id": "b2-u5-spiral-02",
+      "fromLessonId": "b2-u5-l5",
+      "toLessonId": "b1-u5-l5",
+      "itemIds": [
+        "b1-u5-l5-ex-read-01"
+      ],
+      "note": "Recycle review structure and evaluation."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "b2-u5-cumcheck-01",
+    "title": "Politics, law and argument cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "b2-u5-l1-ex-mc-01",
+      "b2-u5-l1-ex-mc-02",
+      "b2-u5-l1-ex-fb-01",
+      "b2-u5-l1-ex-wo-01",
+      "b2-u5-l1-ex-tr-01",
+      "b2-u5-l1-ex-dict-01",
+      "b2-u5-l2-ex-mc-01",
+      "b2-u5-l2-ex-mc-02",
+      "b2-u5-l2-ex-fb-01",
+      "b2-u5-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "b2-u5-can-01",
+      "b2-u5-can-02",
+      "b2-u5-can-03",
+      "b2-u5-can-04",
+      "b2-u5-can-05",
+      "b2-u5-can-06"
+    ]
+  }
+}

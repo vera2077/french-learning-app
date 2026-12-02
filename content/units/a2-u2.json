@@ -1,0 +1,3127 @@
+{
+  "id": "a2-u2",
+  "title": "Around town: services and practical errands",
+  "description": "Handle everyday services, shopping, transport and simple problems in a French town.",
+  "canDo": [
+    "Ask about hours and make a polite request.",
+    "Buy food and ask about quantities.",
+    "Use transport and buy a ticket.",
+    "Report a problem and ask for help.",
+    "Summarise a practical notice."
+  ],
+  "lessons": [
+    {
+      "id": "a2-u2-l1",
+      "unitId": "a2-u2",
+      "title": "Opening hours and simple requests",
+      "topic": "Hours and polite enquiries",
+      "summary": "Practical A2 language for opening hours and simple requests.",
+      "objectives": [
+        "Ask when a service opens.",
+        "Understand a short hours notice.",
+        "Make a polite request."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u2-l1-grammar-01",
+          "title": "Asking about hours",
+          "explanation": "Start with bonjour, then ask à quelle heure... ? You can answer with à plus the hour: à neuf heures. Use de ... à ... to give a range: de neuf heures à dix-sept heures.",
+          "examples": [
+            "À quelle heure ouvre la poste ?",
+            "Le bureau ouvre à huit heures.",
+            "Ouvert de 9 h à 17 h."
+          ]
+        },
+        {
+          "id": "a2-u2-l1-grammar-02",
+          "title": "Polite short requests",
+          "explanation": "Add s'il vous plaît to a request to keep it polite. A short question with vous is the safest choice in a public service.",
+          "examples": [
+            "Bonjour, un renseignement, s'il vous plaît.",
+            "Vous êtes ouvert le samedi ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u2-l1-vocab-ouvrir",
+          "french": "ouvrir",
+          "english": "to open",
+          "gender": null,
+          "ipa": "/u.vʁiʁ/",
+          "audioFile": "media/audio/a2-u2-l1-vocab-ouvrir.mp3",
+          "exampleFrench": "Le bureau ouvre à neuf heures.",
+          "exampleEnglish": "The office opens at nine."
+        },
+        {
+          "id": "a2-u2-l1-vocab-fermer",
+          "french": "fermer",
+          "english": "to close",
+          "gender": null,
+          "ipa": "/fɛʁ.me/",
+          "audioFile": "media/audio/a2-u2-l1-vocab-fermer.mp3",
+          "exampleFrench": "Le magasin ferme à dix-huit heures.",
+          "exampleEnglish": "The shop closes at six."
+        },
+        {
+          "id": "a2-u2-l1-vocab-horaire",
+          "french": "l'horaire",
+          "english": "the timetable; opening hours",
+          "gender": "masculine",
+          "ipa": "/lɔ.ʁɛʁ/",
+          "audioFile": "media/audio/a2-u2-l1-vocab-horaire.mp3",
+          "exampleFrench": "Voici l'horaire du bureau.",
+          "exampleEnglish": "Here is the office timetable."
+        },
+        {
+          "id": "a2-u2-l1-vocab-matin",
+          "french": "le matin",
+          "english": "the morning",
+          "gender": "masculine",
+          "ipa": "/lə ma.tɛ̃/",
+          "audioFile": "media/audio/a2-u2-l1-vocab-matin.mp3",
+          "exampleFrench": "Le matin, je fais mes courses.",
+          "exampleEnglish": "In the morning, I do my shopping."
+        },
+        {
+          "id": "a2-u2-l1-vocab-midi",
+          "french": "midi",
+          "english": "noon",
+          "gender": null,
+          "ipa": "/mi.di/",
+          "audioFile": "media/audio/a2-u2-l1-vocab-midi.mp3",
+          "exampleFrench": "Le bureau ferme à midi.",
+          "exampleEnglish": "The office closes at noon."
+        },
+        {
+          "id": "a2-u2-l1-vocab-soir",
+          "french": "le soir",
+          "english": "the evening",
+          "gender": "masculine",
+          "ipa": "/lə swaʁ/",
+          "audioFile": "media/audio/a2-u2-l1-vocab-soir.mp3",
+          "exampleFrench": "Le soir, le service est fermé.",
+          "exampleEnglish": "In the evening, the service is closed."
+        },
+        {
+          "id": "a2-u2-l1-vocab-sil-vous-plait",
+          "french": "s'il vous plaît",
+          "english": "please",
+          "gender": null,
+          "ipa": "/sil vu plɛ/",
+          "audioFile": "media/audio/a2-u2-l1-vocab-sil-vous-plait.mp3",
+          "exampleFrench": "Un renseignement, s'il vous plaît.",
+          "exampleEnglish": "Some information, please."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u2-l1-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u2-l1-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will ask about opening hours and make a polite request.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u2-l1-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a service you visit in your town.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l1-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l1-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "To ask about opening hours, greet first, then ask a short question. Use ouvrir for open and fermer for close.",
+              "french": "Le bureau ouvre à huit heures et ferme à dix-sept heures.",
+              "ipa": "/lə by.ʁo uvʁ a ɥit œʁ e fɛʁm a dis.sɛt œʁ/",
+              "audioFile": "media/audio/a2-u2-l1-block-03.mp3"
+            },
+            {
+              "id": "a2-u2-l1-block-04",
+              "title": "Model notices",
+              "kind": "Example",
+              "english": "A notice can give the same information in one clear line. The day and the hours are the key details.",
+              "french": "Ouvert du lundi au vendredi, de 9 h à 17 h. Fermé le samedi.",
+              "ipa": "/u.vɛr dy lœ̃.di o vɑ̃dʁe.di, də nœf a dis.sɛt/ /fɛʁ.me lə sa.medi/",
+              "audioFile": "media/audio/a2-u2-l1-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l1-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Notice a real-life text, then try it yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u2-l1-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen to the notice and note when the office opens and closes.",
+              "french": "Le bureau ouvre à huit heures et demie. Il ferme à midi le samedi.",
+              "ipa": "/lə by.ʁo uvʁ a ɥit œʁ e di.mi/ /il fɛʁm a mi.di lə sa.medi/",
+              "audioFile": "media/audio/a2-u2-l1-block-05.mp3"
+            },
+            {
+              "id": "a2-u2-l1-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Now ask about a service near you and repeat the hours you hear.",
+              "french": "Bonjour, à quelle heure ouvre la poste ?",
+              "ipa": "/bɔ̃.ʒuʁ, a kɛl œʁ uvʁ la pɔst/",
+              "audioFile": "media/audio/a2-u2-l1-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l1-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can ask and understand a simple time.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u2-l1-ex-mc-01",
+                "a2-u2-l1-ex-fb-01",
+                "a2-u2-l1-ex-wo-01",
+                "a2-u2-l1-ex-dict-01",
+                "a2-u2-l1-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u2-l1-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now ask for hours and understand a short notice.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u2-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line gives the closing time?",
+          "french": null,
+          "options": [
+            "Le bureau ferme à dix-sept heures.",
+            "Le bureau ouvre à huit heures.",
+            "Le bureau est le samedi.",
+            "La poste est loin."
+          ],
+          "answer": "Le bureau ferme à dix-sept heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Ferme gives the closing time.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: Le bureau … à huit heures.",
+          "french": "Le bureau ouvre à huit heures.",
+          "options": null,
+          "answer": "ouvre",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Ouvrir in the present with il/elle takes ouvre.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to ask about hours.",
+          "french": null,
+          "options": null,
+          "answer": "À quelle heure ouvre la poste ?",
+          "acceptableAnswers": null,
+          "tokens": [
+            "À",
+            "quelle",
+            "heure",
+            "ouvre",
+            "la",
+            "poste",
+            "?"
+          ],
+          "explanation": "Question phrase before the verb and subject.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate: 'Open Monday to Friday, 9 am to 5 pm.'",
+          "french": "Ouvert du lundi au vendredi, de 9 h à 17 h.",
+          "options": null,
+          "answer": "Open Monday to Friday, 9 am to 5 pm.",
+          "acceptableAnswers": [
+            "Open from Monday to Friday, from 9 am to 5 pm."
+          ],
+          "tokens": null,
+          "explanation": "Du...au gives the days; de...à gives the hours.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le bureau ouvre à huit heures et demie.",
+          "acceptableAnswers": [
+            "Le bureau ouvre à huit heures et demie",
+            "Le bureau ouvre à huit heures et demie !"
+          ],
+          "tokens": null,
+          "explanation": "The notice gives an opening time.",
+          "audioFile": "media/audio/a2-u2-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u2-l1-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the notice. Is the office open on Saturday?",
+          "french": "Ouvert du lundi au vendredi, de 9 h à 17 h. Fermé le samedi.",
+          "options": [
+            "Yes, all day",
+            "Yes, in the morning",
+            "No, it is closed",
+            "Only in the evening"
+          ],
+          "answer": "No, it is closed",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Fermé le samedi states the closure.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write two polite lines asking about hours. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, à quelle heure ouvre la poste ? Un renseignement, s'il vous plaît.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your lines with this model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I start with bonjour?",
+            "Did I ask a time question?",
+            "Did I add s'il vous plaît?"
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u2-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model notice",
+          "french": "Ouvert du lundi au vendredi, de 9 h à 17 h. Fermé le samedi.",
+          "englishGuidance": "Play the model audio and repeat the notice, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u2-l1-block-04"
+        },
+        {
+          "id": "a2-u2-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Make a simple request",
+          "french": "Bonjour, à quelle heure ouvre la poste ?",
+          "englishGuidance": "Say a similar request using your own details.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish politely?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u2-l2",
+      "unitId": "a2-u2",
+      "title": "Shopping for food and quantities",
+      "topic": "Food, prices and quantities",
+      "summary": "Practical A2 language for shopping for food and quantities.",
+      "objectives": [
+        "Ask for food politely.",
+        "Use du, de la and des.",
+        "Understand a price."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a2-u2-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u2-l2-grammar-01",
+          "title": "Partitive articles",
+          "explanation": "Du, de la and des mean some. Du goes with masculine nouns, de la with feminine nouns, and des with plurals. After a quantity such as un kilo, use de: un kilo de pommes.",
+          "examples": [
+            "du pain",
+            "de la salade",
+            "des pommes",
+            "un kilo de pommes"
+          ]
+        },
+        {
+          "id": "a2-u2-l2-grammar-02",
+          "title": "Polite shopping requests",
+          "explanation": "Je voudrais is a polite way to say I would like. Pair it with s'il vous plaît; add combien to ask the price.",
+          "examples": [
+            "Je voudrais du pain, s'il vous plaît.",
+            "Combien coûte ce fromage ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u2-l2-vocab-pain",
+          "french": "le pain",
+          "english": "the bread",
+          "gender": "masculine",
+          "ipa": "/lə pɛ̃/",
+          "audioFile": "media/audio/a2-u2-l2-vocab-pain.mp3",
+          "exampleFrench": "J'achète du pain.",
+          "exampleEnglish": "I buy some bread."
+        },
+        {
+          "id": "a2-u2-l2-vocab-pommes",
+          "french": "les pommes",
+          "english": "the apples",
+          "gender": null,
+          "ipa": "/le pɔm/",
+          "audioFile": "media/audio/a2-u2-l2-vocab-pommes.mp3",
+          "exampleFrench": "Je voudrais des pommes.",
+          "exampleEnglish": "I would like some apples."
+        },
+        {
+          "id": "a2-u2-l2-vocab-fromage",
+          "french": "le fromage",
+          "english": "the cheese",
+          "gender": "masculine",
+          "ipa": "/lə fʁɔ.maʒ/",
+          "audioFile": "media/audio/a2-u2-l2-vocab-fromage.mp3",
+          "exampleFrench": "Le fromage coûte trois euros.",
+          "exampleEnglish": "The cheese costs three euros."
+        },
+        {
+          "id": "a2-u2-l2-vocab-prix",
+          "french": "le prix",
+          "english": "the price",
+          "gender": "masculine",
+          "ipa": "/lə pʁi/",
+          "audioFile": "media/audio/a2-u2-l2-vocab-prix.mp3",
+          "exampleFrench": "Quel est le prix ?",
+          "exampleEnglish": "What is the price?"
+        },
+        {
+          "id": "a2-u2-l2-vocab-combien",
+          "french": "combien",
+          "english": "how much",
+          "gender": null,
+          "ipa": "/kɔ̃.bjɛ̃/",
+          "audioFile": "media/audio/a2-u2-l2-vocab-combien.mp3",
+          "exampleFrench": "Combien coûte ce pain ?",
+          "exampleEnglish": "How much is this bread?"
+        },
+        {
+          "id": "a2-u2-l2-vocab-vouloir",
+          "french": "vouloir",
+          "english": "to want",
+          "gender": null,
+          "ipa": "/vu.lwaʁ/",
+          "audioFile": "media/audio/a2-u2-l2-vocab-vouloir.mp3",
+          "exampleFrench": "Je voudrais du pain.",
+          "exampleEnglish": "I would like some bread."
+        },
+        {
+          "id": "a2-u2-l2-vocab-tranche",
+          "french": "une tranche",
+          "english": "a slice",
+          "gender": "feminine",
+          "ipa": "/yn tʁɑ̃ʃ/",
+          "audioFile": "media/audio/a2-u2-l2-vocab-tranche.mp3",
+          "exampleFrench": "Une tranche de fromage, s'il vous plaît.",
+          "exampleEnglish": "A slice of cheese, please."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u2-l2-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u2-l2-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will buy food and ask about quantities.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u2-l2-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of three things you buy at a market.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l2-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l2-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "Partitive articles say 'some'. Use du before a masculine noun, de la before a feminine noun and des in the plural.",
+              "french": "Je voudrais du pain, de la salade et des pommes.",
+              "ipa": "/ʒə vu.dʁɛ dy pɛ̃, də la sa.lad e de pɔm/",
+              "audioFile": "media/audio/a2-u2-l2-block-03.mp3"
+            },
+            {
+              "id": "a2-u2-l2-block-04",
+              "title": "Model notices",
+              "kind": "Example",
+              "english": "A shopping exchange often combines a quantity and a price. Combien coûte asks how much something costs.",
+              "french": "Combien coûte ce fromage ? — Il coûte trois euros cinquante.",
+              "ipa": "/kɔ̃.bjɛ̃ kut sə fʁɔ.maʒ/ /il kut tʁwa.z‿ø.ʁo sɛ̃.kɑ̃t/",
+              "audioFile": "media/audio/a2-u2-l2-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l2-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Notice a real-life text, then try it yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u2-l2-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen to the market request and note the two quantities.",
+              "french": "Je voudrais un kilo de pommes et une tranche de fromage.",
+              "ipa": "/ʒə vu.dʁɛz‿œ̃ ki.lo də pɔm e yn tʁɑ̃ʃ də fʁɔ.maʒ/",
+              "audioFile": "media/audio/a2-u2-l2-block-05.mp3"
+            },
+            {
+              "id": "a2-u2-l2-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Say what you would like using du, de la or des.",
+              "french": "Je voudrais des fruits et du pain.",
+              "ipa": "/ʒə vu.dʁɛ de fʁɥi e dy pɛ̃/",
+              "audioFile": "media/audio/a2-u2-l2-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l2-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can ask for a quantity and a price.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u2-l2-ex-mc-01",
+                "a2-u2-l2-ex-fb-01",
+                "a2-u2-l2-ex-wo-01",
+                "a2-u2-l2-ex-dict-01",
+                "a2-u2-l2-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u2-l2-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now request food and understand a price.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u2-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line asks for some bread?",
+          "french": null,
+          "options": [
+            "Je voudrais du pain.",
+            "Je voudrais de la salade.",
+            "Je voudrais des pommes.",
+            "Le pain est cher."
+          ],
+          "answer": "Je voudrais du pain.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Du goes with the masculine pain.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: Je voudrais … pommes.",
+          "french": "Je voudrais des pommes.",
+          "options": null,
+          "answer": "des",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Pommes is plural, so the partitive is des.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Order the shopping request.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais du pain",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "du",
+            "pain"
+          ],
+          "explanation": "Subject, polite verb, partitive, noun.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate: 'I would like some apples.'",
+          "french": "Je voudrais des pommes.",
+          "options": null,
+          "answer": "I would like some apples.",
+          "acceptableAnswers": [
+            "I'd like some apples."
+          ],
+          "tokens": null,
+          "explanation": "Des marks a plural partitive.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais un kilo de pommes et une tranche de fromage.",
+          "acceptableAnswers": [
+            "Je voudrais un kilo de pommes et une tranche de fromage"
+          ],
+          "tokens": null,
+          "explanation": "The request gives two quantities.",
+          "audioFile": "media/audio/a2-u2-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u2-l2-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the note. How much is the cheese?",
+          "french": "Fromage: trois euros cinquante. Pain: un euro vingt.",
+          "options": [
+            "1 euro 20",
+            "2 euros 50",
+            "3 euros 50",
+            "5 euros"
+          ],
+          "answer": "3 euros 50",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The note lists fromage at trois euros cinquante.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write two lines buying food. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais du pain et des pommes, s'il vous plaît. Combien coûte le fromage ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your lines with this model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use a partitive article?",
+            "Did I ask a price?",
+            "Did I end politely?"
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u2-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model notice",
+          "french": "Combien coûte ce fromage ? — Il coûte trois euros cinquante.",
+          "englishGuidance": "Play the model audio and repeat the notice, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u2-l2-block-04"
+        },
+        {
+          "id": "a2-u2-l2-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "Notice a small contrast",
+          "french": "Je voudrais du pain, de la salade et des pommes.",
+          "englishGuidance": "Say both forms and notice the difference in meaning.",
+          "checklist": [
+            "Did I notice the contrast?",
+            "Did I say both forms?",
+            "Did I choose the right one?"
+          ],
+          "guidance": "Text-only contrast.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u2-l3",
+      "unitId": "a2-u2",
+      "title": "Transport and tickets",
+      "topic": "Tickets, stations and directions",
+      "summary": "Practical A2 language for transport and tickets.",
+      "objectives": [
+        "Ask for a ticket.",
+        "Say how you travel.",
+        "Understand a station notice."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a2-u2-l1",
+        "a2-u2-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u2-l3-grammar-01",
+          "title": "Prendre for transport",
+          "explanation": "Prendre means to take. Je prends, tu prends, il/elle prend. Use it with le bus, le métro or le train to say how you travel.",
+          "examples": [
+            "Je prends le bus.",
+            "Elle prend le métro.",
+            "Nous prenons le train."
+          ]
+        },
+        {
+          "id": "a2-u2-l3-grammar-02",
+          "title": "Simple directions and places",
+          "explanation": "À means to or at; au is à + le. Use près de for near and loin de for far from. Short imperatives such as regardez are common in stations.",
+          "examples": [
+            "Je vais au centre-ville.",
+            "La station est près de la poste.",
+            "Regardez le quai."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u2-l3-vocab-bus",
+          "french": "le bus",
+          "english": "the bus",
+          "gender": "masculine",
+          "ipa": "/lə bys/",
+          "audioFile": "media/audio/a2-u2-l3-vocab-bus.mp3",
+          "exampleFrench": "Je prends le bus.",
+          "exampleEnglish": "I take the bus."
+        },
+        {
+          "id": "a2-u2-l3-vocab-metro",
+          "french": "le métro",
+          "english": "the metro",
+          "gender": "masculine",
+          "ipa": "/lə me.tʁo/",
+          "audioFile": "media/audio/a2-u2-l3-vocab-metro.mp3",
+          "exampleFrench": "Elle prend le métro.",
+          "exampleEnglish": "She takes the metro."
+        },
+        {
+          "id": "a2-u2-l3-vocab-ticket",
+          "french": "le ticket",
+          "english": "the ticket",
+          "gender": "masculine",
+          "ipa": "/lə ti.kɛ/",
+          "audioFile": "media/audio/a2-u2-l3-vocab-ticket.mp3",
+          "exampleFrench": "Un ticket, s'il vous plaît.",
+          "exampleEnglish": "A ticket, please."
+        },
+        {
+          "id": "a2-u2-l3-vocab-station",
+          "french": "la station",
+          "english": "the station",
+          "gender": "feminine",
+          "ipa": "/la sta.sjɔ̃/",
+          "audioFile": "media/audio/a2-u2-l3-vocab-station.mp3",
+          "exampleFrench": "La station est près d'ici.",
+          "exampleEnglish": "The station is near here."
+        },
+        {
+          "id": "a2-u2-l3-vocab-quai",
+          "french": "le quai",
+          "english": "the platform",
+          "gender": "masculine",
+          "ipa": "/lə kɛ/",
+          "audioFile": "media/audio/a2-u2-l3-vocab-quai.mp3",
+          "exampleFrench": "Le train part du quai deux.",
+          "exampleEnglish": "The train leaves from platform two."
+        },
+        {
+          "id": "a2-u2-l3-vocab-prendre",
+          "french": "prendre",
+          "english": "to take",
+          "gender": null,
+          "ipa": "/pʁɑ̃dʁ/",
+          "audioFile": "media/audio/a2-u2-l3-vocab-prendre.mp3",
+          "exampleFrench": "Je prends le bus.",
+          "exampleEnglish": "I take the bus."
+        },
+        {
+          "id": "a2-u2-l3-vocab-prochain",
+          "french": "prochain",
+          "english": "next",
+          "gender": null,
+          "ipa": "/pʁɔ.ʃɛ̃/",
+          "audioFile": "media/audio/a2-u2-l3-vocab-prochain.mp3",
+          "exampleFrench": "Le prochain bus arrive.",
+          "exampleEnglish": "The next bus is arriving."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u2-l3-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u2-l3-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will talk about tickets and transport.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u2-l3-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of your usual way to travel in town.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l3-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l3-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "To talk about transport, use prendre with the vehicle: je prends le bus, elle prend le métro. A ticket is un ticket de bus.",
+              "french": "Je prends le bus pour aller au centre-ville.",
+              "ipa": "/ʒə pʁɑ̃ lə bys puʁ a.le o sɑ̃tʁ.vil/",
+              "audioFile": "media/audio/a2-u2-l3-block-03.mp3"
+            },
+            {
+              "id": "a2-u2-l3-block-04",
+              "title": "Model notices",
+              "kind": "Example",
+              "english": "A ticket machine notice gives the price and the destination. Écoutez and regardez help you notice the key words.",
+              "french": "Ticket de bus : deux euros. Le prochain bus arrive dans cinq minutes.",
+              "ipa": "/ti.kɛ də bys : dø.z‿ø.ʁo/ /lə pʁo.ʃɛ̃ bys a.ʁiv dɑ̃ sɛ̃k mi.nyt/",
+              "audioFile": "media/audio/a2-u2-l3-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l3-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Notice a real-life text, then try it yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u2-l3-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen to the station notice and note the platform and the time.",
+              "french": "Le prochain train part du quai deux à dix heures quinze.",
+              "ipa": "/lə pʁo.ʃɛ̃ tʁɛ̃ paʁ dy kɛ dø a dis œʁ kɛ̃z/",
+              "audioFile": "media/audio/a2-u2-l3-block-05.mp3"
+            },
+            {
+              "id": "a2-u2-l3-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Say how you travel and ask for a ticket.",
+              "french": "Je prends le métro. Un ticket, s'il vous plaît.",
+              "ipa": "/ʒə pʁɑ̃ lə me.tʁo/ /œ̃ ti.kɛ, sil vu plɛ/",
+              "audioFile": "media/audio/a2-u2-l3-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l3-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can ask for a ticket.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u2-l3-ex-mc-01",
+                "a2-u2-l3-ex-fb-01",
+                "a2-u2-l3-ex-wo-01",
+                "a2-u2-l3-ex-dict-01",
+                "a2-u2-l3-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u2-l3-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now name transport and ask for a ticket.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u2-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line asks for a ticket?",
+          "french": null,
+          "options": [
+            "Un ticket, s'il vous plaît.",
+            "Je vais au marché.",
+            "Le pain coûte deux euros.",
+            "La poste est fermée."
+          ],
+          "answer": "Un ticket, s'il vous plaît.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The phrase asks for a ticket politely.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: Je … le bus.",
+          "french": "Je prends le bus.",
+          "options": null,
+          "answer": "prends",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Prendre with je takes prends.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Order the travel sentence.",
+          "french": null,
+          "options": null,
+          "answer": "Je prends le métro",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "prends",
+            "le",
+            "métro"
+          ],
+          "explanation": "Subject, verb, then the vehicle.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write two lines about how you travel. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je prends le bus pour aller au centre-ville. Un ticket, s'il vous plaît.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your lines with this model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I name the transport?",
+            "Did I use prendre?",
+            "Did I ask for a ticket?"
+          ]
+        },
+        {
+          "id": "a2-u2-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le prochain bus arrive dans cinq minutes.",
+          "acceptableAnswers": [
+            "Le prochain bus arrive dans cinq minutes",
+            "Le prochain bus arrive dans cinq minutes !"
+          ],
+          "tokens": null,
+          "explanation": "The notice gives a wait time.",
+          "audioFile": "media/audio/a2-u2-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u2-l3-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the notice. Which platform is the train on?",
+          "french": "Le prochain train part du quai deux à dix heures quinze.",
+          "options": [
+            "Quai un",
+            "Quai deux",
+            "Quai trois",
+            "Quai quatre"
+          ],
+          "answer": "Quai deux",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The notice states quai deux.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate: 'The next bus arrives in five minutes.'",
+          "french": "Le prochain bus arrive dans cinq minutes.",
+          "options": null,
+          "answer": "The next bus arrives in five minutes.",
+          "acceptableAnswers": [
+            "The next bus arrives in 5 minutes."
+          ],
+          "tokens": null,
+          "explanation": "Dans with a time means in.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u2-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model notice",
+          "french": "Ticket de bus : deux euros. Le prochain bus arrive dans cinq minutes.",
+          "englishGuidance": "Play the model audio and repeat the notice, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u2-l3-block-04"
+        },
+        {
+          "id": "a2-u2-l3-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Find the rhythm",
+          "french": "Ticket de bus : deux euros. Le prochain bus arrive dans cinq minutes.",
+          "englishGuidance": "Repeat with the same stress and linking as the model.",
+          "checklist": [
+            "Did I stress the key word?",
+            "Did I link small words?",
+            "Did I finish smoothly?"
+          ],
+          "guidance": "Text-only rhythm practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u2-l4",
+      "unitId": "a2-u2",
+      "title": "Problems and asking for help",
+      "topic": "Lost objects and polite requests",
+      "summary": "Practical A2 language for problems and asking for help.",
+      "objectives": [
+        "Report a simple problem.",
+        "Ask for help politely.",
+        "Understand a help notice."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a2-u2-l1",
+        "a2-u2-l2",
+        "a2-u2-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u2-l4-grammar-01",
+          "title": "Pouvez-vous for polite help",
+          "explanation": "Pouvez-vous plus an infinitive is a polite way to ask someone to do something. Add s'il vous plaît to soften it further.",
+          "examples": [
+            "Pouvez-vous m'aider ?",
+            "Pouvez-vous vérifier, s'il vous plaît ?"
+          ]
+        },
+        {
+          "id": "a2-u2-l4-grammar-02",
+          "title": "A first perfect form",
+          "explanation": "J'ai perdu means I lost or I have lost. It uses avoir plus the past participle perdu. You do not need every detail: name the object and where it happened.",
+          "examples": [
+            "J'ai perdu mon sac.",
+            "J'ai perdu ma carte dans le bus."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u2-l4-vocab-perdre",
+          "french": "perdre",
+          "english": "to lose",
+          "gender": null,
+          "ipa": "/pɛʁdʁ/",
+          "audioFile": "media/audio/a2-u2-l4-vocab-perdre.mp3",
+          "exampleFrench": "J'ai perdu mon sac.",
+          "exampleEnglish": "I lost my bag."
+        },
+        {
+          "id": "a2-u2-l4-vocab-aider",
+          "french": "aider",
+          "english": "to help",
+          "gender": null,
+          "ipa": "/e.de/",
+          "audioFile": "media/audio/a2-u2-l4-vocab-aider.mp3",
+          "exampleFrench": "Pouvez-vous m'aider ?",
+          "exampleEnglish": "Can you help me?"
+        },
+        {
+          "id": "a2-u2-l4-vocab-sac",
+          "french": "le sac",
+          "english": "the bag",
+          "gender": "masculine",
+          "ipa": "/lə sak/",
+          "audioFile": "media/audio/a2-u2-l4-vocab-sac.mp3",
+          "exampleFrench": "Mon sac est bleu.",
+          "exampleEnglish": "My bag is blue."
+        },
+        {
+          "id": "a2-u2-l4-vocab-guichet",
+          "french": "le guichet",
+          "english": "the counter",
+          "gender": "masculine",
+          "ipa": "/lə ɡi.ʃɛ/",
+          "audioFile": "media/audio/a2-u2-l4-vocab-guichet.mp3",
+          "exampleFrench": "Allez au guichet.",
+          "exampleEnglish": "Go to the counter."
+        },
+        {
+          "id": "a2-u2-l4-vocab-retrouver",
+          "french": "retrouver",
+          "english": "to find again",
+          "gender": null,
+          "ipa": "/ʁe.tʁu.ve/",
+          "audioFile": "media/audio/a2-u2-l4-vocab-retrouver.mp3",
+          "exampleFrench": "Je veux retrouver ma carte.",
+          "exampleEnglish": "I want to find my card again."
+        },
+        {
+          "id": "a2-u2-l4-vocab-numero",
+          "french": "le numéro",
+          "english": "the number",
+          "gender": "masculine",
+          "ipa": "/lə ny.me.ʁo/",
+          "audioFile": "media/audio/a2-u2-l4-vocab-numero.mp3",
+          "exampleFrench": "Donnez votre numéro.",
+          "exampleEnglish": "Give your number."
+        },
+        {
+          "id": "a2-u2-l4-vocab-expliquer",
+          "french": "expliquer",
+          "english": "to explain",
+          "gender": null,
+          "ipa": "/ɛks.pli.ke/",
+          "audioFile": "media/audio/a2-u2-l4-vocab-expliquer.mp3",
+          "exampleFrench": "Expliquez le problème.",
+          "exampleEnglish": "Explain the problem."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u2-l4-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u2-l4-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will report a problem and ask for help.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u2-l4-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of an object you might lose in town.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l4-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l4-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "When something goes wrong, say what happened simply: j'ai perdu mon sac. Pouvez-vous m'aider ? is a polite request for help.",
+              "french": "J'ai perdu mon sac. Pouvez-vous m'aider, s'il vous plaît ?",
+              "ipa": "/ʒe pɛʁ.dy mɔ̃ sak/ /pu.ve.vu z‿e.de, sil vu plɛ/",
+              "audioFile": "media/audio/a2-u2-l4-block-03.mp3"
+            },
+            {
+              "id": "a2-u2-l4-block-04",
+              "title": "Model notices",
+              "kind": "Example",
+              "english": "A help-desk notice asks people to describe the object and give a phone number.",
+              "french": "Objet trouvé : un sac bleu. Décrivez l'objet et donnez votre numéro au guichet.",
+              "ipa": "/ɔb.ʒɛ tʁu.ve : œ̃ sak blø/ /de.kʁi.vez lɔb.ʒɛ e dɔ.ne vo.ny.me.ʁo o ɡi.ʃɛ/",
+              "audioFile": "media/audio/a2-u2-l4-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l4-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Notice a real-life text, then try it yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u2-l4-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen to the request for help and note what was lost.",
+              "french": "J'ai perdu mon parapluie dans le train. Pouvez-vous vérifier ?",
+              "ipa": "/ʒe pɛʁ.dy mɔ̃ pa.ʁa.plɥi dɑ̃ lə tʁɛ̃/ /pu.ve.vu ve.ʁi.fje/",
+              "audioFile": "media/audio/a2-u2-l4-block-05.mp3"
+            },
+            {
+              "id": "a2-u2-l4-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Say what you lost and ask for help politely.",
+              "french": "J'ai perdu ma carte. Pouvez-vous m'aider ?",
+              "ipa": "/ʒe pɛʁ.dy ma kaʁt/ /pu.ve.vu z‿e.de/",
+              "audioFile": "media/audio/a2-u2-l4-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l4-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can explain a simple problem.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u2-l4-ex-mc-01",
+                "a2-u2-l4-ex-fb-01",
+                "a2-u2-l4-ex-wo-01",
+                "a2-u2-l4-ex-dict-01",
+                "a2-u2-l4-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u2-l4-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now report a lost object and ask for help.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u2-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line asks for help?",
+          "french": null,
+          "options": [
+            "Pouvez-vous m'aider ?",
+            "J'achète du pain.",
+            "Le bus arrive.",
+            "La poste est ouverte."
+          ],
+          "answer": "Pouvez-vous m'aider ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The phrase asks someone to help.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: … -vous m'aider ?",
+          "french": "Pouvez-vous m'aider ?",
+          "options": null,
+          "answer": "Pouvez",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Pouvoir with vous takes pouvez.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Order the problem sentence.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai perdu mon sac",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "perdu",
+            "mon",
+            "sac"
+          ],
+          "explanation": "Auxiliary, participle, then the object.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate: 'I lost my bag in the train.'",
+          "french": "J'ai perdu mon sac dans le train.",
+          "options": null,
+          "answer": "I lost my bag in the train.",
+          "acceptableAnswers": [
+            "I have lost my bag on the train."
+          ],
+          "tokens": null,
+          "explanation": "J'ai perdu reports the loss.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai perdu mon parapluie dans le train.",
+          "acceptableAnswers": [
+            "J'ai perdu mon parapluie dans le train",
+            "J’ai perdu mon parapluie dans le train."
+          ],
+          "tokens": null,
+          "explanation": "The audio names a lost umbrella.",
+          "audioFile": "media/audio/a2-u2-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u2-l4-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the notice. What colour is the found bag?",
+          "french": "Objet trouvé : un sac bleu au guichet de la gare.",
+          "options": [
+            "Red",
+            "Blue",
+            "Green",
+            "Black"
+          ],
+          "answer": "Blue",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un sac bleu gives the colour.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write two lines reporting a lost object. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai perdu ma carte dans le bus. Pouvez-vous m'aider, s'il vous plaît ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your lines with this model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I say what I lost?",
+            "Did I ask for help?",
+            "Did I stay polite?"
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u2-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model notice",
+          "french": "Objet trouvé : un sac bleu. Décrivez l'objet et donnez votre numéro au guichet.",
+          "englishGuidance": "Play the model audio and repeat the notice, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u2-l4-block-04"
+        },
+        {
+          "id": "a2-u2-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Make a simple request",
+          "french": "J'ai perdu ma carte. Pouvez-vous m'aider ?",
+          "englishGuidance": "Say a similar request using your own details.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish politely?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u2-l5",
+      "unitId": "a2-u2",
+      "title": "Practical errands integration",
+      "topic": "Sequencing a day of errands",
+      "summary": "Practical A2 language for practical errands integration.",
+      "objectives": [
+        "Sequence errands clearly.",
+        "Use aller with places.",
+        "Understand an errand note."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a2-u2-l1",
+        "a2-u2-l2",
+        "a2-u2-l3",
+        "a2-u2-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u2-l5-grammar-01",
+          "title": "Sequencing a short account",
+          "explanation": "D'abord, puis, ensuite and enfin each introduce one step. Put a comma after the sequence word and keep the following sentence short.",
+          "examples": [
+            "D'abord, je vais à la banque.",
+            "Puis, je passe à la poste.",
+            "Enfin, je rentre."
+          ]
+        },
+        {
+          "id": "a2-u2-l5-grammar-02",
+          "title": "Aller for planned errands",
+          "explanation": "Use je vais à la banque or je vais au marché. À + la stays à la; à + le becomes au. This is the same pattern you met in a2-u1.",
+          "examples": [
+            "Je vais à la poste.",
+            "Je vais au marché."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u2-l5-vocab-dabord",
+          "french": "d'abord",
+          "english": "first",
+          "gender": null,
+          "ipa": "/da.bɔʁ/",
+          "audioFile": "media/audio/a2-u2-l5-vocab-dabord.mp3",
+          "exampleFrench": "D'abord, je vais à la banque.",
+          "exampleEnglish": "First, I go to the bank."
+        },
+        {
+          "id": "a2-u2-l5-vocab-puis",
+          "french": "puis",
+          "english": "then",
+          "gender": null,
+          "ipa": "/pɥi/",
+          "audioFile": "media/audio/a2-u2-l5-vocab-puis.mp3",
+          "exampleFrench": "Puis, je passe à la poste.",
+          "exampleEnglish": "Then I stop at the post office."
+        },
+        {
+          "id": "a2-u2-l5-vocab-ensuite",
+          "french": "ensuite",
+          "english": "next",
+          "gender": null,
+          "ipa": "/ɑ̃.sɥit/",
+          "audioFile": "media/audio/a2-u2-l5-vocab-ensuite.mp3",
+          "exampleFrench": "Ensuite, je fais mes courses.",
+          "exampleEnglish": "Next, I do my shopping."
+        },
+        {
+          "id": "a2-u2-l5-vocab-enfin",
+          "french": "enfin",
+          "english": "finally",
+          "gender": null,
+          "ipa": "/ɑ̃.fɛ̃/",
+          "audioFile": "media/audio/a2-u2-l5-vocab-enfin.mp3",
+          "exampleFrench": "Enfin, je rentre.",
+          "exampleEnglish": "Finally, I go home."
+        },
+        {
+          "id": "a2-u2-l5-vocab-banque",
+          "french": "la banque",
+          "english": "the bank",
+          "gender": "feminine",
+          "ipa": "/la bɑ̃k/",
+          "audioFile": "media/audio/a2-u2-l5-vocab-banque.mp3",
+          "exampleFrench": "Je vais à la banque.",
+          "exampleEnglish": "I go to the bank."
+        },
+        {
+          "id": "a2-u2-l5-vocab-poste",
+          "french": "la poste",
+          "english": "the post office",
+          "gender": "feminine",
+          "ipa": "/la pɔst/",
+          "audioFile": "media/audio/a2-u2-l5-vocab-poste.mp3",
+          "exampleFrench": "Je vais à la poste.",
+          "exampleEnglish": "I go to the post office."
+        },
+        {
+          "id": "a2-u2-l5-vocab-rendez-vous",
+          "french": "le rendez-vous",
+          "english": "the appointment",
+          "gender": "masculine",
+          "ipa": "/lə ʁɑ̃.de.vu/",
+          "audioFile": "media/audio/a2-u2-l5-vocab-rendez-vous.mp3",
+          "exampleFrench": "J'ai un rendez-vous à midi.",
+          "exampleEnglish": "I have an appointment at noon."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u2-l5-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u2-l5-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will describe errands in order.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u2-l5-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of three places you visit in one day.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l5-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l5-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "A list of errands becomes clearer with sequencing words: d'abord, puis, ensuite and enfin. Each step is a short sentence.",
+              "french": "D'abord, je vais à la banque. Puis, je passe à la poste. Enfin, je fais mes courses.",
+              "ipa": "/da.bɔʁ, ʒə vɛ a la bɑ̃k/ /pɥi, ʒə pas a la pɔst/ /ɑ̃.fɛ̃, ʒə fɛ me kuʁs/",
+              "audioFile": "media/audio/a2-u2-l5-block-03.mp3"
+            },
+            {
+              "id": "a2-u2-l5-block-04",
+              "title": "Model notices",
+              "kind": "Example",
+              "english": "A note can list three errands in order. The verbs aller and faire do most of the work.",
+              "french": "D'abord, je vais au marché. Ensuite, je vais à la banque. Enfin, je rentre.",
+              "ipa": "/da.bɔʁ, ʒə vɛ o maʁ.ʃe/ /ɑ̃.sɥit, ʒə vɛ a la bɑ̃k/ /ɑ̃.fɛ̃, ʒə ʁɑ̃tʁ/",
+              "audioFile": "media/audio/a2-u2-l5-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l5-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Notice a real-life text, then try it yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u2-l5-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen to the errand list and note the order of the three places.",
+              "french": "Je vais d'abord à la poste, puis au marché, et enfin à la banque.",
+              "ipa": "/ʒə vɛ da.bɔʁ a la pɔst, pɥi o maʁ.ʃe, e ɑ̃.fɛ̃ a la bɑ̃k/",
+              "audioFile": "media/audio/a2-u2-l5-block-05.mp3"
+            },
+            {
+              "id": "a2-u2-l5-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Say your own errands in order using at least two sequence words.",
+              "french": "D'abord, je vais à la poste. Puis, je fais mes courses.",
+              "ipa": "/da.bɔʁ, ʒə vɛ a la pɔst/ /pɥi, ʒə fɛ me kuʁs/",
+              "audioFile": "media/audio/a2-u2-l5-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l5-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can sequence your errands clearly.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u2-l5-ex-mc-01",
+                "a2-u2-l5-ex-fb-01",
+                "a2-u2-l5-ex-wo-01",
+                "a2-u2-l5-ex-dict-01",
+                "a2-u2-l5-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u2-l5-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now list errands with d'abord, puis and enfin.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u2-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which word means finally?",
+          "french": null,
+          "options": [
+            "D'abord",
+            "Puis",
+            "Ensuite",
+            "Enfin"
+          ],
+          "answer": "Enfin",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Enfin introduces the last step.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: … , je vais à la banque.",
+          "french": "D'abord, je vais à la banque.",
+          "options": null,
+          "answer": "D'abord",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first step is introduced by d'abord.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Order the errand sentence.",
+          "french": null,
+          "options": null,
+          "answer": "Puis je vais à la poste",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Puis",
+            "je",
+            "vais",
+            "à",
+            "la",
+            "poste"
+          ],
+          "explanation": "Sequence word, then subject and verb.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three errands in order. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord, je vais à la banque. Puis, je vais à la poste. Enfin, je fais mes courses.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your list with this model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use three sequence words?",
+            "Did I name three places?",
+            "Did I keep the order clear?"
+          ]
+        },
+        {
+          "id": "a2-u2-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais d'abord à la poste, puis au marché, et enfin à la banque.",
+          "acceptableAnswers": [
+            "Je vais d'abord à la poste, puis au marché, et enfin à la banque",
+            "Je vais d’abord à la poste, puis au marché, et enfin à la banque."
+          ],
+          "tokens": null,
+          "explanation": "The list names three places in order.",
+          "audioFile": "media/audio/a2-u2-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u2-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the note. Where does the writer go first?",
+          "french": "D'abord, je vais au marché. Ensuite, je vais à la banque. Enfin, je rentre.",
+          "options": [
+            "The bank",
+            "The market",
+            "Home",
+            "The post office"
+          ],
+          "answer": "The market",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "D'abord introduces the market.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate: 'First, I go to the post office.'",
+          "french": "D'abord, je vais à la poste.",
+          "options": null,
+          "answer": "First, I go to the post office.",
+          "acceptableAnswers": [
+            "First, I'm going to the post office."
+          ],
+          "tokens": null,
+          "explanation": "D'abord marks the first step.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u2-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model notice",
+          "french": "D'abord, je vais au marché. Ensuite, je vais à la banque. Enfin, je rentre.",
+          "englishGuidance": "Play the model audio and repeat the notice, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u2-l5-block-04"
+        },
+        {
+          "id": "a2-u2-l5-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Find the rhythm",
+          "french": "D'abord, je vais au marché. Ensuite, je vais à la banque. Enfin, je rentre.",
+          "englishGuidance": "Repeat with the same stress and linking as the model.",
+          "checklist": [
+            "Did I stress the key word?",
+            "Did I link small words?",
+            "Did I finish smoothly?"
+          ],
+          "guidance": "Text-only rhythm practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u2-l6",
+      "unitId": "a2-u2",
+      "title": "Review, summary and solo mediation",
+      "topic": "Summarising notices and revising writing",
+      "summary": "Practical A2 language for review, summary and solo mediation.",
+      "objectives": [
+        "Summarise a short notice.",
+        "Revise a written response.",
+        "Review practical errands language."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a2-u2-l1",
+        "a2-u2-l2",
+        "a2-u2-l3",
+        "a2-u2-l4",
+        "a2-u2-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u2-l6-grammar-01",
+          "title": "Reporting what a text says",
+          "explanation": "Le message dit que... and la note indique que... introduce a summary. The verb is followed by the information without a quotation.",
+          "examples": [
+            "Le message dit que le bureau est fermé.",
+            "La note indique que le ticket coûte deux euros."
+          ]
+        },
+        {
+          "id": "a2-u2-l6-grammar-02",
+          "title": "Review of questions and hours",
+          "explanation": "À quelle heure... ? asks a time; combien asks a price or quantity; ouvert/fermé describe a service. These forms recur across this unit and a2-u1.",
+          "examples": [
+            "À quelle heure ouvre la poste ?",
+            "Combien coûte un ticket ?",
+            "Le bureau est fermé le samedi."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u2-l6-vocab-message",
+          "french": "le message",
+          "english": "the message",
+          "gender": "masculine",
+          "ipa": "/lə me.saʒ/",
+          "audioFile": "media/audio/a2-u2-l6-vocab-message.mp3",
+          "exampleFrench": "Le message est court.",
+          "exampleEnglish": "The message is short."
+        },
+        {
+          "id": "a2-u2-l6-vocab-resumer",
+          "french": "résumer",
+          "english": "to summarise",
+          "gender": null,
+          "ipa": "/ʁe.zy.me/",
+          "audioFile": "media/audio/a2-u2-l6-vocab-resumer.mp3",
+          "exampleFrench": "Je résume la note.",
+          "exampleEnglish": "I summarise the note."
+        },
+        {
+          "id": "a2-u2-l6-vocab-consigne",
+          "french": "la consigne",
+          "english": "the instruction",
+          "gender": "feminine",
+          "ipa": "/la kɔ̃.siɲ/",
+          "audioFile": "media/audio/a2-u2-l6-vocab-consigne.mp3",
+          "exampleFrench": "La consigne est claire.",
+          "exampleEnglish": "The instruction is clear."
+        },
+        {
+          "id": "a2-u2-l6-vocab-horaire2",
+          "french": "l'horaire",
+          "english": "the timetable",
+          "gender": "masculine",
+          "ipa": "/lɔ.ʁɛʁ/",
+          "audioFile": "media/audio/a2-u2-l6-vocab-horaire2.mp3",
+          "exampleFrench": "Vérifiez l'horaire.",
+          "exampleEnglish": "Check the timetable."
+        },
+        {
+          "id": "a2-u2-l6-vocab-ticket2",
+          "french": "le ticket",
+          "english": "the ticket",
+          "gender": "masculine",
+          "ipa": "/lə ti.kɛ/",
+          "audioFile": "media/audio/a2-u2-l6-vocab-ticket2.mp3",
+          "exampleFrench": "Le ticket coûte deux euros.",
+          "exampleEnglish": "The ticket costs two euros."
+        },
+        {
+          "id": "a2-u2-l6-vocab-demande",
+          "french": "la demande",
+          "english": "the request",
+          "gender": "feminine",
+          "ipa": "/la də.mɑ̃d/",
+          "audioFile": "media/audio/a2-u2-l6-vocab-demande.mp3",
+          "exampleFrench": "Je fais une demande.",
+          "exampleEnglish": "I make a request."
+        },
+        {
+          "id": "a2-u2-l6-vocab-important",
+          "french": "important",
+          "english": "important",
+          "gender": null,
+          "ipa": "/ɛ̃.pɔʁ.tɑ̃/",
+          "audioFile": "media/audio/a2-u2-l6-vocab-important.mp3",
+          "exampleFrench": "Le détail est important.",
+          "exampleEnglish": "The detail is important."
+        },
+        {
+          "id": "a2-u2-l6-vocab-verifier",
+          "french": "vérifier",
+          "english": "to check",
+          "gender": null,
+          "ipa": "/ve.ʁi.fje/",
+          "audioFile": "media/audio/a2-u2-l6-vocab-verifier.mp3",
+          "exampleFrench": "Je vérifie l'horaire.",
+          "exampleEnglish": "I check the timetable."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u2-l6-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u2-l6-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will review errands and summarise a notice.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u2-l6-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Recall one notice you saw earlier in this unit.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l6-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l6-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "To summarise a notice in French, say Le message dit que... or La note indique que..., then give the key information in one short clause.",
+              "french": "Le message dit que le bureau ouvre à neuf heures et ferme à midi le samedi.",
+              "ipa": "/lə me.saʒ di kə lə by.ʁo uvʁ a nœf œʁ e fɛʁm a mi.di lə sa.medi/",
+              "audioFile": "media/audio/a2-u2-l6-block-03.mp3"
+            },
+            {
+              "id": "a2-u2-l6-block-04",
+              "title": "Model notices",
+              "kind": "Example",
+              "english": "A good summary keeps the place, the time and the action. It does not add an opinion.",
+              "french": "La note indique que la poste est fermée le samedi et ouverte le lundi.",
+              "ipa": "/la nɔt ɛ̃.dik kə la pɔst ɛ fɛʁ.me lə sa.medi e u.vɛʁt lə lœ̃.di/",
+              "audioFile": "media/audio/a2-u2-l6-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l6-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Notice a real-life text, then try it yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u2-l6-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read the service notice and pick out the place, the day and the time.",
+              "french": "Bureau des services : ouvert du lundi au vendredi, de 8 h 30 à 17 h. Fermé le week-end. Ticket de bus : 2 €.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u2-l6-block-05.mp3"
+            },
+            {
+              "id": "a2-u2-l6-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Summarise one practical notice in two short sentences using Le message dit que...",
+              "french": "Le message dit que le bureau est ouvert le lundi. Il indique aussi le prix du ticket.",
+              "ipa": "/lə me.saʒ di kə lə by.ʁo ɛ u.vɛʁ lə lœ̃.di/ /il ɛ̃.dik osi lə pʁi dy ti.kɛ/",
+              "audioFile": "media/audio/a2-u2-l6-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u2-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u2-l6-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check your summary against the model and revise it.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u2-l6-ex-mc-01",
+                "a2-u2-l6-ex-fb-01",
+                "a2-u2-l6-ex-wo-01",
+                "a2-u2-l6-ex-dict-01",
+                "a2-u2-l6-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u2-l6-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now understand a notice and summarise it in simple French.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u2-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line summarises a notice?",
+          "french": null,
+          "options": [
+            "Le message dit que la poste est fermée.",
+            "Je voudrais du pain.",
+            "Le prochain bus arrive.",
+            "J'ai perdu mon sac."
+          ],
+          "answer": "Le message dit que la poste est fermée.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le message dit que introduces a summary.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: La note … que le bureau est ouvert.",
+          "french": "La note indique que le bureau est ouvert.",
+          "options": null,
+          "answer": "indique",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Indiquer with la note takes indique.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Order the summary clause.",
+          "french": null,
+          "options": null,
+          "answer": "Le message dit que le bureau est fermé",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "message",
+            "dit",
+            "que",
+            "le",
+            "bureau",
+            "est",
+            "fermé"
+          ],
+          "explanation": "Reporting phrase first, then the content clause.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate: 'The note says that the ticket costs two euros.'",
+          "french": "La note indique que le ticket coûte deux euros.",
+          "options": null,
+          "answer": "The note says that the ticket costs two euros.",
+          "acceptableAnswers": [
+            "The note indicates that the ticket costs two euros."
+          ],
+          "tokens": null,
+          "explanation": "Indique que reports the content.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le message dit que le bureau ouvre à neuf heures.",
+          "acceptableAnswers": [
+            "Le message dit que le bureau ouvre à neuf heures",
+            "Le message dit que le bureau ouvre à neuf heures !"
+          ],
+          "tokens": null,
+          "explanation": "The audio is a short summary.",
+          "audioFile": "media/audio/a2-u2-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u2-l6-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the notice. When is the office closed?",
+          "french": "Bureau des services : ouvert du lundi au vendredi, de 8 h 30 à 17 h. Fermé le week-end.",
+          "options": [
+            "Monday",
+            "Friday",
+            "The weekend",
+            "Every day"
+          ],
+          "answer": "The weekend",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Fermé le week-end states the closure.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u2-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a two-sentence summary of a service notice. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le message dit que le bureau ouvre à huit heures et demie. La note indique qu'il est fermé le samedi.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your summary with this model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use dit que or indique que?",
+            "Did I include the place and time?",
+            "Did I avoid adding an opinion?"
+          ]
+        },
+        {
+          "id": "a2-u2-l6-ex-writ-02",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Revise your first summary: add one checked detail and make the second sentence clearer. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le message dit que le bureau des services ouvre à huit heures et demie du lundi au vendredi. La note indique qu'il est fermé le week-end.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Revision flow: keep the original meaning while improving precision.",
+          "audioFile": null,
+          "checklist": [
+            "Did I add a checked detail?",
+            "Did I make the second sentence clearer?",
+            "Did I keep the meaning of the notice?",
+            "Did I read the revision aloud?"
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u2-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model notice",
+          "french": "La note indique que la poste est fermée le samedi et ouverte le lundi.",
+          "englishGuidance": "Play the model audio and repeat the notice, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u2-l6-block-04"
+        },
+        {
+          "id": "a2-u2-l6-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Find the rhythm",
+          "french": "La note indique que la poste est fermée le samedi et ouverte le lundi.",
+          "englishGuidance": "Repeat with the same stress and linking as the model.",
+          "checklist": [
+            "Did I stress the key word?",
+            "Did I link small words?",
+            "Did I finish smoothly?"
+          ],
+          "guidance": "Text-only rhythm practice.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "a2-u2-can-01",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Understand a short notice giving opening hours.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume reception scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u2-can-02",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production",
+        "Grammar"
+      ],
+      "text": "Ask for food and quantities politely.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume production scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u2-can-03",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Listening",
+        "Recognition"
+      ],
+      "text": "Understand a transport announcement and ticket price.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume reception scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u2-can-04",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production",
+        "Meaning"
+      ],
+      "text": "Report a simple problem and request help.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume production scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u2-can-05",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Recognition",
+        "Meaning"
+      ],
+      "text": "Follow a short list of errands in order.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume reception scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u2-can-06",
+      "level": "A2",
+      "mode": "Mediation",
+      "skills": [
+        "Production",
+        "Meaning"
+      ],
+      "text": "Summarise a practical notice in simple French.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume mediation scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u2-can-07",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Grammar",
+        "Production"
+      ],
+      "text": "Use partitive articles in a shopping exchange.",
+      "provenance": "Local outcome",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 0,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u2-can-08",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Recognise a polite request for help in a short announcement.",
+      "provenance": "Local outcome",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u2-can-09",
+      "level": "A2",
+      "mode": "Mediation",
+      "skills": [
+        "Meaning",
+        "Production"
+      ],
+      "text": "Restate a sequence of errands using d'abord and enfin.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume mediation scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u2-can-10",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Revise a short written summary using a checklist.",
+      "provenance": "Local outcome",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "a2-u2-edge-01",
+      "fromId": "a2-u2-l1",
+      "toId": "a2-u2-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u2-edge-02",
+      "fromId": "a2-u2-can-01",
+      "toId": "a2-u2-l1-ex-dict-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u2-edge-03",
+      "fromId": "a2-u2-l2",
+      "toId": "a2-u2-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u2-edge-04",
+      "fromId": "a2-u2-can-02",
+      "toId": "a2-u2-l2-ex-wo-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u2-edge-05",
+      "fromId": "a2-u2-l3",
+      "toId": "a2-u2-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u2-edge-06",
+      "fromId": "a2-u2-can-03",
+      "toId": "a2-u2-in-03-check-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u2-edge-07",
+      "fromId": "a2-u2-l4",
+      "toId": "a2-u2-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u2-edge-08",
+      "fromId": "a2-u2-can-04",
+      "toId": "a2-u2-l4-ex-fb-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u2-edge-09",
+      "fromId": "a2-u2-l5",
+      "toId": "a2-u2-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u2-edge-10",
+      "fromId": "a2-u2-can-05",
+      "toId": "a2-u2-l5-ex-read-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u2-edge-11",
+      "fromId": "a2-u2-l6",
+      "toId": "a2-u2-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u2-edge-12",
+      "fromId": "a2-u2-can-06",
+      "toId": "a2-u2-l6-ex-writ-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u2-edge-13",
+      "fromId": "a2-u2-l6",
+      "toId": "a2-u2-l1",
+      "kind": "Reviews"
+    },
+    {
+      "id": "a2-u2-edge-15",
+      "fromId": "a2-u2-l2",
+      "toId": "a2-u2-can-07",
+      "kind": "Practises"
+    },
+    {
+      "id": "a2-u2-edge-16",
+      "fromId": "a2-u2-l4",
+      "toId": "a2-u2-can-08",
+      "kind": "Practises"
+    },
+    {
+      "id": "a2-u2-edge-17",
+      "fromId": "a2-u2-l5",
+      "toId": "a2-u2-can-09",
+      "kind": "Practises"
+    },
+    {
+      "id": "a2-u2-edge-18",
+      "fromId": "a2-u2-l6",
+      "toId": "a2-u2-can-10",
+      "kind": "Practises"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "a2-u2-in-01",
+      "lessonId": "a2-u2-l1",
+      "title": "Opening hours notice",
+      "mode": "Reading",
+      "french": "Ouvert du lundi au vendredi, de 8 h 30 à 17 h. Fermé le week-end.",
+      "english": "A short notice with days and hours.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u2-l1-vocab-horaire"
+      ],
+      "grammarIds": [
+        "a2-u2-l1-grammar-01"
+      ],
+      "canDoIds": [
+        "a2-u2-can-01"
+      ],
+      "checks": [
+        {
+          "id": "a2-u2-in-01-check-01",
+          "prompt": "When is the office open?",
+          "options": [
+            "Monday to Friday",
+            "Every day",
+            "Only on Saturday",
+            "Only on Sunday"
+          ],
+          "answer": "Monday to Friday",
+          "explanation": "The notice says du lundi au vendredi.",
+          "skill": "Recognition"
+        },
+        {
+          "id": "a2-u2-in-01-check-02",
+          "prompt": "What time does it close?",
+          "options": [
+            "8 h 30",
+            "12 h",
+            "17 h",
+            "18 h"
+          ],
+          "answer": "17 h",
+          "explanation": "De 8 h 30 à 17 h gives the closing time.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Underline the hours and tell a partner what you found.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 short"
+    },
+    {
+      "id": "a2-u2-in-02",
+      "lessonId": "a2-u2-l2",
+      "title": "Market price list",
+      "mode": "Reading",
+      "french": "Pain 1 € 20. Fromage 3 € 50. Pommes 2 € le kilo.",
+      "english": "Three common food prices.",
+      "audioFile": null,
+      "vocabularyIds": [],
+      "grammarIds": [],
+      "canDoIds": [
+        "a2-u2-can-02"
+      ],
+      "checks": [
+        {
+          "id": "a2-u2-in-02-check-01",
+          "prompt": "How much is the cheese?",
+          "options": [
+            "1 € 20",
+            "2 €",
+            "3 € 50",
+            "5 €"
+          ],
+          "answer": "3 € 50",
+          "explanation": "The list states Fromage 3 € 50.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u2-in-02-check-02",
+          "prompt": "What costs two euros a kilo?",
+          "options": [
+            "Bread",
+            "Cheese",
+            "Apples",
+            "Milk"
+          ],
+          "answer": "Apples",
+          "explanation": "Pommes 2 € le kilo answers this.",
+          "skill": "Recognition"
+        }
+      ],
+      "mediationPrompt": null,
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 short"
+    },
+    {
+      "id": "a2-u2-in-03",
+      "lessonId": "a2-u2-l3",
+      "title": "Bus stop announcement",
+      "mode": "ListeningAndReading",
+      "french": "Le prochain bus arrive dans cinq minutes. Le ticket coûte deux euros.",
+      "english": "A short announcement at a bus stop.",
+      "audioFile": "media/audio/a2-u2-in-03.mp3",
+      "vocabularyIds": [
+        "a2-u2-l3-vocab-ticket"
+      ],
+      "grammarIds": [
+        "a2-u2-l3-grammar-01"
+      ],
+      "canDoIds": [
+        "a2-u2-can-03"
+      ],
+      "checks": [
+        {
+          "id": "a2-u2-in-03-check-01",
+          "prompt": "When does the bus arrive?",
+          "options": [
+            "In two minutes",
+            "In five minutes",
+            "In ten minutes",
+            "Now"
+          ],
+          "answer": "In five minutes",
+          "explanation": "The audio says dans cinq minutes.",
+          "skill": "Listening"
+        },
+        {
+          "id": "a2-u2-in-03-check-02",
+          "prompt": "How much is the ticket?",
+          "options": [
+            "One euro",
+            "Two euros",
+            "Three euros",
+            "Five euros"
+          ],
+          "answer": "Two euros",
+          "explanation": "Le ticket coûte deux euros.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u2-in-03-check-03",
+          "prompt": "Where would you hear this?",
+          "options": [
+            "At a bakery",
+            "At a bus stop",
+            "In a bank",
+            "At home"
+          ],
+          "answer": "At a bus stop",
+          "explanation": "The words bus and ticket set the scene.",
+          "skill": "Recognition"
+        }
+      ],
+      "mediationPrompt": "Tell a partner where the bus goes.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 short"
+    },
+    {
+      "id": "a2-u2-in-04",
+      "lessonId": "a2-u2-l4",
+      "title": "Lost property notice",
+      "mode": "Reading",
+      "french": "Objet trouvé : un sac bleu au guichet de la gare. Décrivez l'objet.",
+      "english": "A notice about a found bag.",
+      "audioFile": null,
+      "vocabularyIds": [],
+      "grammarIds": [],
+      "canDoIds": [
+        "a2-u2-can-04"
+      ],
+      "checks": [
+        {
+          "id": "a2-u2-in-04-check-01",
+          "prompt": "What was found?",
+          "options": [
+            "A blue bag",
+            "A red coat",
+            "A ticket",
+            "A book"
+          ],
+          "answer": "A blue bag",
+          "explanation": "Un sac bleu is the object.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u2-in-04-check-02",
+          "prompt": "Where is the counter?",
+          "options": [
+            "At the station",
+            "At the market",
+            "At the bank",
+            "At school"
+          ],
+          "answer": "At the station",
+          "explanation": "Au guichet de la gare gives the place.",
+          "skill": "Recognition"
+        }
+      ],
+      "mediationPrompt": null,
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 short"
+    },
+    {
+      "id": "a2-u2-in-05",
+      "lessonId": "a2-u2-l5",
+      "title": "Errands note",
+      "mode": "Reading",
+      "french": "D'abord, je vais à la banque. Puis, je passe à la poste. Enfin, je fais mes courses.",
+      "english": "A personal note listing three errands.",
+      "audioFile": null,
+      "vocabularyIds": [],
+      "grammarIds": [],
+      "canDoIds": [
+        "a2-u2-can-05"
+      ],
+      "checks": [
+        {
+          "id": "a2-u2-in-05-check-01",
+          "prompt": "What happens first?",
+          "options": [
+            "The bank",
+            "The post office",
+            "Shopping",
+            "Home"
+          ],
+          "answer": "The bank",
+          "explanation": "D'abord introduces the bank.",
+          "skill": "Recognition"
+        },
+        {
+          "id": "a2-u2-in-05-check-02",
+          "prompt": "What happens last?",
+          "options": [
+            "The bank",
+            "The post office",
+            "Shopping",
+            "The market"
+          ],
+          "answer": "Shopping",
+          "explanation": "Enfin introduces the shopping.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": null,
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 short"
+    },
+    {
+      "id": "a2-u2-in-06",
+      "lessonId": "a2-u2-l6",
+      "title": "Service desk recording",
+      "mode": "Listening",
+      "french": "Bonjour. Le bureau est ouvert de neuf heures à midi. Le samedi, il est fermé. Un ticket coûte deux euros.",
+      "english": "A recorded service-desk notice.",
+      "audioFile": "media/audio/a2-u2-in-06.mp3",
+      "vocabularyIds": [],
+      "grammarIds": [],
+      "canDoIds": [
+        "a2-u2-can-06"
+      ],
+      "checks": [
+        {
+          "id": "a2-u2-in-06-check-01",
+          "prompt": "When does the office open?",
+          "options": [
+            "At eight",
+            "At nine",
+            "At noon",
+            "At five"
+          ],
+          "answer": "At nine",
+          "explanation": "The recording says ouvert de neuf heures.",
+          "skill": "Listening"
+        },
+        {
+          "id": "a2-u2-in-06-check-02",
+          "prompt": "Is it open on Saturday?",
+          "options": [
+            "Yes, all day",
+            "Yes, in the morning",
+            "No",
+            "Only in the afternoon"
+          ],
+          "answer": "No",
+          "explanation": "Le samedi, il est fermé.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u2-in-06-check-03",
+          "prompt": "What is the ticket price?",
+          "options": [
+            "1 euro",
+            "2 euros",
+            "3 euros",
+            "4 euros"
+          ],
+          "answer": "2 euros",
+          "explanation": "The notice gives deux euros.",
+          "skill": "Recognition"
+        }
+      ],
+      "mediationPrompt": null,
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 short"
+    },
+    {
+      "id": "a2-u2-in-07",
+      "lessonId": "a2-u2-l2",
+      "title": "Bakery notice",
+      "mode": "Reading",
+      "french": "Aujourd'hui : pain frais à 9 h. Fromage au bon lait, 3 € 50.",
+      "english": "A short bakery notice.",
+      "audioFile": null,
+      "vocabularyIds": [],
+      "grammarIds": [],
+      "canDoIds": [
+        "a2-u2-can-07"
+      ],
+      "checks": [
+        {
+          "id": "a2-u2-in-07-check-01",
+          "prompt": "When is fresh bread available?",
+          "options": [
+            "At 9 am",
+            "At noon",
+            "At 5 pm",
+            "Tomorrow"
+          ],
+          "answer": "At 9 am",
+          "explanation": "Pain frais à 9 h.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u2-in-07-check-02",
+          "prompt": "What does the notice mention about cheese?",
+          "options": [
+            "It is closed",
+            "It costs 3 € 50",
+            "It is fresh at 9",
+            "It is free"
+          ],
+          "answer": "It costs 3 € 50",
+          "explanation": "Fromage ... 3 € 50.",
+          "skill": "Recognition"
+        }
+      ],
+      "mediationPrompt": null,
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 short"
+    },
+    {
+      "id": "a2-u2-in-08",
+      "lessonId": "a2-u2-l4",
+      "title": "Help desk announcement",
+      "mode": "ListeningAndReading",
+      "french": "Si vous avez perdu un objet, allez au guichet. Expliquez le problème et donnez votre numéro.",
+      "english": "A help-desk announcement.",
+      "audioFile": "media/audio/a2-u2-in-08.mp3",
+      "vocabularyIds": [],
+      "grammarIds": [],
+      "canDoIds": [
+        "a2-u2-can-08"
+      ],
+      "checks": [
+        {
+          "id": "a2-u2-in-08-check-01",
+          "prompt": "Where should you go?",
+          "options": [
+            "To the counter",
+            "To the market",
+            "Home",
+            "To the bank"
+          ],
+          "answer": "To the counter",
+          "explanation": "Allez au guichet.",
+          "skill": "Listening"
+        },
+        {
+          "id": "a2-u2-in-08-check-02",
+          "prompt": "What should you give?",
+          "options": [
+            "Your number",
+            "Your ticket",
+            "A price",
+            "A bag"
+          ],
+          "answer": "Your number",
+          "explanation": "Donnez votre numéro.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": null,
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 short"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "a2-u2-task-01",
+      "lessonId": "a2-u2-l6",
+      "title": "Explain a service notice to a friend",
+      "scenarioEnglish": "You read a notice about a town service. Write a short note explaining the opening hours and what a visitor should do.",
+      "inputIds": [
+        "a2-u2-in-06",
+        "a2-u2-in-08"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez une courte note : dites quand le bureau est ouvert, le prix du ticket et ce qu'il faut faire en cas de problème.",
+      "modelText": "Le bureau est ouvert de neuf heures à midi. Le ticket coûte deux euros. Si vous perdez un objet, allez au guichet et donnez votre numéro.",
+      "rubric": [
+        {
+          "id": "a2-u2-task-01-rub-01",
+          "text": "The note names the opening hours.",
+          "guidance": "Check the days and times in the notice."
+        },
+        {
+          "id": "a2-u2-task-01-rub-02",
+          "text": "The note states the ticket price.",
+          "guidance": "Use deux euros or 2 €."
+        },
+        {
+          "id": "a2-u2-task-01-rub-03",
+          "text": "The note says what to do if something is lost.",
+          "guidance": "Mention the counter and your number."
+        },
+        {
+          "id": "a2-u2-task-01-rub-04",
+          "text": "The wording is clear and polite.",
+          "guidance": "Read your note aloud and shorten any long sentence."
+        }
+      ],
+      "canDoIds": [
+        "a2-u2-can-06",
+        "a2-u2-can-10"
+      ],
+      "reflectionPrompt": "What detail did you check again before finishing your note?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "a2-u2-spiral-01",
+      "fromLessonId": "a2-u2-l1",
+      "toLessonId": "a1-u1-l1",
+      "itemIds": [
+        "a1-u1-l1-ex-mc-01"
+      ],
+      "note": "Reuse the polite greeting from A1 introductions."
+    },
+    {
+      "id": "a2-u2-spiral-02",
+      "fromLessonId": "a2-u2-l2",
+      "toLessonId": "a1-u1-l4",
+      "itemIds": [
+        "a1-u1-l4-ex-mc-01"
+      ],
+      "note": "Reuse numbers and prices from A1."
+    },
+    {
+      "id": "a2-u2-spiral-03",
+      "fromLessonId": "a2-u2-l3",
+      "toLessonId": "a2-u1-l3",
+      "itemIds": [
+        "a2-u1-l3-ex-mc-01"
+      ],
+      "note": "Reuse getting-around language from a2-u1."
+    },
+    {
+      "id": "a2-u2-spiral-04",
+      "fromLessonId": "a2-u2-l6",
+      "toLessonId": "a2-u1-l1",
+      "itemIds": [
+        "a2-u1-l1-ex-dict-01"
+      ],
+      "note": "Reuse routine listening from the first A2 unit."
+    },
+    {
+      "id": "a2-u2-spiral-05",
+      "fromLessonId": "a2-u2-l5",
+      "toLessonId": "a2-u1-l5",
+      "itemIds": [
+        "a2-u1-l5-ex-read-01"
+      ],
+      "note": "Reuse the past-weekend reading from a2-u1 while sequencing errands."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "a2-u2-cumcheck-01",
+    "title": "Around town cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises and library checks, in authored order.",
+    "itemIds": [
+      "a2-u2-l1-ex-mc-01",
+      "a2-u2-l1-ex-fb-01",
+      "a2-u2-l1-ex-dict-01",
+      "a2-u2-l2-ex-wo-01",
+      "a2-u2-l2-ex-read-01",
+      "a2-u2-l3-ex-mc-01",
+      "a2-u2-in-01-check-01",
+      "a2-u2-in-02-check-01",
+      "a2-u2-in-03-check-01",
+      "a2-u2-in-05-check-01",
+      "a2-u2-in-06-check-01"
+    ],
+    "canDoIds": [
+      "a2-u2-can-01",
+      "a2-u2-can-02",
+      "a2-u2-can-03",
+      "a2-u2-can-05",
+      "a2-u2-can-06"
+    ]
+  }
+}

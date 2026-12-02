@@ -1,0 +1,3716 @@
+{
+  "id": "b1-u3",
+  "title": "Education and learning",
+  "description": "Compare courses, set learning goals, follow classroom language and write a realistic study plan.",
+  "canDo": [
+    "Understand a short course prospectus and identify price, duration and outcomes.",
+    "Follow classroom instructions and ask for clarification.",
+    "Describe learning goals and habits in clear sentences.",
+    "Compare two courses and justify a choice with criteria.",
+    "Explain a study plan or course choice to another person.",
+    "Write a realistic weekly study plan with priorities."
+  ],
+  "lessons": [
+    {
+      "id": "b1-u3-l1",
+      "unitId": "b1-u3",
+      "title": "The school system",
+      "topic": "French education",
+      "summary": "Understand the main stages of the French school system and talk about where you study.",
+      "objectives": [
+        "Name the main stages of school.",
+        "Use si + present to talk about a real condition.",
+        "Read a simple school notice."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u3-l1-grammar-01",
+          "title": "Stages of school",
+          "explanation": "Use école, collège, lycée and université for the stages. In French, collège is middle school, not college.",
+          "examples": [
+            "Après le collège, on va au lycée.",
+            "L'université se trouve au centre-ville."
+          ]
+        },
+        {
+          "id": "b1-u3-l1-grammar-02",
+          "title": "Si + present",
+          "explanation": "Use si + present for a real condition, then a present or future result.",
+          "examples": [
+            "Si tu travailles, tu progresses.",
+            "Si elle finit son bulletin, elle s'inscrit."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u3-l1-vocab-v01",
+          "french": "école",
+          "english": "school",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v01.mp3",
+          "exampleFrench": "L'école commence à huit heures.",
+          "exampleEnglish": "School starts at eight."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v02",
+          "french": "collège",
+          "english": "middle school",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v02.mp3",
+          "exampleFrench": "Mon frère est au collège.",
+          "exampleEnglish": "My brother is in middle school."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v03",
+          "french": "lycée",
+          "english": "high school",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v03.mp3",
+          "exampleFrench": "Le lycée prépare au baccalauréat.",
+          "exampleEnglish": "High school prepares for the baccalaureate."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v04",
+          "french": "université",
+          "english": "university",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v04.mp3",
+          "exampleFrench": "Elle étudie à l'université.",
+          "exampleEnglish": "She studies at university."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v05",
+          "french": "classe",
+          "english": "class",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v05.mp3",
+          "exampleFrench": "La classe est calme ce matin.",
+          "exampleEnglish": "The class is quiet this morning."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v06",
+          "french": "élève",
+          "english": "pupil",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v06.mp3",
+          "exampleFrench": "Chaque élève a un cahier.",
+          "exampleEnglish": "Each pupil has a notebook."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v07",
+          "french": "professeur",
+          "english": "teacher",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v07.mp3",
+          "exampleFrench": "Le professeur explique la leçon.",
+          "exampleEnglish": "The teacher explains the lesson."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v08",
+          "french": "directeur",
+          "english": "headteacher",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v08.mp3",
+          "exampleFrench": "Le directeur reçoit les parents.",
+          "exampleEnglish": "The headteacher meets the parents."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v09",
+          "french": "bulletin",
+          "english": "report card",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v09.mp3",
+          "exampleFrench": "Le bulletin arrive en janvier.",
+          "exampleEnglish": "The report card arrives in January."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v10",
+          "french": "examen",
+          "english": "exam",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v10.mp3",
+          "exampleFrench": "L'examen dure deux heures.",
+          "exampleEnglish": "The exam lasts two hours."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v11",
+          "french": "diplôme",
+          "english": "diploma",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v11.mp3",
+          "exampleFrench": "Elle prépare un diplôme.",
+          "exampleEnglish": "She is preparing a diploma."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v12",
+          "french": "matière",
+          "english": "subject",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v12.mp3",
+          "exampleFrench": "Quelle est ta matière préférée ?",
+          "exampleEnglish": "What is your favourite subject?"
+        },
+        {
+          "id": "b1-u3-l1-vocab-v13",
+          "french": "cours",
+          "english": "lesson",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v13.mp3",
+          "exampleFrench": "Le cours de français est intéressant.",
+          "exampleEnglish": "The French lesson is interesting."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v14",
+          "french": "trimestre",
+          "english": "term",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v14.mp3",
+          "exampleFrench": "Le trimestre finit en décembre.",
+          "exampleEnglish": "The term ends in December."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v15",
+          "french": "inscription",
+          "english": "enrolment",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v15.mp3",
+          "exampleFrench": "L'inscription se fait en ligne.",
+          "exampleEnglish": "Enrolment is done online."
+        },
+        {
+          "id": "b1-u3-l1-vocab-v16",
+          "french": "bourse",
+          "english": "scholarship",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l1-vocab-v16.mp3",
+          "exampleFrench": "Il demande une bourse.",
+          "exampleEnglish": "He is applying for a scholarship."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u3-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet school stages and si + present.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u3-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Parler de son parcours scolaire.",
+              "english": "Talk about your school path.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u3-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Où étudiez-vous ?",
+              "english": "Where do you study?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u3-l1-block-03",
+              "kind": "Explanation",
+              "title": "Stages of school",
+              "french": "Après le collège, on va au lycée.",
+              "english": "Use école, collège, lycée and université for the stages. In French, collège is middle school, not college.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l1-block-03.mp3"
+            },
+            {
+              "id": "b1-u3-l1-block-04",
+              "kind": "Explanation",
+              "title": "Si + present",
+              "french": "Si tu travailles, tu progresses.",
+              "english": "Use si + present for a real condition, then a present or future result.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l1-block-04.mp3"
+            },
+            {
+              "id": "b1-u3-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Après le lycée, je voudrais aller à l'université.",
+              "english": "After high school, I would like to go to university.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u3-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "L'inscription au lycée se fait en ligne avant le vingt juin.",
+              "english": "Enrolment for high school is done online before 20 June.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l1-block-06.mp3"
+            },
+            {
+              "id": "b1-u3-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le collège accueille les élèves de onze à quinze ans.",
+              "english": "Middle school welcomes pupils from eleven to fifteen.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l1-block-07.mp3"
+            },
+            {
+              "id": "b1-u3-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez votre parcours scolaire en trois phrases.",
+              "english": "Present your school path in three sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u3-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u3-l1-ex-mc-01",
+                "b1-u3-l1-ex-mc-02",
+                "b1-u3-l1-ex-fb-01",
+                "b1-u3-l1-ex-wo-01",
+                "b1-u3-l1-ex-tr-01",
+                "b1-u3-l1-ex-dict-01",
+                "b1-u3-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u3-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les étapes de l'école et une condition réelle avec si.",
+              "english": "Today: the stages of school and a real condition with si.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u3-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « lycée ».",
+          "french": "Après le lycée, je voudrais aller à l'université.",
+          "options": [
+            "high school",
+            "middle school",
+            "university",
+            "primary school"
+          ],
+          "answer": "high school",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le lycée is high school.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "L'inscription au lycée se fait en ligne avant le vingt juin.",
+          "options": [
+            "Enrolment for high school is online before 20 June.",
+            "Classes start in September.",
+            "The library is closed today.",
+            "The exam lasts two hours.",
+            "L'inscription au lycée se fait en ligne avant le vingt juin."
+          ],
+          "answer": "L'inscription au lycée se fait en ligne avant le vingt juin.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear inscription, lycée and en ligne.",
+          "audioFile": "media/audio/b1-u3-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u3-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct stage.",
+          "french": "Après le collège, on va au ___.",
+          "options": [
+            "lycée",
+            "école",
+            "stage",
+            "bureau"
+          ],
+          "answer": "lycée",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "After collège comes the lycée.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais aller à l'université",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "aller",
+            "à",
+            "l'université"
+          ],
+          "explanation": "Je voudrais + infinitive expresses a wish.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "L'inscription se fait en ligne.",
+          "options": null,
+          "answer": "Enrolment is done online.",
+          "acceptableAnswers": [
+            "Enrolment is done online",
+            "Registration is done online"
+          ],
+          "tokens": null,
+          "explanation": "Se fait is the passive-like form of faire.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le bulletin arrive en janvier.",
+          "acceptableAnswers": [
+            "Le bulletin arrive en janvier"
+          ],
+          "tokens": null,
+          "explanation": "The report card arrives in January.",
+          "audioFile": "media/audio/b1-u3-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u3-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences about your school path. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Après le lycée, je voudrais aller à l'université.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use école, collège and lycée.",
+          "audioFile": null,
+          "checklist": [
+            "I named two stages.",
+            "I used a correct article.",
+            "I checked accents."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u3-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Après le lycée, je voudrais aller à l'université.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u3-l1-block-05"
+        },
+        {
+          "id": "b1-u3-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez votre parcours scolaire en trois phrases.",
+          "englishGuidance": "Present your school path in three sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u3-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "collège / collègue",
+          "french": "collège, collègue",
+          "englishGuidance": "Say the two words and hear the final sound difference.",
+          "checklist": [
+            "I said collège.",
+            "I said collègue.",
+            "I kept the vowels distinct."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u3-l2",
+      "unitId": "b1-u3",
+      "title": "Learning goals",
+      "topic": "Goals and habits",
+      "summary": "Set a realistic learning goal and explain how you will work towards it.",
+      "objectives": [
+        "Talk about goals and progress.",
+        "Use si + present with a future result.",
+        "Identify the steps in a study habit."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u3-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u3-l2-grammar-01",
+          "title": "Goal + infinitive",
+          "explanation": "Use avoir l'objectif de + infinitive or vouloir + infinitive to state a goal.",
+          "examples": [
+            "Mon objectif est de lire dix pages.",
+            "Je veux réviser chaque matin."
+          ]
+        },
+        {
+          "id": "b1-u3-l2-grammar-02",
+          "title": "Si + present, future",
+          "explanation": "Use the future after si when the result follows a real condition.",
+          "examples": [
+            "Si je travaille vingt minutes, je progresserai.",
+            "Si tu fais un bilan, tu ajusteras ton plan."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u3-l2-vocab-v01",
+          "french": "objectif",
+          "english": "goal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v01.mp3",
+          "exampleFrench": "Mon objectif est de lire dix pages.",
+          "exampleEnglish": "My goal is to read ten pages."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v02",
+          "french": "progrès",
+          "english": "progress",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v02.mp3",
+          "exampleFrench": "Je vois des progrès chaque semaine.",
+          "exampleEnglish": "I see progress every week."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v03",
+          "french": "méthode",
+          "english": "method",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v03.mp3",
+          "exampleFrench": "Cette méthode me convient.",
+          "exampleEnglish": "This method suits me."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v04",
+          "french": "révision",
+          "english": "revision",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v04.mp3",
+          "exampleFrench": "La révision commence lundi.",
+          "exampleEnglish": "Revision starts on Monday."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v05",
+          "french": "mémoire",
+          "english": "memory",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v05.mp3",
+          "exampleFrench": "La mémoire aime les habitudes.",
+          "exampleEnglish": "Memory likes habits."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v06",
+          "french": "habitude",
+          "english": "habit",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v06.mp3",
+          "exampleFrench": "Une bonne habitude aide à apprendre.",
+          "exampleEnglish": "A good habit helps learning."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v07",
+          "french": "effort",
+          "english": "effort",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v07.mp3",
+          "exampleFrench": "Un petit effort quotidien suffit.",
+          "exampleEnglish": "A small daily effort is enough."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v08",
+          "french": "réussite",
+          "english": "success",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v08.mp3",
+          "exampleFrench": "La réussite vient avec la pratique.",
+          "exampleEnglish": "Success comes with practice."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v09",
+          "french": "échec",
+          "english": "failure",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v09.mp3",
+          "exampleFrench": "Un échec peut apprendre beaucoup.",
+          "exampleEnglish": "A failure can teach a lot."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v10",
+          "french": "motivation",
+          "english": "motivation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v10.mp3",
+          "exampleFrench": "Sa motivation reste forte.",
+          "exampleEnglish": "Her motivation remains strong."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v11",
+          "french": "pratique",
+          "english": "practice",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v11.mp3",
+          "exampleFrench": "La pratique régulière est essentielle.",
+          "exampleEnglish": "Regular practice is essential."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v12",
+          "french": "autonomie",
+          "english": "independence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v12.mp3",
+          "exampleFrench": "Il travaille avec autonomie.",
+          "exampleEnglish": "He works independently."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v13",
+          "french": "rythme",
+          "english": "pace",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v13.mp3",
+          "exampleFrench": "À ton rythme, sans stress.",
+          "exampleEnglish": "At your own pace, without stress."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v14",
+          "french": "bilan",
+          "english": "review",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v14.mp3",
+          "exampleFrench": "Je fais un bilan le vendredi.",
+          "exampleEnglish": "I review my progress on Friday."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v15",
+          "french": "semaine",
+          "english": "week",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v15.mp3",
+          "exampleFrench": "Cette semaine, je révise le passé.",
+          "exampleEnglish": "This week I revise the past tense."
+        },
+        {
+          "id": "b1-u3-l2-vocab-v16",
+          "french": "plan",
+          "english": "plan",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l2-vocab-v16.mp3",
+          "exampleFrench": "Mon plan a trois étapes.",
+          "exampleEnglish": "My plan has three steps."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u3-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Set goals and plan habits.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u3-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Fixer un objectif d'apprentissage réaliste.",
+              "english": "Set a realistic learning goal.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u3-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel est votre objectif cette semaine ?",
+              "english": "What is your goal this week?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u3-l2-block-03",
+              "kind": "Explanation",
+              "title": "Goal + infinitive",
+              "french": "Mon objectif est de lire dix pages.",
+              "english": "Use avoir l'objectif de + infinitive or vouloir + infinitive to state a goal.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l2-block-03.mp3"
+            },
+            {
+              "id": "b1-u3-l2-block-04",
+              "kind": "Explanation",
+              "title": "Si + present, future",
+              "french": "Si je travaille vingt minutes, je progresserai.",
+              "english": "Use the future after si when the result follows a real condition.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l2-block-04.mp3"
+            },
+            {
+              "id": "b1-u3-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Mon objectif est de réviser vingt minutes chaque matin.",
+              "english": "My goal is to revise twenty minutes every morning.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u3-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Si je révise chaque jour, je ferai des progrès réguliers.",
+              "english": "If I revise every day, I will make steady progress.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l2-block-06.mp3"
+            },
+            {
+              "id": "b1-u3-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Une bonne habitude vaut mieux qu'un long effort une fois par mois.",
+              "english": "A good habit is better than one long effort a month.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l2-block-07.mp3"
+            },
+            {
+              "id": "b1-u3-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez un objectif et deux habitudes.",
+              "english": "Describe one goal and two habits.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u3-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u3-l2-ex-mc-01",
+                "b1-u3-l2-ex-mc-02",
+                "b1-u3-l2-ex-fb-01",
+                "b1-u3-l2-ex-wo-01",
+                "b1-u3-l2-ex-tr-01",
+                "b1-u3-l2-ex-dict-01",
+                "b1-u3-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u3-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : objectifs, habitudes et si + futur.",
+              "english": "Today: goals, habits and si + future.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u3-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « objectif ».",
+          "french": "Mon objectif est de réviser vingt minutes chaque matin.",
+          "options": [
+            "goal",
+            "mistake",
+            "break",
+            "subject"
+          ],
+          "answer": "goal",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un objectif is a goal.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Si je révise chaque jour, je ferai des progrès réguliers.",
+          "options": [
+            "If I revise every day, I will make steady progress.",
+            "I revise only before the exam.",
+            "My goal is to stop studying.",
+            "I learn best at night.",
+            "Si je révise chaque jour, je ferai des progrès réguliers."
+          ],
+          "answer": "Si je révise chaque jour, je ferai des progrès réguliers.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear réviser, progrès and the si + future structure.",
+          "audioFile": "media/audio/b1-u3-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u3-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the future form.",
+          "french": "Si tu travailles, tu ___ des progrès.",
+          "options": [
+            "feras",
+            "fais",
+            "faisais",
+            "faire"
+          ],
+          "answer": "feras",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Si + present takes a future result: tu feras.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Mon objectif est de lire chaque jour",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Mon",
+            "objectif",
+            "est",
+            "de",
+            "lire",
+            "chaque",
+            "jour"
+          ],
+          "explanation": "Objectif est de + infinitive states a goal.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je vois des progrès chaque semaine.",
+          "options": null,
+          "answer": "I see progress every week.",
+          "acceptableAnswers": [
+            "I see progress every week",
+            "I can see progress each week"
+          ],
+          "tokens": null,
+          "explanation": "Chaque semaine means every week.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La pratique régulière est essentielle.",
+          "acceptableAnswers": [
+            "La pratique régulière est essentielle"
+          ],
+          "tokens": null,
+          "explanation": "Regular practice is essential.",
+          "audioFile": "media/audio/b1-u3-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u3-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short learning plan with one goal and two habits. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Mon objectif est de réviser vingt minutes chaque matin.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use mon objectif and si + present.",
+          "audioFile": null,
+          "checklist": [
+            "I stated one goal.",
+            "I named two habits.",
+            "I used a future form."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u3-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Mon objectif est de réviser vingt minutes chaque matin.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u3-l2-block-05"
+        },
+        {
+          "id": "b1-u3-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez un objectif et deux habitudes.",
+          "englishGuidance": "Describe one goal and two habits.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u3-l3",
+      "unitId": "b1-u3",
+      "title": "Comparing options",
+      "topic": "Courses and choices",
+      "summary": "Compare two training options and explain which one fits your needs.",
+      "objectives": [
+        "Compare courses using plus and moins.",
+        "Read a course prospectus.",
+        "Explain a choice with criteria."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u3-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u3-l3-grammar-01",
+          "title": "Comparatives",
+          "explanation": "Use plus / moins / aussi + adjective + que.",
+          "examples": [
+            "La formation en présentiel est plus chère que la formation à distance.",
+            "Le stage est aussi utile que les cours."
+          ]
+        },
+        {
+          "id": "b1-u3-l3-grammar-02",
+          "title": "Superlatives",
+          "explanation": "Use le / la / les plus or moins + adjective.",
+          "examples": [
+            "C'est la formation la plus courte.",
+            "C'est le critère le moins important."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u3-l3-vocab-v01",
+          "french": "formation",
+          "english": "training course",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v01.mp3",
+          "exampleFrench": "Cette formation dure six mois.",
+          "exampleEnglish": "This course lasts six months."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v02",
+          "french": "option",
+          "english": "option",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v02.mp3",
+          "exampleFrench": "Je choisis l'option littéraire.",
+          "exampleEnglish": "I choose the literature option."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v03",
+          "french": "avantage",
+          "english": "advantage",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v03.mp3",
+          "exampleFrench": "Le premier avantage est le prix.",
+          "exampleEnglish": "The first advantage is the price."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v04",
+          "french": "inconvénient",
+          "english": "disadvantage",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v04.mp3",
+          "exampleFrench": "Le principal inconvénient est la distance.",
+          "exampleEnglish": "The main disadvantage is the distance."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v05",
+          "french": "prix",
+          "english": "price",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v05.mp3",
+          "exampleFrench": "Le prix comprend les livres.",
+          "exampleEnglish": "The price includes the books."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v06",
+          "french": "durée",
+          "english": "duration",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v06.mp3",
+          "exampleFrench": "La durée est de deux ans.",
+          "exampleEnglish": "The duration is two years."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v07",
+          "french": "alternance",
+          "english": "work-study",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v07.mp3",
+          "exampleFrench": "L'alternance combine cours et travail.",
+          "exampleEnglish": "Work-study combines classes and work."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v08",
+          "french": "stage",
+          "english": "internship",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v08.mp3",
+          "exampleFrench": "Un stage est prévu au printemps.",
+          "exampleEnglish": "An internship is planned in spring."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v09",
+          "french": "distance",
+          "english": "distance",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v09.mp3",
+          "exampleFrench": "La formation à distance me convient.",
+          "exampleEnglish": "Distance learning suits me."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v10",
+          "french": "présentiel",
+          "english": "in-person classes",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v10.mp3",
+          "exampleFrench": "Le présentiel permet de poser des questions.",
+          "exampleEnglish": "In-person classes allow questions."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v11",
+          "french": "horaire",
+          "english": "schedule",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v11.mp3",
+          "exampleFrench": "L'horaire est compatible avec mon travail.",
+          "exampleEnglish": "The schedule fits my job."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v12",
+          "french": "qualité",
+          "english": "quality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v12.mp3",
+          "exampleFrench": "La qualité des cours est reconnue.",
+          "exampleEnglish": "The quality of the courses is recognised."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v13",
+          "french": "débouché",
+          "english": "career prospect",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v13.mp3",
+          "exampleFrench": "Ce diplôme ouvre des débouchés.",
+          "exampleEnglish": "This diploma opens career prospects."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v14",
+          "french": "critère",
+          "english": "criterion",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v14.mp3",
+          "exampleFrench": "Le prix est un critère important.",
+          "exampleEnglish": "Price is an important criterion."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v15",
+          "french": "choix",
+          "english": "choice",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v15.mp3",
+          "exampleFrench": "Je dois faire un choix.",
+          "exampleEnglish": "I must make a choice."
+        },
+        {
+          "id": "b1-u3-l3-vocab-v16",
+          "french": "renseignement",
+          "english": "information",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l3-vocab-v16.mp3",
+          "exampleFrench": "Je demande des renseignements.",
+          "exampleEnglish": "I ask for information."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u3-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Compare course options.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u3-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Comparer deux formations et justifier un choix.",
+              "english": "Compare two courses and justify a choice.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u3-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce qui est important pour choisir une formation ?",
+              "english": "What matters when choosing a course?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u3-l3-block-03",
+              "kind": "Explanation",
+              "title": "Comparatives",
+              "french": "La formation en présentiel est plus chère que la formation à distance.",
+              "english": "Use plus / moins / aussi + adjective + que.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l3-block-03.mp3"
+            },
+            {
+              "id": "b1-u3-l3-block-04",
+              "kind": "Explanation",
+              "title": "Superlatives",
+              "french": "C'est la formation la plus courte.",
+              "english": "Use le / la / les plus or moins + adjective.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l3-block-04.mp3"
+            },
+            {
+              "id": "b1-u3-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La formation à distance est moins chère, mais le présentiel offre plus de contact.",
+              "english": "Distance learning is cheaper, but in-person classes offer more contact.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u3-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Cette formation dure six mois et comprend un stage de deux semaines.",
+              "english": "This course lasts six months and includes a two-week internship.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l3-block-06.mp3"
+            },
+            {
+              "id": "b1-u3-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le prix est un critère, mais la qualité des cours compte aussi.",
+              "english": "Price is a criterion, but the quality of the courses also matters.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l3-block-07.mp3"
+            },
+            {
+              "id": "b1-u3-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Comparez deux options et donnez votre choix.",
+              "english": "Compare two options and state your choice.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u3-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u3-l3-ex-mc-01",
+                "b1-u3-l3-ex-mc-02",
+                "b1-u3-l3-ex-fb-01",
+                "b1-u3-l3-ex-wo-01",
+                "b1-u3-l3-ex-tr-01",
+                "b1-u3-l3-ex-dict-01",
+                "b1-u3-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u3-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : comparer des formations et choisir avec des critères.",
+              "english": "Today: comparing courses and choosing with criteria.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u3-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « avantage ».",
+          "french": "La formation à distance est moins chère, mais le présentiel offre plus de contact.",
+          "options": [
+            "advantage",
+            "price",
+            "duration",
+            "choice"
+          ],
+          "answer": "advantage",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un avantage is an advantage.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Cette formation dure six mois et comprend un stage de deux semaines.",
+          "options": [
+            "This course lasts six months and includes a two-week internship.",
+            "The course is online only.",
+            "The course costs nothing.",
+            "The course starts next year.",
+            "Cette formation dure six mois et comprend un stage de deux semaines."
+          ],
+          "answer": "Cette formation dure six mois et comprend un stage de deux semaines.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear dure six mois and stage.",
+          "audioFile": "media/audio/b1-u3-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u3-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the comparative.",
+          "french": "Le présentiel est ___ cher que la distance.",
+          "options": [
+            "plus",
+            "le plus",
+            "aussi que",
+            "moins de"
+          ],
+          "answer": "plus",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Plus + adjective + que forms a comparative.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Cette formation est plus courte que l'autre",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Cette",
+            "formation",
+            "est",
+            "plus",
+            "courte",
+            "que",
+            "l'autre"
+          ],
+          "explanation": "Plus + adjective + que compares two things.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le prix est un critère important.",
+          "options": null,
+          "answer": "Price is an important criterion.",
+          "acceptableAnswers": [
+            "Price is an important criterion",
+            "The price is an important criterion"
+          ],
+          "tokens": null,
+          "explanation": "Critère is criterion.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La formation à distance me convient.",
+          "acceptableAnswers": [
+            "La formation à distance me convient"
+          ],
+          "tokens": null,
+          "explanation": "Distance learning suits me.",
+          "audioFile": "media/audio/b1-u3-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u3-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Compare two courses in five sentences and say which you choose. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La formation à distance est moins chère, mais le présentiel offre plus de contact.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use plus/moins ... que and a criterion.",
+          "audioFile": null,
+          "checklist": [
+            "I used two comparatives.",
+            "I named one advantage and one disadvantage.",
+            "I stated my choice."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u3-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La formation à distance est moins chère, mais le présentiel offre plus de contact.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u3-l3-block-05"
+        },
+        {
+          "id": "b1-u3-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Comparez deux options et donnez votre choix.",
+          "englishGuidance": "Compare two options and state your choice.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u3-l4",
+      "unitId": "b1-u3",
+      "title": "In the classroom",
+      "topic": "Classroom language",
+      "summary": "Follow classroom instructions and ask for clarification politely.",
+      "objectives": [
+        "Understand common classroom instructions.",
+        "Use the imperative for instructions.",
+        "Ask someone to repeat or explain."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u3-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u3-l4-grammar-01",
+          "title": "Classroom imperative",
+          "explanation": "Use the vous form for instructions to the class: lisez, écoutez, répétez.",
+          "examples": [
+            "Lisez la consigne.",
+            "Écoutez l'enregistrement."
+          ]
+        },
+        {
+          "id": "b1-u3-l4-grammar-02",
+          "title": "Il faut + infinitive",
+          "explanation": "Use il faut + infinitive for an obligation or necessary step.",
+          "examples": [
+            "Il faut répondre par une phrase complète.",
+            "Il faut demander si on ne comprend pas."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u3-l4-vocab-v01",
+          "french": "consigne",
+          "english": "instruction",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v01.mp3",
+          "exampleFrench": "Lisez la consigne avant de répondre.",
+          "exampleEnglish": "Read the instruction before answering."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v02",
+          "french": "exercice",
+          "english": "exercise",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v02.mp3",
+          "exampleFrench": "Cet exercice est difficile.",
+          "exampleEnglish": "This exercise is difficult."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v03",
+          "french": "groupe",
+          "english": "group",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v03.mp3",
+          "exampleFrench": "Travaillez en groupe de trois.",
+          "exampleEnglish": "Work in a group of three."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v04",
+          "french": "partenaire",
+          "english": "partner",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v04.mp3",
+          "exampleFrench": "Votre partenaire pose la question.",
+          "exampleEnglish": "Your partner asks the question."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v05",
+          "french": "question",
+          "english": "question",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v05.mp3",
+          "exampleFrench": "La question porte sur le texte.",
+          "exampleEnglish": "The question is about the text."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v06",
+          "french": "réponse",
+          "english": "answer",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v06.mp3",
+          "exampleFrench": "Écrivez la réponse complète.",
+          "exampleEnglish": "Write the full answer."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v07",
+          "french": "exemple",
+          "english": "example",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v07.mp3",
+          "exampleFrench": "Donnez un exemple précis.",
+          "exampleEnglish": "Give a specific example."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v08",
+          "french": "tableau",
+          "english": "board",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v08.mp3",
+          "exampleFrench": "Le tableau montre le plan.",
+          "exampleEnglish": "The board shows the plan."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v09",
+          "french": "note",
+          "english": "note",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v09.mp3",
+          "exampleFrench": "Prenez des notes au cours.",
+          "exampleEnglish": "Take notes during the lesson."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v10",
+          "french": "correction",
+          "english": "correction",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v10.mp3",
+          "exampleFrench": "La correction suit l'exercice.",
+          "exampleEnglish": "The correction follows the exercise."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v11",
+          "french": "participer",
+          "english": "to take part",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v11.mp3",
+          "exampleFrench": "Elle participe à la discussion.",
+          "exampleEnglish": "She takes part in the discussion."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v12",
+          "french": "expliquer",
+          "english": "to explain",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v12.mp3",
+          "exampleFrench": "Pouvez-vous expliquer ce mot ?",
+          "exampleEnglish": "Can you explain this word?"
+        },
+        {
+          "id": "b1-u3-l4-vocab-v13",
+          "french": "écouter",
+          "english": "to listen",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v13.mp3",
+          "exampleFrench": "Écoutez l'enregistrement deux fois.",
+          "exampleEnglish": "Listen to the recording twice."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v14",
+          "french": "répéter",
+          "english": "to repeat",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v14.mp3",
+          "exampleFrench": "Répétez la phrase, s'il vous plaît.",
+          "exampleEnglish": "Repeat the sentence, please."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v15",
+          "french": "comprendre",
+          "english": "to understand",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v15.mp3",
+          "exampleFrench": "Je comprends maintenant.",
+          "exampleEnglish": "I understand now."
+        },
+        {
+          "id": "b1-u3-l4-vocab-v16",
+          "french": "demander",
+          "english": "to ask",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l4-vocab-v16.mp3",
+          "exampleFrench": "N'hésitez pas à demander.",
+          "exampleEnglish": "Do not hesitate to ask."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u3-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Use classroom instructions.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u3-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Suivre des consignes et demander de l'aide.",
+              "english": "Follow instructions and ask for help.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u3-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Que faites-vous quand vous ne comprenez pas ?",
+              "english": "What do you do when you do not understand?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u3-l4-block-03",
+              "kind": "Explanation",
+              "title": "Classroom imperative",
+              "french": "Lisez la consigne.",
+              "english": "Use the vous form for instructions to the class: lisez, écoutez, répétez.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l4-block-03.mp3"
+            },
+            {
+              "id": "b1-u3-l4-block-04",
+              "kind": "Explanation",
+              "title": "Il faut + infinitive",
+              "french": "Il faut répondre par une phrase complète.",
+              "english": "Use il faut + infinitive for an obligation or necessary step.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l4-block-04.mp3"
+            },
+            {
+              "id": "b1-u3-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Excusez-moi, pouvez-vous répéter la consigne ?",
+              "english": "Excuse me, can you repeat the instruction?",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u3-l4-block-06",
+              "kind": "Dialogue",
+              "title": "Asking for clarification",
+              "french": "— Excusez-moi, je ne comprends pas la consigne.\n— Bien sûr. Il faut lire le dialogue, puis répondre aux questions.\n— Est-ce que je dois travailler seul ?\n— Non, travaillez avec un partenaire.\n— Merci, c'est plus clair.",
+              "english": "A pupil asks the teacher to clarify a task.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l4-block-06.mp3"
+            },
+            {
+              "id": "b1-u3-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Travaillez en groupe de trois et notez deux exemples.",
+              "english": "Work in a group of three and write down two examples.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l4-block-07.mp3"
+            },
+            {
+              "id": "b1-u3-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le professeur écrit la consigne au tableau.",
+              "english": "The teacher writes the instruction on the board.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l4-block-08.mp3"
+            },
+            {
+              "id": "b1-u3-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Demandez une explication et répétez la consigne.",
+              "english": "Ask for an explanation and repeat the instruction.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u3-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u3-l4-ex-mc-01",
+                "b1-u3-l4-ex-mc-02",
+                "b1-u3-l4-ex-fb-01",
+                "b1-u3-l4-ex-wo-01",
+                "b1-u3-l4-ex-tr-01",
+                "b1-u3-l4-ex-dict-01",
+                "b1-u3-l4-ex-dialogue-01",
+                "b1-u3-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u3-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : consignes, impératif et il faut.",
+              "english": "Today: instructions, imperative and il faut.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u3-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « consigne ».",
+          "french": "Excusez-moi, pouvez-vous répéter la consigne ?",
+          "options": [
+            "instruction",
+            "answer",
+            "board",
+            "note"
+          ],
+          "answer": "instruction",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une consigne is an instruction.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Travaillez en groupe de trois et notez deux exemples.",
+          "options": [
+            "Work in a group of three and write down two examples.",
+            "Work alone and close your book.",
+            "Read the text at home.",
+            "Ask the teacher for the answer.",
+            "Travaillez en groupe de trois et notez deux exemples."
+          ],
+          "answer": "Travaillez en groupe de trois et notez deux exemples.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear groupe de trois and deux exemples.",
+          "audioFile": "media/audio/b1-u3-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u3-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the instruction.",
+          "french": "___ la consigne avant de répondre.",
+          "options": [
+            "Lisez",
+            "Lire",
+            "Lu",
+            "Lis"
+          ],
+          "answer": "Lisez",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The vous imperative of lire is lisez.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Pouvez-vous répéter la question",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Pouvez-vous",
+            "répéter",
+            "la",
+            "question"
+          ],
+          "explanation": "Pouvez-vous + infinitive is a polite request.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "N'hésitez pas à demander.",
+          "options": null,
+          "answer": "Do not hesitate to ask.",
+          "acceptableAnswers": [
+            "Do not hesitate to ask",
+            "Feel free to ask"
+          ],
+          "tokens": null,
+          "explanation": "N'hésitez pas is a polite invitation.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Écoutez l'enregistrement deux fois.",
+          "acceptableAnswers": [
+            "Écoutez l'enregistrement deux fois"
+          ],
+          "tokens": null,
+          "explanation": "Listen to the recording twice.",
+          "audioFile": "media/audio/b1-u3-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u3-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the polite request.",
+          "french": "___ répéter la consigne, s'il vous plaît ?",
+          "options": [
+            "Pouvez-vous",
+            "Vous pouvez",
+            "Pouvez",
+            "Peux"
+          ],
+          "answer": "Pouvez-vous",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Pouvez-vous is the polite question form in this classroom context.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four classroom instructions for a partner. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Excusez-moi, pouvez-vous répéter la consigne ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use lisez, écoutez and il faut.",
+          "audioFile": null,
+          "checklist": [
+            "I used the vous imperative.",
+            "I included one il faut sentence.",
+            "I checked the accents."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u3-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Excusez-moi, pouvez-vous répéter la consigne ?",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u3-l4-block-05"
+        },
+        {
+          "id": "b1-u3-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Demandez une explication et répétez la consigne.",
+          "englishGuidance": "Ask for an explanation and repeat the instruction.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u3-l4-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Instruction rhythm",
+          "french": "Lisez / la consigne / puis / répondez.",
+          "englishGuidance": "Pause briefly between each instruction step.",
+          "checklist": [
+            "I grouped the words.",
+            "I paused at the slashes.",
+            "I kept a clear pace."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u3-l5",
+      "unitId": "b1-u3",
+      "title": "A study plan",
+      "topic": "Planning and review",
+      "summary": "Read a study plan, then write a realistic weekly plan with priorities.",
+      "objectives": [
+        "Identify priorities and deadlines.",
+        "Use si + present with a future plan.",
+        "Write a realistic weekly study plan."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u3-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u3-l5-grammar-01",
+          "title": "Si + present, future plan",
+          "explanation": "Use si + present to set a condition for a future plan.",
+          "examples": [
+            "Si j'ai un examen, je commencerai lundi.",
+            "Si le plan est trop long, je le réduirai."
+          ]
+        },
+        {
+          "id": "b1-u3-l5-grammar-02",
+          "title": "Time markers",
+          "explanation": "Use d'abord, ensuite, puis and enfin to order a plan.",
+          "examples": [
+            "D'abord, je révise le vocabulaire. Ensuite, je fais un exercice."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u3-l5-vocab-v01",
+          "french": "échéance",
+          "english": "deadline",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v01.mp3",
+          "exampleFrench": "L'échéance est vendredi.",
+          "exampleEnglish": "The deadline is Friday."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v02",
+          "french": "priorité",
+          "english": "priority",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v02.mp3",
+          "exampleFrench": "La priorité est la grammaire.",
+          "exampleEnglish": "The priority is grammar."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v03",
+          "french": "séance",
+          "english": "study session",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v03.mp3",
+          "exampleFrench": "Une séance dure quarante minutes.",
+          "exampleEnglish": "A study session lasts forty minutes."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v04",
+          "french": "pause",
+          "english": "break",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v04.mp3",
+          "exampleFrench": "Faites une pause de dix minutes.",
+          "exampleEnglish": "Take a ten-minute break."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v05",
+          "french": "concentration",
+          "english": "concentration",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v05.mp3",
+          "exampleFrench": "La concentration baisse après une heure.",
+          "exampleEnglish": "Concentration drops after an hour."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v06",
+          "french": "téléphone",
+          "english": "phone",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v06.mp3",
+          "exampleFrench": "Je laisse mon téléphone dans mon sac.",
+          "exampleEnglish": "I leave my phone in my bag."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v07",
+          "french": "bibliothèque",
+          "english": "library",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v07.mp3",
+          "exampleFrench": "La bibliothèque ouvre à neuf heures.",
+          "exampleEnglish": "The library opens at nine."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v08",
+          "french": "ressource",
+          "english": "resource",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v08.mp3",
+          "exampleFrench": "Cette ressource est gratuite.",
+          "exampleEnglish": "This resource is free."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v09",
+          "french": "réviser",
+          "english": "to revise",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v09.mp3",
+          "exampleFrench": "Je révise vingt minutes par jour.",
+          "exampleEnglish": "I revise twenty minutes a day."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v10",
+          "french": "planifier",
+          "english": "to plan",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v10.mp3",
+          "exampleFrench": "Planifie tes séances le dimanche.",
+          "exampleEnglish": "Plan your sessions on Sunday."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v11",
+          "french": "mesurer",
+          "english": "to measure",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v11.mp3",
+          "exampleFrench": "Mesure ton progrès chaque semaine.",
+          "exampleEnglish": "Measure your progress each week."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v12",
+          "french": "ajuster",
+          "english": "to adjust",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v12.mp3",
+          "exampleFrench": "Ajuste le plan si nécessaire.",
+          "exampleEnglish": "Adjust the plan if needed."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v13",
+          "french": "régulier",
+          "english": "regular",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v13.mp3",
+          "exampleFrench": "Un travail régulier vaut mieux qu'un marathon.",
+          "exampleEnglish": "Regular work beats a marathon."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v14",
+          "french": "réaliste",
+          "english": "realistic",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v14.mp3",
+          "exampleFrench": "Fixe un objectif réaliste.",
+          "exampleEnglish": "Set a realistic goal."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v15",
+          "french": "progrès",
+          "english": "progress",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v15.mp3",
+          "exampleFrench": "Le progrès se voit sur quatre semaines.",
+          "exampleEnglish": "Progress shows over four weeks."
+        },
+        {
+          "id": "b1-u3-l5-vocab-v16",
+          "french": "bilan",
+          "english": "review",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l5-vocab-v16.mp3",
+          "exampleFrench": "Le bilan du dimanche prend dix minutes.",
+          "exampleEnglish": "The Sunday review takes ten minutes."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u3-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Plan a realistic study week.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u3-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Lire et rédiger un planning d'étude.",
+              "english": "Read and write a study plan.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u3-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "À quel moment de la journée étudiez-vous le mieux ?",
+              "english": "When do you study best?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u3-l5-block-03",
+              "kind": "Explanation",
+              "title": "Si + present, future plan",
+              "french": "Si j'ai un examen, je commencerai lundi.",
+              "english": "Use si + present to set a condition for a future plan.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l5-block-03.mp3"
+            },
+            {
+              "id": "b1-u3-l5-block-04",
+              "kind": "Explanation",
+              "title": "Time markers",
+              "french": "D'abord, je révise le vocabulaire. Ensuite, je fais un exercice.",
+              "english": "Use d'abord, ensuite, puis and enfin to order a plan.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l5-block-04.mp3"
+            },
+            {
+              "id": "b1-u3-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Si je planifie mes séances, je travaillerai plus régulièrement.",
+              "english": "If I plan my sessions, I will work more regularly.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u3-l5-block-06",
+              "kind": "Reading",
+              "title": "Course prospectus",
+              "french": "Le centre de langues propose deux parcours. Le parcours intensif se déroule en présentiel, quatre matins par semaine, et comprend un stage de deux semaines. Il coûte 1 200 €. Le parcours souple combine deux cours en ligne et une rencontre mensuelle ; il coûte 700 € et convient aux personnes qui travaillent. Les deux parcours préparent au même diplôme. Les anciens élèves disent que le présentiel offre plus de pratique orale, tandis que le parcours souple demande plus d'autonomie. Avant de choisir, comparez le prix, l'horaire et la durée. Si vous avez besoin d'un rythme régulier, le présentiel est probablement le plus efficace. Si votre emploi du temps change, le parcours souple est le plus réaliste.",
+              "english": "A prospectus comparing an intensive in-person course with a flexible online one.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l5-block-06.mp3"
+            },
+            {
+              "id": "b1-u3-l5-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je révise vingt minutes le matin et je fais un bilan le dimanche.",
+              "english": "I revise twenty minutes in the morning and review on Sunday.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l5-block-07.mp3"
+            },
+            {
+              "id": "b1-u3-l5-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Une séance courte et régulière vaut mieux qu'une longue séance rare.",
+              "english": "A short regular session is better than a rare long one.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l5-block-08.mp3"
+            },
+            {
+              "id": "b1-u3-l5-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Rédigez un planning hebdomadaire réaliste.",
+              "english": "Write a realistic weekly plan.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l5-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u3-l5-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u3-l5-ex-mc-01",
+                "b1-u3-l5-ex-mc-02",
+                "b1-u3-l5-ex-fb-01",
+                "b1-u3-l5-ex-wo-01",
+                "b1-u3-l5-ex-tr-01",
+                "b1-u3-l5-ex-dict-01",
+                "b1-u3-l5-ex-read-01",
+                "b1-u3-l5-ex-read-02",
+                "b1-u3-l5-ex-read-03",
+                "b1-u3-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u3-l5-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : priorités, séances et bilan hebdomadaire.",
+              "english": "Today: priorities, sessions and a weekly review.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u3-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « échéance ».",
+          "french": "Si je planifie mes séances, je travaillerai plus régulièrement.",
+          "options": [
+            "deadline",
+            "break",
+            "priority",
+            "library"
+          ],
+          "answer": "deadline",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une échéance is a deadline.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je révise vingt minutes le matin et je fais un bilan le dimanche.",
+          "options": [
+            "I revise twenty minutes in the morning and review on Sunday.",
+            "I study only on Sunday evening.",
+            "I never take a break.",
+            "I study in the library every night.",
+            "Je révise vingt minutes le matin et je fais un bilan le dimanche."
+          ],
+          "answer": "Je révise vingt minutes le matin et je fais un bilan le dimanche.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear vingt minutes, matin and bilan.",
+          "audioFile": "media/audio/b1-u3-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u3-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the time marker.",
+          "french": "___, je révise le vocabulaire ; ensuite, je fais un exercice.",
+          "options": [
+            "D'abord",
+            "Enfin",
+            "Puis",
+            "Après"
+          ],
+          "answer": "D'abord",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "D'abord opens a sequence.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Je révise vingt minutes chaque matin",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "révise",
+            "vingt",
+            "minutes",
+            "chaque",
+            "matin"
+          ],
+          "explanation": "Frequency goes after the verb phrase.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Une séance courte et régulière est efficace.",
+          "options": null,
+          "answer": "A short regular session is effective.",
+          "acceptableAnswers": [
+            "A short regular session is effective",
+            "A short and regular session is effective"
+          ],
+          "tokens": null,
+          "explanation": "Régulière agrees with séance.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le bilan du dimanche prend dix minutes.",
+          "acceptableAnswers": [
+            "Le bilan du dimanche prend dix minutes"
+          ],
+          "tokens": null,
+          "explanation": "The Sunday review takes ten minutes.",
+          "audioFile": "media/audio/b1-u3-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u3-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Which course includes a two-week internship?",
+          "french": "Le centre de langues propose deux parcours. Le parcours intensif se déroule en présentiel, quatre matins par semaine, et comprend un stage de deux semaines. Il coûte 1 200 €. Le parcours souple combine deux cours en ligne et une rencontre mensuelle ; il coûte 700 € et convient aux personnes qui travaillent. Les deux parcours préparent au même diplôme. Les anciens élèves disent que le présentiel offre plus de pratique orale, tandis que le parcours souple demande plus d'autonomie. Avant de choisir, comparez le prix, l'horaire et la durée. Si vous avez besoin d'un rythme régulier, le présentiel est probablement le plus efficace. Si votre emploi du temps change, le parcours souple est le plus réaliste.",
+          "options": [
+            "The intensive course",
+            "The flexible course",
+            "Both courses"
+          ],
+          "answer": "The intensive course",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Check the meaning in the text.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Which course is cheaper?",
+          "french": "Le centre de langues propose deux parcours. Le parcours intensif se déroule en présentiel, quatre matins par semaine, et comprend un stage de deux semaines. Il coûte 1 200 €. Le parcours souple combine deux cours en ligne et une rencontre mensuelle ; il coûte 700 € et convient aux personnes qui travaillent. Les deux parcours préparent au même diplôme. Les anciens élèves disent que le présentiel offre plus de pratique orale, tandis que le parcours souple demande plus d'autonomie. Avant de choisir, comparez le prix, l'horaire et la durée. Si vous avez besoin d'un rythme régulier, le présentiel est probablement le plus efficace. Si votre emploi du temps change, le parcours souple est le plus réaliste.",
+          "options": [
+            "The flexible course",
+            "The intensive course",
+            "They cost the same"
+          ],
+          "answer": "The flexible course",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Check the meaning in the text.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l5-ex-read-03",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What does the text recommend comparing?",
+          "french": "Le centre de langues propose deux parcours. Le parcours intensif se déroule en présentiel, quatre matins par semaine, et comprend un stage de deux semaines. Il coûte 1 200 €. Le parcours souple combine deux cours en ligne et une rencontre mensuelle ; il coûte 700 € et convient aux personnes qui travaillent. Les deux parcours préparent au même diplôme. Les anciens élèves disent que le présentiel offre plus de pratique orale, tandis que le parcours souple demande plus d'autonomie. Avant de choisir, comparez le prix, l'horaire et la durée. Si vous avez besoin d'un rythme régulier, le présentiel est probablement le plus efficace. Si votre emploi du temps change, le parcours souple est le plus réaliste.",
+          "options": [
+            "Price, schedule and duration",
+            "Teachers and buildings",
+            "Books and exams"
+          ],
+          "answer": "Price, schedule and duration",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Check the meaning in the text.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a weekly study plan with three sessions and one review. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Si je planifie mes séances, je travaillerai plus régulièrement.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use d'abord, ensuite, puis and a si clause.",
+          "audioFile": null,
+          "checklist": [
+            "I named three sessions.",
+            "I used time markers.",
+            "I set a realistic goal."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u3-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Si je planifie mes séances, je travaillerai plus régulièrement.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u3-l5-block-05"
+        },
+        {
+          "id": "b1-u3-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Rédigez un planning hebdomadaire réaliste.",
+          "englishGuidance": "Write a realistic weekly plan.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u3-l6",
+      "unitId": "b1-u3",
+      "title": "Review",
+      "topic": "Learning review",
+      "summary": "Consolidate school, goals, comparisons and classroom language.",
+      "objectives": [
+        "Review the unit's vocabulary.",
+        "Use si + present and il faut accurately.",
+        "Write a short learning summary."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u3-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u3-l6-grammar-01",
+          "title": "Relative pronoun review",
+          "explanation": "Use qui for the subject and que for the object in a relative clause.",
+          "examples": [
+            "La formation qui me plaît est à distance.",
+            "Le plan que j'ai écrit est réaliste."
+          ]
+        },
+        {
+          "id": "b1-u3-l6-grammar-02",
+          "title": "Learning message",
+          "explanation": "Use a short formal message with a goal, a reason and a request.",
+          "examples": [
+            "Je vous écris pour demander des renseignements sur la formation.",
+            "Pourriez-vous m'envoyer le programme ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u3-l6-vocab-v01",
+          "french": "apprentissage",
+          "english": "learning",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v01.mp3",
+          "exampleFrench": "L'apprentissage demande du temps.",
+          "exampleEnglish": "Learning takes time."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v02",
+          "french": "connaissance",
+          "english": "knowledge",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v02.mp3",
+          "exampleFrench": "La connaissance se construit.",
+          "exampleEnglish": "Knowledge is built."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v03",
+          "french": "compétence",
+          "english": "skill",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v03.mp3",
+          "exampleFrench": "Cette compétence est utile.",
+          "exampleEnglish": "This skill is useful."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v04",
+          "french": "erreur",
+          "english": "mistake",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v04.mp3",
+          "exampleFrench": "Une erreur est une information.",
+          "exampleEnglish": "A mistake is information."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v05",
+          "french": "question",
+          "english": "question",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v05.mp3",
+          "exampleFrench": "Pose une question précise.",
+          "exampleEnglish": "Ask a precise question."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v06",
+          "french": "réponse",
+          "english": "answer",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v06.mp3",
+          "exampleFrench": "Sa réponse est claire.",
+          "exampleEnglish": "Her answer is clear."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v07",
+          "french": "exemple",
+          "english": "example",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v07.mp3",
+          "exampleFrench": "Un exemple aide à comprendre.",
+          "exampleEnglish": "An example helps understanding."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v08",
+          "french": "résumé",
+          "english": "summary",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v08.mp3",
+          "exampleFrench": "Le résumé tient en cinq lignes.",
+          "exampleEnglish": "The summary fits in five lines."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v09",
+          "french": "objectif",
+          "english": "goal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v09.mp3",
+          "exampleFrench": "Notre objectif est réaliste.",
+          "exampleEnglish": "Our goal is realistic."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v10",
+          "french": "méthode",
+          "english": "method",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v10.mp3",
+          "exampleFrench": "Choisis une méthode simple.",
+          "exampleEnglish": "Choose a simple method."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v11",
+          "french": "progrès",
+          "english": "progress",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v11.mp3",
+          "exampleFrench": "Les progrès sont visibles.",
+          "exampleEnglish": "Progress is visible."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v12",
+          "french": "motivation",
+          "english": "motivation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v12.mp3",
+          "exampleFrench": "La motivation vient de l'action.",
+          "exampleEnglish": "Motivation comes from action."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v13",
+          "french": "autonomie",
+          "english": "independence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v13.mp3",
+          "exampleFrench": "L'autonomie se pratique.",
+          "exampleEnglish": "Independence is practised."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v14",
+          "french": "bilan",
+          "english": "review",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v14.mp3",
+          "exampleFrench": "Faisons le bilan ensemble.",
+          "exampleEnglish": "Let us review together."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v15",
+          "french": "plan",
+          "english": "plan",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v15.mp3",
+          "exampleFrench": "Le plan tient sur une page.",
+          "exampleEnglish": "The plan fits on one page."
+        },
+        {
+          "id": "b1-u3-l6-vocab-v16",
+          "french": "réussite",
+          "english": "success",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u3-l6-vocab-v16.mp3",
+          "exampleFrench": "La réussite se prépare.",
+          "exampleEnglish": "Success is prepared."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u3-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate the unit.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u3-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Réviser et résumer son apprentissage.",
+              "english": "Review and summarise your learning.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u3-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'avez-vous appris cette semaine ?",
+              "english": "What did you learn this week?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u3-l6-block-03",
+              "kind": "Explanation",
+              "title": "Relative pronoun review",
+              "french": "La formation qui me plaît est à distance.",
+              "english": "Use qui for the subject and que for the object in a relative clause.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l6-block-03.mp3"
+            },
+            {
+              "id": "b1-u3-l6-block-04",
+              "kind": "Explanation",
+              "title": "Learning message",
+              "french": "Je vous écris pour demander des renseignements sur la formation.",
+              "english": "Use a short formal message with a goal, a reason and a request.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l6-block-04.mp3"
+            },
+            {
+              "id": "b1-u3-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La formation que je choisis est à distance, car elle est plus souple.",
+              "english": "The course I choose is online because it is more flexible.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u3-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La formation qui commence en septembre est déjà complète.",
+              "english": "The course that starts in September is already full.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l6-block-06.mp3"
+            },
+            {
+              "id": "b1-u3-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le plan que j'ai préparé tient sur une page.",
+              "english": "The plan I prepared fits on one page.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l6-block-07.mp3"
+            },
+            {
+              "id": "b1-u3-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Résumez votre choix de formation en trois phrases.",
+              "english": "Summarise your course choice in three sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u3-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u3-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u3-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u3-l6-ex-mc-01",
+                "b1-u3-l6-ex-mc-02",
+                "b1-u3-l6-ex-fb-01",
+                "b1-u3-l6-ex-wo-01",
+                "b1-u3-l6-ex-tr-01",
+                "b1-u3-l6-ex-dict-01",
+                "b1-u3-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u3-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : révision des objectifs, des comparaisons et des pronoms relatifs.",
+              "english": "Today: reviewing goals, comparisons and relative pronouns.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u3-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « compétence ».",
+          "french": "La formation que je choisis est à distance, car elle est plus souple.",
+          "options": [
+            "skill",
+            "mistake",
+            "summary",
+            "deadline"
+          ],
+          "answer": "skill",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une compétence is a skill.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La formation qui commence en septembre est déjà complète.",
+          "options": [
+            "The course that starts in September is already full.",
+            "The course starts in October.",
+            "The course has no schedule.",
+            "The course is free.",
+            "La formation qui commence en septembre est déjà complète."
+          ],
+          "answer": "La formation qui commence en septembre est déjà complète.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear qui commence and complète.",
+          "audioFile": "media/audio/b1-u3-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u3-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct relative pronoun.",
+          "french": "La formation ___ je choisis est à distance.",
+          "options": [
+            "que",
+            "qui",
+            "où",
+            "dont"
+          ],
+          "answer": "que",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Que is the object of choisir.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Le plan que j'ai préparé est réaliste",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "plan",
+            "que",
+            "j'ai",
+            "préparé",
+            "est",
+            "réaliste"
+          ],
+          "explanation": "Que introduces the relative clause.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La réussite se prépare.",
+          "options": null,
+          "answer": "Success is prepared.",
+          "acceptableAnswers": [
+            "Success is prepared",
+            "Success takes preparation"
+          ],
+          "tokens": null,
+          "explanation": "Se préparer is to prepare oneself.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u3-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La formation qui me plaît est à distance.",
+          "acceptableAnswers": [
+            "La formation qui me plaît est à distance"
+          ],
+          "tokens": null,
+          "explanation": "The course I like is online.",
+          "audioFile": "media/audio/b1-u3-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u3-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a summary of your learning plan in five sentences. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La formation que je choisis est à distance, car elle est plus souple.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use qui/que and a comparison.",
+          "audioFile": null,
+          "checklist": [
+            "I stated a goal.",
+            "I used a relative pronoun.",
+            "I checked the agreement."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u3-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La formation que je choisis est à distance, car elle est plus souple.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u3-l6-block-05"
+        },
+        {
+          "id": "b1-u3-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Résumez votre choix de formation en trois phrases.",
+          "englishGuidance": "Summarise your course choice in three sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "b1-u3-can-01",
+      "level": "B1",
+      "mode": "Reception",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Understand a short course prospectus and identify price, duration and outcomes.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u3-can-02",
+      "level": "B1",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Follow classroom instructions and ask for clarification.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u3-can-03",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe learning goals and habits in clear sentences.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u3-can-04",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Compare two courses and justify a choice with criteria.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u3-can-05",
+      "level": "B1",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a study plan or course choice to another person.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u3-can-06",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a realistic weekly study plan with priorities.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "b1-u3-edge-01",
+      "fromId": "b1-u3-l1",
+      "toId": "b1-u3-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u3-edge-02",
+      "fromId": "b1-u3-l2",
+      "toId": "b1-u3-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u3-edge-03",
+      "fromId": "b1-u3-l3",
+      "toId": "b1-u3-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u3-edge-04",
+      "fromId": "b1-u3-l4",
+      "toId": "b1-u3-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u3-edge-05",
+      "fromId": "b1-u3-l5",
+      "toId": "b1-u3-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u3-edge-06",
+      "fromId": "b1-u3-l6",
+      "toId": "b1-u3-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u3-edge-07",
+      "fromId": "b1-u3-in-01-check-01",
+      "toId": "b1-u3-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u3-edge-08",
+      "fromId": "b1-u3-in-02-check-01",
+      "toId": "b1-u3-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u3-edge-09",
+      "fromId": "b1-u3-in-03-check-01",
+      "toId": "b1-u3-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u3-edge-10",
+      "fromId": "b1-u3-in-04-check-01",
+      "toId": "b1-u3-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u3-edge-11",
+      "fromId": "b1-u3-in-05-check-01",
+      "toId": "b1-u3-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u3-edge-12",
+      "fromId": "b1-u3-in-06-check-01",
+      "toId": "b1-u3-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u3-edge-13",
+      "fromId": "b1-u3-task-01",
+      "toId": "b1-u3-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u3-edge-14",
+      "fromId": "b1-u3-l2-ex-fb-01",
+      "toId": "b1-u3-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "b1-u3-edge-15",
+      "fromId": "b1-u3-l2-ex-writ-01",
+      "toId": "b1-u3-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u3-edge-16",
+      "fromId": "b1-u3-l4-ex-writ-01",
+      "toId": "b1-u3-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u3-edge-17",
+      "fromId": "b1-u3-l5-ex-writ-01",
+      "toId": "b1-u3-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u3-edge-18",
+      "fromId": "b1-u3-l6-ex-writ-01",
+      "toId": "b1-u3-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "b1-u3-in-01",
+      "lessonId": "b1-u3-l1",
+      "title": "School notice",
+      "mode": "Reading",
+      "french": "Le lycée Louis-Blanc organise une réunion d'information le mardi 12 septembre à 18 h. Les élèves de seconde et leurs parents sont invités. L'inscription aux options se fait avant le 30 septembre.",
+      "english": "A school information meeting for pupils and parents.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u3-l1-vocab-v01",
+        "b1-u3-l1-vocab-v02",
+        "b1-u3-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u3-l1-grammar-01",
+        "b1-u3-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u3-can-01"
+      ],
+      "checks": [
+        {
+          "id": "b1-u3-in-01-check-01",
+          "prompt": "When is the meeting?",
+          "options": [
+            "Tuesday 12 September at 18:00",
+            "Monday 11 September at 8:00",
+            "Friday 30 September at 20:00"
+          ],
+          "answer": "Tuesday 12 September at 18:00",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u3-in-01-check-02",
+          "prompt": "Who is invited?",
+          "options": [
+            "Pupils in seconde and their parents",
+            "Only teachers",
+            "Primary pupils"
+          ],
+          "answer": "Pupils in seconde and their parents",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the meeting date to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u3-in-02",
+      "lessonId": "b1-u3-l2",
+      "title": "Study habit note",
+      "mode": "Reading",
+      "french": "Pour progresser, choisissez une séance de vingt minutes. Éteignez le téléphone, lisez une page, puis notez trois mots. Faites une pause de cinq minutes. Le bilan du vendredi aide à ajuster le plan.",
+      "english": "A short note on a twenty-minute study habit.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u3-l2-vocab-v01",
+        "b1-u3-l2-vocab-v02",
+        "b1-u3-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u3-l2-grammar-01",
+        "b1-u3-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u3-can-02"
+      ],
+      "checks": [
+        {
+          "id": "b1-u3-in-02-check-01",
+          "prompt": "How long is one session?",
+          "options": [
+            "Twenty minutes",
+            "Two hours",
+            "Five minutes"
+          ],
+          "answer": "Twenty minutes",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u3-in-02-check-02",
+          "prompt": "What should you do before reading?",
+          "options": [
+            "Turn off the phone",
+            "Call a friend",
+            "Open social media"
+          ],
+          "answer": "Turn off the phone",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the study habit to a classmate.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u3-in-03",
+      "lessonId": "b1-u3-l3",
+      "title": "Course prospectus",
+      "mode": "Reading",
+      "french": "Formation « Accueil et tourisme » : six mois, 210 heures, stage de deux semaines. Prix : 1 200 €. Avantage : 85 % des anciens trouvent un emploi. Inconvénient : les cours ont lieu en journée. Une version à distance existe, moins chère, avec deux rencontres en présentiel.",
+      "english": "A short course prospectus with price, duration and outcomes.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u3-l3-vocab-v01",
+        "b1-u3-l3-vocab-v02",
+        "b1-u3-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u3-l3-grammar-01",
+        "b1-u3-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u3-can-03"
+      ],
+      "checks": [
+        {
+          "id": "b1-u3-in-03-check-01",
+          "prompt": "How long is the course?",
+          "options": [
+            "Six months",
+            "Two weeks",
+            "One year"
+          ],
+          "answer": "Six months",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u3-in-03-check-02",
+          "prompt": "What is the main disadvantage?",
+          "options": [
+            "Classes are during the day",
+            "The price is too low",
+            "There is no internship"
+          ],
+          "answer": "Classes are during the day",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the prospectus to someone choosing a course.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u3-in-04",
+      "lessonId": "b1-u3-l4",
+      "title": "Classroom board",
+      "mode": "Reading",
+      "french": "Consigne : lisez le dialogue, puis répondez aux questions. Travaillez avec un partenaire. Il faut justifier chaque réponse avec une phrase du texte. Si vous ne comprenez pas un mot, demandez au professeur.",
+      "english": "A classroom instruction with a partner task.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u3-l4-vocab-v01",
+        "b1-u3-l4-vocab-v02",
+        "b1-u3-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u3-l4-grammar-01",
+        "b1-u3-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u3-can-04"
+      ],
+      "checks": [
+        {
+          "id": "b1-u3-in-04-check-01",
+          "prompt": "What must you justify?",
+          "options": [
+            "Each answer",
+            "Each word",
+            "Each group"
+          ],
+          "answer": "Each answer",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u3-in-04-check-02",
+          "prompt": "Who can you ask for help?",
+          "options": [
+            "The teacher",
+            "The director",
+            "The librarian"
+          ],
+          "answer": "The teacher",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the board instruction to a new pupil.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u3-in-05",
+      "lessonId": "b1-u3-l5",
+      "title": "Weekly study plan",
+      "mode": "Reading",
+      "french": "Lundi : vocabulaire, vingt minutes. Mercredi : grammaire, trente minutes. Vendredi : compréhension orale, vingt minutes. Dimanche : bilan de dix minutes. Si une séance est manquée, elle n'est pas reportée : le plan reste réaliste. Priorité : la régularité, pas la durée.",
+      "english": "A simple weekly study plan with a review.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u3-l5-vocab-v01",
+        "b1-u3-l5-vocab-v02",
+        "b1-u3-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u3-l5-grammar-01",
+        "b1-u3-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u3-can-05"
+      ],
+      "checks": [
+        {
+          "id": "b1-u3-in-05-check-01",
+          "prompt": "How long is the Sunday review?",
+          "options": [
+            "Ten minutes",
+            "Thirty minutes",
+            "One hour"
+          ],
+          "answer": "Ten minutes",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u3-in-05-check-02",
+          "prompt": "What is the priority?",
+          "options": [
+            "Regularity",
+            "Long sessions",
+            "A perfect week"
+          ],
+          "answer": "Regularity",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the study plan to a friend who wants to start.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u3-in-06",
+      "lessonId": "b1-u3-l6",
+      "title": "Learning summary",
+      "mode": "Reading",
+      "french": "Cette unité m'a aidé à comparer deux formations. La formation que je choisis est à distance, car elle est plus souple. Mon objectif est de réviser vingt minutes chaque matin. Si je fais un bilan le dimanche, j'ajusterai mon plan.",
+      "english": "A learner's short summary of a course choice and plan.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u3-l6-vocab-v01",
+        "b1-u3-l6-vocab-v02",
+        "b1-u3-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u3-l6-grammar-01",
+        "b1-u3-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u3-can-06"
+      ],
+      "checks": [
+        {
+          "id": "b1-u3-in-06-check-01",
+          "prompt": "Why does the learner choose distance learning?",
+          "options": [
+            "It is more flexible",
+            "It is more expensive",
+            "It has no schedule"
+          ],
+          "answer": "It is more flexible",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u3-in-06-check-02",
+          "prompt": "When is the review?",
+          "options": [
+            "Sunday",
+            "Monday",
+            "Friday"
+          ],
+          "answer": "Sunday",
+          "explanation": "Check the meaning in the text.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the learning summary to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "b1-u3-task-01",
+      "lessonId": "b1-u3-l6",
+      "title": "Study plan and course choice",
+      "scenarioEnglish": "You are choosing a language course and need to explain your plan to a friend and to the school.",
+      "inputIds": [
+        "b1-u3-in-01",
+        "b1-u3-in-03",
+        "b1-u3-in-05"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez un message à l'école pour demander des renseignements sur la formation qui vous intéresse. Expliquez votre objectif et joignez un planning d'étude d'une semaine.",
+      "modelText": "Madame, Monsieur, je vous écris pour demander des renseignements sur la formation « Accueil et tourisme ». Mon objectif est de travailler dans le tourisme. La formation que je choisis est à distance, car elle est plus souple. Mon planning : lundi, vocabulaire ; mercredi, grammaire ; vendredi, compréhension orale ; dimanche, bilan. Pourriez-vous m'envoyer le programme ? Cordialement.",
+      "rubric": [
+        {
+          "id": "b1-u3-task-01-rub-01",
+          "text": "The message asks for specific information.",
+          "guidance": "Check the course name and the request."
+        },
+        {
+          "id": "b1-u3-task-01-rub-02",
+          "text": "The goal and reason are clear.",
+          "guidance": "Look for mon objectif and car."
+        },
+        {
+          "id": "b1-u3-task-01-rub-03",
+          "text": "The weekly plan names sessions and a review.",
+          "guidance": "Check days and time markers."
+        },
+        {
+          "id": "b1-u3-task-01-rub-04",
+          "text": "The register is polite and formal.",
+          "guidance": "Check Madame/Monsieur and Pourriez-vous."
+        }
+      ],
+      "canDoIds": [
+        "b1-u3-can-06"
+      ],
+      "reflectionPrompt": "Which part of the plan will be hardest to keep, and why?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "b1-u3-spiral-01",
+      "fromLessonId": "b1-u3-l2",
+      "toLessonId": "a2-u5-l4",
+      "itemIds": [
+        "a2-u5-l4-ex-mc-01"
+      ],
+      "note": "Recycle interview questions about studies."
+    },
+    {
+      "id": "b1-u3-spiral-02",
+      "fromLessonId": "b1-u3-l5",
+      "toLessonId": "a1-u5-l2",
+      "itemIds": [
+        "a1-u5-l2-ex-mc-01"
+      ],
+      "note": "Recycle time expressions in a study schedule."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "b1-u3-cumcheck-01",
+    "title": "Education and learning cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "b1-u3-l1-ex-mc-01",
+      "b1-u3-l1-ex-mc-02",
+      "b1-u3-l1-ex-fb-01",
+      "b1-u3-l1-ex-wo-01",
+      "b1-u3-l1-ex-tr-01",
+      "b1-u3-l1-ex-dict-01",
+      "b1-u3-l2-ex-mc-01",
+      "b1-u3-l2-ex-mc-02",
+      "b1-u3-l2-ex-fb-01",
+      "b1-u3-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "b1-u3-can-01",
+      "b1-u3-can-02",
+      "b1-u3-can-03",
+      "b1-u3-can-04",
+      "b1-u3-can-05",
+      "b1-u3-can-06"
+    ]
+  }
+}

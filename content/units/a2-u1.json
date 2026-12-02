@@ -1,0 +1,2445 @@
+{
+  "id": "a2-u1",
+  "title": "Everyday routines",
+  "description": "Describe a daily routine, tell the time, follow a short schedule, and write about your own day.",
+  "canDo": [
+    "Understand and retell someone's daily routine in simple French.",
+    "Ask for and tell the time, and say when you do things.",
+    "Read a short daily schedule and pick out the key times and activities.",
+    "Write a short paragraph about your own routine.",
+    "Shadow a short dialogue and self-assess with a simple checklist.",
+    "Notice basic French pronunciation, including silent final letters and linked words.",
+    "Buy food and ask prices with partitive articles and polite requests.",
+    "Ask for and follow simple directions around town.",
+    "Describe common aches and arrange a simple appointment.",
+    "Recount a recent weekend with the passé composé.",
+    "Make, accept and decline simple plans and invitations."
+  ],
+  "lessons": [
+    {
+      "id": "a2-u1-l1",
+      "unitId": "a2-u1",
+      "title": "A day in Lyon",
+      "topic": "Daily routines and telling the time",
+      "summary": "Follow Camille's day in Lyon, practise regular -er verbs and reflexive verbs with time expressions, then describe your own routine.",
+      "grammar": [
+        {
+          "id": "a2-u1-l1-grammar-01",
+          "title": "Regular -er verbs in the present",
+          "explanation": "Many common French verbs end in -er. In the present tense the ending changes with the subject: je travaille, tu travailles, il/elle travaille, nous travaillons, vous travaillez, ils/elles travaillent. The stem stays the same, so once you know the stem you can build the whole set. English often needs 'I work' or 'I am working'; French usually uses one present form for both.",
+          "examples": [
+            "Je travaille à Lyon.",
+            "Tu travailles le matin ?",
+            "Elle travaille à huit heures.",
+            "Nous parlons français."
+          ]
+        },
+        {
+          "id": "a2-u1-l1-grammar-02",
+          "title": "Reflexive verbs and time expressions",
+          "explanation": "Verbs such as se lever (to get up) and se promener (to go for a walk) carry a small word that changes with the subject: je me lève, tu te lèves, il/elle se lève. Before an infinitive beginning with a vowel, se becomes s', as in s'habiller. To say when something happens, use à plus the hour: à sept heures. Add le matin, le soir or tous les jours to say the part of the day or how often it happens.",
+          "examples": [
+            "Je me lève à sept heures.",
+            "À quelle heure tu te lèves ?",
+            "Le soir, je me promène.",
+            "Je travaille tous les jours."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u1-l1-vocab-se-lever",
+          "french": "se lever",
+          "english": "to get up",
+          "gender": null,
+          "ipa": "/sə lə.ve/",
+          "audioFile": "media/audio/a2-u1-l1-vocab-se-lever.mp3",
+          "exampleFrench": "Je me lève à sept heures.",
+          "exampleEnglish": "I get up at seven."
+        },
+        {
+          "id": "a2-u1-l1-vocab-petit-dejeuner",
+          "french": "le petit déjeuner",
+          "english": "breakfast",
+          "gender": "masculine",
+          "ipa": "/lə pə.ti de.ʒœ.ne/",
+          "audioFile": "media/audio/a2-u1-l1-vocab-petit-dejeuner.mp3",
+          "exampleFrench": "Le petit déjeuner est à huit heures.",
+          "exampleEnglish": "Breakfast is at eight o'clock."
+        },
+        {
+          "id": "a2-u1-l1-vocab-travailler",
+          "french": "travailler",
+          "english": "to work",
+          "gender": null,
+          "ipa": "/tʁa.va.je/",
+          "audioFile": "media/audio/a2-u1-l1-vocab-travailler.mp3",
+          "exampleFrench": "Je travaille à Lyon.",
+          "exampleEnglish": "I work in Lyon."
+        },
+        {
+          "id": "a2-u1-l1-vocab-heure",
+          "french": "l'heure",
+          "english": "the time; o'clock",
+          "gender": "feminine",
+          "ipa": "/lœʁ/",
+          "audioFile": "media/audio/a2-u1-l1-vocab-heure.mp3",
+          "exampleFrench": "Quelle heure est-il ?",
+          "exampleEnglish": "What time is it?"
+        },
+        {
+          "id": "a2-u1-l1-vocab-matin",
+          "french": "le matin",
+          "english": "the morning",
+          "gender": "masculine",
+          "ipa": "/lə ma.tɛ̃/",
+          "audioFile": "media/audio/a2-u1-l1-vocab-matin.mp3",
+          "exampleFrench": "Le matin, je travaille.",
+          "exampleEnglish": "In the morning, I work."
+        },
+        {
+          "id": "a2-u1-l1-vocab-se-promener",
+          "french": "se promener",
+          "english": "to go for a walk",
+          "gender": null,
+          "ipa": "/sə pʁɔ.me.ne/",
+          "audioFile": "media/audio/a2-u1-l1-vocab-se-promener.mp3",
+          "exampleFrench": "Le soir, je me promène.",
+          "exampleEnglish": "In the evening, I go for a walk."
+        },
+        {
+          "id": "a2-u1-l1-vocab-soir",
+          "french": "le soir",
+          "english": "the evening",
+          "gender": "masculine",
+          "ipa": "/lə swaʁ/",
+          "audioFile": "media/audio/a2-u1-l1-vocab-soir.mp3",
+          "exampleFrench": "Le soir, je lis un livre.",
+          "exampleEnglish": "In the evening, I read a book."
+        },
+        {
+          "id": "a2-u1-l1-vocab-tous-les-jours",
+          "french": "tous les jours",
+          "english": "every day",
+          "gender": null,
+          "ipa": "/tu le ʒuʁ/",
+          "audioFile": "media/audio/a2-u1-l1-vocab-tous-les-jours.mp3",
+          "exampleFrench": "Je marche tous les jours.",
+          "exampleEnglish": "I walk every day."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u1-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen to the audio. Which French sentence do you hear?",
+          "french": "Je me lève à sept heures.",
+          "options": [
+            "Je me lève à sept heures.",
+            "Je me lève à huit heures.",
+            "Je travaille à sept heures.",
+            "Je me promène à sept heures."
+          ],
+          "answer": "Je me lève à sept heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The audio says me lève (get up) and sept heures (seven o'clock). Listen again and compare the time word.",
+          "audioFile": "media/audio/a2-u1-l1-ex-mc-01.mp3"
+        },
+        {
+          "id": "a2-u1-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Read the schedule line and listen. What happens at 9 h?",
+          "french": "Lundi : 7 h lever, 9 h travail.",
+          "options": [
+            "Work",
+            "Breakfast",
+            "A walk",
+            "Getting up"
+          ],
+          "answer": "Work",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "travail means work. 7 h is lever, or getting up; breakfast appears in the fuller schedule in the lecture.",
+          "audioFile": "media/audio/a2-u1-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u1-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the present-tense verb: 'Je … à Lyon.'",
+          "french": "Je travaille à Lyon.",
+          "options": null,
+          "answer": "travaille",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "For je, a regular -er verb takes the -e ending: je travaille.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l1-ex-fb-02",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the reflexive pronoun: 'Je … lève à sept heures.'",
+          "french": "Je me lève à sept heures.",
+          "options": null,
+          "answer": "me",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Se lever changes its small word with the subject: je me lève, tu te lèves, elle se lève.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say when you get up.",
+          "french": null,
+          "options": null,
+          "answer": "Je me lève à sept heures",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "me",
+            "lève",
+            "à",
+            "sept",
+            "heures"
+          ],
+          "explanation": "Subject je, reflexive me, verb lève, then the time phrase à sept heures.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l1-ex-wo-02",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to describe your daily work.",
+          "french": null,
+          "options": null,
+          "answer": "Je travaille tous les jours",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "travaille",
+            "tous",
+            "les",
+            "jours"
+          ],
+          "explanation": "Je travaille comes first; tous les jours, meaning every day, ends the sentence.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Production",
+          "prompt": "Write in French: 'I get up at seven every day.'",
+          "french": null,
+          "options": null,
+          "answer": "Je me lève à sept heures tous les jours.",
+          "acceptableAnswers": [
+            "Je me lève à sept heures tous les jours",
+            "Je me lève tous les jours à sept heures."
+          ],
+          "tokens": null,
+          "explanation": "Use je me lève, then à sept heures, then tous les jours. Both orders of the time phrases are natural.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l1-ex-tr-02",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: 'Le soir, je me promène.'",
+          "french": "Le soir, je me promène.",
+          "options": null,
+          "answer": "In the evening, I go for a walk.",
+          "acceptableAnswers": [
+            "In the evening I go for a walk.",
+            "In the evening, I take a walk."
+          ],
+          "tokens": null,
+          "explanation": "Le soir means in the evening; je me promène means I go for a walk.",
+          "audioFile": "media/audio/a2-u1-l1-ex-tr-02.mp3"
+        },
+        {
+          "id": "a2-u1-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je me lève à sept heures et je travaille à Lyon.",
+          "acceptableAnswers": [
+            "Je me lève à sept heures et je travaille à Lyon",
+            "Je me lève à sept heures, et je travaille à Lyon."
+          ],
+          "tokens": null,
+          "explanation": "The audio gives a time and a place; comma and final punctuation are ignored.",
+          "audioFile": "media/audio/a2-u1-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u1-l1-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the schedule. When does the speaker have breakfast?",
+          "french": "Lundi : je me lève à sept heures. Je prends le petit déjeuner à huit heures, puis je travaille jusqu'à midi. Le soir, je me promène.",
+          "options": [
+            "At seven",
+            "At eight",
+            "At noon",
+            "In the evening"
+          ],
+          "answer": "At eight",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le petit déjeuner est à huit heures: breakfast is at eight.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences about your morning and evening. Use je me lève, le matin, le soir and tous les jours. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je me lève à sept heures. Le matin, je travaille. Le soir, je me promène. Tous les jours, je lis.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Read your lines aloud and check them against the model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I say when I get up?",
+            "Did I use le matin and le soir?",
+            "Did I include tous les jours?",
+            "Did I check my verb endings?"
+          ]
+        },
+        {
+          "id": "a2-u1-l1-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn in the dialogue.",
+          "french": "— À quelle heure tu te lèves ?\n— ___\n— Moi, je me lève à huit heures.",
+          "options": [
+            "Je me lève à sept heures.",
+            "Je travaille à Lyon.",
+            "Je me promène le soir.",
+            "J'ai sept heures."
+          ],
+          "answer": "Je me lève à sept heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: an informal tu exchange; the reply gives a time with je me lève.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u1-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow a morning routine line",
+          "french": "Je me lève à sept heures. À quelle heure tu te lèves ?",
+          "englishGuidance": "Play the model and repeat the statement and question, copying the rise at the end of the question.",
+          "checklist": [
+            "Did I say me lève clearly?",
+            "Did my voice rise on quelle heure?",
+            "Did I keep the two sentences separate?"
+          ],
+          "guidance": "Uses the existing lecture block audio.",
+          "modelItemId": "a2-u1-l1-block-03"
+        },
+        {
+          "id": "a2-u1-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Describe your morning aloud",
+          "french": "Je me lève à sept heures. Le matin, je travaille.",
+          "englishGuidance": "Say when you get up and what you do in the morning.",
+          "checklist": [
+            "Did I give a time?",
+            "Did I use je me lève?",
+            "Did I mention the morning?"
+          ],
+          "guidance": "Self-assessment only; no score.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u1-l1-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "Silent final -s",
+          "french": "travaille / travailles",
+          "englishGuidance": "Both forms sound the same; the final -s in travailles is silent. Think about the subject, not the sound.",
+          "checklist": [
+            "Did I keep both pronunciations the same?",
+            "Did I remember tu travailles?",
+            "Did I avoid adding a final -s sound?"
+          ],
+          "guidance": "Text-only contrast; no audio added.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u1-l1-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Link et je smoothly",
+          "french": "Je me lève à sept heures et je travaille à Lyon.",
+          "englishGuidance": "Link et je and keep the time phrase as one unit.",
+          "checklist": [
+            "Did I link et je?",
+            "Did I stress sept heures?",
+            "Did I pause before à Lyon?"
+          ],
+          "guidance": "Repeat slowly, then naturally.",
+          "modelItemId": null
+        }
+      ],
+      "objectives": [
+        "Understand and retell someone's daily routine in simple French.",
+        "Ask for and tell the time, and say when you do things.",
+        "Read a short daily schedule and pick out the key times and activities."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [],
+      "sections": [
+        {
+          "id": "a2-u1-l1-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Notice the topic and activate what you already know.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u1-l1-block-01",
+              "kind": "Explanation",
+              "english": "Start with listening. Play the French audio and follow the transcript with your eyes. Listen twice: the first time for the time, the second time for the actions. Then say the line once without the audio.",
+              "french": "Je me lève à sept heures, puis je travaille à Lyon.",
+              "ipa": "/ʒə mə lɛv a sɛt œʁ, pɥi ʒə tʁa.vaj a ljɔ̃/",
+              "audioFile": "media/audio/a2-u1-l1-block-01.mp3"
+            },
+            {
+              "id": "a2-u1-l1-block-02",
+              "kind": "Explanation",
+              "english": "Regular -er verbs keep the same stem. Add -e for je, -es for tu, -e for il/elle, -ons for nous, -ez for vous, and -ent for ils/elles. In speech the final endings are often silent, so travaille and travailles sound the same. Read the three forms while the audio plays.",
+              "french": "Je travaille. Tu travailles. Elle travaille.",
+              "ipa": "/ʒə tʁa.vaj/ /ty tʁa.vaj/ /ɛl tʁa.vaj/",
+              "audioFile": "media/audio/a2-u1-l1-block-02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l1-section-02",
+          "kind": "Presentation",
+          "title": "Model language",
+          "objective": "See the key language in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l1-block-03",
+              "kind": "Example",
+              "english": "Reflexive verbs carry me, te or se. Here me lève means 'get myself up', which we say in English simply as 'get up'. Notice how à sept heures answers the question 'when?'.",
+              "french": "Je me lève à sept heures. À quelle heure tu te lèves ?",
+              "ipa": "/ʒə mə lɛv a sɛt œʁ/ /a kɛl œʁ ty tə lɛv/",
+              "audioFile": "media/audio/a2-u1-l1-block-03.mp3"
+            },
+            {
+              "id": "a2-u1-l1-block-04",
+              "kind": "Example",
+              "english": "Reading practice: this is a short schedule for Monday. Underline the times, then circle the activities. Read it aloud once with the audio so the written words and the sounds connect.",
+              "french": "Lundi : 7 h lever, 8 h petit déjeuner, 9 h travail, 19 h promenade.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u1-l1-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l1-section-03",
+          "kind": "Communication",
+          "title": "In conversation",
+          "objective": "Follow a model exchange and notice how it works.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l1-block-05",
+              "kind": "Dialogue",
+              "english": "Shadowing practice: listen to each turn, then repeat it out loud, copying the rhythm. Do this twice. Self-assess with a simple checklist: Can I say the time clearly? Did I use me lève? Did I link the words smoothly? There is no recording, score, or judgement here, only your own check.",
+              "french": "— À quelle heure tu te lèves ? — Je me lève à sept heures. Et toi ? — Moi, je me lève à huit heures.",
+              "ipa": "— /a kɛl œʁ ty tə lɛv/ — /ʒə mə lɛv a sɛt œʁ/ /e twa/ — /mwa, ʒə mə lɛv a ɥit œʁ/",
+              "audioFile": "media/audio/a2-u1-l1-block-05.mp3"
+            },
+            {
+              "id": "a2-u1-l1-block-06",
+              "kind": "Dialogue",
+              "english": "A second short exchange about work and the evening. Listen first without reading, then read along. Retell one sentence about Camille in your own words.",
+              "french": "— Tu travailles à Lyon ? — Oui, je travaille le matin. Le soir, je me promène.",
+              "ipa": "— /ty tʁa.vaj a ljɔ̃/ — /wi, ʒə tʁa.vaj lə ma.tɛ̃/ /lə swaʁ, ʒə mə pʁɔ.mɛn/",
+              "audioFile": "media/audio/a2-u1-l1-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Try it yourself",
+          "objective": "Use the language in a short guided task.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u1-l1-block-07",
+              "kind": "PracticePrompt",
+              "english": "Writing and speaking: write three sentences about your own day using the frames below. Then read your sentences aloud and compare them with the model line. Check your own work: did you include a time and a verb? This is self-assessment, not a test.",
+              "french": "Je me lève à … Le matin, je … Tous les jours, je …",
+              "ipa": "/ʒə mə lɛv a …/ /lə ma.tɛ̃, ʒə …/ /tu le ʒuʁ, ʒə …/",
+              "audioFile": "media/audio/a2-u1-l1-block-07.mp3"
+            },
+            {
+              "id": "a2-u1-l1-block-08",
+              "kind": "PracticePrompt",
+              "english": "Pronunciation note: in travailles and lèves, the written final -es is not pronounced, so both sound like travaille and lève. The -er ending sounds close to /e/. Link the small words: je me lève is said smoothly, not as three separate beats. Review by replaying blocks 1 to 4 and retelling the routine in one or two sentences.",
+              "french": "Je travaille. Je me lève. Tous les jours.",
+              "ipa": "/ʒə tʁa.vaj/ /ʒə mə lɛv/ /tu le ʒuʁ/",
+              "audioFile": "media/audio/a2-u1-l1-block-08.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2-u1-l2",
+      "unitId": "a2-u1",
+      "title": "Food and everyday shopping",
+      "topic": "Buying food, quantities and prices",
+      "summary": "Order food politely with partitive articles, ask prices and use prendre and vouloir at a small market.",
+      "objectives": [
+        "Order food with du, de la and des in a polite request.",
+        "Ask the price and understand a short answer with numbers.",
+        "Use je prends and je voudrais in a simple market exchange."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a2-u1-l1"
+      ],
+      "grammar": [
+        {
+          "id": "a2-u1-l2-grammar-01",
+          "title": "Partitive articles: du, de la, des",
+          "explanation": "When you buy or talk about an unspecific amount of something, French uses a partitive article. Du goes before a masculine noun starting with a consonant (du pain, du fromage), de la before a feminine noun (de la salade), de l' before a vowel, and des before a plural noun (des pommes). It is the French way of saying some or a bit of.",
+          "examples": [
+            "Je voudrais du pain et du fromage.",
+            "Elle achète de la salade et des pommes.",
+            "Vous voulez de l'eau ?"
+          ]
+        },
+        {
+          "id": "a2-u1-l2-grammar-02",
+          "title": "Prendre and vouloir when shopping",
+          "explanation": "Prendre means to take and is often used like to have or to buy in a shop: je prends, tu prends, il prend. Vouloir means to want; the soft form je voudrais means I would like and sounds polite. Add s'il vous plaît to keep a request friendly, and ask C'est combien ? for a price.",
+          "examples": [
+            "Je prends deux pommes, s'il vous plaît.",
+            "Je voudrais du lait.",
+            "C'est combien, s'il vous plaît ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u1-l2-vocab-le-pain",
+          "french": "le pain",
+          "english": "bread",
+          "gender": "masculine",
+          "ipa": "/lə pɛ̃/",
+          "audioFile": "media/audio/a2-u1-l2-vocab-le-pain.mp3",
+          "exampleFrench": "Je voudrais du pain.",
+          "exampleEnglish": "I would like some bread."
+        },
+        {
+          "id": "a2-u1-l2-vocab-le-fromage",
+          "french": "le fromage",
+          "english": "cheese",
+          "gender": "masculine",
+          "ipa": "/lə fʁɔ.maʒ/",
+          "audioFile": "media/audio/a2-u1-l2-vocab-le-fromage.mp3",
+          "exampleFrench": "Je prends du fromage.",
+          "exampleEnglish": "I am taking some cheese."
+        },
+        {
+          "id": "a2-u1-l2-vocab-la-pomme",
+          "french": "la pomme",
+          "english": "apple",
+          "gender": "feminine",
+          "ipa": "/la pɔm/",
+          "audioFile": "media/audio/a2-u1-l2-vocab-la-pomme.mp3",
+          "exampleFrench": "Elle achète deux pommes.",
+          "exampleEnglish": "She buys two apples."
+        },
+        {
+          "id": "a2-u1-l2-vocab-le-lait",
+          "french": "le lait",
+          "english": "milk",
+          "gender": "masculine",
+          "ipa": "/lə lɛ/",
+          "audioFile": "media/audio/a2-u1-l2-vocab-le-lait.mp3",
+          "exampleFrench": "Vous voulez du lait ?",
+          "exampleEnglish": "Would you like some milk?"
+        },
+        {
+          "id": "a2-u1-l2-vocab-le-marche",
+          "french": "le marché",
+          "english": "market",
+          "gender": "masculine",
+          "ipa": "/lə maʁ.ʃe/",
+          "audioFile": "media/audio/a2-u1-l2-vocab-le-marche.mp3",
+          "exampleFrench": "Je vais au marché.",
+          "exampleEnglish": "I am going to the market."
+        },
+        {
+          "id": "a2-u1-l2-vocab-vouloir",
+          "french": "vouloir",
+          "english": "to want; would like",
+          "gender": null,
+          "ipa": "/vu.lwaʁ/",
+          "audioFile": "media/audio/a2-u1-l2-vocab-vouloir.mp3",
+          "exampleFrench": "Je voudrais une pomme.",
+          "exampleEnglish": "I would like an apple."
+        },
+        {
+          "id": "a2-u1-l2-vocab-combien",
+          "french": "combien",
+          "english": "how much; how many",
+          "gender": null,
+          "ipa": "/kɔ̃.bjɛ̃/",
+          "audioFile": "media/audio/a2-u1-l2-vocab-combien.mp3",
+          "exampleFrench": "C'est combien ?",
+          "exampleEnglish": "How much is it?"
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u1-l2-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u1-l2-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will buy food, ask a price and answer a seller politely. No timer and no score: listen, repeat and check your own work.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u1-l2-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a recent food shop. What did you ask for? In French, a polite request often begins with je voudrais and ends with s'il vous plaît.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l2-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l2-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "A partitive article says an unspecified amount. Du before a masculine noun, de la before a feminine one, des before a plural. Je voudrais is the polite way to say I would like.",
+              "french": "Je voudrais du pain et du fromage, s'il vous plaît.",
+              "ipa": "/ʒə vu.dʁɛ dy pɛ̃ e dy fʁɔ.maʒ, sil vu plɛ/",
+              "audioFile": "media/audio/a2-u1-l2-block-03.mp3"
+            },
+            {
+              "id": "a2-u1-l2-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A short market exchange. The seller asks with vous voulez, the customer answers with je prends, then asks the price. Listen for the number and the word euros.",
+              "french": "— Vous voulez des pommes ? — Oui, je prends deux pommes. C'est combien ? — Ça fait trois euros.",
+              "ipa": "/vu vule de pɔm/ — /ʒə pʁɑ̃ dø pɔm/ /sɛ kɔ̃.bjɛ̃/ — /sa fɛ tʁwa z‿øʁo/",
+              "audioFile": "media/audio/a2-u1-l2-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l2-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen or read, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u1-l2-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen twice to the market order. First catch the food words, then the total price. Only read the transcript on the second or third pass.",
+              "french": "Au marché, je voudrais du pain, du fromage et deux pommes, s'il vous plaît. Ça fait huit euros.",
+              "ipa": "/o maʁ.ʃe, ʒə vu.dʁɛ dy pɛ̃, dy fʁɔ.maʒ e dø pɔm, sil vu plɛ/ /sa fɛ ɥit øʁo/",
+              "audioFile": "media/audio/a2-u1-l2-block-05.mp3"
+            },
+            {
+              "id": "a2-u1-l2-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Now order your own food. Say je voudrais, name an item with du or de la, and add s'il vous plaît. Read your line aloud and compare it with the model.",
+              "french": "Je voudrais du pain et une pomme, s'il vous plaît. C'est combien ?",
+              "ipa": "/ʒə vu.dʁɛ dy pɛ̃ e yn pɔm, sil vu plɛ/ /sɛ kɔ̃.bjɛ̃/",
+              "audioFile": "media/audio/a2-u1-l2-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l2-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Checkpoint: recognise a partitive article, complete a polite form, build an order, read a short market note and write a dictation line. These are normal practice items, not a test.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u1-l2-ex-mc-01",
+                "a2-u1-l2-ex-fb-01",
+                "a2-u1-l2-ex-wo-01",
+                "a2-u1-l2-ex-dict-01",
+                "a2-u1-l2-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u1-l2-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now ask for food with du, de la and des, use je voudrais and je prends, and ask C'est combien ? in a simple market exchange.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u1-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line politely orders some cheese?",
+          "french": null,
+          "options": [
+            "Je voudrais du fromage, s'il vous plaît.",
+            "Je travaille à Lyon.",
+            "Il est huit heures.",
+            "Je me promène le soir."
+          ],
+          "answer": "Je voudrais du fromage, s'il vous plaît.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Vouloir in the form je voudrais plus du fromage makes a polite food request.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the request: 'Je … du pain, s'il vous plaît.'",
+          "french": "Je voudrais du pain, s'il vous plaît.",
+          "options": null,
+          "answer": "voudrais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je voudrais is the polite conditional form of vouloir used for requests.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to order food.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais du pain et une pomme",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "du",
+            "pain",
+            "et",
+            "une",
+            "pomme"
+          ],
+          "explanation": "Subject je, polite verb voudrais, then the food items with du and une.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French line into English: 'Je voudrais du fromage, s'il vous plaît.'",
+          "french": "Je voudrais du fromage, s'il vous plaît.",
+          "options": null,
+          "answer": "I would like some cheese, please.",
+          "acceptableAnswers": [
+            "I would like some cheese please",
+            "i would like some cheese, please."
+          ],
+          "tokens": null,
+          "explanation": "Je voudrais is I would like; du fromage is some cheese.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais du pain, s'il vous plaît.",
+          "acceptableAnswers": [
+            "Je voudrais du pain, s'il vous plaît",
+            "Je voudrais du pain, s’il vous plaît."
+          ],
+          "tokens": null,
+          "explanation": "The audio is a polite request for bread; the two apostrophe spellings share one answer key.",
+          "audioFile": "media/audio/a2-u1-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u1-l2-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the market note. How many apples does Camille buy?",
+          "french": "Au marché, Camille achète du pain, du fromage et deux pommes. Elle paie huit euros et elle rentre à pied.",
+          "options": [
+            "Two",
+            "Eight",
+            "One",
+            "None"
+          ],
+          "answer": "Two",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Deux pommes means two apples; huit euros is the price she pays.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l2-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the seller's reply in the market dialogue.",
+          "french": "— Je voudrais du fromage, s'il vous plaît.\n— ___\n— Merci. C'est combien ?",
+          "options": [
+            "Bien sûr. Vous voulez du pain aussi ?",
+            "Je travaille à Lyon.",
+            "Il est huit heures.",
+            "Je me promène le soir."
+          ],
+          "answer": "Bien sûr. Vous voulez du pain aussi ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a polite market exchange; the seller offers another item with vous voulez.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u1-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the market order",
+          "french": "— Vous voulez des pommes ? — Oui, je prends deux pommes. C'est combien ? — Ça fait trois euros.",
+          "englishGuidance": "Play the model audio and repeat the three turns, copying the polite tone and the price question.",
+          "checklist": [
+            "Did I say je prends clearly?",
+            "Did I ask C'est combien with a rising tone?",
+            "Did I say trois euros clearly?"
+          ],
+          "guidance": "Model audio comes from block 04 in this lesson.",
+          "modelItemId": "a2-u1-l2-block-04"
+        },
+        {
+          "id": "a2-u1-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Order your own food",
+          "french": "Je voudrais du pain et une pomme, s'il vous plaît. C'est combien ?",
+          "englishGuidance": "Say a polite request with du or de la, then ask the price. Compare your version with this model.",
+          "checklist": [
+            "Did I start with je voudrais?",
+            "Did I use a partitive article?",
+            "Did I add s'il vous plaît?"
+          ],
+          "guidance": "Self-assessment only; no score.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u1-l3",
+      "unitId": "a2-u1",
+      "title": "Getting around town",
+      "topic": "Transport, directions and distance",
+      "summary": "Ask for and follow simple directions, use à, au and aux for places, and give short instructions with the imperative.",
+      "objectives": [
+        "Say where you are going with à, au and aux.",
+        "Ask for and follow simple directions in town.",
+        "Give a short instruction with a vous-form imperative."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a2-u1-l1",
+        "a2-u1-l2"
+      ],
+      "grammar": [
+        {
+          "id": "a2-u1-l3-grammar-01",
+          "title": "Going places with à, au and aux",
+          "explanation": "Use aller à to say where you go. À plus le contracts to au (je vais au marché), and à plus les becomes aux (elle va aux musées). With a feminine noun or before a vowel, there is no contraction: à la gare, à l'école. A similar pattern appears with de in C'est près de la gare: de + la stays de la.",
+          "examples": [
+            "Je vais à la gare.",
+            "Nous allons au marché.",
+            "Elle va aux musées ce soir."
+          ]
+        },
+        {
+          "id": "a2-u1-l3-grammar-02",
+          "title": "Short directions with the imperative",
+          "explanation": "To tell someone what to do, French often uses the vous form of the verb without a subject: allez, tournez, prenez. Add tout droit for straight ahead, à droite or à gauche for a turn, and c'est près de or c'est loin de to say how far something is.",
+          "examples": [
+            "Allez tout droit, puis tournez à droite.",
+            "Prenez le bus numéro trois.",
+            "C'est loin d'ici, mais la gare est près du musée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u1-l3-vocab-la-gare",
+          "french": "la gare",
+          "english": "the station",
+          "gender": "feminine",
+          "ipa": "/la ɡaʁ/",
+          "audioFile": "media/audio/a2-u1-l3-vocab-la-gare.mp3",
+          "exampleFrench": "Je vais à la gare.",
+          "exampleEnglish": "I am going to the station."
+        },
+        {
+          "id": "a2-u1-l3-vocab-le-bus",
+          "french": "le bus",
+          "english": "the bus",
+          "gender": "masculine",
+          "ipa": "/lə bys/",
+          "audioFile": "media/audio/a2-u1-l3-vocab-le-bus.mp3",
+          "exampleFrench": "Je prends le bus.",
+          "exampleEnglish": "I take the bus."
+        },
+        {
+          "id": "a2-u1-l3-vocab-la-rue",
+          "french": "la rue",
+          "english": "the street",
+          "gender": "feminine",
+          "ipa": "/la ʁy/",
+          "audioFile": "media/audio/a2-u1-l3-vocab-la-rue.mp3",
+          "exampleFrench": "La rue est près du marché.",
+          "exampleEnglish": "The street is near the market."
+        },
+        {
+          "id": "a2-u1-l3-vocab-a-droite",
+          "french": "à droite",
+          "english": "to the right",
+          "gender": null,
+          "ipa": "/a dʁwat/",
+          "audioFile": "media/audio/a2-u1-l3-vocab-a-droite.mp3",
+          "exampleFrench": "Tournez à droite.",
+          "exampleEnglish": "Turn to the right."
+        },
+        {
+          "id": "a2-u1-l3-vocab-tout-droit",
+          "french": "tout droit",
+          "english": "straight ahead",
+          "gender": null,
+          "ipa": "/tu dʁwa/",
+          "audioFile": "media/audio/a2-u1-l3-vocab-tout-droit.mp3",
+          "exampleFrench": "Allez tout droit.",
+          "exampleEnglish": "Go straight ahead."
+        },
+        {
+          "id": "a2-u1-l3-vocab-pres-de",
+          "french": "près de",
+          "english": "near",
+          "gender": null,
+          "ipa": "/pʁɛ də/",
+          "audioFile": "media/audio/a2-u1-l3-vocab-pres-de.mp3",
+          "exampleFrench": "C'est près de la gare.",
+          "exampleEnglish": "It is near the station."
+        },
+        {
+          "id": "a2-u1-l3-vocab-loin-de",
+          "french": "loin de",
+          "english": "far from",
+          "gender": null,
+          "ipa": "/lwɛ̃ də/",
+          "audioFile": "media/audio/a2-u1-l3-vocab-loin-de.mp3",
+          "exampleFrench": "C'est loin d'ici.",
+          "exampleEnglish": "It is far from here."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u1-l3-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u1-l3-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will ask the way, understand a short route and give simple directions with allez and tournez.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u1-l3-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think about the last time you gave directions. In French you can keep it very short: tout droit, puis à droite, c'est près de la gare.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l3-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l3-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "À means to or at. Before le it becomes au, before les it becomes aux. With la it stays à la. Notice that directions often drop the subject: allez and tournez already tell you who should act.",
+              "french": "Je vais à la gare, puis au marché.",
+              "ipa": "/ʒə vɛ a la ɡaʁ, pɥi o maʁ.ʃe/",
+              "audioFile": "media/audio/a2-u1-l3-block-03.mp3"
+            },
+            {
+              "id": "a2-u1-l3-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A polite request for directions and a clear answer. Notice where the speaker uses tout droit, à droite and près de. Listen once, then repeat one turn at a time.",
+              "french": "— Excusez-moi, où est la gare ? — Allez tout droit, puis tournez à droite. C'est près du musée.",
+              "ipa": "/ɛk.sky.ze.mwa, u ɛ la ɡaʁ/ — /a.le tu dʁwa, pɥi tuʁ.ne a dʁwat/ /sɛ pʁɛ dy my.ze/",
+              "audioFile": "media/audio/a2-u1-l3-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l3-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen or read, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u1-l3-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen to a short route by bus and on foot. Catch the bus number first, then the words for near and far.",
+              "french": "Prenez le bus numéro trois et descendez au marché. La rue est loin d'ici, mais le musée est près de la gare.",
+              "ipa": "/pʁə.ne lə bys ny.me.ʁo tʁwa e des.ɑ̃.de o maʁ.ʃe/ /la ʁy ɛ lwɛ̃ disi, mɛ lə my.ze ɛ pʁɛ də la ɡaʁ/",
+              "audioFile": "media/audio/a2-u1-l3-block-05.mp3"
+            },
+            {
+              "id": "a2-u1-l3-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Give your own short route. Start with allez tout droit, add a turn, then say what is nearby. Read your line aloud and check it against the model.",
+              "french": "Allez tout droit et tournez à gauche. C'est à côté de la gare.",
+              "ipa": "/a.le tu dʁwa e tuʁ.ne a ɡoʃ/ /sɛ a ko.te də la ɡaʁ/",
+              "audioFile": "media/audio/a2-u1-l3-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l3-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Checkpoint: recognise a direction, complete au or à la, build a route, read a short town note and write a dictation line.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u1-l3-ex-mc-01",
+                "a2-u1-l3-ex-fb-01",
+                "a2-u1-l3-ex-wo-01",
+                "a2-u1-l3-ex-dict-01",
+                "a2-u1-l3-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u1-l3-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now say where you are going with à, au and aux, ask the way politely, and give simple directions with allez, tournez, près de and loin de.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u1-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which sentence gives a direction?",
+          "french": null,
+          "options": [
+            "Allez tout droit, puis tournez à droite.",
+            "Je voudrais du pain.",
+            "Il est huit heures.",
+            "J'ai mal à la tête."
+          ],
+          "answer": "Allez tout droit, puis tournez à droite.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Allez tout droit and tournez à droite are short imperative directions.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the place phrase: 'Je vais … gare.'",
+          "french": "Je vais à la gare.",
+          "options": null,
+          "answer": "à la",
+          "acceptableAnswers": [
+            "a la"
+          ],
+          "tokens": null,
+          "explanation": "Gare is feminine, so à + la stays à la; only à + le contracts to au.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to give a route.",
+          "french": null,
+          "options": null,
+          "answer": "Allez tout droit puis tournez à droite",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Allez",
+            "tout",
+            "droit",
+            "puis",
+            "tournez",
+            "à",
+            "droite"
+          ],
+          "explanation": "Start with the imperative allez, then add the turn with puis tournez.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write two short sentences giving directions to the station. Use tout droit and à droite. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Allez tout droit. Puis tournez à droite, la gare est près du musée.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your two directions with this model and check your own punctuation.",
+          "audioFile": null,
+          "checklist": [
+            "Did I begin with an imperative?",
+            "Did I use tout droit?",
+            "Did I say where the station is?",
+            "Did I read my lines aloud?"
+          ]
+        },
+        {
+          "id": "a2-u1-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Allez tout droit, puis tournez à droite.",
+          "acceptableAnswers": [
+            "Allez tout droit puis tournez à droite"
+          ],
+          "tokens": null,
+          "explanation": "The audio gives two short directions; the comma is optional in the answer key.",
+          "audioFile": "media/audio/a2-u1-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u1-l3-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the town note. Which bus goes to the station?",
+          "french": "Pour aller à la gare, prenez le bus numéro trois et descendez au marché. La gare est loin d'ici, mais le musée est tout près.",
+          "options": [
+            "Number three",
+            "Number two",
+            "Number five",
+            "No bus"
+          ],
+          "answer": "Number three",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le bus numéro trois is the one to take; the museum is described as very close.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l3-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the answer to a directions question.",
+          "french": "— Excusez-moi, où est la gare ?\n— ___\n— Merci beaucoup !",
+          "options": [
+            "Allez tout droit et tournez à droite.",
+            "Je vais au marché demain.",
+            "C'est trois euros.",
+            "Je me lève à sept heures."
+          ],
+          "answer": "Allez tout droit et tournez à droite.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a polite street question with excusez-moi; the answer gives a clear imperative route.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u1-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the direction exchange",
+          "french": "— Excusez-moi, où est la gare ? — Allez tout droit, puis tournez à droite. C'est près du musée.",
+          "englishGuidance": "Play the model audio and repeat the question and the answer, copying the clear beat of each instruction.",
+          "checklist": [
+            "Did I say excusez-moi politely?",
+            "Did I say tout droit clearly?",
+            "Did I link puis tournez smoothly?"
+          ],
+          "guidance": "Model audio comes from block 04 in this lesson.",
+          "modelItemId": "a2-u1-l3-block-04"
+        },
+        {
+          "id": "a2-u1-l3-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "à droite or à gauche?",
+          "french": "à droite / à gauche",
+          "englishGuidance": "Say both direction phrases and think of a different turn for each. Both are pronounced clearly; the meaning changes, not the volume.",
+          "checklist": [
+            "Did I say both phrases?",
+            "Did I keep droite and gauche distinct?",
+            "Did I picture a turn for each one?"
+          ],
+          "guidance": "Text-only contrast; no new audio is added.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u1-l4",
+      "unitId": "a2-u1",
+      "title": "Health and appointments",
+      "topic": "Symptoms, the pharmacy and booking care",
+      "summary": "Describe common aches with avoir mal, say what you have to do with devoir, and arrange a simple appointment.",
+      "objectives": [
+        "Describe a simple ache with j'ai mal à ...",
+        "Say what you need to do with je dois ...",
+        "Ask for or confirm a simple medical appointment."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a2-u1-l1",
+        "a2-u1-l2",
+        "a2-u1-l3"
+      ],
+      "grammar": [
+        {
+          "id": "a2-u1-l4-grammar-01",
+          "title": "Saying what hurts with avoir mal",
+          "explanation": "French says I have pain where English says I hurt. Use avoir mal à: j'ai mal à la tête, tu as mal au dos. Before a masculine noun, à + le becomes au; before a feminine noun it stays à la. You can add the body part straight after, and a time phrase such as depuis hier if you want to say how long it has lasted.",
+          "examples": [
+            "J'ai mal à la tête.",
+            "Il a mal au dos depuis hier.",
+            "Elle a mal à la gorge."
+          ]
+        },
+        {
+          "id": "a2-u1-l4-grammar-02",
+          "title": "Devoir and taking an appointment",
+          "explanation": "Devoir means to have to or must. The forms je dois and vous devez are the most useful here. Combine devoir with an infinitive: je dois voir le médecin, je dois prendre rendez-vous. A pharmacist can give advice, but for an appointment you usually call or ask at the surgery.",
+          "examples": [
+            "Je dois prendre rendez-vous chez le médecin.",
+            "Vous devez voir un médecin demain.",
+            "Je dois aller à la pharmacie."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u1-l4-vocab-la-tete",
+          "french": "la tête",
+          "english": "the head",
+          "gender": "feminine",
+          "ipa": "/la tɛt/",
+          "audioFile": "media/audio/a2-u1-l4-vocab-la-tete.mp3",
+          "exampleFrench": "J'ai mal à la tête.",
+          "exampleEnglish": "I have a headache."
+        },
+        {
+          "id": "a2-u1-l4-vocab-le-dos",
+          "french": "le dos",
+          "english": "the back",
+          "gender": "masculine",
+          "ipa": "/lə do/",
+          "audioFile": "media/audio/a2-u1-l4-vocab-le-dos.mp3",
+          "exampleFrench": "J'ai mal au dos.",
+          "exampleEnglish": "I have a back ache."
+        },
+        {
+          "id": "a2-u1-l4-vocab-avoir-mal",
+          "french": "avoir mal",
+          "english": "to hurt; to have pain",
+          "gender": null,
+          "ipa": "/a.vwaʁ mal/",
+          "audioFile": "media/audio/a2-u1-l4-vocab-avoir-mal.mp3",
+          "exampleFrench": "J'ai mal à la gorge.",
+          "exampleEnglish": "I have a sore throat."
+        },
+        {
+          "id": "a2-u1-l4-vocab-la-pharmacie",
+          "french": "la pharmacie",
+          "english": "the pharmacy",
+          "gender": "feminine",
+          "ipa": "/la faʁ.ma.si/",
+          "audioFile": "media/audio/a2-u1-l4-vocab-la-pharmacie.mp3",
+          "exampleFrench": "Je vais à la pharmacie.",
+          "exampleEnglish": "I am going to the pharmacy."
+        },
+        {
+          "id": "a2-u1-l4-vocab-le-medecin",
+          "french": "le médecin",
+          "english": "the doctor",
+          "gender": "masculine",
+          "ipa": "/lə med.sɛ̃/",
+          "audioFile": "media/audio/a2-u1-l4-vocab-le-medecin.mp3",
+          "exampleFrench": "Je vois le médecin demain.",
+          "exampleEnglish": "I am seeing the doctor tomorrow."
+        },
+        {
+          "id": "a2-u1-l4-vocab-le-rendez-vous",
+          "french": "le rendez-vous",
+          "english": "the appointment",
+          "gender": "masculine",
+          "ipa": "/lə ʁɑ̃.de.vu/",
+          "audioFile": "media/audio/a2-u1-l4-vocab-le-rendez-vous.mp3",
+          "exampleFrench": "Je prends rendez-vous.",
+          "exampleEnglish": "I am making an appointment."
+        },
+        {
+          "id": "a2-u1-l4-vocab-devoir",
+          "french": "devoir",
+          "english": "to have to; must",
+          "gender": null,
+          "ipa": "/də.vwaʁ/",
+          "audioFile": "media/audio/a2-u1-l4-vocab-devoir.mp3",
+          "exampleFrench": "Je dois rester à la maison.",
+          "exampleEnglish": "I have to stay at home."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u1-l4-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u1-l4-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will name a simple symptom, say what you have to do and understand a short pharmacy conversation.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u1-l4-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a time you felt unwell. In French you can say j'ai mal à la tête for a headache and j'ai mal au dos for a back ache.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l4-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l4-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "Avoir mal literally means to have pain. With a feminine body part you say à la, and with a masculine one you say au. Notice how mal stays in place while only the small article changes.",
+              "french": "J'ai mal à la tête et j'ai mal au dos.",
+              "ipa": "/ʒɛ mal a la tɛt e ʒɛ mal o do/",
+              "audioFile": "media/audio/a2-u1-l4-block-03.mp3"
+            },
+            {
+              "id": "a2-u1-l4-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A short exchange at the pharmacy or surgery. The first speaker asks what is wrong; the second names the ache and says what must happen next.",
+              "french": "— Qu'est-ce qui ne va pas ? — J'ai mal à la tête. Je dois prendre rendez-vous chez le médecin.",
+              "ipa": "/kɛsk ki nə va pa/ — /ʒɛ mal a la tɛt/ /ʒə dwa pʁɑ̃d ʁɑ̃.de.vu ʃe lə med.sɛ̃/",
+              "audioFile": "media/audio/a2-u1-l4-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l4-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen or read, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u1-l4-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen to a pharmacy visit. First identify the symptom, then notice the advice with devoir and the word demain.",
+              "french": "À la pharmacie, j'ai mal à la gorge. Le pharmacien me donne un médicament et je dois voir le médecin demain.",
+              "ipa": "/a la faʁ.ma.si, ʒɛ mal a la ɡɔʁʒ/ /lə faʁ.ma.sjɛ̃ mə dɔn ɛ̃ me.di.ka.mɑ̃ e ʒə dwa vwaʁ lə med.sɛ̃ də.mɛ̃/",
+              "audioFile": "media/audio/a2-u1-l4-block-05.mp3"
+            },
+            {
+              "id": "a2-u1-l4-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Say your own short symptom and next step. Use j'ai mal and je dois, then read the line aloud and compare it with the model.",
+              "french": "J'ai mal au dos. Je vais à la pharmacie et je prends rendez-vous.",
+              "ipa": "/ʒɛ mal o do/ /ʒə vɛ a la faʁ.ma.si e ʒə pʁɑ̃ ʁɑ̃.de.vu/",
+              "audioFile": "media/audio/a2-u1-l4-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l4-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Checkpoint: recognise a symptom, complete an avoir mal form, build a devoir sentence, read a short health note and write a dictation line.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u1-l4-ex-mc-01",
+                "a2-u1-l4-ex-fb-01",
+                "a2-u1-l4-ex-wo-01",
+                "a2-u1-l4-ex-dict-01",
+                "a2-u1-l4-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u1-l4-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now say j'ai mal à la tête or au dos, use je dois for what you have to do, and understand a simple pharmacy or appointment exchange.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u1-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line describes a headache?",
+          "french": null,
+          "options": [
+            "J'ai mal à la tête.",
+            "J'ai mal au bus.",
+            "Je vais au marché.",
+            "Je prends le bus."
+          ],
+          "answer": "J'ai mal à la tête.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Avoir mal à la tête is the usual way to say you have a headache.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the ache: 'J' … mal à la tête.'",
+          "french": "J'ai mal à la tête.",
+          "options": null,
+          "answer": "ai",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Avoir changes to ai with je, so j'ai mal means I have pain.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to make an appointment.",
+          "french": null,
+          "options": null,
+          "answer": "Je dois prendre rendez-vous chez le médecin",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "dois",
+            "prendre",
+            "rendez-vous",
+            "chez",
+            "le",
+            "médecin"
+          ],
+          "explanation": "Je dois comes first, then the infinitive prendre rendez-vous and the place chez le médecin.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French line into English: 'J'ai mal au dos, je vais à la pharmacie.'",
+          "french": "J'ai mal au dos, je vais à la pharmacie.",
+          "options": null,
+          "answer": "I have a back ache, I am going to the pharmacy.",
+          "acceptableAnswers": [
+            "I have a back ache. I am going to the pharmacy.",
+            "i have a back ache, i am going to the pharmacy"
+          ],
+          "tokens": null,
+          "explanation": "Mal au dos is a back ache; je vais à la pharmacie says where the speaker is going.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai mal à la tête, je dois voir le médecin.",
+          "acceptableAnswers": [
+            "J'ai mal à la tête, je dois voir le médecin",
+            "J’ai mal à la tête, je dois voir le médecin."
+          ],
+          "tokens": null,
+          "explanation": "The audio names an ache and a duty; both apostrophe spellings share one answer key.",
+          "audioFile": "media/audio/a2-u1-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u1-l4-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the health note. Why does Camille go to the pharmacy?",
+          "french": "Camille a mal à la tête. Elle va à la pharmacie, puis elle prend rendez-vous chez le médecin pour demain. Le pharmacien lui donne un médicament.",
+          "options": [
+            "She has a headache",
+            "She wants bread",
+            "She misses the bus",
+            "She is working"
+          ],
+          "answer": "She has a headache",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The note opens with Camille a mal à la tête, which explains the pharmacy visit.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l4-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the customer's turn at the pharmacy.",
+          "french": "— Bonjour, qu'est-ce qui ne va pas ?\n— ___\n— D'accord, prenez rendez-vous chez le médecin.",
+          "options": [
+            "J'ai mal à la gorge depuis hier.",
+            "Je vais à la gare.",
+            "C'est trois euros.",
+            "Je travaille le matin."
+          ],
+          "answer": "J'ai mal à la gorge depuis hier.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a polite pharmacy exchange; the customer names a symptom and how long it has lasted.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u1-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the symptom exchange",
+          "french": "— Qu'est-ce qui ne va pas ? — J'ai mal à la tête. Je dois prendre rendez-vous chez le médecin.",
+          "englishGuidance": "Play the model audio and repeat the question and answer, noticing the small words à la and au.",
+          "checklist": [
+            "Did I say j'ai mal clearly?",
+            "Did I use à la tête?",
+            "Did I say prends rendez-vous clearly?"
+          ],
+          "guidance": "Model audio comes from block 04 in this lesson.",
+          "modelItemId": "a2-u1-l4-block-04"
+        },
+        {
+          "id": "a2-u1-l4-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Link the symptom and the duty",
+          "french": "J'ai mal à la tête. Je dois prendre rendez-vous.",
+          "englishGuidance": "Keep j'ai mal à la tête as one smooth phrase, pause briefly, then let je dois take the lead in the second sentence.",
+          "checklist": [
+            "Did I link j'ai mal?",
+            "Did I pause between the two sentences?",
+            "Did I stress dois?",
+            "Did my voice fall at the end?"
+          ],
+          "guidance": "Text-only rhythm practice; no new model audio.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u1-l5",
+      "unitId": "a2-u1",
+      "title": "A past weekend",
+      "topic": "Recounting finished events from the weekend",
+      "summary": "Use the passé composé with avoir and être to say what you did yesterday and last weekend.",
+      "objectives": [
+        "Describe finished actions with j'ai ...",
+        "Use je suis allé for I went.",
+        "Place events with hier and week-end dernier."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a2-u1-l1",
+        "a2-u1-l2",
+        "a2-u1-l3",
+        "a2-u1-l4"
+      ],
+      "grammar": [
+        {
+          "id": "a2-u1-l5-grammar-01",
+          "title": "The passé composé with avoir",
+          "explanation": "To talk about a finished action, French often uses the passé composé: an auxiliary in the present plus a past participle. With avoir, j'ai mangé means I ate and j'ai vu means I saw. The auxiliary changes with the subject: j'ai, tu as, il a, nous avons, vous avez, ils ont. Common irregular participles include fait from faire, pris from prendre and vu from voir.",
+          "examples": [
+            "Hier, j'ai mangé une pomme.",
+            "J'ai fait une promenade.",
+            "Nous avons vu un film."
+          ]
+        },
+        {
+          "id": "a2-u1-l5-grammar-02",
+          "title": "Going somewhere in the past with être",
+          "explanation": "Some verbs of movement use être as the auxiliary. Je suis allé means I went; a female speaker says je suis allée. The past participle agrees with the subject in these cases. Time markers such as hier and week-end dernier usually sit at the start or the end of the sentence.",
+          "examples": [
+            "Week-end dernier, je suis allé au cinéma.",
+            "Elle est allée au marché hier.",
+            "Hier, nous sommes allés à la gare."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u1-l5-vocab-hier",
+          "french": "hier",
+          "english": "yesterday",
+          "gender": null,
+          "ipa": "/jɛʁ/",
+          "audioFile": "media/audio/a2-u1-l5-vocab-hier.mp3",
+          "exampleFrench": "Hier, j'ai vu un film.",
+          "exampleEnglish": "Yesterday I saw a film."
+        },
+        {
+          "id": "a2-u1-l5-vocab-le-week-end",
+          "french": "le week-end",
+          "english": "the weekend",
+          "gender": "masculine",
+          "ipa": "/lə wik ɛnd/",
+          "audioFile": "media/audio/a2-u1-l5-vocab-le-week-end.mp3",
+          "exampleFrench": "Week-end dernier, j'ai fait une promenade.",
+          "exampleEnglish": "Last weekend I went for a walk."
+        },
+        {
+          "id": "a2-u1-l5-vocab-faire",
+          "french": "faire",
+          "english": "to do; to make",
+          "gender": null,
+          "ipa": "/fɛʁ/",
+          "audioFile": "media/audio/a2-u1-l5-vocab-faire.mp3",
+          "exampleFrench": "J'ai fait une promenade.",
+          "exampleEnglish": "I went for a walk."
+        },
+        {
+          "id": "a2-u1-l5-vocab-voir",
+          "french": "voir",
+          "english": "to see",
+          "gender": null,
+          "ipa": "/vwaʁ/",
+          "audioFile": "media/audio/a2-u1-l5-vocab-voir.mp3",
+          "exampleFrench": "J'ai vu un film.",
+          "exampleEnglish": "I saw a film."
+        },
+        {
+          "id": "a2-u1-l5-vocab-aller",
+          "french": "aller",
+          "english": "to go",
+          "gender": null,
+          "ipa": "/a.le/",
+          "audioFile": "media/audio/a2-u1-l5-vocab-aller.mp3",
+          "exampleFrench": "Je suis allé au cinéma.",
+          "exampleEnglish": "I went to the cinema."
+        },
+        {
+          "id": "a2-u1-l5-vocab-le-cinema",
+          "french": "le cinéma",
+          "english": "the cinema",
+          "gender": "masculine",
+          "ipa": "/lə si.ne.ma/",
+          "audioFile": "media/audio/a2-u1-l5-vocab-le-cinema.mp3",
+          "exampleFrench": "Nous allons au cinéma.",
+          "exampleEnglish": "We are going to the cinema."
+        },
+        {
+          "id": "a2-u1-l5-vocab-la-promenade",
+          "french": "la promenade",
+          "english": "the walk",
+          "gender": "feminine",
+          "ipa": "/la pʁɔm.nad/",
+          "audioFile": "media/audio/a2-u1-l5-vocab-la-promenade.mp3",
+          "exampleFrench": "J'ai fait une promenade dans la rue.",
+          "exampleEnglish": "I went for a walk in the street."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u1-l5-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u1-l5-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will say what you did yesterday and last weekend using the passé composé.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u1-l5-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think about last weekend. In French, hier and week-end dernier help you place the actions, and j'ai fait or je suis allé say what happened.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l5-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l5-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "The passé composé has two parts. Avoir or être changes with the subject, while the past participle stays mostly fixed: mangé, fait, vu, allé. Notice that j'ai mangé is one idea even though it has two words.",
+              "french": "Hier, j'ai mangé au restaurant et j'ai vu un film.",
+              "ipa": "/jɛʁ, ʒe mɑ̃.ʒe o ʁɛs.to.ʁɑ̃ e ʒe vy ɛ̃ film/",
+              "audioFile": "media/audio/a2-u1-l5-block-03.mp3"
+            },
+            {
+              "id": "a2-u1-l5-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A weekend recount. Je suis allé uses être because the verb is aller; j'ai fait uses avoir. Listen for the time marker at the start.",
+              "french": "Week-end dernier, je suis allé au cinéma, puis j'ai fait une promenade.",
+              "ipa": "/wik ɛnd dɛʁ.nje, ʒə sɥi.z‿a.le o si.ne.ma, pɥi ʒe fɛ yn pʁɔm.nad/",
+              "audioFile": "media/audio/a2-u1-l5-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l5-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen or read, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u1-l5-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read Camille's weekend note and underline every past-tense verb. Then circle the two time markers. Read it aloud once to connect the written forms with the sounds you already know.",
+              "french": "Samedi dernier, Camille est allée au marché. Elle a acheté du pain et du fromage. Le soir, elle a vu un film avec des amis. Dimanche, elle a fait une promenade et elle a mangé une pomme.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u1-l5-block-05.mp3"
+            },
+            {
+              "id": "a2-u1-l5-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Now recount your own day off. Start with hier or week-end dernier, then use j'ai ... or je suis allé ... Compare your sentences with the model.",
+              "french": "Hier, j'ai fait une promenade et j'ai vu un film.",
+              "ipa": "/jɛʁ, ʒe fɛ yn pʁɔm.nad e ʒe vy ɛ̃ film/",
+              "audioFile": "media/audio/a2-u1-l5-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l5-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Checkpoint: recognise a past action, complete a passé composé auxiliary, build a past sentence, read a weekend note and write a dictation line.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u1-l5-ex-mc-01",
+                "a2-u1-l5-ex-fb-01",
+                "a2-u1-l5-ex-wo-01",
+                "a2-u1-l5-ex-dict-01",
+                "a2-u1-l5-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u1-l5-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now say what you did with j'ai mangé, j'ai fait and j'ai vu, use je suis allé for I went, and place your story with hier and week-end dernier.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u1-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which sentence describes a finished weekend action?",
+          "french": null,
+          "options": [
+            "Week-end dernier, j'ai vu un film.",
+            "Je vais au cinéma demain.",
+            "Je voudrais du pain.",
+            "J'ai mal à la tête."
+          ],
+          "answer": "Week-end dernier, j'ai vu un film.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passé composé j'ai vu plus week-end dernier describes a finished action.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the past tense: 'Hier, j' … mangé une pomme.'",
+          "french": "Hier, j'ai mangé une pomme.",
+          "options": null,
+          "answer": "ai",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Manger uses avoir in the passé composé, and the je form of avoir is ai.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say what you saw yesterday.",
+          "french": null,
+          "options": null,
+          "answer": "Hier j'ai vu un film",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Hier",
+            "j'ai",
+            "vu",
+            "un",
+            "film"
+          ],
+          "explanation": "The time marker comes first, then the auxiliary j'ai and the past participle vu.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences about last weekend using hier and week-end dernier. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Week-end dernier, je suis allé au cinéma. J'ai vu un film avec un ami. Hier, j'ai fait une promenade.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your past-tense sentences with this model and check your own work.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use a time marker?",
+            "Did I use j'ai with a past participle?",
+            "Did I try je suis allé?",
+            "Did I read my sentences aloud?"
+          ]
+        },
+        {
+          "id": "a2-u1-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Hier, j'ai fait une promenade.",
+          "acceptableAnswers": [
+            "Hier, j'ai fait une promenade",
+            "Hier, j’ai fait une promenade."
+          ],
+          "tokens": null,
+          "explanation": "The audio places the action with hier and uses the past tense j'ai fait.",
+          "audioFile": "media/audio/a2-u1-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u1-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the weekend note. What did Camille do on Sunday?",
+          "french": "Samedi dernier, Camille est allée au marché et elle a acheté du pain. Le soir, elle a vu un film avec des amis. Dimanche, elle a fait une promenade et elle a mangé une pomme.",
+          "options": [
+            "A walk and an apple",
+            "The market",
+            "A film",
+            "A doctor's appointment"
+          ],
+          "answer": "A walk and an apple",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Dimanche introduces the walk and the apple; the market and the film belong to Saturday.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l5-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the reply about last weekend.",
+          "french": "— Qu'est-ce que tu as fait week-end dernier ?\n— ___\n— Moi, je suis allé au cinéma.",
+          "options": [
+            "J'ai vu un film et j'ai fait une promenade.",
+            "Je vais au marché demain.",
+            "J'ai mal au dos.",
+            "Je voudrais du lait."
+          ],
+          "answer": "J'ai vu un film et j'ai fait une promenade.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: an informal tu exchange about a finished weekend, answered in the passé composé.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u1-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the weekend recount",
+          "french": "Week-end dernier, je suis allé au cinéma, puis j'ai fait une promenade.",
+          "englishGuidance": "Play the model audio and repeat the sentence, keeping the link between je suis allé and the place.",
+          "checklist": [
+            "Did I say week-end dernier clearly?",
+            "Did I use je suis allé?",
+            "Did I say j'ai fait une promenade smoothly?"
+          ],
+          "guidance": "Model audio comes from block 04 in this lesson.",
+          "modelItemId": "a2-u1-l5-block-04"
+        },
+        {
+          "id": "a2-u1-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Tell your own weekend",
+          "french": "Week-end dernier, je suis allé au cinéma et j'ai vu un film.",
+          "englishGuidance": "Say one or two sentences about your last weekend with a time marker and a past-tense verb.",
+          "checklist": [
+            "Did I begin with a time marker?",
+            "Did I use the passé composé?",
+            "Did I speak at my own pace?"
+          ],
+          "guidance": "Self-assessment only; no score.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u1-l6",
+      "unitId": "a2-u1",
+      "title": "Plans and invitations",
+      "topic": "Making plans, inviting and answering politely",
+      "summary": "Make plans with the futur proche, invite with vouloir and pouvoir, and review routines, travel, health and past events.",
+      "objectives": [
+        "Say what you are going to do with je vais ...",
+        "Invite someone with tu veux venir ... and answer politely.",
+        "Review routines, directions, symptoms and the past in one short conversation."
+      ],
+      "estimatedMinutes": 25,
+      "prerequisiteLessonIds": [
+        "a2-u1-l1",
+        "a2-u1-l2",
+        "a2-u1-l3",
+        "a2-u1-l4",
+        "a2-u1-l5"
+      ],
+      "grammar": [
+        {
+          "id": "a2-u1-l6-grammar-01",
+          "title": "The futur proche: aller + infinitive",
+          "explanation": "To talk about tomorrow or next weekend, French often uses aller in the present followed by an infinitive. Je vais faire means I am going to do, on va acheter means we are going to buy. The auxiliary changes with the subject: je vais, tu vas, il va, nous allons, vous allez, ils vont. The main verb stays in its dictionary form.",
+          "examples": [
+            "Demain, je vais faire une promenade.",
+            "On va au marché acheter du fromage.",
+            "Elle va voir un film ce soir."
+          ]
+        },
+        {
+          "id": "a2-u1-l6-grammar-02",
+          "title": "Vouloir and pouvoir in invitations",
+          "explanation": "Tu veux venir ? is a friendly invitation meaning do you want to come? A warm answer is oui, je veux bien. A polite refusal can be non, je ne peux pas, j'ai mal à la tête, where pouvoir gives je peux and its negative je ne peux pas. Combine these with earlier language: du pain from shopping, la gare from directions, and j'ai fait from the past.",
+          "examples": [
+            "Tu veux venir au marché demain ?",
+            "Oui, je veux bien !",
+            "Je ne peux pas, je dois voir le médecin."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u1-l6-vocab-demain",
+          "french": "demain",
+          "english": "tomorrow",
+          "gender": null,
+          "ipa": "/də.mɛ̃/",
+          "audioFile": "media/audio/a2-u1-l6-vocab-demain.mp3",
+          "exampleFrench": "Demain, je vais au marché.",
+          "exampleEnglish": "Tomorrow I am going to the market."
+        },
+        {
+          "id": "a2-u1-l6-vocab-linvitation",
+          "french": "l'invitation",
+          "english": "the invitation",
+          "gender": "feminine",
+          "ipa": "/lɛ̃.vi.ta.sjɔ̃/",
+          "audioFile": "media/audio/a2-u1-l6-vocab-linvitation.mp3",
+          "exampleFrench": "C'est une invitation amicale.",
+          "exampleEnglish": "It is a friendly invitation."
+        },
+        {
+          "id": "a2-u1-l6-vocab-venir",
+          "french": "venir",
+          "english": "to come",
+          "gender": null,
+          "ipa": "/və.niʁ/",
+          "audioFile": "media/audio/a2-u1-l6-vocab-venir.mp3",
+          "exampleFrench": "Tu veux venir avec moi ?",
+          "exampleEnglish": "Do you want to come with me?"
+        },
+        {
+          "id": "a2-u1-l6-vocab-pouvoir",
+          "french": "pouvoir",
+          "english": "to be able to",
+          "gender": null,
+          "ipa": "/pu.vwaʁ/",
+          "audioFile": "media/audio/a2-u1-l6-vocab-pouvoir.mp3",
+          "exampleFrench": "Je ne peux pas demain.",
+          "exampleEnglish": "I cannot tomorrow."
+        },
+        {
+          "id": "a2-u1-l6-vocab-vouloir",
+          "french": "vouloir",
+          "english": "to want; would like",
+          "gender": null,
+          "ipa": "/vu.lwaʁ/",
+          "audioFile": "media/audio/a2-u1-l6-vocab-vouloir.mp3",
+          "exampleFrench": "Je veux bien venir.",
+          "exampleEnglish": "I would like to come."
+        },
+        {
+          "id": "a2-u1-l6-vocab-daccord",
+          "french": "d'accord",
+          "english": "all right; agreed",
+          "gender": null,
+          "ipa": "/da.kɔʁ/",
+          "audioFile": "media/audio/a2-u1-l6-vocab-daccord.mp3",
+          "exampleFrench": "D'accord, à demain !",
+          "exampleEnglish": "All right, see you tomorrow!"
+        },
+        {
+          "id": "a2-u1-l6-vocab-le-fromage",
+          "french": "le fromage",
+          "english": "the cheese",
+          "gender": "masculine",
+          "ipa": "/lə fʁɔ.maʒ/",
+          "audioFile": "media/audio/a2-u1-l6-vocab-le-fromage.mp3",
+          "exampleFrench": "On peut acheter du fromage.",
+          "exampleEnglish": "We can buy some cheese."
+        },
+        {
+          "id": "a2-u1-l6-vocab-la-promenade",
+          "french": "la promenade",
+          "english": "the walk",
+          "gender": "feminine",
+          "ipa": "/la pʁɔm.nad/",
+          "audioFile": "media/audio/a2-u1-l6-vocab-la-promenade.mp3",
+          "exampleFrench": "On va faire une promenade.",
+          "exampleEnglish": "We are going for a walk."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u1-l6-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u1-l6-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this final lesson you will make plans, invite a friend and answer politely, while revisiting the whole unit.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u1-l6-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of something you would like to do tomorrow. In French you can say demain, je vais ... and then invite someone with tu veux venir ?",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l6-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u1-l6-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "Aller plus an infinitive makes the near future: je vais faire is I am going to do. Note that aller also appeared in je suis allé for I went; the auxiliary and the time word tell you which one is meant.",
+              "french": "Demain, je vais faire une promenade et je vais voir un ami.",
+              "ipa": "/də.mɛ̃, ʒə vɛ fɛʁ yn pʁɔm.nad e ʒə vɛ vwaʁ ɛ̃n‿a.mi/",
+              "audioFile": "media/audio/a2-u1-l6-block-03.mp3"
+            },
+            {
+              "id": "a2-u1-l6-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A friendly invitation at the market. Tu veux venir ? invites, oui, je veux bien accepts warmly, and on peut suggests a plan. Listen for the easy, relaxed tone.",
+              "french": "— Tu veux venir au marché demain ? — Oui, je veux bien ! — On peut acheter du fromage.",
+              "ipa": "/ty vø və.niʁ o maʁ.ʃe də.mɛ̃/ — /wi, ʒə vø bjɛ̃/ — /ɔ̃ pø a.ʃə.te dy fʁɔ.maʒ/",
+              "audioFile": "media/audio/a2-u1-l6-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l6-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen or read, then try the language yourself.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u1-l6-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read the integrated note and mark each time frame: a routine, a past weekend and tomorrow's plan. Underline the invitations and the refusals. Read it aloud once.",
+              "french": "Le matin, Camille se lève à sept heures et elle travaille. Week-end dernier, elle est allée au cinéma et elle a fait une promenade. Demain, elle va au marché avec Léa. Elles vont acheter du pain et du fromage, puis faire une promenade. Léa ne peut pas venir au cinéma parce qu'elle a mal à la tête ; Camille dit : d'accord, on ira voir un film une autre fois.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u1-l6-block-05.mp3"
+            },
+            {
+              "id": "a2-u1-l6-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Build your own plan and invitation. Say demain je vais ..., then tu veux venir ?, then on peut ... Read the whole line aloud and check it against the model.",
+              "french": "Demain, je vais au marché. Tu veux venir ? On peut acheter du fromage et faire une promenade.",
+              "ipa": "/də.mɛ̃, ʒə vɛ o maʁ.ʃe/ /ty vø və.niʁ/ /ɔ̃ pø a.ʃə.te dy fʁɔ.maʒ e fɛʁ yn pʁɔm.nad/",
+              "audioFile": "media/audio/a2-u1-l6-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u1-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a2-u1-l6-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Checkpoint: recognise an invitation, complete a futur proche form, build a plan, read an integrated note and write a dictation line.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u1-l6-ex-mc-01",
+                "a2-u1-l6-ex-fb-01",
+                "a2-u1-l6-ex-wo-01",
+                "a2-u1-l6-ex-dict-01",
+                "a2-u1-l6-ex-read-01"
+              ]
+            },
+            {
+              "id": "a2-u1-l6-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now make plans with je vais, invite with tu veux venir and answer with oui, je veux bien or je ne peux pas. You can also connect routines, directions, symptoms and past events in one short conversation.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u1-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line makes a friendly invitation?",
+          "french": null,
+          "options": [
+            "Tu veux venir au marché demain ?",
+            "J'ai mangé une pomme hier.",
+            "Je vais à la gare.",
+            "J'ai mal au dos."
+          ],
+          "answer": "Tu veux venir au marché demain ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Tu veux venir is the informal invitation; demain places it in the future.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the near future: 'Demain, je … faire une promenade.'",
+          "french": "Demain, je vais faire une promenade.",
+          "options": null,
+          "answer": "vais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je vais plus an infinitive is the futur proche for I am going to do something.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say what you are going to see.",
+          "french": null,
+          "options": null,
+          "answer": "Demain je vais voir un film",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Demain",
+            "je",
+            "vais",
+            "voir",
+            "un",
+            "film"
+          ],
+          "explanation": "The time marker comes first, then je vais and the infinitive voir.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French line into English: 'On va au marché demain et on peut acheter du fromage.'",
+          "french": "On va au marché demain et on peut acheter du fromage.",
+          "options": null,
+          "answer": "We are going to the market tomorrow and we can buy some cheese.",
+          "acceptableAnswers": [
+            "We are going to the market tomorrow and we can buy some cheese",
+            "we are going to the market tomorrow and we can buy some cheese."
+          ],
+          "tokens": null,
+          "explanation": "On va means we are going; on peut means we can; du fromage is some cheese.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Demain, je vais faire une promenade avec toi.",
+          "acceptableAnswers": [
+            "Demain, je vais faire une promenade avec toi"
+          ],
+          "tokens": null,
+          "explanation": "The audio gives a near-future plan with the futur proche and the word toi.",
+          "audioFile": "media/audio/a2-u1-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u1-l6-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the integrated note. Why can't Léa come to the cinema?",
+          "french": "Demain, Camille va au marché avec Léa. Elles vont acheter du pain et du fromage, puis faire une promenade. Léa ne peut pas venir au cinéma, parce qu'elle a mal à la tête. Hier, Camille a fait une promenade et elle est allée au cinéma.",
+          "options": [
+            "She has a headache",
+            "She is at the market all day",
+            "She is working late",
+            "She went yesterday"
+          ],
+          "answer": "She has a headache",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The note says Léa ne peut pas venir ... parce qu'elle a mal à la tête.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u1-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences about your plans for tomorrow and an invitation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Demain, je vais au marché. Je vais acheter du pain et du fromage. Tu veux venir avec moi ? On peut faire une promenade ensuite.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your plan and invitation with this model and check your own work.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use je vais with an infinitive?",
+            "Did I include an invitation?",
+            "Did I add a polite answer or suggestion?",
+            "Did I reuse vocabulary from earlier lessons?"
+          ]
+        },
+        {
+          "id": "a2-u1-l6-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the friendly reply to an invitation.",
+          "french": "— Salut, tu veux venir au cinéma demain ?\n— ___\n— D'accord, on se retrouve à la gare.",
+          "options": [
+            "Oui, je veux bien ! À quelle heure ?",
+            "J'ai mangé une pomme.",
+            "Le pain est au marché.",
+            "Je suis allé au cinéma hier."
+          ],
+          "answer": "Oui, je veux bien ! À quelle heure ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: an informal tu invitation with a warm acceptance and a follow-up question.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u1-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the invitation",
+          "french": "— Tu veux venir au marché demain ? — Oui, je veux bien ! — On peut acheter du fromage.",
+          "englishGuidance": "Play the model audio and repeat the invitation and the warm reply, copying the friendly tone.",
+          "checklist": [
+            "Did I say tu veux venir clearly?",
+            "Did I say oui, je veux bien warmly?",
+            "Did I keep on peut as one phrase?"
+          ],
+          "guidance": "Model audio comes from block 04 in this lesson.",
+          "modelItemId": "a2-u1-l6-block-04"
+        },
+        {
+          "id": "a2-u1-l6-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Rhythm of a whole plan",
+          "french": "Demain, je vais au marché. Tu veux venir ? On peut acheter du fromage.",
+          "englishGuidance": "Let demain settle, keep je vais au marché in one breath, pause for the invitation, then finish with on peut acheter du fromage.",
+          "checklist": [
+            "Did I keep the three sentences distinct?",
+            "Did I link je vais au marché?",
+            "Did I give the invitation a rising tone?",
+            "Did my voice fall on the final phrase?"
+          ],
+          "guidance": "Text-only rhythm practice; no new model audio.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ]
+}

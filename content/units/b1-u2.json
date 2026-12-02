@@ -1,0 +1,3722 @@
+{
+  "id": "b1-u2",
+  "title": "Housing and neighbourhood",
+  "description": "Find, describe and discuss housing, report problems and present a neighbourhood.",
+  "canDo": [
+    "Understand the key details of a housing advert.",
+    "Understand a neighbourhood guide and a complaint message.",
+    "Describe a home and its rooms in clear connected sentences.",
+    "Report a housing problem politely and ask for action.",
+    "Compare local services and recommend a neighbourhood.",
+    "Explain a housing situation or neighbourhood to another person."
+  ],
+  "lessons": [
+    {
+      "id": "b1-u2-l1",
+      "unitId": "b1-u2",
+      "title": "Finding a home",
+      "topic": "housing adverts",
+      "summary": "Read a housing advert and identify the key details.",
+      "objectives": [
+        "Understand rent, charges and location.",
+        "Recognise common advert abbreviations.",
+        "Ask for more information."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u2-l1-grammar-01",
+          "title": "Reading an advert",
+          "explanation": "Housing adverts use short forms: 2P for two rooms, ch. for charges, ét. for floor. Check the rent, the charges and the date.",
+          "examples": [
+            "Appartement 3P, 2e étage, 850 € charges comprises."
+          ]
+        },
+        {
+          "id": "b1-u2-l1-grammar-02",
+          "title": "Near and far",
+          "explanation": "Use près de for near and loin de for far: près de la gare, loin du centre.",
+          "examples": [
+            "La boulangerie est près de la gare."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u2-l1-vocab-v01",
+          "french": "logement",
+          "english": "housing",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v01.mp3",
+          "exampleFrench": "Je cherche un logement calme.",
+          "exampleEnglish": "I am looking for quiet housing."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v02",
+          "french": "appartement",
+          "english": "flat",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v02.mp3",
+          "exampleFrench": "L'appartement est au deuxième étage.",
+          "exampleEnglish": "The flat is on the second floor."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v03",
+          "french": "studio",
+          "english": "studio",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v03.mp3",
+          "exampleFrench": "Le studio est petit mais lumineux.",
+          "exampleEnglish": "The studio is small but bright."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v04",
+          "french": "loyer",
+          "english": "rent",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v04.mp3",
+          "exampleFrench": "Le loyer est de huit cents euros.",
+          "exampleEnglish": "The rent is eight hundred euros."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v05",
+          "french": "charges",
+          "english": "service charges",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v05.mp3",
+          "exampleFrench": "Les charges sont comprises.",
+          "exampleEnglish": "Service charges are included."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v06",
+          "french": "annonce",
+          "english": "advert",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v06.mp3",
+          "exampleFrench": "L'annonce décrit un deux-pièces.",
+          "exampleEnglish": "The advert describes a one-bedroom flat."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v07",
+          "french": "quartier",
+          "english": "neighbourhood",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v07.mp3",
+          "exampleFrench": "Le quartier est animé.",
+          "exampleEnglish": "The neighbourhood is lively."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v08",
+          "french": "centre-ville",
+          "english": "town centre",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v08.mp3",
+          "exampleFrench": "Le centre-ville est à dix minutes.",
+          "exampleEnglish": "The town centre is ten minutes away."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v09",
+          "french": "calme",
+          "english": "quiet",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v09.mp3",
+          "exampleFrench": "La rue est calme.",
+          "exampleEnglish": "The street is quiet."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v10",
+          "french": "lumineux",
+          "english": "bright",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v10.mp3",
+          "exampleFrench": "Le salon est lumineux.",
+          "exampleEnglish": "The living room is bright."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v11",
+          "french": "meublé",
+          "english": "furnished",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v11.mp3",
+          "exampleFrench": "Le studio est meublé.",
+          "exampleEnglish": "The studio is furnished."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v12",
+          "french": "étage",
+          "english": "floor",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v12.mp3",
+          "exampleFrench": "Il habite au troisième étage.",
+          "exampleEnglish": "He lives on the third floor."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v13",
+          "french": "ascenseur",
+          "english": "lift",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v13.mp3",
+          "exampleFrench": "L'immeuble a un ascenseur.",
+          "exampleEnglish": "The building has a lift."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v14",
+          "french": "balcon",
+          "english": "balcony",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v14.mp3",
+          "exampleFrench": "Le balcon donne sur la cour.",
+          "exampleEnglish": "The balcony overlooks the courtyard."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v15",
+          "french": "proche",
+          "english": "near",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v15.mp3",
+          "exampleFrench": "La gare est proche.",
+          "exampleEnglish": "The station is near."
+        },
+        {
+          "id": "b1-u2-l1-vocab-v16",
+          "french": "disponible",
+          "english": "available",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l1-vocab-v16.mp3",
+          "exampleFrench": "Le logement est disponible en juillet.",
+          "exampleEnglish": "The housing is available in July."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u2-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Read a housing advert and identify the key details.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u2-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Dans cette leçon, vous allez travailler : housing adverts.",
+              "english": "In this lesson you will work on: Read a housing advert and identify the key details..",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u2-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez les mots et dites ce que vous reconnaissez déjà.",
+              "english": "Look at the words and say what you already recognise.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u2-l1-block-03",
+              "kind": "Explanation",
+              "title": "Reading an advert",
+              "french": "Appartement 3P, 2e étage, 850 € charges comprises.",
+              "english": "Housing adverts use short forms: 2P for two rooms, ch. for charges, ét. for floor. Check the rent, the charges and the date.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l1-block-03.mp3"
+            },
+            {
+              "id": "b1-u2-l1-block-04",
+              "kind": "Explanation",
+              "title": "Near and far",
+              "french": "La boulangerie est près de la gare.",
+              "english": "Use près de for near and loin de for far: près de la gare, loin du centre.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l1-block-04.mp3"
+            },
+            {
+              "id": "b1-u2-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je cherche un logement calme.",
+              "english": "I am looking for quiet housing.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u2-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "L'appartement est au deuxième étage.",
+              "english": "The flat is on the second floor.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l1-block-06.mp3"
+            },
+            {
+              "id": "b1-u2-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Utilisez « logement » dans une phrase claire.",
+              "english": "Use “logement” in a clear sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l1-block-07.mp3"
+            },
+            {
+              "id": "b1-u2-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, faites trois phrases sur ce sujet.",
+              "english": "Orally make three sentences about this topic.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u2-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u2-l1-ex-mc-01",
+                "b1-u2-l1-ex-mc-02",
+                "b1-u2-l1-ex-fb-01",
+                "b1-u2-l1-ex-wo-01",
+                "b1-u2-l1-ex-tr-01",
+                "b1-u2-l1-ex-dict-01",
+                "b1-u2-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u2-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Révisez cinq mots et une règle de la leçon.",
+              "english": "Review five words and one rule from the lesson.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u2-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « logement ».",
+          "french": "Je cherche un logement calme.",
+          "options": [
+            "housing",
+            "flat",
+            "studio",
+            "rent"
+          ],
+          "answer": "housing",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« logement » means housing.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "L'appartement est au deuxième étage.",
+          "options": [
+            "Je cherche un logement calme.",
+            "L'appartement est au deuxième étage.",
+            "Le studio est petit mais lumineux.",
+            "Le loyer est de huit cents euros."
+          ],
+          "answer": "L'appartement est au deuxième étage.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The flat is on the second floor.",
+          "audioFile": "media/audio/b1-u2-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u2-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the sentence with the correct form.",
+          "french": "Le loyer ___ les charges comprises.",
+          "options": [
+            "est",
+            "sont",
+            "a",
+            "ont"
+          ],
+          "answer": "est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use est with the singular loyer.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to ask about the rent.",
+          "french": null,
+          "options": null,
+          "answer": "Quel est le loyer",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Quel",
+            "est",
+            "le",
+            "loyer"
+          ],
+          "explanation": "Quel est asks for a price or detail.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je cherche un appartement meublé.",
+          "options": null,
+          "answer": "I am looking for a furnished flat.",
+          "acceptableAnswers": [
+            "I am looking for a furnished flat",
+            "I look for a furnished flat"
+          ],
+          "tokens": null,
+          "explanation": "Je cherche means I am looking for.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je cherche un studio meublé près du centre-ville.",
+          "acceptableAnswers": [
+            "Je cherche un studio meublé près du centre-ville"
+          ],
+          "tokens": null,
+          "explanation": "Je cherche un studio meublé près du centre-ville.",
+          "audioFile": "media/audio/b1-u2-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u2-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write five sentences about housing adverts. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je cherche un logement calme.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the lesson vocabulary and grammar.",
+          "audioFile": null,
+          "checklist": [
+            "I used at least five new words.",
+            "I checked articles and agreement.",
+            "I read the text aloud once."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u2-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je cherche un logement calme.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u2-l1-block-05"
+        },
+        {
+          "id": "b1-u2-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, faites trois phrases sur ce sujet.",
+          "englishGuidance": "Orally make three sentences about this topic.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u2-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "loyer / louer",
+          "french": "le loyer / louer",
+          "englishGuidance": "Hear the noun and the verb.",
+          "checklist": [
+            "I heard the difference.",
+            "I said both clearly.",
+            "I used one in a sentence."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u2-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Advert rhythm",
+          "french": "Studio meublé, troisième étage, charges comprises.",
+          "englishGuidance": "Stress the key details.",
+          "checklist": [
+            "I grouped the details.",
+            "I stressed the numbers.",
+            "I kept a steady rhythm."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u2-l2",
+      "unitId": "b1-u2",
+      "title": "Describing a home",
+      "topic": "rooms and furniture",
+      "summary": "Describe rooms, furniture and the feeling of a home.",
+      "objectives": [
+        "Name rooms and furniture.",
+        "Use location phrases.",
+        "Describe light and space."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u2-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u2-l2-grammar-01",
+          "title": "Location phrases",
+          "explanation": "Use dans for inside, sur for on, près de for near: dans le salon, sur la table, près de la fenêtre.",
+          "examples": [
+            "Le canapé est dans le salon, près de la fenêtre."
+          ]
+        },
+        {
+          "id": "b1-u2-l2-grammar-02",
+          "title": "Adjective position",
+          "explanation": "Most adjectives follow the noun: une cuisine équipée, un salon lumineux. Some common short adjectives come before: un grand salon.",
+          "examples": [
+            "Une cuisine équipée et un grand salon."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u2-l2-vocab-v01",
+          "french": "salon",
+          "english": "living room",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v01.mp3",
+          "exampleFrench": "Le salon donne sur la rue.",
+          "exampleEnglish": "The living room faces the street."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v02",
+          "french": "chambre",
+          "english": "bedroom",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v02.mp3",
+          "exampleFrench": "La chambre est au calme.",
+          "exampleEnglish": "The bedroom is quiet."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v03",
+          "french": "cuisine",
+          "english": "kitchen",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v03.mp3",
+          "exampleFrench": "La cuisine est équipée.",
+          "exampleEnglish": "The kitchen is equipped."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v04",
+          "french": "salle de bains",
+          "english": "bathroom",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v04.mp3",
+          "exampleFrench": "La salle de bains a une douche.",
+          "exampleEnglish": "The bathroom has a shower."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v05",
+          "french": "entrée",
+          "english": "hallway",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v05.mp3",
+          "exampleFrench": "L'entrée est étroite.",
+          "exampleEnglish": "The hallway is narrow."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v06",
+          "french": "fenêtre",
+          "english": "window",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v06.mp3",
+          "exampleFrench": "La fenêtre donne sur le jardin.",
+          "exampleEnglish": "The window overlooks the garden."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v07",
+          "french": "mur",
+          "english": "wall",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v07.mp3",
+          "exampleFrench": "Le mur est blanc.",
+          "exampleEnglish": "The wall is white."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v08",
+          "french": "sol",
+          "english": "floor",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v08.mp3",
+          "exampleFrench": "Le sol est en bois.",
+          "exampleEnglish": "The floor is wooden."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v09",
+          "french": "placard",
+          "english": "cupboard",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v09.mp3",
+          "exampleFrench": "Le placard est dans l'entrée.",
+          "exampleEnglish": "The cupboard is in the hallway."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v10",
+          "french": "canapé",
+          "english": "sofa",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v10.mp3",
+          "exampleFrench": "Le canapé est près de la fenêtre.",
+          "exampleEnglish": "The sofa is near the window."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v11",
+          "french": "table",
+          "english": "table",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v11.mp3",
+          "exampleFrench": "La table est dans la cuisine.",
+          "exampleEnglish": "The table is in the kitchen."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v12",
+          "french": "lit",
+          "english": "bed",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v12.mp3",
+          "exampleFrench": "Le lit est confortable.",
+          "exampleEnglish": "The bed is comfortable."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v13",
+          "french": "douche",
+          "english": "shower",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v13.mp3",
+          "exampleFrench": "La douche est moderne.",
+          "exampleEnglish": "The shower is modern."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v14",
+          "french": "chauffage",
+          "english": "heating",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v14.mp3",
+          "exampleFrench": "Le chauffage marche bien.",
+          "exampleEnglish": "The heating works well."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v15",
+          "french": "vue",
+          "english": "view",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v15.mp3",
+          "exampleFrench": "La vue est dégagée.",
+          "exampleEnglish": "The view is open."
+        },
+        {
+          "id": "b1-u2-l2-vocab-v16",
+          "french": "espace",
+          "english": "space",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l2-vocab-v16.mp3",
+          "exampleFrench": "Il y a assez d'espace.",
+          "exampleEnglish": "There is enough space."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u2-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Describe rooms, furniture and the feeling of a home.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u2-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Dans cette leçon, vous allez travailler : rooms and furniture.",
+              "english": "In this lesson you will work on: Describe rooms, furniture and the feeling of a home..",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u2-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez les mots et dites ce que vous reconnaissez déjà.",
+              "english": "Look at the words and say what you already recognise.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u2-l2-block-03",
+              "kind": "Explanation",
+              "title": "Location phrases",
+              "french": "Le canapé est dans le salon, près de la fenêtre.",
+              "english": "Use dans for inside, sur for on, près de for near: dans le salon, sur la table, près de la fenêtre.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l2-block-03.mp3"
+            },
+            {
+              "id": "b1-u2-l2-block-04",
+              "kind": "Explanation",
+              "title": "Adjective position",
+              "french": "Une cuisine équipée et un grand salon.",
+              "english": "Most adjectives follow the noun: une cuisine équipée, un salon lumineux. Some common short adjectives come before: un grand salon.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l2-block-04.mp3"
+            },
+            {
+              "id": "b1-u2-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le salon donne sur la rue.",
+              "english": "The living room faces the street.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u2-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La chambre est au calme.",
+              "english": "The bedroom is quiet.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l2-block-06.mp3"
+            },
+            {
+              "id": "b1-u2-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Utilisez « salon » dans une phrase claire.",
+              "english": "Use “salon” in a clear sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l2-block-07.mp3"
+            },
+            {
+              "id": "b1-u2-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, faites trois phrases sur ce sujet.",
+              "english": "Orally make three sentences about this topic.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u2-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u2-l2-ex-mc-01",
+                "b1-u2-l2-ex-mc-02",
+                "b1-u2-l2-ex-fb-01",
+                "b1-u2-l2-ex-wo-01",
+                "b1-u2-l2-ex-tr-01",
+                "b1-u2-l2-ex-dict-01",
+                "b1-u2-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u2-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Révisez cinq mots et une règle de la leçon.",
+              "english": "Review five words and one rule from the lesson.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u2-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « salon ».",
+          "french": "Le salon donne sur la rue.",
+          "options": [
+            "living room",
+            "bedroom",
+            "kitchen",
+            "bathroom"
+          ],
+          "answer": "living room",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« salon » means living room.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La chambre est au calme.",
+          "options": [
+            "Le salon donne sur la rue.",
+            "La chambre est au calme.",
+            "La cuisine est équipée.",
+            "La salle de bains a une douche."
+          ],
+          "answer": "La chambre est au calme.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The bedroom is quiet.",
+          "audioFile": "media/audio/b1-u2-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u2-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the sentence with the correct form.",
+          "french": "La table est ___ la cuisine.",
+          "options": [
+            "dans",
+            "sur",
+            "sous",
+            "entre"
+          ],
+          "answer": "dans",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use dans for inside a room.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to describe the flat.",
+          "french": null,
+          "options": null,
+          "answer": "Le salon est lumineux",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "salon",
+            "est",
+            "lumineux"
+          ],
+          "explanation": "The adjective follows the noun.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La chambre donne sur le jardin.",
+          "options": null,
+          "answer": "The bedroom overlooks the garden.",
+          "acceptableAnswers": [
+            "The bedroom overlooks the garden",
+            "The bedroom looks onto the garden"
+          ],
+          "tokens": null,
+          "explanation": "Donner sur means to overlook.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le salon est lumineux et la cuisine est équipée.",
+          "acceptableAnswers": [
+            "Le salon est lumineux et la cuisine est équipée"
+          ],
+          "tokens": null,
+          "explanation": "Le salon est lumineux et la cuisine est équipée.",
+          "audioFile": "media/audio/b1-u2-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u2-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write five sentences about rooms and furniture. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le salon donne sur la rue.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the lesson vocabulary and grammar.",
+          "audioFile": null,
+          "checklist": [
+            "I used at least five new words.",
+            "I checked articles and agreement.",
+            "I read the text aloud once."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u2-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le salon donne sur la rue.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u2-l2-block-05"
+        },
+        {
+          "id": "b1-u2-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, faites trois phrases sur ce sujet.",
+          "englishGuidance": "Orally make three sentences about this topic.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u2-l3",
+      "unitId": "b1-u2",
+      "title": "Qui, que, où",
+      "topic": "relative pronouns",
+      "summary": "Link ideas with qui, que and où.",
+      "objectives": [
+        "Choose between qui, que and où.",
+        "Link two sentences.",
+        "Describe people and places precisely."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u2-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u2-l3-grammar-01",
+          "title": "Qui and que",
+          "explanation": "Use qui as the subject of the relative clause: le voisin qui appelle. Use que as the object: le flat que je visite.",
+          "examples": [
+            "Le voisin qui appelle est gentil ; l'appartement que je visite est calme."
+          ]
+        },
+        {
+          "id": "b1-u2-l3-grammar-02",
+          "title": "Où",
+          "explanation": "Use où for a place or a time: la rue où j'habite, le jour où nous emménageons.",
+          "examples": [
+            "La rue où j'habite est calme."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u2-l3-vocab-v01",
+          "french": "qui",
+          "english": "who / which",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v01.mp3",
+          "exampleFrench": "La personne qui appelle est ma voisine.",
+          "exampleEnglish": "The person who is calling is my neighbour."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v02",
+          "french": "que",
+          "english": "that / which",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v02.mp3",
+          "exampleFrench": "Le flat que je visite est vide.",
+          "exampleEnglish": "The flat that I am visiting is empty."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v03",
+          "french": "où",
+          "english": "where",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v03.mp3",
+          "exampleFrench": "La rue où j'habite est calme.",
+          "exampleEnglish": "The street where I live is quiet."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v04",
+          "french": "dont",
+          "english": "whose / of which",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v04.mp3",
+          "exampleFrench": "Le voisin dont je parle est gentil.",
+          "exampleEnglish": "The neighbour I am talking about is kind."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v05",
+          "french": "immeuble",
+          "english": "building",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v05.mp3",
+          "exampleFrench": "L'immeuble qui a un ascenseur est neuf.",
+          "exampleEnglish": "The building that has a lift is new."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v06",
+          "french": "voisin",
+          "english": "neighbour",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v06.mp3",
+          "exampleFrench": "Le voisin que je connais est retraité.",
+          "exampleEnglish": "The neighbour I know is retired."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v07",
+          "french": "voisine",
+          "english": "neighbour",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v07.mp3",
+          "exampleFrench": "La voisine dont le chien aboie est absente.",
+          "exampleEnglish": "The neighbour whose dog barks is away."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v08",
+          "french": "rue",
+          "english": "street",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v08.mp3",
+          "exampleFrench": "La rue où nous habitons est étroite.",
+          "exampleEnglish": "The street where we live is narrow."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v09",
+          "french": "jardin",
+          "english": "garden",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v09.mp3",
+          "exampleFrench": "Le jardin que nous partageons est grand.",
+          "exampleEnglish": "The garden that we share is large."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v10",
+          "french": "cour",
+          "english": "courtyard",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v10.mp3",
+          "exampleFrench": "La cour où les enfants jouent est ombragée.",
+          "exampleEnglish": "The courtyard where the children play is shaded."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v11",
+          "french": "bruit",
+          "english": "noise",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v11.mp3",
+          "exampleFrench": "Le bruit qui vient de la rue me dérange.",
+          "exampleEnglish": "The noise that comes from the street bothers me."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v12",
+          "french": "voiture",
+          "english": "car",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v12.mp3",
+          "exampleFrench": "La voiture que je gare est petite.",
+          "exampleEnglish": "The car that I park is small."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v13",
+          "french": "propriétaire",
+          "english": "landlord",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v13.mp3",
+          "exampleFrench": "Le propriétaire dont je dépend suis sympa.",
+          "exampleEnglish": "The landlord I depend on is friendly."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v14",
+          "french": "locataire",
+          "english": "tenant",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v14.mp3",
+          "exampleFrench": "La locataire qui habite ici paie son loyer.",
+          "exampleEnglish": "The tenant who lives here pays her rent."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v15",
+          "french": "contrat",
+          "english": "contract",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v15.mp3",
+          "exampleFrench": "Le contrat que je signe est clair.",
+          "exampleEnglish": "The contract that I sign is clear."
+        },
+        {
+          "id": "b1-u2-l3-vocab-v16",
+          "french": "clé",
+          "english": "key",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l3-vocab-v16.mp3",
+          "exampleFrench": "La clé dont j'ai besoin est perdue.",
+          "exampleEnglish": "The key that I need is lost."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u2-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Link ideas with qui, que and où.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u2-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Dans cette leçon, vous allez travailler : relative pronouns.",
+              "english": "In this lesson you will work on: Link ideas with qui, que and où..",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u2-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez les mots et dites ce que vous reconnaissez déjà.",
+              "english": "Look at the words and say what you already recognise.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u2-l3-block-03",
+              "kind": "Explanation",
+              "title": "Qui and que",
+              "french": "Le voisin qui appelle est gentil ; l'appartement que je visite est calme.",
+              "english": "Use qui as the subject of the relative clause: le voisin qui appelle. Use que as the object: le flat que je visite.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l3-block-03.mp3"
+            },
+            {
+              "id": "b1-u2-l3-block-04",
+              "kind": "Explanation",
+              "title": "Où",
+              "french": "La rue où j'habite est calme.",
+              "english": "Use où for a place or a time: la rue où j'habite, le jour où nous emménageons.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l3-block-04.mp3"
+            },
+            {
+              "id": "b1-u2-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La personne qui appelle est ma voisine.",
+              "english": "The person who is calling is my neighbour.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u2-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le flat que je visite est vide.",
+              "english": "The flat that I am visiting is empty.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l3-block-06.mp3"
+            },
+            {
+              "id": "b1-u2-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Utilisez « qui » dans une phrase claire.",
+              "english": "Use “qui” in a clear sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l3-block-07.mp3"
+            },
+            {
+              "id": "b1-u2-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, faites trois phrases sur ce sujet.",
+              "english": "Orally make three sentences about this topic.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u2-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u2-l3-ex-mc-01",
+                "b1-u2-l3-ex-mc-02",
+                "b1-u2-l3-ex-fb-01",
+                "b1-u2-l3-ex-wo-01",
+                "b1-u2-l3-ex-tr-01",
+                "b1-u2-l3-ex-dict-01",
+                "b1-u2-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u2-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Révisez cinq mots et une règle de la leçon.",
+              "english": "Review five words and one rule from the lesson.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u2-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « qui ».",
+          "french": "La personne qui appelle est ma voisine.",
+          "options": [
+            "who / which",
+            "that / which",
+            "where",
+            "whose / of which"
+          ],
+          "answer": "who / which",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« qui » means who / which.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le flat que je visite est vide.",
+          "options": [
+            "La personne qui appelle est ma voisine.",
+            "Le flat que je visite est vide.",
+            "La rue où j'habite est calme.",
+            "Le voisin dont je parle est gentil."
+          ],
+          "answer": "Le flat que je visite est vide.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The flat that I am visiting is empty.",
+          "audioFile": "media/audio/b1-u2-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u2-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the sentence with the correct form.",
+          "french": "La rue ___ j'habite est calme.",
+          "options": [
+            "où",
+            "qui",
+            "que",
+            "dont"
+          ],
+          "answer": "où",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use où for a place.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Join the ideas with a relative pronoun.",
+          "french": null,
+          "options": null,
+          "answer": "Le voisin qui habite ici est gentil",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "voisin",
+            "qui",
+            "habite",
+            "ici",
+            "est",
+            "gentil"
+          ],
+          "explanation": "Qui is the subject of habite.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "L'immeuble que nous visitons est neuf.",
+          "options": null,
+          "answer": "The building that we are visiting is new.",
+          "acceptableAnswers": [
+            "The building that we are visiting is new",
+            "The building we are visiting is new"
+          ],
+          "tokens": null,
+          "explanation": "Que is the object of visitons.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La rue où j'habite est calme et le voisin qui appelle est gentil.",
+          "acceptableAnswers": [
+            "La rue où j'habite est calme et le voisin qui appelle est gentil"
+          ],
+          "tokens": null,
+          "explanation": "La rue où j'habite est calme et le voisin qui appelle est gentil.",
+          "audioFile": "media/audio/b1-u2-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u2-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write five sentences about relative pronouns. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La personne qui appelle est ma voisine.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the lesson vocabulary and grammar.",
+          "audioFile": null,
+          "checklist": [
+            "I used at least five new words.",
+            "I checked articles and agreement.",
+            "I read the text aloud once."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u2-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La personne qui appelle est ma voisine.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u2-l3-block-05"
+        },
+        {
+          "id": "b1-u2-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, faites trois phrases sur ce sujet.",
+          "englishGuidance": "Orally make three sentences about this topic.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u2-l4",
+      "unitId": "b1-u2",
+      "title": "A problem with the flat",
+      "topic": "complaints",
+      "summary": "Report a housing problem clearly and politely.",
+      "objectives": [
+        "Describe a problem and its duration.",
+        "Use depuis and negation.",
+        "Write a short complaint."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u2-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u2-l4-grammar-01",
+          "title": "Depuis and negation",
+          "explanation": "Use depuis with the present for an ongoing problem: la fuite dure depuis lundi. Negate with ne ... pas, ne ... jamais, ne ... plus.",
+          "examples": [
+            "La fuite dure depuis lundi ; je ne peux plus utiliser la salle de bain."
+          ]
+        },
+        {
+          "id": "b1-u2-l4-grammar-02",
+          "title": "Polite complaint",
+          "explanation": "Soften the complaint with je suis désolé, pourriez-vous and je vous serais reconnaissant.",
+          "examples": [
+            "Je suis désolé, pourriez-vous envoyer un plombier ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u2-l4-vocab-v01",
+          "french": "problème",
+          "english": "problem",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v01.mp3",
+          "exampleFrench": "Il y a un problème avec le chauffage.",
+          "exampleEnglish": "There is a problem with the heating."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v02",
+          "french": "panne",
+          "english": "breakdown",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v02.mp3",
+          "exampleFrench": "La panne dure depuis deux jours.",
+          "exampleEnglish": "The breakdown has lasted for two days."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v03",
+          "french": "fuite",
+          "english": "leak",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v03.mp3",
+          "exampleFrench": "Une fuite vient du plafond.",
+          "exampleEnglish": "A leak is coming from the ceiling."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v04",
+          "french": "plafond",
+          "english": "ceiling",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v04.mp3",
+          "exampleFrench": "Le plafond est taché.",
+          "exampleEnglish": "The ceiling is stained."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v05",
+          "french": "réparer",
+          "english": "to repair",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v05.mp3",
+          "exampleFrench": "Le propriétaire doit réparer la fenêtre.",
+          "exampleEnglish": "The landlord must repair the window."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v06",
+          "french": "réparation",
+          "english": "repair",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v06.mp3",
+          "exampleFrench": "La réparation prend une semaine.",
+          "exampleEnglish": "The repair takes a week."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v07",
+          "french": "signaler",
+          "english": "to report",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v07.mp3",
+          "exampleFrench": "Je dois signaler le problème.",
+          "exampleEnglish": "I must report the problem."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v08",
+          "french": "plainte",
+          "english": "complaint",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v08.mp3",
+          "exampleFrench": "J'écris une plainte au propriétaire.",
+          "exampleEnglish": "I am writing a complaint to the landlord."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v09",
+          "french": "urgent",
+          "english": "urgent",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v09.mp3",
+          "exampleFrench": "Ce problème est urgent.",
+          "exampleEnglish": "This problem is urgent."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v10",
+          "french": "depuis",
+          "english": "since / for",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v10.mp3",
+          "exampleFrench": "Le radiateur ne marche pas depuis lundi.",
+          "exampleEnglish": "The radiator has not worked since Monday."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v11",
+          "french": "toujours",
+          "english": "still",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v11.mp3",
+          "exampleFrench": "La fuite est toujours là.",
+          "exampleEnglish": "The leak is still there."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v12",
+          "french": "jamais",
+          "english": "never",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v12.mp3",
+          "exampleFrench": "Je n'ai jamais eu ce problème.",
+          "exampleEnglish": "I have never had this problem."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v13",
+          "french": "dégât",
+          "english": "damage",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v13.mp3",
+          "exampleFrench": "Les dégâts sont importants.",
+          "exampleEnglish": "The damage is significant."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v14",
+          "french": "assurance",
+          "english": "insurance",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v14.mp3",
+          "exampleFrench": "L'assurance peut aider.",
+          "exampleEnglish": "Insurance can help."
+        },
+        {
+          "id": "b1-u2-l4-vocab-v15",
+          "french": "délai",
+          "english": "deadline",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v15.mp3",
+          "exampleFrench": "Quel est le délai de réparation ?",
+          "exampleEnglish": "What is the repair deadline?"
+        },
+        {
+          "id": "b1-u2-l4-vocab-v16",
+          "french": "courrier",
+          "english": "mail",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l4-vocab-v16.mp3",
+          "exampleFrench": "J'envoie un courrier recommandé.",
+          "exampleEnglish": "I am sending registered mail."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u2-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Report a housing problem clearly and politely.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u2-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Dans cette leçon, vous allez travailler : complaints.",
+              "english": "In this lesson you will work on: Report a housing problem clearly and politely..",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u2-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez les mots et dites ce que vous reconnaissez déjà.",
+              "english": "Look at the words and say what you already recognise.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u2-l4-block-03",
+              "kind": "Explanation",
+              "title": "Depuis and negation",
+              "french": "La fuite dure depuis lundi ; je ne peux plus utiliser la salle de bain.",
+              "english": "Use depuis with the present for an ongoing problem: la fuite dure depuis lundi. Negate with ne ... pas, ne ... jamais, ne ... plus.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l4-block-03.mp3"
+            },
+            {
+              "id": "b1-u2-l4-block-04",
+              "kind": "Explanation",
+              "title": "Polite complaint",
+              "french": "Je suis désolé, pourriez-vous envoyer un plombier ?",
+              "english": "Soften the complaint with je suis désolé, pourriez-vous and je vous serais reconnaissant.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l4-block-04.mp3"
+            },
+            {
+              "id": "b1-u2-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Il y a un problème avec le chauffage.",
+              "english": "There is a problem with the heating.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u2-l4-block-06",
+              "kind": "Dialogue",
+              "title": "At the letting agency",
+              "french": "Bonjour, je viens pour la fuite.\n—— Entrez, asseyez-vous. Depuis quand ?\n—— Depuis lundi. Le plafond est taché.\n—— Je comprends. Nous envoyons un plombier demain.",
+              "english": "Hello, I have come about the leak.\n—— Come in, sit down. Since when?\n—— Since Monday. The ceiling is stained.\n—— I understand. We are sending a plumber tomorrow.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l4-block-06.mp3"
+            },
+            {
+              "id": "b1-u2-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La panne dure depuis deux jours.",
+              "english": "The breakdown has lasted for two days.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l4-block-07.mp3"
+            },
+            {
+              "id": "b1-u2-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Utilisez « problème » dans une phrase claire.",
+              "english": "Use “problème” in a clear sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l4-block-08.mp3"
+            },
+            {
+              "id": "b1-u2-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, faites trois phrases sur ce sujet.",
+              "english": "Orally make three sentences about this topic.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u2-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u2-l4-ex-mc-01",
+                "b1-u2-l4-ex-mc-02",
+                "b1-u2-l4-ex-fb-01",
+                "b1-u2-l4-ex-wo-01",
+                "b1-u2-l4-ex-tr-01",
+                "b1-u2-l4-ex-dict-01",
+                "b1-u2-l4-ex-dialogue-01",
+                "b1-u2-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u2-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Révisez cinq mots et une règle de la leçon.",
+              "english": "Review five words and one rule from the lesson.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u2-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « problème ».",
+          "french": "Il y a un problème avec le chauffage.",
+          "options": [
+            "problem",
+            "breakdown",
+            "leak",
+            "ceiling"
+          ],
+          "answer": "problem",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« problème » means problem.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La panne dure depuis deux jours.",
+          "options": [
+            "Il y a un problème avec le chauffage.",
+            "La panne dure depuis deux jours.",
+            "Une fuite vient du plafond.",
+            "Le plafond est taché."
+          ],
+          "answer": "La panne dure depuis deux jours.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The breakdown has lasted for two days.",
+          "audioFile": "media/audio/b1-u2-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u2-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the sentence with the correct form.",
+          "french": "Le radiateur ne marche pas ___ lundi.",
+          "options": [
+            "depuis",
+            "pour",
+            "dans",
+            "sur"
+          ],
+          "answer": "depuis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Depuis marks the start of an ongoing problem.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to report the leak.",
+          "french": null,
+          "options": null,
+          "answer": "La fuite dure depuis deux jours",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "fuite",
+            "dure",
+            "depuis",
+            "deux",
+            "jours"
+          ],
+          "explanation": "Depuis introduces the duration.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je voudrais signaler une fuite au plafond.",
+          "options": null,
+          "answer": "I would like to report a leak in the ceiling.",
+          "acceptableAnswers": [
+            "I would like to report a leak in the ceiling",
+            "I would like to report a ceiling leak"
+          ],
+          "tokens": null,
+          "explanation": "Signaler means to report.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais signaler une fuite qui dure depuis deux jours.",
+          "acceptableAnswers": [
+            "Je voudrais signaler une fuite qui dure depuis deux jours"
+          ],
+          "tokens": null,
+          "explanation": "Je voudrais signaler une fuite qui dure depuis deux jours.",
+          "audioFile": "media/audio/b1-u2-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u2-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the polite opening.",
+          "french": "Bonjour, je viens ___ la fuite.",
+          "options": [
+            "pour",
+            "dans",
+            "sur",
+            "avec"
+          ],
+          "answer": "pour",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je viens pour introduces the reason in this agency context.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write five sentences about complaints. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Il y a un problème avec le chauffage.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the lesson vocabulary and grammar.",
+          "audioFile": null,
+          "checklist": [
+            "I used at least five new words.",
+            "I checked articles and agreement.",
+            "I read the text aloud once."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u2-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Il y a un problème avec le chauffage.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u2-l4-block-05"
+        },
+        {
+          "id": "b1-u2-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, faites trois phrases sur ce sujet.",
+          "englishGuidance": "Orally make three sentences about this topic.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u2-l4-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Complaint tone",
+          "french": "Je voudrais signaler une fuite qui dure depuis lundi.",
+          "englishGuidance": "Keep a calm, polite tone.",
+          "checklist": [
+            "I sounded calm.",
+            "I stressed depuis lundi.",
+            "I finished clearly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u2-l5",
+      "unitId": "b1-u2",
+      "title": "Neighbourhood guide",
+      "topic": "local services",
+      "summary": "Read a neighbourhood guide and present local services.",
+      "objectives": [
+        "Understand a local guide.",
+        "Compare services.",
+        "Recommend a neighbourhood."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u2-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u2-l5-grammar-01",
+          "title": "Comparatives",
+          "explanation": "Use plus ... que, moins ... que and aussi ... que: le marché est plus animé que la rue. Irregular: meilleur.",
+          "examples": [
+            "Le marché est plus animé que la rue."
+          ]
+        },
+        {
+          "id": "b1-u2-l5-grammar-02",
+          "title": "Superlatives",
+          "explanation": "Use le plus / le moins with a noun: le parc le plus proche. With an adjective: le quartier le plus agréable.",
+          "examples": [
+            "C'est le quartier le plus agréable."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u2-l5-vocab-v01",
+          "french": "commune",
+          "english": "municipality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v01.mp3",
+          "exampleFrench": "La commune organise une réunion.",
+          "exampleEnglish": "The municipality is organising a meeting."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v02",
+          "french": "mairie",
+          "english": "town hall",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v02.mp3",
+          "exampleFrench": "La mairie est sur la place.",
+          "exampleEnglish": "The town hall is on the square."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v03",
+          "french": "marché",
+          "english": "market",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v03.mp3",
+          "exampleFrench": "Le marché a lieu le samedi.",
+          "exampleEnglish": "The market takes place on Saturday."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v04",
+          "french": "bibliothèque",
+          "english": "library",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v04.mp3",
+          "exampleFrench": "La bibliothèque est gratuite.",
+          "exampleEnglish": "The library is free."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v05",
+          "french": "piscine",
+          "english": "swimming pool",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v05.mp3",
+          "exampleFrench": "La piscine ouvre à dix heures.",
+          "exampleEnglish": "The swimming pool opens at ten."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v06",
+          "french": "parc",
+          "english": "park",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v06.mp3",
+          "exampleFrench": "Le parc est adapté aux familles.",
+          "exampleEnglish": "The park is suitable for families."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v07",
+          "french": "transport",
+          "english": "transport",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v07.mp3",
+          "exampleFrench": "Les transports sont fréquents.",
+          "exampleEnglish": "Public transport is frequent."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v08",
+          "french": "bus",
+          "english": "bus",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v08.mp3",
+          "exampleFrench": "Le bus passe toutes les dix minutes.",
+          "exampleEnglish": "The bus comes every ten minutes."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v09",
+          "french": "métro",
+          "english": "metro",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v09.mp3",
+          "exampleFrench": "La station de métro est proche.",
+          "exampleEnglish": "The metro station is near."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v10",
+          "french": "piste cyclable",
+          "english": "cycle path",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v10.mp3",
+          "exampleFrench": "La piste cyclable longe la rivière.",
+          "exampleEnglish": "The cycle path runs along the river."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v11",
+          "french": "commerçant",
+          "english": "shopkeeper",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v11.mp3",
+          "exampleFrench": "Les commerçants sont accueillants.",
+          "exampleEnglish": "The shopkeepers are welcoming."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v12",
+          "french": "école",
+          "english": "school",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v12.mp3",
+          "exampleFrench": "L'école est à cinq minutes.",
+          "exampleEnglish": "The school is five minutes away."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v13",
+          "french": "sécurité",
+          "english": "safety",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v13.mp3",
+          "exampleFrench": "La sécurité du quartier s'améliore.",
+          "exampleEnglish": "The neighbourhood's safety is improving."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v14",
+          "french": "propre",
+          "english": "clean",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v14.mp3",
+          "exampleFrench": "Les rues sont propres.",
+          "exampleEnglish": "The streets are clean."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v15",
+          "french": "bruyant",
+          "english": "noisy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v15.mp3",
+          "exampleFrench": "Le quartier est bruyant le soir.",
+          "exampleEnglish": "The neighbourhood is noisy in the evening."
+        },
+        {
+          "id": "b1-u2-l5-vocab-v16",
+          "french": "agréable",
+          "english": "pleasant",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l5-vocab-v16.mp3",
+          "exampleFrench": "C'est un quartier agréable.",
+          "exampleEnglish": "It is a pleasant neighbourhood."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u2-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Read a neighbourhood guide and present local services.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u2-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Dans cette leçon, vous allez travailler : local services.",
+              "english": "In this lesson you will work on: Read a neighbourhood guide and present local services..",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u2-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez les mots et dites ce que vous reconnaissez déjà.",
+              "english": "Look at the words and say what you already recognise.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u2-l5-block-03",
+              "kind": "Explanation",
+              "title": "Comparatives",
+              "french": "Le marché est plus animé que la rue.",
+              "english": "Use plus ... que, moins ... que and aussi ... que: le marché est plus animé que la rue. Irregular: meilleur.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l5-block-03.mp3"
+            },
+            {
+              "id": "b1-u2-l5-block-04",
+              "kind": "Explanation",
+              "title": "Superlatives",
+              "french": "C'est le quartier le plus agréable.",
+              "english": "Use le plus / le moins with a noun: le parc le plus proche. With an adjective: le quartier le plus agréable.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l5-block-04.mp3"
+            },
+            {
+              "id": "b1-u2-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La commune organise une réunion.",
+              "english": "The municipality is organising a meeting.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u2-l5-block-06",
+              "kind": "Reading",
+              "title": "Local services",
+              "french": "La mairie organise une réunion sur les transports. Les habitants peuvent proposer des améliorations pour les bus, les pistes cyclables et la sécurité. La réunion a lieu jeudi à dix-huit heures.",
+              "english": "The town hall is organising a meeting about transport. Residents can suggest improvements for buses, cycle paths and safety. The meeting takes place on Thursday at six.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l5-block-06.mp3"
+            },
+            {
+              "id": "b1-u2-l5-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La mairie est sur la place.",
+              "english": "The town hall is on the square.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l5-block-07.mp3"
+            },
+            {
+              "id": "b1-u2-l5-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Utilisez « commune » dans une phrase claire.",
+              "english": "Use “commune” in a clear sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l5-block-08.mp3"
+            },
+            {
+              "id": "b1-u2-l5-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, faites trois phrases sur ce sujet.",
+              "english": "Orally make three sentences about this topic.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l5-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u2-l5-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u2-l5-ex-mc-01",
+                "b1-u2-l5-ex-mc-02",
+                "b1-u2-l5-ex-fb-01",
+                "b1-u2-l5-ex-wo-01",
+                "b1-u2-l5-ex-tr-01",
+                "b1-u2-l5-ex-dict-01",
+                "b1-u2-l5-ex-read-01",
+                "b1-u2-l5-ex-read-02",
+                "b1-u2-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u2-l5-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Révisez cinq mots et une règle de la leçon.",
+              "english": "Review five words and one rule from the lesson.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u2-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « commune ».",
+          "french": "La commune organise une réunion.",
+          "options": [
+            "municipality",
+            "town hall",
+            "market",
+            "library"
+          ],
+          "answer": "municipality",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« commune » means municipality.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La mairie est sur la place.",
+          "options": [
+            "La commune organise une réunion.",
+            "La mairie est sur la place.",
+            "Le marché a lieu le samedi.",
+            "La bibliothèque est gratuite."
+          ],
+          "answer": "La mairie est sur la place.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The town hall is on the square.",
+          "audioFile": "media/audio/b1-u2-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u2-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the sentence with the correct form.",
+          "french": "Le marché est ___ animé que la rue.",
+          "options": [
+            "plus",
+            "le plus",
+            "aussi",
+            "moins"
+          ],
+          "answer": "plus",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare two places with plus ... que.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to compare the parks.",
+          "french": null,
+          "options": null,
+          "answer": "Le parc est plus grand que la place",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "parc",
+            "est",
+            "plus",
+            "grand",
+            "que",
+            "la",
+            "place"
+          ],
+          "explanation": "Plus ... que compares two things.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La bibliothèque est le service le plus calme.",
+          "options": null,
+          "answer": "The library is the quietest service.",
+          "acceptableAnswers": [
+            "The library is the quietest service",
+            "The library is the calmest service"
+          ],
+          "tokens": null,
+          "explanation": "Le plus calme means the quietest.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le marché est plus animé que la rue et la bibliothèque est plus calme.",
+          "acceptableAnswers": [
+            "Le marché est plus animé que la rue et la bibliothèque est plus calme"
+          ],
+          "tokens": null,
+          "explanation": "Le marché est plus animé que la rue et la bibliothèque est plus calme.",
+          "audioFile": "media/audio/b1-u2-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u2-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What is the meeting about?",
+          "french": "La mairie organise une réunion sur les transports.",
+          "options": [
+            "Transport",
+            "Housing",
+            "Schools",
+            "Markets"
+          ],
+          "answer": "Transport",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The meeting is about transport.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What can residents do?",
+          "french": "Les habitants peuvent proposer des améliorations.",
+          "options": [
+            "Suggest improvements",
+            "Pay a new tax",
+            "Move house",
+            "Open a shop"
+          ],
+          "answer": "Suggest improvements",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "They can propose improvements.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write five sentences about local services. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La commune organise une réunion.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the lesson vocabulary and grammar.",
+          "audioFile": null,
+          "checklist": [
+            "I used at least five new words.",
+            "I checked articles and agreement.",
+            "I read the text aloud once."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u2-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La commune organise une réunion.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u2-l5-block-05"
+        },
+        {
+          "id": "b1-u2-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, faites trois phrases sur ce sujet.",
+          "englishGuidance": "Orally make three sentences about this topic.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u2-l6",
+      "unitId": "b1-u2",
+      "title": "Review",
+      "topic": "consolidation",
+      "summary": "Consolidate housing vocabulary and relative pronouns.",
+      "objectives": [
+        "Review housing vocabulary.",
+        "Use relative pronouns accurately.",
+        "Write a short housing message."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u2-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u2-l6-grammar-01",
+          "title": "Relative pronoun review",
+          "explanation": "Choose qui for a subject, que for an object and où for a place or time. Check the verb after each pronoun.",
+          "examples": [
+            "L'immeuble qui est neuf a un jardin où les enfants jouent."
+          ]
+        },
+        {
+          "id": "b1-u2-l6-grammar-02",
+          "title": "Housing message",
+          "explanation": "A clear message names the problem, gives the duration and asks for a specific action.",
+          "examples": [
+            "Je vous écris au sujet d'une fuite qui dure depuis lundi."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u2-l6-vocab-v01",
+          "french": "déménager",
+          "english": "to move house",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v01.mp3",
+          "exampleFrench": "Nous allons déménager en septembre.",
+          "exampleEnglish": "We are going to move house in September."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v02",
+          "french": "déménagement",
+          "english": "move",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v02.mp3",
+          "exampleFrench": "Le déménagement est fatigant.",
+          "exampleEnglish": "Moving is tiring."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v03",
+          "french": "bail",
+          "english": "lease",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v03.mp3",
+          "exampleFrench": "Le bail dure trois ans.",
+          "exampleEnglish": "The lease lasts three years."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v04",
+          "french": "caution",
+          "english": "deposit",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v04.mp3",
+          "exampleFrench": "La caution est de deux mois.",
+          "exampleEnglish": "The deposit is two months' rent."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v05",
+          "french": "état des lieux",
+          "english": "inventory",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v05.mp3",
+          "exampleFrench": "L'état des lieux est important.",
+          "exampleEnglish": "The inventory is important."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v06",
+          "french": "emménager",
+          "english": "to move in",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v06.mp3",
+          "exampleFrench": "Nous emménageons samedi.",
+          "exampleEnglish": "We are moving in on Saturday."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v07",
+          "french": "voisinage",
+          "english": "neighbourhood",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v07.mp3",
+          "exampleFrench": "Le voisinage est calme.",
+          "exampleEnglish": "The neighbourhood is quiet."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v08",
+          "french": "carton",
+          "english": "box",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v08.mp3",
+          "exampleFrench": "Les cartons sont dans le salon.",
+          "exampleEnglish": "The boxes are in the living room."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v09",
+          "french": "meuble",
+          "english": "piece of furniture",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v09.mp3",
+          "exampleFrench": "Chaque meuble a sa place.",
+          "exampleEnglish": "Each piece of furniture has its place."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v10",
+          "french": "travaux",
+          "english": "works",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v10.mp3",
+          "exampleFrench": "Les travaux finissent bientôt.",
+          "exampleEnglish": "The works are finishing soon."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v11",
+          "french": "rénover",
+          "english": "to renovate",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v11.mp3",
+          "exampleFrench": "Nous voulons rénover la cuisine.",
+          "exampleEnglish": "We want to renovate the kitchen."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v12",
+          "french": "installation",
+          "english": "installation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v12.mp3",
+          "exampleFrench": "L'installation du chauffage est prévue.",
+          "exampleEnglish": "The heating installation is planned."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v13",
+          "french": "adresse",
+          "english": "address",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v13.mp3",
+          "exampleFrench": "Envoyez votre adresse à la mairie.",
+          "exampleEnglish": "Send your address to the town hall."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v14",
+          "french": "voisinage",
+          "english": "neighbours",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v14.mp3",
+          "exampleFrench": "Notre voisinage nous aide.",
+          "exampleEnglish": "Our neighbours help us."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v15",
+          "french": "quartier",
+          "english": "area",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v15.mp3",
+          "exampleFrench": "Chaque quartier a ses habitudes.",
+          "exampleEnglish": "Each area has its habits."
+        },
+        {
+          "id": "b1-u2-l6-vocab-v16",
+          "french": "habiter",
+          "english": "to live",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u2-l6-vocab-v16.mp3",
+          "exampleFrench": "J'habite ici depuis un an.",
+          "exampleEnglish": "I have lived here for a year."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u2-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate housing vocabulary and relative pronouns.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u2-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Dans cette leçon, vous allez travailler : consolidation.",
+              "english": "In this lesson you will work on: Consolidate housing vocabulary and relative pronouns..",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u2-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez les mots et dites ce que vous reconnaissez déjà.",
+              "english": "Look at the words and say what you already recognise.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u2-l6-block-03",
+              "kind": "Explanation",
+              "title": "Relative pronoun review",
+              "french": "L'immeuble qui est neuf a un jardin où les enfants jouent.",
+              "english": "Choose qui for a subject, que for an object and où for a place or time. Check the verb after each pronoun.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l6-block-03.mp3"
+            },
+            {
+              "id": "b1-u2-l6-block-04",
+              "kind": "Explanation",
+              "title": "Housing message",
+              "french": "Je vous écris au sujet d'une fuite qui dure depuis lundi.",
+              "english": "A clear message names the problem, gives the duration and asks for a specific action.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l6-block-04.mp3"
+            },
+            {
+              "id": "b1-u2-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Nous allons déménager en septembre.",
+              "english": "We are going to move house in September.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u2-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le déménagement est fatigant.",
+              "english": "Moving is tiring.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l6-block-06.mp3"
+            },
+            {
+              "id": "b1-u2-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Utilisez « déménager » dans une phrase claire.",
+              "english": "Use “déménager” in a clear sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l6-block-07.mp3"
+            },
+            {
+              "id": "b1-u2-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "À l'oral, faites trois phrases sur ce sujet.",
+              "english": "Orally make three sentences about this topic.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u2-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u2-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u2-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u2-l6-ex-mc-01",
+                "b1-u2-l6-ex-mc-02",
+                "b1-u2-l6-ex-fb-01",
+                "b1-u2-l6-ex-wo-01",
+                "b1-u2-l6-ex-tr-01",
+                "b1-u2-l6-ex-dict-01",
+                "b1-u2-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u2-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Révisez cinq mots et une règle de la leçon.",
+              "english": "Review five words and one rule from the lesson.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u2-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « déménager ».",
+          "french": "Nous allons déménager en septembre.",
+          "options": [
+            "to move house",
+            "move",
+            "lease",
+            "deposit"
+          ],
+          "answer": "to move house",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "« déménager » means to move house.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le déménagement est fatigant.",
+          "options": [
+            "Nous allons déménager en septembre.",
+            "Le déménagement est fatigant.",
+            "Le bail dure trois ans.",
+            "La caution est de deux mois."
+          ],
+          "answer": "Le déménagement est fatigant.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Moving is tiring.",
+          "audioFile": "media/audio/b1-u2-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u2-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the sentence with the correct form.",
+          "french": "Le bail ___ nous signons dure trois ans.",
+          "options": [
+            "que",
+            "qui",
+            "où",
+            "dont"
+          ],
+          "answer": "que",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Que is the object of signons.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to describe the move.",
+          "french": null,
+          "options": null,
+          "answer": "Nous allons déménager en septembre",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Nous",
+            "allons",
+            "déménager",
+            "en",
+            "septembre"
+          ],
+          "explanation": "Aller + infinitive gives the near future.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La caution est de deux mois.",
+          "options": null,
+          "answer": "The deposit is two months' rent.",
+          "acceptableAnswers": [
+            "The deposit is two months' rent",
+            "The deposit is two months"
+          ],
+          "tokens": null,
+          "explanation": "La caution is the deposit.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u2-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Nous allons déménager en septembre et le bail dure trois ans.",
+          "acceptableAnswers": [
+            "Nous allons déménager en septembre et le bail dure trois ans"
+          ],
+          "tokens": null,
+          "explanation": "Nous allons déménager en septembre et le bail dure trois ans.",
+          "audioFile": "media/audio/b1-u2-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u2-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write five sentences about consolidation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Nous allons déménager en septembre.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the lesson vocabulary and grammar.",
+          "audioFile": null,
+          "checklist": [
+            "I used at least five new words.",
+            "I checked articles and agreement.",
+            "I read the text aloud once."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u2-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Nous allons déménager en septembre.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u2-l6-block-05"
+        },
+        {
+          "id": "b1-u2-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "À l'oral, faites trois phrases sur ce sujet.",
+          "englishGuidance": "Orally make three sentences about this topic.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "b1-u2-can-01",
+      "level": "B1",
+      "mode": "Reception",
+      "skills": [
+        "Listening",
+        "Meaning"
+      ],
+      "text": "Understand the key details of a housing advert.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u2-can-02",
+      "level": "B1",
+      "mode": "Reception",
+      "skills": [
+        "Recognition",
+        "Meaning"
+      ],
+      "text": "Understand a neighbourhood guide and a complaint message.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u2-can-03",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe a home and its rooms in clear connected sentences.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u2-can-04",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Report a housing problem politely and ask for action.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u2-can-05",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Compare local services and recommend a neighbourhood.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u2-can-06",
+      "level": "B1",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a housing situation or neighbourhood to another person.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "b1-u2-edge-01",
+      "fromId": "b1-u2-l1",
+      "toId": "b1-u2-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u2-edge-02",
+      "fromId": "b1-u2-l2",
+      "toId": "b1-u2-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u2-edge-03",
+      "fromId": "b1-u2-l3",
+      "toId": "b1-u2-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u2-edge-04",
+      "fromId": "b1-u2-l4",
+      "toId": "b1-u2-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u2-edge-05",
+      "fromId": "b1-u2-l5",
+      "toId": "b1-u2-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u2-edge-06",
+      "fromId": "b1-u2-l6",
+      "toId": "b1-u2-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u2-edge-07",
+      "fromId": "b1-u2-in-01-check-01",
+      "toId": "b1-u2-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u2-edge-08",
+      "fromId": "b1-u2-in-02-check-01",
+      "toId": "b1-u2-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u2-edge-09",
+      "fromId": "b1-u2-in-03-check-01",
+      "toId": "b1-u2-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u2-edge-10",
+      "fromId": "b1-u2-in-04-check-01",
+      "toId": "b1-u2-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u2-edge-11",
+      "fromId": "b1-u2-in-05-check-01",
+      "toId": "b1-u2-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u2-edge-12",
+      "fromId": "b1-u2-in-06-check-01",
+      "toId": "b1-u2-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u2-edge-13",
+      "fromId": "b1-u2-task-01",
+      "toId": "b1-u2-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u2-edge-14",
+      "fromId": "b1-u2-l2-ex-fb-01",
+      "toId": "b1-u2-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "b1-u2-edge-15",
+      "fromId": "b1-u2-l2-ex-writ-01",
+      "toId": "b1-u2-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u2-edge-16",
+      "fromId": "b1-u2-l4-ex-writ-01",
+      "toId": "b1-u2-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u2-edge-17",
+      "fromId": "b1-u2-l5-ex-writ-01",
+      "toId": "b1-u2-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u2-edge-18",
+      "fromId": "b1-u2-l6-ex-writ-01",
+      "toId": "b1-u2-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "b1-u2-in-01",
+      "lessonId": "b1-u2-l1",
+      "title": "Housing advert",
+      "mode": "Reading",
+      "french": "Studio meublé, 28 m², troisième étage avec ascenseur. Loyer 750 €, charges comprises. Disponible en juillet. Proche du métro et des commerces.",
+      "english": "Furnished studio, 28 m², third floor with lift. Rent €750, charges included. Available in July. Near the metro and shops.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u2-l1-vocab-v01",
+        "b1-u2-l1-vocab-v02",
+        "b1-u2-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u2-l1-grammar-01",
+        "b1-u2-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u2-can-01"
+      ],
+      "checks": [
+        {
+          "id": "b1-u2-in-01-check-01",
+          "prompt": "What is included in the rent?",
+          "options": [
+            "Charges",
+            "Furniture only",
+            "Parking",
+            "Breakfast"
+          ],
+          "answer": "Charges",
+          "explanation": "The advert says charges comprises.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u2-in-01-check-02",
+          "prompt": "When is the studio available?",
+          "options": [
+            "July",
+            "January",
+            "September",
+            "Immediately"
+          ],
+          "answer": "July",
+          "explanation": "The advert says disponible en juillet.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the advert to a friend in two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u2-in-02",
+      "lessonId": "b1-u2-l2",
+      "title": "Flat description",
+      "mode": "Reading",
+      "french": "Notre appartement a un salon lumineux, deux chambres calmes et une cuisine équipée. La salle de bains est moderne. Le balcon donne sur une cour ombragée.",
+      "english": "Our flat has a bright living room, two quiet bedrooms and an equipped kitchen. The bathroom is modern. The balcony overlooks a shaded courtyard.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u2-l2-vocab-v01",
+        "b1-u2-l2-vocab-v02",
+        "b1-u2-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u2-l2-grammar-01",
+        "b1-u2-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u2-can-02"
+      ],
+      "checks": [
+        {
+          "id": "b1-u2-in-02-check-01",
+          "prompt": "How many bedrooms are there?",
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "None"
+          ],
+          "answer": "Two",
+          "explanation": "The text says deux chambres.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u2-in-02-check-02",
+          "prompt": "What does the balcony overlook?",
+          "options": [
+            "A courtyard",
+            "The sea",
+            "A station",
+            "A school"
+          ],
+          "answer": "A courtyard",
+          "explanation": "The text says une cour ombragée.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Describe your ideal flat in three sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u2-in-03",
+      "lessonId": "b1-u2-l3",
+      "title": "Neighbourhood note",
+      "mode": "Reading",
+      "french": "La rue où j'habite est étroite. Le voisin qui habite en face est retraité. Le jardin que nous partageons est grand. La cour où les enfants jouent est ombragée.",
+      "english": "The street where I live is narrow. The neighbour who lives opposite is retired. The garden that we share is large. The courtyard where the children play is shaded.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u2-l3-vocab-v01",
+        "b1-u2-l3-vocab-v02",
+        "b1-u2-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u2-l3-grammar-01",
+        "b1-u2-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u2-can-03"
+      ],
+      "checks": [
+        {
+          "id": "b1-u2-in-03-check-01",
+          "prompt": "Who is retired?",
+          "options": [
+            "The neighbour opposite",
+            "The children",
+            "The landlord",
+            "The writer"
+          ],
+          "answer": "The neighbour opposite",
+          "explanation": "The neighbour qui habite en face is retired.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u2-in-03-check-02",
+          "prompt": "What is shared?",
+          "options": [
+            "A garden",
+            "A car",
+            "A kitchen",
+            "A balcony"
+          ],
+          "answer": "A garden",
+          "explanation": "The text says le jardin que nous partageons.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Describe your street with two relative clauses.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u2-in-04",
+      "lessonId": "b1-u2-l4",
+      "title": "Problem message",
+      "mode": "Reading",
+      "french": "Bonjour, je vous écris au sujet d'une fuite au plafond. Elle dure depuis lundi et les dégâts augmentent. Le radiateur ne marche plus. Pourriez-vous envoyer quelqu'un cette semaine ? Je vous remercie.",
+      "english": "Hello, I am writing about a leak in the ceiling. It has lasted since Monday and the damage is increasing. The radiator no longer works. Could you send someone this week? Thank you.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u2-l4-vocab-v01",
+        "b1-u2-l4-vocab-v02",
+        "b1-u2-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u2-l4-grammar-01",
+        "b1-u2-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u2-can-04"
+      ],
+      "checks": [
+        {
+          "id": "b1-u2-in-04-check-01",
+          "prompt": "What are the two problems?",
+          "options": [
+            "A leak and a broken radiator",
+            "A noisy neighbour and a leak",
+            "A lost key and a leak",
+            "A broken window and a leak"
+          ],
+          "answer": "A leak and a broken radiator",
+          "explanation": "The message mentions the leak and the radiator.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u2-in-04-check-02",
+          "prompt": "What does the writer ask for?",
+          "options": [
+            "Someone to come this week",
+            "A new flat",
+            "A lower rent",
+            "A longer lease"
+          ],
+          "answer": "Someone to come this week",
+          "explanation": "The writer asks for someone this week.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise the complaint in one sentence.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u2-in-05",
+      "lessonId": "b1-u2-l5",
+      "title": "Neighbourhood guide",
+      "mode": "Reading",
+      "french": "Notre quartier est agréable et bien desservi. Le marché a lieu le samedi matin et les commerçants sont accueillants. La bibliothèque est gratuite, la piscine ouvre à dix heures et le parc est adapté aux familles. Les transports sont fréquents : le bus passe toutes les dix minutes et la station de métro est proche. La piste cyclable longe la rivière. Le soir, le quartier est plus bruyant, mais la sécurité s'améliore.",
+      "english": "Our neighbourhood is pleasant and well served. The market takes place on Saturday morning and the shopkeepers are welcoming. The library is free, the swimming pool opens at ten and the park is suitable for families. Public transport is frequent: the bus comes every ten minutes and the metro station is near. The cycle path runs along the river. In the evening, the neighbourhood is noisier, but safety is improving.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u2-l5-vocab-v01",
+        "b1-u2-l5-vocab-v02",
+        "b1-u2-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u2-l5-grammar-01",
+        "b1-u2-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u2-can-05"
+      ],
+      "checks": [
+        {
+          "id": "b1-u2-in-05-check-01",
+          "prompt": "When is the market?",
+          "options": [
+            "Saturday morning",
+            "Sunday evening",
+            "Friday afternoon",
+            "Every day"
+          ],
+          "answer": "Saturday morning",
+          "explanation": "The guide says le samedi matin.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u2-in-05-check-02",
+          "prompt": "Which place is free?",
+          "options": [
+            "The library",
+            "The swimming pool",
+            "The market",
+            "The metro"
+          ],
+          "answer": "The library",
+          "explanation": "The guide says la bibliothèque est gratuite.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u2-in-05-check-03",
+          "prompt": "What is the evening problem?",
+          "options": [
+            "Noise",
+            "Flooding",
+            "Snow",
+            "Roadworks"
+          ],
+          "answer": "Noise",
+          "explanation": "The guide says plus bruyant.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Recommend the neighbourhood to a new colleague.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u2-in-06",
+      "lessonId": "b1-u2-l6",
+      "title": "Moving note",
+      "mode": "Reading",
+      "french": "Nous emménageons samedi. Les cartons sont dans le salon et chaque meuble a sa place. Le voisinage est calme. La caution est de deux mois et l'état des lieux est prévu lundi.",
+      "english": "We are moving in on Saturday. The boxes are in the living room and each piece of furniture has its place. The neighbourhood is quiet. The deposit is two months' rent and the inventory is planned for Monday.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u2-l6-vocab-v01",
+        "b1-u2-l6-vocab-v02",
+        "b1-u2-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u2-l6-grammar-01",
+        "b1-u2-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u2-can-06"
+      ],
+      "checks": [
+        {
+          "id": "b1-u2-in-06-check-01",
+          "prompt": "When are they moving in?",
+          "options": [
+            "Saturday",
+            "Monday",
+            "September",
+            "Friday"
+          ],
+          "answer": "Saturday",
+          "explanation": "The note says nous emménageons samedi.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u2-in-06-check-02",
+          "prompt": "When is the inventory?",
+          "options": [
+            "Monday",
+            "Saturday",
+            "September",
+            "Friday"
+          ],
+          "answer": "Monday",
+          "explanation": "The note says l'état des lieux est prévu lundi.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the moving plan to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "b1-u2-task-01",
+      "lessonId": "b1-u2-l6",
+      "title": "Complaint email and neighbourhood recommendation",
+      "scenarioEnglish": "You have a problem in your flat and you also want to recommend your neighbourhood to a friend.",
+      "inputIds": [
+        "b1-u2-in-04",
+        "b1-u2-in-05"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez un courriel poli au propriétaire pour signaler un problème, puis recommandez votre quartier à un ami en trois phrases.",
+      "modelText": "Bonjour, je voudrais signaler une fuite au plafond qui dure depuis lundi. Pourriez-vous envoyer un plombier cette semaine ? Je vous remercie. Mon quartier est agréable : le marché est animé, la bibliothèque est gratuite et le parc est adapté aux familles.",
+      "rubric": [
+        {
+          "id": "b1-u2-task-01-rub-01",
+          "text": "The email names the problem and its duration.",
+          "guidance": "Look for the problem and depuis."
+        },
+        {
+          "id": "b1-u2-task-01-rub-02",
+          "text": "The request is polite and specific.",
+          "guidance": "Look for pourriez-vous and a clear action."
+        },
+        {
+          "id": "b1-u2-task-01-rub-03",
+          "text": "The recommendation gives at least two local services.",
+          "guidance": "Check the neighbourhood details."
+        },
+        {
+          "id": "b1-u2-task-01-rub-04",
+          "text": "Relative pronouns and articles are checked.",
+          "guidance": "Read aloud and check qui, que, où."
+        }
+      ],
+      "canDoIds": [
+        "b1-u2-can-06"
+      ],
+      "reflectionPrompt": "Which part was harder: the complaint or the recommendation?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "b1-u2-spiral-01",
+      "fromLessonId": "b1-u2-l1",
+      "toLessonId": "a2-u3-l1",
+      "itemIds": [
+        "a2-u3-l1-ex-mc-01"
+      ],
+      "note": "Recycle shopping vocabulary for furnishing a home."
+    },
+    {
+      "id": "b1-u2-spiral-02",
+      "fromLessonId": "b1-u2-l4",
+      "toLessonId": "a2-u4-l3",
+      "itemIds": [
+        "a2-u4-l3-ex-mc-01"
+      ],
+      "note": "Recycle appointment language for reporting a problem."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "b1-u2-cumcheck-01",
+    "title": "Housing cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "b1-u2-l1-ex-mc-01",
+      "b1-u2-l1-ex-mc-02",
+      "b1-u2-l1-ex-fb-01",
+      "b1-u2-l1-ex-wo-01",
+      "b1-u2-l1-ex-tr-01",
+      "b1-u2-l1-ex-dict-01",
+      "b1-u2-l2-ex-mc-01",
+      "b1-u2-l2-ex-mc-02",
+      "b1-u2-l2-ex-fb-01",
+      "b1-u2-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "b1-u2-can-01",
+      "b1-u2-can-02",
+      "b1-u2-can-03",
+      "b1-u2-can-04",
+      "b1-u2-can-05",
+      "b1-u2-can-06"
+    ]
+  }
+}

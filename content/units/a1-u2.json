@@ -1,0 +1,3691 @@
+{
+  "id": "a1-u2",
+  "title": "Family and people",
+  "description": "Meet family members, introduce people and describe a family photo with simple present-tense French.",
+  "canDo": [
+    "Understand a short spoken introduction to a family.",
+    "Introduce a family member with voici and a possessive adjective.",
+    "Use possessive adjectives to talk about family and home.",
+    "Ask and answer simple questions about people.",
+    "Understand a short family portrait with position words.",
+    "Write five connected sentences introducing your family."
+  ],
+  "lessons": [
+    {
+      "id": "a1-u2-l1",
+      "unitId": "a1-u2",
+      "title": "Meet my family",
+      "topic": "Family members",
+      "summary": "Name the people in a family and use être and avoir.",
+      "objectives": [
+        "Name six family members.",
+        "Use je suis, tu es, il/elle est.",
+        "Use j'ai, tu as, il/elle a."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u2-l1-grammar-01",
+          "title": "Le verbe être",
+          "explanation": "Être means 'to be'. The singular forms are je suis, tu es, il/elle est. Use them to say who someone is.",
+          "examples": [
+            "Je suis Léa.",
+            "Tu es mon frère.",
+            "Elle est ma sœur."
+          ]
+        },
+        {
+          "id": "a1-u2-l1-grammar-02",
+          "title": "Le verbe avoir",
+          "explanation": "Avoir means 'to have'. The singular forms are j'ai, tu as, il/elle a. French also uses avoir for age: j'ai dix ans.",
+          "examples": [
+            "J'ai un frère.",
+            "Tu as une sœur.",
+            "Il a deux cousins."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u2-l1-vocab-v01",
+          "french": "famille",
+          "english": "family",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v01.mp3",
+          "exampleFrench": "Ma famille est petite.",
+          "exampleEnglish": "My family is small."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v02",
+          "french": "mère",
+          "english": "mother",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v02.mp3",
+          "exampleFrench": "Ma mère s'appelle Anne.",
+          "exampleEnglish": "My mother is called Anne."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v03",
+          "french": "père",
+          "english": "father",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v03.mp3",
+          "exampleFrench": "Mon père travaille à la maison.",
+          "exampleEnglish": "My father works at home."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v04",
+          "french": "parents",
+          "english": "parents",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v04.mp3",
+          "exampleFrench": "Mes parents habitent à Lyon.",
+          "exampleEnglish": "My parents live in Lyon."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v05",
+          "french": "frère",
+          "english": "brother",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v05.mp3",
+          "exampleFrench": "J'ai un frère.",
+          "exampleEnglish": "I have a brother."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v06",
+          "french": "sœur",
+          "english": "sister",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v06.mp3",
+          "exampleFrench": "Ma sœur a dix ans.",
+          "exampleEnglish": "My sister is ten."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v07",
+          "french": "fils",
+          "english": "son",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v07.mp3",
+          "exampleFrench": "Leur fils est petit.",
+          "exampleEnglish": "Their son is small."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v08",
+          "french": "fille",
+          "english": "daughter",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v08.mp3",
+          "exampleFrench": "Leur fille est grande.",
+          "exampleEnglish": "Their daughter is tall."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v09",
+          "french": "enfant",
+          "english": "child",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v09.mp3",
+          "exampleFrench": "L'enfant joue dans le jardin.",
+          "exampleEnglish": "The child is playing in the garden."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v10",
+          "french": "grands-parents",
+          "english": "grandparents",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v10.mp3",
+          "exampleFrench": "Mes grands-parents habitent à la campagne.",
+          "exampleEnglish": "My grandparents live in the countryside."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v11",
+          "french": "grand-mère",
+          "english": "grandmother",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v11.mp3",
+          "exampleFrench": "Ma grand-mère fait un gâteau.",
+          "exampleEnglish": "My grandmother is making a cake."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v12",
+          "french": "grand-père",
+          "english": "grandfather",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v12.mp3",
+          "exampleFrench": "Mon grand-père lit le journal.",
+          "exampleEnglish": "My grandfather is reading the newspaper."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v13",
+          "french": "oncle",
+          "english": "uncle",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v13.mp3",
+          "exampleFrench": "Mon oncle est médecin.",
+          "exampleEnglish": "My uncle is a doctor."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v14",
+          "french": "tante",
+          "english": "aunt",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v14.mp3",
+          "exampleFrench": "Ma tante habite à Paris.",
+          "exampleEnglish": "My aunt lives in Paris."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v15",
+          "french": "cousin",
+          "english": "cousin (male)",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v15.mp3",
+          "exampleFrench": "Mon cousin a mon âge.",
+          "exampleEnglish": "My cousin is my age."
+        },
+        {
+          "id": "a1-u2-l1-vocab-v16",
+          "french": "cousine",
+          "english": "cousin (female)",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l1-vocab-v16.mp3",
+          "exampleFrench": "Ma cousine est étudiante.",
+          "exampleEnglish": "My cousin is a student."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u2-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet the family topic and notice two key verbs.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u2-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : la famille, être et avoir.",
+              "english": "Meet family words and two essential verbs.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u2-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Bonjour ! Voici ma famille.",
+              "english": "Hello! This is my family.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u2-l1-block-03",
+              "kind": "Explanation",
+              "title": "Le verbe être",
+              "french": "Je suis Léa.",
+              "english": "Être means 'to be'. The singular forms are je suis, tu es, il/elle est. Use them to say who someone is.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l1-block-03.mp3"
+            },
+            {
+              "id": "a1-u2-l1-block-04",
+              "kind": "Explanation",
+              "title": "Le verbe avoir",
+              "french": "J'ai un frère.",
+              "english": "Avoir means 'to have'. The singular forms are j'ai, tu as, il/elle a. French also uses avoir for age: j'ai dix ans.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l1-block-04.mp3"
+            },
+            {
+              "id": "a1-u2-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Voici ma mère. Elle s'appelle Anne. Elle est gentille.",
+              "english": "This is my mother. Her name is Anne. She is kind.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u2-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Bonjour, je m'appelle Paul. J'ai une sœur et un frère.",
+              "english": "Hello, my name is Paul. I have a sister and a brother.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l1-block-06.mp3"
+            },
+            {
+              "id": "a1-u2-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Voici mon père. Il s'appelle Marc. Il est professeur.",
+              "english": "This is my father. His name is Marc. He is a teacher.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l1-block-07.mp3"
+            },
+            {
+              "id": "a1-u2-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez une personne de votre famille en trois phrases.",
+              "english": "Introduce one person in your family in three sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u2-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u2-l1-ex-mc-01",
+                "a1-u2-l1-ex-mc-02",
+                "a1-u2-l1-ex-fb-01",
+                "a1-u2-l1-ex-wo-01",
+                "a1-u2-l1-ex-tr-01",
+                "a1-u2-l1-ex-dict-01",
+                "a1-u2-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u2-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : la famille, être et avoir.",
+              "english": "Today: family words, être and avoir.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u2-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « famille ».",
+          "french": "Ma famille est petite.",
+          "options": [
+            "family",
+            "house",
+            "friend",
+            "photo"
+          ],
+          "answer": "family",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "La famille means family.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Voici ma mère. Elle s'appelle Anne.",
+          "options": [
+            "Voici ma mère. Elle s'appelle Anne.",
+            "Voici mon père. Il s'appelle Marc.",
+            "Voici ma sœur. Elle est jeune.",
+            "Voici mon frère. Il est petit."
+          ],
+          "answer": "Voici ma mère. Elle s'appelle Anne.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear ma mère and the name Anne.",
+          "audioFile": "media/audio/a1-u2-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u2-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of avoir.",
+          "french": "Je ___ un frère.",
+          "options": [
+            "ai",
+            "as",
+            "a",
+            "avons"
+          ],
+          "answer": "ai",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "After je, avoir is ai.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I have a small family'.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai une petite famille",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "une",
+            "petite",
+            "famille"
+          ],
+          "explanation": "J'ai, then une petite famille.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Voici mon père.",
+          "options": null,
+          "answer": "This is my father.",
+          "acceptableAnswers": [
+            "This is my father",
+            "Here is my father"
+          ],
+          "tokens": null,
+          "explanation": "Voici introduces a person.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai un frère et une sœur.",
+          "acceptableAnswers": [
+            "J'ai un frère et une sœur"
+          ],
+          "tokens": null,
+          "explanation": "The speaker has one brother and one sister.",
+          "audioFile": "media/audio/a1-u2-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u2-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences introducing one family member. You will self-assess with the checklist; there is no automatic score. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Voici ma mère. Elle s'appelle Anne. Elle est gentille.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use voici, a possessive and a simple adjective.",
+          "audioFile": null,
+          "checklist": [
+            "I named the person.",
+            "I used être or avoir.",
+            "I added one adjective.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u2-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Voici ma mère. Elle s'appelle Anne. Elle est gentille.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u2-l1-block-05"
+        },
+        {
+          "id": "a1-u2-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez une personne de votre famille en trois phrases.",
+          "englishGuidance": "Introduce one person in your family in three sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u2-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "Hear être and avoir",
+          "french": "Je suis Léa. J'ai une sœur.",
+          "englishGuidance": "Say both sentences and notice the difference between être and avoir.",
+          "checklist": [
+            "Did I hear both verbs?",
+            "Did I say both clearly?",
+            "Did I keep the meaning?"
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l2",
+      "unitId": "a1-u2",
+      "title": "This is my sister",
+      "topic": "Introducing people",
+      "summary": "Introduce family members with voici and mon, ma, mes.",
+      "objectives": [
+        "Introduce people with voici.",
+        "Choose mon, ma or mes.",
+        "Use ton, ta, tes in questions."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u2-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u2-l2-grammar-01",
+          "title": "Mon, ma, mes",
+          "explanation": "French possessives agree with the noun. Use mon before a masculine noun, ma before a feminine noun, and mes before a plural noun.",
+          "examples": [
+            "Voici mon frère.",
+            "Voici ma sœur.",
+            "Voici mes parents."
+          ]
+        },
+        {
+          "id": "a1-u2-l2-grammar-02",
+          "title": "Ton, ta, tes",
+          "explanation": "Ton, ta and tes mean 'your' when you speak informally to one person. They follow the same gender and number pattern.",
+          "examples": [
+            "C'est ton cousin ?",
+            "C'est ta sœur ?",
+            "Ce sont tes parents ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u2-l2-vocab-v01",
+          "french": "voici",
+          "english": "here is; this is",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v01.mp3",
+          "exampleFrench": "Voici ma sœur.",
+          "exampleEnglish": "This is my sister."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v02",
+          "french": "mon",
+          "english": "my (masculine)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v02.mp3",
+          "exampleFrench": "Voici mon frère.",
+          "exampleEnglish": "This is my brother."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v03",
+          "french": "ma",
+          "english": "my (feminine)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v03.mp3",
+          "exampleFrench": "Voici ma mère.",
+          "exampleEnglish": "This is my mother."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v04",
+          "french": "mes",
+          "english": "my (plural)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v04.mp3",
+          "exampleFrench": "Voici mes parents.",
+          "exampleEnglish": "These are my parents."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v05",
+          "french": "ton",
+          "english": "your (masculine, informal)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v05.mp3",
+          "exampleFrench": "C'est ton cousin ?",
+          "exampleEnglish": "Is this your cousin?"
+        },
+        {
+          "id": "a1-u2-l2-vocab-v06",
+          "french": "ta",
+          "english": "your (feminine, informal)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v06.mp3",
+          "exampleFrench": "C'est ta sœur ?",
+          "exampleEnglish": "Is this your sister?"
+        },
+        {
+          "id": "a1-u2-l2-vocab-v07",
+          "french": "tes",
+          "english": "your (plural, informal)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v07.mp3",
+          "exampleFrench": "Ce sont tes parents ?",
+          "exampleEnglish": "Are these your parents?"
+        },
+        {
+          "id": "a1-u2-l2-vocab-v08",
+          "french": "son",
+          "english": "his/her (masculine)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v08.mp3",
+          "exampleFrench": "Voici son père.",
+          "exampleEnglish": "This is his father."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v09",
+          "french": "sa",
+          "english": "his/her (feminine)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v09.mp3",
+          "exampleFrench": "Voici sa mère.",
+          "exampleEnglish": "This is her mother."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v10",
+          "french": "ses",
+          "english": "his/her (plural)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v10.mp3",
+          "exampleFrench": "Voici ses enfants.",
+          "exampleEnglish": "These are his children."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v11",
+          "french": "photo",
+          "english": "photo",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v11.mp3",
+          "exampleFrench": "C'est une photo de famille.",
+          "exampleEnglish": "It is a family photo."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v12",
+          "french": "jeune",
+          "english": "young",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v12.mp3",
+          "exampleFrench": "Mon frère est jeune.",
+          "exampleEnglish": "My brother is young."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v13",
+          "french": "âgé",
+          "english": "elderly",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v13.mp3",
+          "exampleFrench": "Mon grand-père est âgé.",
+          "exampleEnglish": "My grandfather is elderly."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v14",
+          "french": "grand",
+          "english": "tall; big",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v14.mp3",
+          "exampleFrench": "Mon cousin est grand.",
+          "exampleEnglish": "My cousin is tall."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v15",
+          "french": "petit",
+          "english": "small; short",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v15.mp3",
+          "exampleFrench": "Ma sœur est petite.",
+          "exampleEnglish": "My sister is short."
+        },
+        {
+          "id": "a1-u2-l2-vocab-v16",
+          "french": "personne",
+          "english": "person",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l2-vocab-v16.mp3",
+          "exampleFrench": "C'est une personne gentille.",
+          "exampleEnglish": "She is a kind person."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u2-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Learn to point at people and choose the right possessive.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u2-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : voici, mon, ma, mes.",
+              "english": "Introduce people with voici and possessive adjectives.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u2-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Voici une photo.",
+              "english": "Here is a photo.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u2-l2-block-03",
+              "kind": "Explanation",
+              "title": "Mon, ma, mes",
+              "french": "Voici mon frère.",
+              "english": "French possessives agree with the noun. Use mon before a masculine noun, ma before a feminine noun, and mes before a plural noun.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l2-block-03.mp3"
+            },
+            {
+              "id": "a1-u2-l2-block-04",
+              "kind": "Explanation",
+              "title": "Ton, ta, tes",
+              "french": "C'est ton cousin ?",
+              "english": "Ton, ta and tes mean 'your' when you speak informally to one person. They follow the same gender and number pattern.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l2-block-04.mp3"
+            },
+            {
+              "id": "a1-u2-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Voici ma sœur. Elle est jeune. Elle est sympathique.",
+              "english": "This is my sister. She is young. She is friendly.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u2-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Voici mon frère et ma sœur. Ils sont étudiants.",
+              "english": "This is my brother and my sister. They are students.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l2-block-06.mp3"
+            },
+            {
+              "id": "a1-u2-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Voici mon cousin. Il est grand. Voici ma cousine. Elle est petite.",
+              "english": "This is my cousin. He is tall. This is my cousin. She is short.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l2-block-07.mp3"
+            },
+            {
+              "id": "a1-u2-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez deux personnes avec voici.",
+              "english": "Introduce two people using voici.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u2-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u2-l2-ex-mc-01",
+                "a1-u2-l2-ex-mc-02",
+                "a1-u2-l2-ex-fb-01",
+                "a1-u2-l2-ex-wo-01",
+                "a1-u2-l2-ex-tr-01",
+                "a1-u2-l2-ex-dict-01",
+                "a1-u2-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u2-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : voici et les possessifs mon, ma, mes.",
+              "english": "Today: voici and the possessives mon, ma, mes.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u2-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « voici ».",
+          "french": "Voici ma sœur.",
+          "options": [
+            "here is",
+            "goodbye",
+            "thank you",
+            "where is"
+          ],
+          "answer": "here is",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Voici presents someone or something.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Voici ma sœur. Elle est jeune.",
+          "options": [
+            "Voici ma sœur. Elle est jeune.",
+            "Voici mon frère. Il est grand.",
+            "Voici ma mère. Elle est occupée.",
+            "Voici mes parents. Ils sont là."
+          ],
+          "answer": "Voici ma sœur. Elle est jeune.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear ma sœur and jeune.",
+          "audioFile": "media/audio/a1-u2-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u2-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct possessive.",
+          "french": "Voici ___ mère.",
+          "options": [
+            "ma",
+            "mon",
+            "mes",
+            "ton"
+          ],
+          "answer": "ma",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Mère is feminine singular, so use ma.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'These are my parents'.",
+          "french": null,
+          "options": null,
+          "answer": "Voici mes parents",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Voici",
+            "mes",
+            "parents"
+          ],
+          "explanation": "Voici comes first, then mes parents.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Voici ma sœur.",
+          "options": null,
+          "answer": "This is my sister.",
+          "acceptableAnswers": [
+            "This is my sister",
+            "Here is my sister"
+          ],
+          "tokens": null,
+          "explanation": "Voici ma sœur introduces a sister.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Voici mon frère et ma sœur.",
+          "acceptableAnswers": [
+            "Voici mon frère et ma sœur"
+          ],
+          "tokens": null,
+          "explanation": "The speaker introduces a brother and a sister.",
+          "audioFile": "media/audio/a1-u2-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u2-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences introducing two people with voici. You will self-assess with the checklist; there is no automatic score. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Voici ma sœur. Elle est jeune. Elle est sympathique.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use voici plus a possessive and a short adjective.",
+          "audioFile": null,
+          "checklist": [
+            "I used voici.",
+            "I chose mon, ma or mes correctly.",
+            "I described each person.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u2-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Voici ma sœur. Elle est jeune. Elle est sympathique.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u2-l2-block-05"
+        },
+        {
+          "id": "a1-u2-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez deux personnes avec voici.",
+          "englishGuidance": "Introduce two people using voici.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u2-l2-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Keep an even rhythm",
+          "french": "Voici ma sœur, voici mon frère, voici mes parents.",
+          "englishGuidance": "Repeat the list with an even rhythm and clear links between words.",
+          "checklist": [
+            "Did I keep the rhythm?",
+            "Did I link the words?",
+            "Did I finish clearly?"
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l3",
+      "unitId": "a1-u2",
+      "title": "My, your, his",
+      "topic": "Possessives and home",
+      "summary": "Talk about homes with notre, votre, leur and son, sa, ses.",
+      "objectives": [
+        "Use son, sa, ses.",
+        "Use notre, nos, votre, vos.",
+        "Describe a home with one adjective."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u2-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u2-l3-grammar-01",
+          "title": "Son, sa, ses",
+          "explanation": "Son, sa and ses mean 'his' or 'her'. The form depends on the noun, not on the owner: son père, sa mère, ses parents.",
+          "examples": [
+            "Voici son père.",
+            "Voici sa mère.",
+            "Voici ses parents."
+          ]
+        },
+        {
+          "id": "a1-u2-l3-grammar-02",
+          "title": "Notre, nos, votre, vos",
+          "explanation": "Notre and votre go with a singular noun; nos and vos go with a plural noun. Votre is also the polite form for one person.",
+          "examples": [
+            "Notre maison est petite.",
+            "Nos voisins sont gentils.",
+            "Votre appartement est grand."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u2-l3-vocab-v01",
+          "french": "notre",
+          "english": "our (singular)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v01.mp3",
+          "exampleFrench": "Notre famille est grande.",
+          "exampleEnglish": "Our family is large."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v02",
+          "french": "nos",
+          "english": "our (plural)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v02.mp3",
+          "exampleFrench": "Nos cousins habitent ici.",
+          "exampleEnglish": "Our cousins live here."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v03",
+          "french": "votre",
+          "english": "your (singular, polite/plural)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v03.mp3",
+          "exampleFrench": "Votre maison est belle.",
+          "exampleEnglish": "Your house is beautiful."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v04",
+          "french": "vos",
+          "english": "your (plural, polite/plural)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v04.mp3",
+          "exampleFrench": "Vos enfants sont à l'école.",
+          "exampleEnglish": "Your children are at school."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v05",
+          "french": "leur",
+          "english": "their (singular)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v05.mp3",
+          "exampleFrench": "Leur appartement est petit.",
+          "exampleEnglish": "Their flat is small."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v06",
+          "french": "leurs",
+          "english": "their (plural)",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v06.mp3",
+          "exampleFrench": "Leurs parents travaillent.",
+          "exampleEnglish": "Their parents work."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v07",
+          "french": "maison",
+          "english": "house",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v07.mp3",
+          "exampleFrench": "La maison a un jardin.",
+          "exampleEnglish": "The house has a garden."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v08",
+          "french": "appartement",
+          "english": "flat; apartment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v08.mp3",
+          "exampleFrench": "Notre appartement est au centre.",
+          "exampleEnglish": "Our flat is in the centre."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v09",
+          "french": "ville",
+          "english": "town; city",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v09.mp3",
+          "exampleFrench": "La ville est calme.",
+          "exampleEnglish": "The town is quiet."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v10",
+          "french": "quartier",
+          "english": "neighbourhood",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v10.mp3",
+          "exampleFrench": "Le quartier est agréable.",
+          "exampleEnglish": "The neighbourhood is pleasant."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v11",
+          "french": "voisin",
+          "english": "neighbour (male)",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v11.mp3",
+          "exampleFrench": "Mon voisin est gentil.",
+          "exampleEnglish": "My neighbour is kind."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v12",
+          "french": "voisine",
+          "english": "neighbour (female)",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v12.mp3",
+          "exampleFrench": "Ma voisine parle français.",
+          "exampleEnglish": "My neighbour speaks French."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v13",
+          "french": "ami",
+          "english": "friend (male)",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v13.mp3",
+          "exampleFrench": "Mon ami s'appelle Paul.",
+          "exampleEnglish": "My friend is called Paul."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v14",
+          "french": "amie",
+          "english": "friend (female)",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v14.mp3",
+          "exampleFrench": "Mon amie habite à Nice.",
+          "exampleEnglish": "My friend lives in Nice."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v15",
+          "french": "groupe",
+          "english": "group",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v15.mp3",
+          "exampleFrench": "Le groupe est petit.",
+          "exampleEnglish": "The group is small."
+        },
+        {
+          "id": "a1-u2-l3-vocab-v16",
+          "french": "chez",
+          "english": "at someone's home",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l3-vocab-v16.mp3",
+          "exampleFrench": "Chez nous, on parle français.",
+          "exampleEnglish": "At our home, we speak French."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u2-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Connect possessive forms to a home and neighbourhood.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u2-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : son, sa, ses et notre, votre, leur.",
+              "english": "Talk about homes and choose possessive forms.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u2-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Notre famille habite ici.",
+              "english": "Our family lives here.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u2-l3-block-03",
+              "kind": "Explanation",
+              "title": "Son, sa, ses",
+              "french": "Voici son père.",
+              "english": "Son, sa and ses mean 'his' or 'her'. The form depends on the noun, not on the owner: son père, sa mère, ses parents.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l3-block-03.mp3"
+            },
+            {
+              "id": "a1-u2-l3-block-04",
+              "kind": "Explanation",
+              "title": "Notre, nos, votre, vos",
+              "french": "Notre maison est petite.",
+              "english": "Notre and votre go with a singular noun; nos and vos go with a plural noun. Votre is also the polite form for one person.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l3-block-04.mp3"
+            },
+            {
+              "id": "a1-u2-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Nous habitons dans une petite ville. Notre appartement est au centre.",
+              "english": "We live in a small town. Our flat is in the centre.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u2-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Leur maison est à côté de notre jardin.",
+              "english": "Their house is next to our garden.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l3-block-06.mp3"
+            },
+            {
+              "id": "a1-u2-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Nos cousins habitent à Paris. Leur appartement est petit.",
+              "english": "Our cousins live in Paris. Their flat is small.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l3-block-07.mp3"
+            },
+            {
+              "id": "a1-u2-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez votre maison et votre quartier.",
+              "english": "Describe your home and neighbourhood.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u2-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u2-l3-ex-mc-01",
+                "a1-u2-l3-ex-mc-02",
+                "a1-u2-l3-ex-fb-01",
+                "a1-u2-l3-ex-wo-01",
+                "a1-u2-l3-ex-tr-01",
+                "a1-u2-l3-ex-dict-01",
+                "a1-u2-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u2-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les possessifs et la maison.",
+              "english": "Today: possessive forms and home words.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u2-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « notre ».",
+          "french": "Notre famille est grande.",
+          "options": [
+            "our",
+            "their",
+            "your",
+            "my"
+          ],
+          "answer": "our",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Notre means our before a singular noun.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Leur maison est à côté de notre jardin.",
+          "options": [
+            "Leur maison est à côté de notre jardin.",
+            "Notre maison est à côté de leur jardin.",
+            "Votre maison est petite.",
+            "Nos cousins habitent ici."
+          ],
+          "answer": "Leur maison est à côté de notre jardin.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear leur maison and notre jardin.",
+          "audioFile": "media/audio/a1-u2-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u2-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct possessive.",
+          "french": "___ maison est petite.",
+          "options": [
+            "Notre",
+            "Nos",
+            "Votre",
+            "Leurs"
+          ],
+          "answer": "Notre",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Maison is singular, so use notre.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'Our cousins live in Paris'.",
+          "french": null,
+          "options": null,
+          "answer": "Nos cousins habitent à Paris",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Nos",
+            "cousins",
+            "habitent",
+            "à",
+            "Paris"
+          ],
+          "explanation": "Nos cousins, then habitent à Paris.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Leur appartement est petit.",
+          "options": null,
+          "answer": "Their flat is small.",
+          "acceptableAnswers": [
+            "Their flat is small",
+            "Their apartment is small"
+          ],
+          "tokens": null,
+          "explanation": "Leur appartement means their flat.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Notre famille habite dans une petite ville.",
+          "acceptableAnswers": [
+            "Notre famille habite dans une petite ville"
+          ],
+          "tokens": null,
+          "explanation": "The family lives in a small town.",
+          "audioFile": "media/audio/a1-u2-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u2-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences about your home and neighbourhood. You will self-assess with the checklist; there is no automatic score. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Nous habitons dans une petite ville. Notre appartement est au centre.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use a possessive with a home noun and a simple adjective.",
+          "audioFile": null,
+          "checklist": [
+            "I used notre, nos, votre or vos.",
+            "I named one home word.",
+            "I added one adjective.",
+            "I checked agreement."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u2-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Nous habitons dans une petite ville. Notre appartement est au centre.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u2-l3-block-05"
+        },
+        {
+          "id": "a1-u2-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez votre maison et votre quartier.",
+          "englishGuidance": "Describe your home and neighbourhood.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l4",
+      "unitId": "a1-u2",
+      "title": "Talking about people",
+      "topic": "Describing family",
+      "summary": "Ask and answer simple questions about people with être, avoir and adjectives.",
+      "objectives": [
+        "Use leur and leurs.",
+        "Agree adjectives in gender and number.",
+        "Ask who a person is."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u2-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u2-l4-grammar-01",
+          "title": "Leur et leurs",
+          "explanation": "Leur goes with a singular noun and leurs with a plural noun. They mean 'their'.",
+          "examples": [
+            "Leur fils est étudiant.",
+            "Leurs enfants sont petits."
+          ]
+        },
+        {
+          "id": "a1-u2-l4-grammar-02",
+          "title": "L'accord des adjectifs",
+          "explanation": "Most adjectives add -e for feminine and -s for plural: grand, grande, grands, grandes. Some adjectives already end in -e, like calme.",
+          "examples": [
+            "Mon frère est grand.",
+            "Ma sœur est grande.",
+            "Mes cousins sont grands."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u2-l4-vocab-v01",
+          "french": "être",
+          "english": "to be",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v01.mp3",
+          "exampleFrench": "Je suis heureux.",
+          "exampleEnglish": "I am happy."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v02",
+          "french": "avoir",
+          "english": "to have",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v02.mp3",
+          "exampleFrench": "J'ai deux frères.",
+          "exampleEnglish": "I have two brothers."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v03",
+          "french": "habiter",
+          "english": "to live",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v03.mp3",
+          "exampleFrench": "Nous habitons à Bordeaux.",
+          "exampleEnglish": "We live in Bordeaux."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v04",
+          "french": "travailler",
+          "english": "to work",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v04.mp3",
+          "exampleFrench": "Mon père travaille ici.",
+          "exampleEnglish": "My father works here."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v05",
+          "french": "aimer",
+          "english": "to like; to love",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v05.mp3",
+          "exampleFrench": "J'aime ma famille.",
+          "exampleEnglish": "I love my family."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v06",
+          "french": "parler",
+          "english": "to speak",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v06.mp3",
+          "exampleFrench": "Ma sœur parle anglais.",
+          "exampleEnglish": "My sister speaks English."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v07",
+          "french": "s'appeler",
+          "english": "to be called",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v07.mp3",
+          "exampleFrench": "Je m'appelle Léa.",
+          "exampleEnglish": "My name is Léa."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v08",
+          "french": "âge",
+          "english": "age",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v08.mp3",
+          "exampleFrench": "Quel âge a-t-il ?",
+          "exampleEnglish": "How old is he?"
+        },
+        {
+          "id": "a1-u2-l4-vocab-v09",
+          "french": "marié",
+          "english": "married",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v09.mp3",
+          "exampleFrench": "Mon oncle est marié.",
+          "exampleEnglish": "My uncle is married."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v10",
+          "french": "célibataire",
+          "english": "single",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v10.mp3",
+          "exampleFrench": "Ma tante est célibataire.",
+          "exampleEnglish": "My aunt is single."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v11",
+          "french": "heureux",
+          "english": "happy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v11.mp3",
+          "exampleFrench": "Ils sont heureux.",
+          "exampleEnglish": "They are happy."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v12",
+          "french": "fatigué",
+          "english": "tired",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v12.mp3",
+          "exampleFrench": "Mon père est fatigué.",
+          "exampleEnglish": "My father is tired."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v13",
+          "french": "occupé",
+          "english": "busy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v13.mp3",
+          "exampleFrench": "Ma mère est occupée.",
+          "exampleEnglish": "My mother is busy."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v14",
+          "french": "gentil",
+          "english": "kind",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v14.mp3",
+          "exampleFrench": "Mon cousin est gentil.",
+          "exampleEnglish": "My cousin is kind."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v15",
+          "french": "intelligent",
+          "english": "intelligent",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v15.mp3",
+          "exampleFrench": "Ma sœur est intelligente.",
+          "exampleEnglish": "My sister is intelligent."
+        },
+        {
+          "id": "a1-u2-l4-vocab-v16",
+          "french": "calme",
+          "english": "calm",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l4-vocab-v16.mp3",
+          "exampleFrench": "Mon grand-père est calme.",
+          "exampleEnglish": "My grandfather is calm."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u2-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Ask who someone is and describe them simply.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u2-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : décrire une personne.",
+              "english": "Describe and ask about people.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u2-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qui est cette personne ?",
+              "english": "Who is this person?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u2-l4-block-03",
+              "kind": "Explanation",
+              "title": "Leur et leurs",
+              "french": "Leur fils est étudiant.",
+              "english": "Leur goes with a singular noun and leurs with a plural noun. They mean 'their'.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l4-block-03.mp3"
+            },
+            {
+              "id": "a1-u2-l4-block-04",
+              "kind": "Explanation",
+              "title": "L'accord des adjectifs",
+              "french": "Mon frère est grand.",
+              "english": "Most adjectives add -e for feminine and -s for plural: grand, grande, grands, grandes. Some adjectives already end in -e, like calme.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l4-block-04.mp3"
+            },
+            {
+              "id": "a1-u2-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Mon oncle est marié. Il est gentil et calme.",
+              "english": "My uncle is married. He is kind and calm.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u2-l4-block-06",
+              "kind": "Dialogue",
+              "title": "Who is this person?",
+              "french": "— Qui est cette personne ? — C'est mon oncle. — Il est marié ? — Oui, il est marié.",
+              "english": "— Who is this person? — This is my uncle. — Is he married? — Yes, he is married.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l4-block-06.mp3"
+            },
+            {
+              "id": "a1-u2-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Ma tante est célibataire. Elle est heureuse.",
+              "english": "My aunt is single. She is happy.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l4-block-07.mp3"
+            },
+            {
+              "id": "a1-u2-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Mon père est fatigué. Ma mère est occupée.",
+              "english": "My father is tired. My mother is busy.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l4-block-08.mp3"
+            },
+            {
+              "id": "a1-u2-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Parlez de deux personnes de votre famille.",
+              "english": "Talk about two people in your family.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u2-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u2-l4-ex-mc-01",
+                "a1-u2-l4-ex-mc-02",
+                "a1-u2-l4-ex-fb-01",
+                "a1-u2-l4-ex-wo-01",
+                "a1-u2-l4-ex-tr-01",
+                "a1-u2-l4-ex-dict-01",
+                "a1-u2-l4-ex-dialogue-01",
+                "a1-u2-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u2-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : décrire des personnes.",
+              "english": "Today: describing people.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u2-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « marié ».",
+          "french": "Mon oncle est marié.",
+          "options": [
+            "married",
+            "single",
+            "tired",
+            "kind"
+          ],
+          "answer": "married",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Marié means married.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Mon oncle est marié et il est gentil.",
+          "options": [
+            "Mon oncle est marié et il est gentil.",
+            "Ma tante est célibataire.",
+            "Mon père est fatigué.",
+            "Ma sœur est occupée."
+          ],
+          "answer": "Mon oncle est marié et il est gentil.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear mon oncle, marié and gentil.",
+          "audioFile": "media/audio/a1-u2-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u2-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of être.",
+          "french": "Ma sœur ___ grande.",
+          "options": [
+            "est",
+            "es",
+            "suis",
+            "sont"
+          ],
+          "answer": "est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Ma sœur is third person singular: elle est.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'My father is tired'.",
+          "french": null,
+          "options": null,
+          "answer": "Mon père est fatigué",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Mon",
+            "père",
+            "est",
+            "fatigué"
+          ],
+          "explanation": "Mon père, then est fatigué.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Ma tante est célibataire.",
+          "options": null,
+          "answer": "My aunt is single.",
+          "acceptableAnswers": [
+            "My aunt is single",
+            "My aunt is unmarried"
+          ],
+          "tokens": null,
+          "explanation": "Célibataire means single.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Mon oncle est marié.",
+          "acceptableAnswers": [
+            "Mon oncle est marié"
+          ],
+          "tokens": null,
+          "explanation": "The speaker says their uncle is married.",
+          "audioFile": "media/audio/a1-u2-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u2-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the word that completes the dialogue.",
+          "french": "— Qui est cette personne ? — C'est mon ___. — Il est marié ? — Oui, il est marié.",
+          "options": [
+            "oncle",
+            "tante",
+            "père",
+            "frère"
+          ],
+          "answer": "oncle",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In this family conversation, the reply il est marié shows the person is male; mon oncle fits the context.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences describing two family members. You will self-assess with the checklist; there is no automatic score. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Mon oncle est marié. Il est gentil et calme.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use mon/ma plus a person and an adjective.",
+          "audioFile": null,
+          "checklist": [
+            "I named two people.",
+            "I used être.",
+            "I agreed one adjective.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u2-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Mon oncle est marié. Il est gentil et calme.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u2-l4-block-05"
+        },
+        {
+          "id": "a1-u2-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Parlez de deux personnes de votre famille.",
+          "englishGuidance": "Talk about two people in your family.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l5",
+      "unitId": "a1-u2",
+      "title": "A family photo",
+      "topic": "A family portrait",
+      "summary": "Understand a short family portrait with position words.",
+      "objectives": [
+        "Use left, right and middle.",
+        "Understand behind, in front of and next to.",
+        "Read a short family portrait."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u2-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u2-l5-grammar-01",
+          "title": "C'est ou il est",
+          "explanation": "Use c'est before a name or a noun: c'est ma sœur. Use il est or elle est before an adjective or a profession: elle est grande.",
+          "examples": [
+            "C'est ma sœur.",
+            "Elle est grande.",
+            "C'est mon père."
+          ]
+        },
+        {
+          "id": "a1-u2-l5-grammar-02",
+          "title": "Voici et voilà",
+          "explanation": "Voici presents something near you; voilà presents something a little farther away. Both can introduce a person or thing.",
+          "examples": [
+            "Voici la maison.",
+            "Voilà le jardin."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u2-l5-vocab-v01",
+          "french": "gauche",
+          "english": "left",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v01.mp3",
+          "exampleFrench": "Ma mère est à gauche.",
+          "exampleEnglish": "My mother is on the left."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v02",
+          "french": "droite",
+          "english": "right",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v02.mp3",
+          "exampleFrench": "Mon père est à droite.",
+          "exampleEnglish": "My father is on the right."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v03",
+          "french": "milieu",
+          "english": "middle",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v03.mp3",
+          "exampleFrench": "Je suis au milieu.",
+          "exampleEnglish": "I am in the middle."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v04",
+          "french": "à côté de",
+          "english": "next to",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v04.mp3",
+          "exampleFrench": "Mon frère est à côté de moi.",
+          "exampleEnglish": "My brother is next to me."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v05",
+          "french": "derrière",
+          "english": "behind",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v05.mp3",
+          "exampleFrench": "Le chat est derrière la maison.",
+          "exampleEnglish": "The cat is behind the house."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v06",
+          "french": "devant",
+          "english": "in front of",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v06.mp3",
+          "exampleFrench": "La voiture est devant la maison.",
+          "exampleEnglish": "The car is in front of the house."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v07",
+          "french": "avec",
+          "english": "with",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v07.mp3",
+          "exampleFrench": "Je suis avec ma famille.",
+          "exampleEnglish": "I am with my family."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v08",
+          "french": "chien",
+          "english": "dog",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v08.mp3",
+          "exampleFrench": "Le chien est dans le jardin.",
+          "exampleEnglish": "The dog is in the garden."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v09",
+          "french": "chat",
+          "english": "cat",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v09.mp3",
+          "exampleFrench": "Le chat dort.",
+          "exampleEnglish": "The cat is sleeping."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v10",
+          "french": "jardin",
+          "english": "garden",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v10.mp3",
+          "exampleFrench": "Le jardin est petit.",
+          "exampleEnglish": "The garden is small."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v11",
+          "french": "sourire",
+          "english": "smile",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v11.mp3",
+          "exampleFrench": "Ma sœur a un sourire.",
+          "exampleEnglish": "My sister has a smile."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v12",
+          "french": "ensemble",
+          "english": "together",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v12.mp3",
+          "exampleFrench": "Nous sommes ensemble.",
+          "exampleEnglish": "We are together."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v13",
+          "french": "regarder",
+          "english": "to look at",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v13.mp3",
+          "exampleFrench": "Nous regardons la photo.",
+          "exampleEnglish": "We are looking at the photo."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v14",
+          "french": "souvenir",
+          "english": "memory",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v14.mp3",
+          "exampleFrench": "C'est un bon souvenir.",
+          "exampleEnglish": "It is a good memory."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v15",
+          "french": "vieux",
+          "english": "old",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v15.mp3",
+          "exampleFrench": "Mon grand-père est vieux.",
+          "exampleEnglish": "My grandfather is old."
+        },
+        {
+          "id": "a1-u2-l5-vocab-v16",
+          "french": "content",
+          "english": "happy; pleased",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l5-vocab-v16.mp3",
+          "exampleFrench": "Tout le monde est content.",
+          "exampleEnglish": "Everyone is happy."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u2-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Read a short portrait and locate people in it.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u2-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : une photo de famille.",
+              "english": "Understand a family photo description.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u2-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez la photo.",
+              "english": "Look at the photo.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u2-l5-block-03",
+              "kind": "Explanation",
+              "title": "C'est ou il est",
+              "french": "C'est ma sœur.",
+              "english": "Use c'est before a name or a noun: c'est ma sœur. Use il est or elle est before an adjective or a profession: elle est grande.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l5-block-03.mp3"
+            },
+            {
+              "id": "a1-u2-l5-block-04",
+              "kind": "Explanation",
+              "title": "Voici et voilà",
+              "french": "Voici la maison.",
+              "english": "Voici presents something near you; voilà presents something a little farther away. Both can introduce a person or thing.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l5-block-04.mp3"
+            },
+            {
+              "id": "a1-u2-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Sur la photo, ma famille est dans le jardin.",
+              "english": "In the photo, my family is in the garden.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u2-l5-block-06",
+              "kind": "Reading",
+              "title": "The photo",
+              "french": "Voici une photo de ma famille. Nous sommes dans le jardin de mes grands-parents. À gauche, ma mère parle avec ma tante. Mon père est à droite, à côté de mon oncle. Mon frère est au milieu, avec le chien. Ma sœur est devant la maison avec le chat.",
+              "english": "Here is a photo of my family. We are in my grandparents' garden. On the left, my mother is talking with my aunt. My father is on the right, next to my uncle. My brother is in the middle with the dog. My sister is in front of the house with the cat.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l5-block-06.mp3"
+            },
+            {
+              "id": "a1-u2-l5-block-07",
+              "kind": "Reading",
+              "title": "The memory",
+              "french": "Mes grands-parents sont derrière la table. Ils ont un grand sourire. Nous sommes tous ensemble pour un repas de famille. La maison est vieille, mais le jardin est beau. J'aime cette photo : c'est un bon souvenir.",
+              "english": "My grandparents are behind the table. They have a big smile. We are all together for a family meal. The house is old, but the garden is beautiful. I like this photo: it is a good memory.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l5-block-07.mp3"
+            },
+            {
+              "id": "a1-u2-l5-block-08",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le chien est devant la maison. Le chat est derrière.",
+              "english": "The dog is in front of the house. The cat is behind.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l5-block-08.mp3"
+            },
+            {
+              "id": "a1-u2-l5-block-09",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Ma mère est à gauche. Mon père est à droite.",
+              "english": "My mother is on the left. My father is on the right.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l5-block-09.mp3"
+            },
+            {
+              "id": "a1-u2-l5-block-10",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez une photo de famille.",
+              "english": "Describe a family photo.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l5-block-10.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u2-l5-block-11",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u2-l5-ex-mc-01",
+                "a1-u2-l5-ex-mc-02",
+                "a1-u2-l5-ex-fb-01",
+                "a1-u2-l5-ex-dict-01",
+                "a1-u2-l5-ex-read-01",
+                "a1-u2-l5-ex-read-02",
+                "a1-u2-l5-ex-read-03",
+                "a1-u2-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u2-l5-block-12",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : décrire une photo.",
+              "english": "Today: describing a photo.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u2-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « gauche ».",
+          "french": "Ma mère est à gauche.",
+          "options": [
+            "left",
+            "right",
+            "middle",
+            "behind"
+          ],
+          "answer": "left",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "À gauche means on the left.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le chien est devant la maison.",
+          "options": [
+            "Le chien est devant la maison.",
+            "Le chat est derrière la maison.",
+            "Le chien est dans le jardin.",
+            "La maison est vieille."
+          ],
+          "answer": "Le chien est devant la maison.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear devant la maison.",
+          "audioFile": "media/audio/a1-u2-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u2-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct position word.",
+          "french": "Le chat est ___ la maison.",
+          "options": [
+            "derrière",
+            "devant",
+            "avec",
+            "gauche"
+          ],
+          "answer": "derrière",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Derrière means behind.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La maison est vieille.",
+          "acceptableAnswers": [
+            "La maison est vieille"
+          ],
+          "tokens": null,
+          "explanation": "The house is old.",
+          "audioFile": "media/audio/a1-u2-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u2-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Where is the family?",
+          "french": "Voici une photo de ma famille. Nous sommes dans le jardin de mes grands-parents. À gauche, ma mère parle avec ma tante. Mon père est à droite, à côté de mon oncle. Mon frère est au milieu, avec le chien. Ma sœur est devant la maison avec le chat.",
+          "options": [
+            "In the grandparents' garden",
+            "In a school",
+            "In a shop",
+            "In a station"
+          ],
+          "answer": "In the grandparents' garden",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Nous sommes dans le jardin de mes grands-parents.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Who is on the left?",
+          "french": "Voici une photo de ma famille. Nous sommes dans le jardin de mes grands-parents. À gauche, ma mère parle avec ma tante. Mon père est à droite, à côté de mon oncle. Mon frère est au milieu, avec le chien. Ma sœur est devant la maison avec le chat.",
+          "options": [
+            "The mother",
+            "The father",
+            "The brother",
+            "The sister"
+          ],
+          "answer": "The mother",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "À gauche, ma mère parle avec ma tante.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l5-ex-read-03",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "How does the writer feel about the photo?",
+          "french": "Mes grands-parents sont derrière la table. Ils ont un grand sourire. Nous sommes tous ensemble pour un repas de famille. La maison est vieille, mais le jardin est beau. J'aime cette photo : c'est un bon souvenir.",
+          "options": [
+            "It is a good memory",
+            "It is a problem",
+            "It is boring",
+            "It is new"
+          ],
+          "answer": "It is a good memory",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The last line says c'est un bon souvenir.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Describe a family photo in four sentences. You will self-assess with the checklist; there is no automatic score. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Sur la photo, ma famille est dans le jardin.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use à gauche, à droite, devant or derrière.",
+          "audioFile": null,
+          "checklist": [
+            "I said where people are.",
+            "I used a position word.",
+            "I named two people.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u2-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Sur la photo, ma famille est dans le jardin.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u2-l5-block-05"
+        },
+        {
+          "id": "a1-u2-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez une photo de famille.",
+          "englishGuidance": "Describe a family photo.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l6",
+      "unitId": "a1-u2",
+      "title": "Family review",
+      "topic": "Consolidation",
+      "summary": "Review family words, possessives and a five-sentence introduction.",
+      "objectives": [
+        "Review family vocabulary.",
+        "Review possessives and être/avoir.",
+        "Write five connected sentences."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u2-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u2-l6-grammar-01",
+          "title": "Révision des possessifs",
+          "explanation": "Choose the possessive by noun gender and number: mon/ma/mes, ton/ta/tes, son/sa/ses, notre/nos, votre/vos, leur/leurs.",
+          "examples": [
+            "mon frère, ma sœur, mes parents",
+            "notre maison, nos voisins",
+            "leur fils, leurs enfants"
+          ]
+        },
+        {
+          "id": "a1-u2-l6-grammar-02",
+          "title": "Révision de être et avoir",
+          "explanation": "Use être for identity and description; use avoir for possession and age. Learn the singular forms together.",
+          "examples": [
+            "Je suis étudiant.",
+            "J'ai vingt ans.",
+            "Elle est gentille."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u2-l6-vocab-v01",
+          "french": "mari",
+          "english": "husband",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v01.mp3",
+          "exampleFrench": "Mon mari s'appelle Luc.",
+          "exampleEnglish": "My husband is called Luc."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v02",
+          "french": "femme",
+          "english": "wife; woman",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v02.mp3",
+          "exampleFrench": "Sa femme est médecin.",
+          "exampleEnglish": "His wife is a doctor."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v03",
+          "french": "époux",
+          "english": "husband",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v03.mp3",
+          "exampleFrench": "Son époux travaille à Paris.",
+          "exampleEnglish": "Her husband works in Paris."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v04",
+          "french": "épouse",
+          "english": "wife",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v04.mp3",
+          "exampleFrench": "Mon épouse est professeure.",
+          "exampleEnglish": "My wife is a teacher."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v05",
+          "french": "partenaire",
+          "english": "partner",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v05.mp3",
+          "exampleFrench": "Mon partenaire est gentil.",
+          "exampleEnglish": "My partner is kind."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v06",
+          "french": "bébé",
+          "english": "baby",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v06.mp3",
+          "exampleFrench": "Le bébé dort.",
+          "exampleEnglish": "The baby is sleeping."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v07",
+          "french": "garçon",
+          "english": "boy",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v07.mp3",
+          "exampleFrench": "Le garçon joue.",
+          "exampleEnglish": "The boy is playing."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v08",
+          "french": "fille",
+          "english": "girl; daughter",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v08.mp3",
+          "exampleFrench": "La fille lit.",
+          "exampleEnglish": "The girl is reading."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v09",
+          "french": "frère",
+          "english": "brother",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v09.mp3",
+          "exampleFrench": "Mon frère est ici.",
+          "exampleEnglish": "My brother is here."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v10",
+          "french": "sœur",
+          "english": "sister",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v10.mp3",
+          "exampleFrench": "Ma sœur est là.",
+          "exampleEnglish": "My sister is there."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v11",
+          "french": "parents",
+          "english": "parents",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v11.mp3",
+          "exampleFrench": "Mes parents arrivent.",
+          "exampleEnglish": "My parents are arriving."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v12",
+          "french": "enfants",
+          "english": "children",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v12.mp3",
+          "exampleFrench": "Les enfants jouent.",
+          "exampleEnglish": "The children are playing."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v13",
+          "french": "grands-parents",
+          "english": "grandparents",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v13.mp3",
+          "exampleFrench": "Mes grands-parents sont âgés.",
+          "exampleEnglish": "My grandparents are old."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v14",
+          "french": "oncle",
+          "english": "uncle",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v14.mp3",
+          "exampleFrench": "Mon oncle est marié.",
+          "exampleEnglish": "My uncle is married."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v15",
+          "french": "tante",
+          "english": "aunt",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v15.mp3",
+          "exampleFrench": "Ma tante est célibataire.",
+          "exampleEnglish": "My aunt is single."
+        },
+        {
+          "id": "a1-u2-l6-vocab-v16",
+          "french": "cousin",
+          "english": "cousin (male)",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u2-l6-vocab-v16.mp3",
+          "exampleFrench": "Mon cousin est étudiant.",
+          "exampleEnglish": "My cousin is a student."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u2-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Connect the unit and prepare a five-sentence introduction.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u2-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : réviser la famille.",
+              "english": "Review the unit and build a family introduction.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u2-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Voici ma famille.",
+              "english": "This is my family.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u2-l6-block-03",
+              "kind": "Explanation",
+              "title": "Révision des possessifs",
+              "french": "mon frère, ma sœur, mes parents",
+              "english": "Choose the possessive by noun gender and number: mon/ma/mes, ton/ta/tes, son/sa/ses, notre/nos, votre/vos, leur/leurs.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l6-block-03.mp3"
+            },
+            {
+              "id": "a1-u2-l6-block-04",
+              "kind": "Explanation",
+              "title": "Révision de être et avoir",
+              "french": "Je suis étudiant.",
+              "english": "Use être for identity and description; use avoir for possession and age. Learn the singular forms together.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l6-block-04.mp3"
+            },
+            {
+              "id": "a1-u2-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je m'appelle Léa. J'ai un frère et une sœur. Ma mère s'appelle Anne. Mon père est professeur. Ma famille est petite et gentille.",
+              "english": "My name is Léa. I have a brother and a sister. My mother is called Anne. My father is a teacher. My family is small and kind.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u2-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je m'appelle Clara. J'ai deux frères. Ma sœur est mariée.",
+              "english": "My name is Clara. I have two brothers. My sister is married.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l6-block-06.mp3"
+            },
+            {
+              "id": "a1-u2-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je m'appelle... J'ai... Ma famille...",
+              "english": "My name is... I have... My family...",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l6-block-07.mp3"
+            },
+            {
+              "id": "a1-u2-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez votre famille en cinq phrases.",
+              "english": "Introduce your family in five sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u2-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u2-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u2-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u2-l6-ex-mc-01",
+                "a1-u2-l6-ex-mc-02",
+                "a1-u2-l6-ex-fb-01",
+                "a1-u2-l6-ex-wo-01",
+                "a1-u2-l6-ex-tr-01",
+                "a1-u2-l6-ex-dict-01",
+                "a1-u2-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u2-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : révision de la famille.",
+              "english": "Today: family review.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u2-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « mari ».",
+          "french": "Mon mari s'appelle Luc.",
+          "options": [
+            "husband",
+            "brother",
+            "father",
+            "son"
+          ],
+          "answer": "husband",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Mari means husband.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je m'appelle Clara. J'ai deux frères.",
+          "options": [
+            "Je m'appelle Clara. J'ai deux frères.",
+            "Je m'appelle Léa. J'ai une sœur.",
+            "Mon frère est marié.",
+            "Ma famille est petite."
+          ],
+          "answer": "Je m'appelle Clara. J'ai deux frères.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear the name Clara and deux frères.",
+          "audioFile": "media/audio/a1-u2-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u2-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of avoir.",
+          "french": "Je ___ deux frères.",
+          "options": [
+            "ai",
+            "as",
+            "a",
+            "avons"
+          ],
+          "answer": "ai",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "After je, use ai.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'My sister is married'.",
+          "french": null,
+          "options": null,
+          "answer": "Ma sœur est mariée",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Ma",
+            "sœur",
+            "est",
+            "mariée"
+          ],
+          "explanation": "Ma sœur, then est mariée.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Voici ma famille.",
+          "options": null,
+          "answer": "This is my family.",
+          "acceptableAnswers": [
+            "This is my family",
+            "Here is my family"
+          ],
+          "tokens": null,
+          "explanation": "Voici ma famille introduces the family.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u2-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Ma famille est petite.",
+          "acceptableAnswers": [
+            "Ma famille est petite"
+          ],
+          "tokens": null,
+          "explanation": "The family is small.",
+          "audioFile": "media/audio/a1-u2-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u2-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write five sentences introducing your family. You will self-assess with the checklist; there is no automatic score. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je m'appelle Léa. J'ai un frère et une sœur. Ma mère s'appelle Anne. Mon père est professeur. Ma famille est petite et gentille.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Join a name, family members, a possessive and one adjective.",
+          "audioFile": null,
+          "checklist": [
+            "I introduced myself and named two people.",
+            "I used one possessive.",
+            "I used être or avoir.",
+            "My five sentences connect."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u2-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je m'appelle Léa. J'ai un frère et une sœur. Ma mère s'appelle Anne. Mon père est professeur. Ma famille est petite et gentille.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u2-l6-block-05"
+        },
+        {
+          "id": "a1-u2-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez votre famille en cinq phrases.",
+          "englishGuidance": "Introduce your family in five sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "a1-u2-can-01",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Understand a short spoken introduction to a family.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u2-can-02",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Introduce a family member with voici and a possessive adjective.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u2-can-03",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Grammar"
+      ],
+      "text": "Use possessive adjectives to talk about family and home.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u2-can-04",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Listening",
+        "Recognition"
+      ],
+      "text": "Ask and answer simple questions about people.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u2-can-05",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Understand a short family portrait with position words.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u2-can-06",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write five connected sentences introducing your family.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "a1-u2-edge-01",
+      "fromId": "a1-u2-l1",
+      "toId": "a1-u2-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u2-edge-02",
+      "fromId": "a1-u2-l2",
+      "toId": "a1-u2-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u2-edge-03",
+      "fromId": "a1-u2-l3",
+      "toId": "a1-u2-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u2-edge-04",
+      "fromId": "a1-u2-l4",
+      "toId": "a1-u2-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u2-edge-05",
+      "fromId": "a1-u2-l5",
+      "toId": "a1-u2-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u2-edge-06",
+      "fromId": "a1-u2-l6",
+      "toId": "a1-u2-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u2-edge-07",
+      "fromId": "a1-u2-in-01-check-01",
+      "toId": "a1-u2-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u2-edge-08",
+      "fromId": "a1-u2-in-02-check-01",
+      "toId": "a1-u2-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u2-edge-09",
+      "fromId": "a1-u2-in-03-check-01",
+      "toId": "a1-u2-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u2-edge-10",
+      "fromId": "a1-u2-in-04-check-01",
+      "toId": "a1-u2-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u2-edge-11",
+      "fromId": "a1-u2-in-05-check-01",
+      "toId": "a1-u2-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u2-edge-12",
+      "fromId": "a1-u2-in-06-check-01",
+      "toId": "a1-u2-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u2-edge-13",
+      "fromId": "a1-u2-task-01",
+      "toId": "a1-u2-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u2-edge-14",
+      "fromId": "a1-u2-l2-ex-fb-01",
+      "toId": "a1-u2-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "a1-u2-edge-15",
+      "fromId": "a1-u2-l2-ex-writ-01",
+      "toId": "a1-u2-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u2-edge-16",
+      "fromId": "a1-u2-l4-ex-writ-01",
+      "toId": "a1-u2-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u2-edge-17",
+      "fromId": "a1-u2-l5-ex-writ-01",
+      "toId": "a1-u2-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u2-edge-18",
+      "fromId": "a1-u2-l6-ex-writ-01",
+      "toId": "a1-u2-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "a1-u2-in-01",
+      "lessonId": "a1-u2-l1",
+      "title": "Ma famille",
+      "mode": "Reading",
+      "french": "Je m'appelle Léa. J'ai un frère et une sœur. Ma mère s'appelle Anne. Mon père s'appelle Marc.",
+      "english": "My name is Léa. I have a brother and a sister. My mother is called Anne. My father is called Marc.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u2-l1-vocab-v01",
+        "a1-u2-l1-vocab-v02",
+        "a1-u2-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u2-l1-grammar-01",
+        "a1-u2-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u2-can-01"
+      ],
+      "checks": [
+        {
+          "id": "a1-u2-in-01-check-01",
+          "prompt": "How many siblings does Léa have?",
+          "options": [
+            "One brother and one sister",
+            "Two brothers",
+            "One sister",
+            "No siblings"
+          ],
+          "answer": "One brother and one sister",
+          "explanation": "She says un frère et une sœur.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u2-in-01-check-02",
+          "prompt": "What is her mother's name?",
+          "options": [
+            "Anne",
+            "Léa",
+            "Marc",
+            "Marie"
+          ],
+          "answer": "Anne",
+          "explanation": "Ma mère s'appelle Anne.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Tell a partner who is in Léa's family.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u2-in-02",
+      "lessonId": "a1-u2-l2",
+      "title": "Une photo",
+      "mode": "Reading",
+      "french": "Voici une photo de ma famille. Voici mon père, ma mère et mes deux frères.",
+      "english": "Here is a photo of my family. This is my father, my mother and my two brothers.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u2-l2-vocab-v01",
+        "a1-u2-l2-vocab-v02",
+        "a1-u2-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u2-l2-grammar-01",
+        "a1-u2-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u2-can-02"
+      ],
+      "checks": [
+        {
+          "id": "a1-u2-in-02-check-01",
+          "prompt": "How many brothers are in the photo?",
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "None"
+          ],
+          "answer": "Two",
+          "explanation": "The text says mes deux frères.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u2-in-02-check-02",
+          "prompt": "What does the photo show?",
+          "options": [
+            "A family",
+            "A house",
+            "A dog",
+            "A school"
+          ],
+          "answer": "A family",
+          "explanation": "It is a photo of the family.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Show the photo idea to a partner and name two people.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u2-in-03",
+      "lessonId": "a1-u2-l3",
+      "title": "Notre maison",
+      "mode": "Reading",
+      "french": "Nous habitons dans une petite ville. Notre maison est vieille. Nos voisins sont gentils.",
+      "english": "We live in a small town. Our house is old. Our neighbours are kind.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u2-l3-vocab-v01",
+        "a1-u2-l3-vocab-v02",
+        "a1-u2-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u2-l3-grammar-01",
+        "a1-u2-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u2-can-03"
+      ],
+      "checks": [
+        {
+          "id": "a1-u2-in-03-check-01",
+          "prompt": "Where does the family live?",
+          "options": [
+            "In a small town",
+            "In Paris",
+            "In a flat",
+            "At school"
+          ],
+          "answer": "In a small town",
+          "explanation": "The text says dans une petite ville.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u2-in-03-check-02",
+          "prompt": "How are the neighbours?",
+          "options": [
+            "Kind",
+            "Busy",
+            "Tired",
+            "Young"
+          ],
+          "answer": "Kind",
+          "explanation": "Nos voisins sont gentils.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Describe your home to a partner in two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u2-in-04",
+      "lessonId": "a1-u2-l4",
+      "title": "Qui est cette personne ?",
+      "mode": "Listening",
+      "french": "— Qui est cette personne ? — C'est mon oncle. Il est marié.",
+      "english": "— Who is this person? — This is my uncle. He is married.",
+      "audioFile": "media/audio/a1-u2-in-04.mp3",
+      "vocabularyIds": [
+        "a1-u2-l4-vocab-v01",
+        "a1-u2-l4-vocab-v02",
+        "a1-u2-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u2-l4-grammar-01",
+        "a1-u2-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u2-can-04"
+      ],
+      "checks": [
+        {
+          "id": "a1-u2-in-04-check-01",
+          "prompt": "Who is the person?",
+          "options": [
+            "The uncle",
+            "The father",
+            "The cousin",
+            "The brother"
+          ],
+          "answer": "The uncle",
+          "explanation": "The answer is mon oncle.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u2-in-04-check-02",
+          "prompt": "Is he married?",
+          "options": [
+            "Yes",
+            "No",
+            "We do not know",
+            "He is single"
+          ],
+          "answer": "Yes",
+          "explanation": "Il est marié.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Introduce one person and say one thing about them.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u2-in-05",
+      "lessonId": "a1-u2-l5",
+      "title": "La photo de famille",
+      "mode": "Reading",
+      "french": "Voici une photo de ma famille. Nous sommes dans le jardin de mes grands-parents. À gauche, ma mère parle avec ma tante. Mon père est à droite, à côté de mon oncle. Mon frère est au milieu, avec le chien. Ma sœur est devant la maison avec le chat.",
+      "english": "A short description of a family in a garden.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u2-l5-vocab-v01",
+        "a1-u2-l5-vocab-v02",
+        "a1-u2-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u2-l5-grammar-01",
+        "a1-u2-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u2-can-05"
+      ],
+      "checks": [
+        {
+          "id": "a1-u2-in-05-check-01",
+          "prompt": "Who is next to the uncle?",
+          "options": [
+            "The father",
+            "The mother",
+            "The brother",
+            "The sister"
+          ],
+          "answer": "The father",
+          "explanation": "Mon père est à droite, à côté de mon oncle.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u2-in-05-check-02",
+          "prompt": "Where is the sister?",
+          "options": [
+            "In front of the house",
+            "Behind the table",
+            "In the middle",
+            "On the left"
+          ],
+          "answer": "In front of the house",
+          "explanation": "Ma sœur est devant la maison.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Describe the photo to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u2-in-06",
+      "lessonId": "a1-u2-l6",
+      "title": "Ma famille",
+      "mode": "Reading",
+      "french": "Je m'appelle Léa. J'ai un frère et une sœur. Ma mère s'appelle Anne. Mon père est professeur. Ma famille est petite et gentille.",
+      "english": "My name is Léa. I have a brother and a sister. My mother is called Anne. My father is a teacher. My family is small and kind.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u2-l6-vocab-v01",
+        "a1-u2-l6-vocab-v02",
+        "a1-u2-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u2-l6-grammar-01",
+        "a1-u2-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u2-can-06"
+      ],
+      "checks": [
+        {
+          "id": "a1-u2-in-06-check-01",
+          "prompt": "What is the father's job?",
+          "options": [
+            "Teacher",
+            "Doctor",
+            "Student",
+            "Driver"
+          ],
+          "answer": "Teacher",
+          "explanation": "Mon père est professeur.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u2-in-06-check-02",
+          "prompt": "How is the family described?",
+          "options": [
+            "Small and kind",
+            "Large and busy",
+            "Old and quiet",
+            "Tall and serious"
+          ],
+          "answer": "Small and kind",
+          "explanation": "The last sentence says petite et gentille.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Introduce your family to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "a1-u2-task-01",
+      "lessonId": "a1-u2-l6",
+      "title": "Introduce your family",
+      "scenarioEnglish": "Write five sentences introducing your family: who they are, one possessive, one adjective and one age or job.",
+      "inputIds": [
+        "a1-u2-in-01",
+        "a1-u2-in-06"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez cinq phrases pour présenter votre famille. Parlez de deux personnes, utilisez un possessif et un adjectif.",
+      "modelText": "Je m'appelle Léa. J'ai un frère et une sœur. Ma mère s'appelle Anne. Mon père est professeur. Ma famille est petite et gentille.",
+      "rubric": [
+        {
+          "id": "a1-u2-task-01-rub-01",
+          "text": "The introduction names the writer.",
+          "guidance": "Look for je m'appelle or moi c'est."
+        },
+        {
+          "id": "a1-u2-task-01-rub-02",
+          "text": "It names at least two family members.",
+          "guidance": "Check for frère, sœur, mère, père or similar."
+        },
+        {
+          "id": "a1-u2-task-01-rub-03",
+          "text": "It uses one possessive correctly.",
+          "guidance": "Check mon, ma, mes, notre or nos."
+        },
+        {
+          "id": "a1-u2-task-01-rub-04",
+          "text": "It uses être or avoir and one adjective.",
+          "guidance": "Check est/sont or ai/a and a describing word."
+        }
+      ],
+      "canDoIds": [
+        "a1-u2-can-06"
+      ],
+      "reflectionPrompt": "Which sentence was hardest to write, and why?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "a1-u2-spiral-01",
+      "fromLessonId": "a1-u2-l2",
+      "toLessonId": "a1-u1-l1",
+      "itemIds": [
+        "a1-u1-l1-ex-mc-01"
+      ],
+      "note": "Reuse the first greeting and name pattern."
+    },
+    {
+      "id": "a1-u2-spiral-02",
+      "fromLessonId": "a1-u2-l6",
+      "toLessonId": "a1-u1-l1",
+      "itemIds": [
+        "a1-u1-l1-ex-fb-01"
+      ],
+      "note": "Reuse the polite name question."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "a1-u2-cumcheck-01",
+    "title": "Family and people cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "a1-u2-l1-ex-mc-01",
+      "a1-u2-l1-ex-mc-02",
+      "a1-u2-l1-ex-fb-01",
+      "a1-u2-l1-ex-wo-01",
+      "a1-u2-l1-ex-tr-01",
+      "a1-u2-l1-ex-dict-01",
+      "a1-u2-l2-ex-mc-01",
+      "a1-u2-l2-ex-mc-02",
+      "a1-u2-l2-ex-fb-01",
+      "a1-u2-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "a1-u2-can-01",
+      "a1-u2-can-02",
+      "a1-u2-can-03",
+      "a1-u2-can-04",
+      "a1-u2-can-05",
+      "a1-u2-can-06"
+    ]
+  }
+}

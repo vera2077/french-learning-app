@@ -1,0 +1,3721 @@
+{
+  "id": "c1-u5",
+  "title": "Environment, research and data",
+  "description": "Read evidence, describe trends, discuss causes and present findings with appropriate caution.",
+  "canDo": [
+    "Interpret a climate or research summary and separate evidence from interpretation.",
+    "Describe and compare data accurately without overclaiming.",
+    "Explain a possible causal pathway while acknowledging uncertainty.",
+    "Take part in a research meeting, reformulate and qualify agreement.",
+    "Write a clear data report for a non-specialist audience.",
+    "Synthesise findings and recommend a measured next step."
+  ],
+  "lessons": [
+    {
+      "id": "c1-u5-l1",
+      "unitId": "c1-u5",
+      "title": "Climate and evidence",
+      "topic": "Climate evidence",
+      "summary": "Read a climate summary and distinguish evidence from interpretation.",
+      "objectives": [
+        "Understand the key idea.",
+        "Use the new language accurately.",
+        "Apply it in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u5-l1-grammar-01",
+          "title": "Evidence verbs",
+          "explanation": "Use montrer, indiquer and suggérer with different degrees of certainty.",
+          "examples": [
+            "Les données indiquent une baisse.",
+            "Les auteurs suggèrent une cause possible."
+          ]
+        },
+        {
+          "id": "c1-u5-l1-grammar-02",
+          "title": "Impersonal reporting",
+          "explanation": "Use il ressort de, il apparaît que and les résultats montrent que to report findings without naming yourself.",
+          "examples": [
+            "Il ressort du rapport que les émissions baissent.",
+            "Les résultats montrent une amélioration lente."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u5-l1-vocab-v01",
+          "french": "climat",
+          "english": "climate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v01.mp3",
+          "exampleFrench": "Le climat change rapidement.",
+          "exampleEnglish": "The climate is changing fast."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v02",
+          "french": "preuve",
+          "english": "evidence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v02.mp3",
+          "exampleFrench": "La preuve est solide.",
+          "exampleEnglish": "The evidence is strong."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v03",
+          "french": "donnée",
+          "english": "data point",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v03.mp3",
+          "exampleFrench": "Une donnée ne suffit pas.",
+          "exampleEnglish": "One data point is not enough."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v04",
+          "french": "source",
+          "english": "source",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v04.mp3",
+          "exampleFrench": "La source est indépendante.",
+          "exampleEnglish": "The source is independent."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v05",
+          "french": "émission",
+          "english": "emission",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v05.mp3",
+          "exampleFrench": "Les émissions baissent lentement.",
+          "exampleEnglish": "Emissions are falling slowly."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v06",
+          "french": "température",
+          "english": "temperature",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v06.mp3",
+          "exampleFrench": "La température augmente.",
+          "exampleEnglish": "The temperature is rising."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v07",
+          "french": "modèle",
+          "english": "model",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v07.mp3",
+          "exampleFrench": "Le modèle reste imparfait.",
+          "exampleEnglish": "The model remains imperfect."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v08",
+          "french": "incertitude",
+          "english": "uncertainty",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v08.mp3",
+          "exampleFrench": "L'incertitude est mesurée.",
+          "exampleEnglish": "Uncertainty is measured."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v09",
+          "french": "tendance",
+          "english": "trend",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v09.mp3",
+          "exampleFrench": "La tendance est claire.",
+          "exampleEnglish": "The trend is clear."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v10",
+          "french": "mesure",
+          "english": "measure",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v10.mp3",
+          "exampleFrench": "Cette mesure est contestée.",
+          "exampleEnglish": "This measure is contested."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v11",
+          "french": "rapport",
+          "english": "report",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v11.mp3",
+          "exampleFrench": "Le rapport sera publié.",
+          "exampleEnglish": "The report will be published."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v12",
+          "french": "chercheur",
+          "english": "researcher",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v12.mp3",
+          "exampleFrench": "La chercheuse présente ses résultats.",
+          "exampleEnglish": "The researcher presents her results."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v13",
+          "french": "hypothèse",
+          "english": "hypothesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v13.mp3",
+          "exampleFrench": "L'hypothèse doit être testée.",
+          "exampleEnglish": "The hypothesis must be tested."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v14",
+          "french": "résultat",
+          "english": "result",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v14.mp3",
+          "exampleFrench": "Les résultats convergent.",
+          "exampleEnglish": "The results converge."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v15",
+          "french": "limite",
+          "english": "limitation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v15.mp3",
+          "exampleFrench": "Le rapport reconnaît ses limites.",
+          "exampleEnglish": "The report acknowledges its limitations."
+        },
+        {
+          "id": "c1-u5-l1-vocab-v16",
+          "french": "prudence",
+          "english": "caution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l1-vocab-v16.mp3",
+          "exampleFrench": "La prudence reste nécessaire.",
+          "exampleEnglish": "Caution is still necessary."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u5-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build and apply the lesson language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u5-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : comprendre et réutiliser le langage de la leçon.",
+              "english": "Objective: understand and reuse the lesson language.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u5-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Observez le document et repérez deux mots-clés.",
+              "english": "Look at the document and find two key words.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u5-l1-block-03",
+              "kind": "Explanation",
+              "title": "Evidence verbs",
+              "french": "Les données indiquent une baisse.",
+              "english": "Use montrer, indiquer and suggérer with different degrees of certainty.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l1-block-03.mp3"
+            },
+            {
+              "id": "c1-u5-l1-block-04",
+              "kind": "Explanation",
+              "title": "Impersonal reporting",
+              "french": "Il ressort du rapport que les émissions baissent.",
+              "english": "Use il ressort de, il apparaît que and les résultats montrent que to report findings without naming yourself.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l1-block-04.mp3"
+            },
+            {
+              "id": "c1-u5-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Les données montrent une baisse des émissions.",
+              "english": "The data show a fall in emissions.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u5-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Les données montrent une baisse des émissions.",
+              "english": "The data show a fall in emissions.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l1-block-06.mp3"
+            },
+            {
+              "id": "c1-u5-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Les données montrent une baisse des émissions.",
+              "english": "The data show a fall in emissions.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l1-block-07.mp3"
+            },
+            {
+              "id": "c1-u5-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Write three sentences summarising the evidence without overclaiming.",
+              "english": "Write three sentences summarising the evidence without overclaiming.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u5-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u5-l1-ex-mc-01",
+                "c1-u5-l1-ex-mc-02",
+                "c1-u5-l1-ex-fb-01",
+                "c1-u5-l1-ex-wo-01",
+                "c1-u5-l1-ex-tr-01",
+                "c1-u5-l1-ex-dict-01",
+                "c1-u5-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u5-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Résumez la leçon en une phrase.",
+              "english": "Summarise the lesson in one sentence.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u5-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « climat ».",
+          "french": "Les données montrent une baisse des émissions.",
+          "options": [
+            "climate",
+            "evidence",
+            "data point",
+            "source"
+          ],
+          "answer": "climate",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first option gives the meaning used in the lesson.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Les données montrent une baisse des émissions.",
+          "options": [
+            "Les données montrent une baisse des émissions.",
+            "La preuve est solide.",
+            "Une donnée ne suffit pas.",
+            "La source est indépendante."
+          ],
+          "answer": "Les données montrent une baisse des émissions.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The model sentence contains the same idea as the lesson.",
+          "audioFile": "media/audio/c1-u5-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u5-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Choose the verb that marks a cautious claim.",
+          "french": "Les résultats ___ une amélioration.",
+          "options": [
+            "suggèrent",
+            "montrent",
+            "prouvent",
+            "exigent"
+          ],
+          "answer": "suggèrent",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Suggérer is more cautious than prouver.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Les données montrent une baisse des émissions.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Les",
+            "données",
+            "montrent",
+            "une",
+            "baisse",
+            "des",
+            "émissions."
+          ],
+          "explanation": "Follow the French word order in the model.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Les données montrent une baisse des émissions.",
+          "options": null,
+          "answer": "The data show a fall in emissions.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keep the meaning and the register.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Les données montrent une baisse des émissions.",
+          "acceptableAnswers": [
+            "Les données montrent une baisse des émissions"
+          ],
+          "tokens": null,
+          "explanation": "The data show a fall in emissions.",
+          "audioFile": "media/audio/c1-u5-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u5-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences summarising the evidence without overclaiming. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Les données montrent une baisse des émissions.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the model and the lesson language.",
+          "audioFile": null,
+          "checklist": [
+            "I named the evidence.",
+            "I used a cautious verb.",
+            "I separated fact from interpretation."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u5-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Les données montrent une baisse des émissions.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u5-l1-block-05"
+        },
+        {
+          "id": "c1-u5-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Write three sentences summarising the evidence without overclaiming.",
+          "englishGuidance": "Write three sentences summarising the evidence without overclaiming.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "c1-u5-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "Cause and chose",
+          "french": "cause / chose",
+          "englishGuidance": "Listen for the vowel contrast.",
+          "checklist": [
+            "I heard the difference.",
+            "I repeated both words.",
+            "I used cause in a phrase."
+          ],
+          "guidance": "Cause has an open vowel; chose is rounded.",
+          "modelItemId": null
+        },
+        {
+          "id": "c1-u5-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Evidence sentence rhythm",
+          "french": "Les données montrent une baisse, mais les auteurs restent prudents.",
+          "englishGuidance": "Pause after baisse, then stress prudents.",
+          "checklist": [
+            "I paused after baisse.",
+            "I stressed prudents.",
+            "I kept the contrast clear."
+          ],
+          "guidance": "Keep the contrast between finding and caution.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l2",
+      "unitId": "c1-u5",
+      "title": "Reading data",
+      "topic": "Data trends",
+      "summary": "Describe a chart accurately and compare two periods.",
+      "objectives": [
+        "Understand the key idea.",
+        "Use the new language accurately.",
+        "Apply it in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u5-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u5-l2-grammar-01",
+          "title": "Describing trends",
+          "explanation": "Use augmenter de, baisser de and passer de ... à ... with figures.",
+          "examples": [
+            "Le taux est passé de 8 % à 6 %.",
+            "Les prix ont augmenté de 4 %."
+          ]
+        },
+        {
+          "id": "c1-u5-l2-grammar-02",
+          "title": "Comparing data",
+          "explanation": "Use plus que, moins que and autant que, and name the unit.",
+          "examples": [
+            "La hausse est plus forte chez les jeunes.",
+            "Les écarts sont moins visibles dans la moyenne."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u5-l2-vocab-v01",
+          "french": "graphique",
+          "english": "chart",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v01.mp3",
+          "exampleFrench": "Le graphique montre deux courbes.",
+          "exampleEnglish": "The chart shows two curves."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v02",
+          "french": "augmenter",
+          "english": "to rise",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v02.mp3",
+          "exampleFrench": "Les prix augmentent.",
+          "exampleEnglish": "Prices are rising."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v03",
+          "french": "baisser",
+          "english": "to fall",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v03.mp3",
+          "exampleFrench": "La consommation baisse.",
+          "exampleEnglish": "Consumption is falling."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v04",
+          "french": "stable",
+          "english": "stable",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v04.mp3",
+          "exampleFrench": "Le taux reste stable.",
+          "exampleEnglish": "The rate remains stable."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v05",
+          "french": "pic",
+          "english": "peak",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v05.mp3",
+          "exampleFrench": "Le pic date de 2022.",
+          "exampleEnglish": "The peak dates from 2022."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v06",
+          "french": "chute",
+          "english": "drop",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v06.mp3",
+          "exampleFrench": "La chute est brutale.",
+          "exampleEnglish": "The drop is sharp."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v07",
+          "french": "hausse",
+          "english": "rise",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v07.mp3",
+          "exampleFrench": "La hausse se ralentit.",
+          "exampleEnglish": "The rise is slowing."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v08",
+          "french": "moyenne",
+          "english": "average",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v08.mp3",
+          "exampleFrench": "La moyenne masque des écarts.",
+          "exampleEnglish": "The average hides differences."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v09",
+          "french": "écart",
+          "english": "gap",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v09.mp3",
+          "exampleFrench": "L'écart se creuse.",
+          "exampleEnglish": "The gap is widening."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v10",
+          "french": "pourcentage",
+          "english": "percentage",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v10.mp3",
+          "exampleFrench": "Le pourcentage a doublé.",
+          "exampleEnglish": "The percentage doubled."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v11",
+          "french": "point",
+          "english": "point",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v11.mp3",
+          "exampleFrench": "Le point de départ est 2019.",
+          "exampleEnglish": "The starting point is 2019."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v12",
+          "french": "courbe",
+          "english": "curve",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v12.mp3",
+          "exampleFrench": "La courbe remonte.",
+          "exampleEnglish": "The curve rises again."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v13",
+          "french": "comparer",
+          "english": "to compare",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v13.mp3",
+          "exampleFrench": "Comparons les deux périodes.",
+          "exampleEnglish": "Let us compare the two periods."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v14",
+          "french": "recul",
+          "english": "decline",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v14.mp3",
+          "exampleFrench": "Le recul est lent.",
+          "exampleEnglish": "The decline is slow."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v15",
+          "french": "progression",
+          "english": "increase",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v15.mp3",
+          "exampleFrench": "La progression est régulière.",
+          "exampleEnglish": "The increase is steady."
+        },
+        {
+          "id": "c1-u5-l2-vocab-v16",
+          "french": "source",
+          "english": "source",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l2-vocab-v16.mp3",
+          "exampleFrench": "La source des chiffres est citée.",
+          "exampleEnglish": "The source of the figures is cited."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u5-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build and apply the lesson language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u5-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : comprendre et réutiliser le langage de la leçon.",
+              "english": "Objective: understand and reuse the lesson language.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u5-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Observez le document et repérez deux mots-clés.",
+              "english": "Look at the document and find two key words.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u5-l2-block-03",
+              "kind": "Explanation",
+              "title": "Describing trends",
+              "french": "Le taux est passé de 8 % à 6 %.",
+              "english": "Use augmenter de, baisser de and passer de ... à ... with figures.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l2-block-03.mp3"
+            },
+            {
+              "id": "c1-u5-l2-block-04",
+              "kind": "Explanation",
+              "title": "Comparing data",
+              "french": "La hausse est plus forte chez les jeunes.",
+              "english": "Use plus que, moins que and autant que, and name the unit.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l2-block-04.mp3"
+            },
+            {
+              "id": "c1-u5-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le taux est passé de huit à six pour cent.",
+              "english": "The rate went from eight to six per cent.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u5-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le taux est passé de huit à six pour cent.",
+              "english": "The rate went from eight to six per cent.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l2-block-06.mp3"
+            },
+            {
+              "id": "c1-u5-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le taux est passé de huit à six pour cent.",
+              "english": "The rate went from eight to six per cent.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l2-block-07.mp3"
+            },
+            {
+              "id": "c1-u5-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Describe one chart in four sentences, using figures and a comparison.",
+              "english": "Describe one chart in four sentences, using figures and a comparison.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u5-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u5-l2-ex-mc-01",
+                "c1-u5-l2-ex-mc-02",
+                "c1-u5-l2-ex-fb-01",
+                "c1-u5-l2-ex-wo-01",
+                "c1-u5-l2-ex-tr-01",
+                "c1-u5-l2-ex-dict-01",
+                "c1-u5-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u5-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Résumez la leçon en une phrase.",
+              "english": "Summarise the lesson in one sentence.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u5-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « graphique ».",
+          "french": "Le taux est passé de huit à six pour cent.",
+          "options": [
+            "chart",
+            "to rise",
+            "to fall",
+            "stable"
+          ],
+          "answer": "chart",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first option gives the meaning used in the lesson.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le taux est passé de huit à six pour cent.",
+          "options": [
+            "Le taux est passé de huit à six pour cent.",
+            "Les prix augmentent.",
+            "La consommation baisse.",
+            "Le taux reste stable."
+          ],
+          "answer": "Le taux est passé de huit à six pour cent.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The model sentence contains the same idea as the lesson.",
+          "audioFile": "media/audio/c1-u5-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u5-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the comparison.",
+          "french": "La hausse est plus forte ___ chez les jeunes.",
+          "options": [
+            "que",
+            "de",
+            "à",
+            "pour"
+          ],
+          "answer": "que",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The comparative structure is plus ... que.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Le taux est passé de huit à six pour cent.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "taux",
+            "est",
+            "passé",
+            "de",
+            "huit",
+            "à",
+            "six",
+            "pour",
+            "cent."
+          ],
+          "explanation": "Follow the French word order in the model.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le taux est passé de huit à six pour cent.",
+          "options": null,
+          "answer": "The rate went from eight to six per cent.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keep the meaning and the register.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le taux est passé de huit à six pour cent.",
+          "acceptableAnswers": [
+            "Le taux est passé de huit à six pour cent"
+          ],
+          "tokens": null,
+          "explanation": "The rate went from eight to six per cent.",
+          "audioFile": "media/audio/c1-u5-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u5-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Describe one chart in four sentences, using figures and a comparison. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le taux est passé de huit à six pour cent.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the model and the lesson language.",
+          "audioFile": null,
+          "checklist": [
+            "I named the unit.",
+            "I used a trend verb.",
+            "I compared two groups.",
+            "I avoided a causal claim."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u5-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le taux est passé de huit à six pour cent.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u5-l2-block-05"
+        },
+        {
+          "id": "c1-u5-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Describe one chart in four sentences, using figures and a comparison.",
+          "englishGuidance": "Describe one chart in four sentences, using figures and a comparison.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l3",
+      "unitId": "c1-u5",
+      "title": "Cause and effect",
+      "topic": "Causal reasoning",
+      "summary": "Read a research note and separate association, mechanism and proof.",
+      "objectives": [
+        "Understand the key idea.",
+        "Use the new language accurately.",
+        "Apply it in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u5-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u5-l3-grammar-01",
+          "title": "Cause and consequence",
+          "explanation": "Use entraîner, provoquer and conduire à, then name the mechanism.",
+          "examples": [
+            "La chaleur entraîne une hausse de la demande.",
+            "La hausse conduit à une tension sur le réseau."
+          ]
+        },
+        {
+          "id": "c1-u5-l3-grammar-02",
+          "title": "Correlation and caution",
+          "explanation": "Use être associé à and corrélation to avoid claiming causation.",
+          "examples": [
+            "Le revenu est associé à la santé.",
+            "Une corrélation ne prouve pas un lien causal."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u5-l3-vocab-v01",
+          "french": "cause",
+          "english": "cause",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v01.mp3",
+          "exampleFrench": "La cause principale est identifiée.",
+          "exampleEnglish": "The main cause is identified."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v02",
+          "french": "conséquence",
+          "english": "consequence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v02.mp3",
+          "exampleFrench": "La conséquence est indirecte.",
+          "exampleEnglish": "The consequence is indirect."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v03",
+          "french": "entraîner",
+          "english": "to lead to",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v03.mp3",
+          "exampleFrench": "La chaleur entraîne une sécheresse.",
+          "exampleEnglish": "Heat leads to drought."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v04",
+          "french": "provoquer",
+          "english": "to cause",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v04.mp3",
+          "exampleFrench": "La pollution provoque des maladies.",
+          "exampleEnglish": "Pollution causes illness."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v05",
+          "french": "découler",
+          "english": "to follow from",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v05.mp3",
+          "exampleFrench": "Cette conclusion découle des données.",
+          "exampleEnglish": "This conclusion follows from the data."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v06",
+          "french": "facteur",
+          "english": "factor",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v06.mp3",
+          "exampleFrench": "Un facteur reste discuté.",
+          "exampleEnglish": "One factor remains debated."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v07",
+          "french": "effet",
+          "english": "effect",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v07.mp3",
+          "exampleFrench": "L'effet est différé.",
+          "exampleEnglish": "The effect is delayed."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v08",
+          "french": "lien",
+          "english": "link",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v08.mp3",
+          "exampleFrench": "Le lien n'est pas causal.",
+          "exampleEnglish": "The link is not causal."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v09",
+          "french": "corrélation",
+          "english": "correlation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v09.mp3",
+          "exampleFrench": "Une corrélation n'est pas une preuve.",
+          "exampleEnglish": "A correlation is not proof."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v10",
+          "french": "mécanisme",
+          "english": "mechanism",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v10.mp3",
+          "exampleFrench": "Le mécanisme est mal compris.",
+          "exampleEnglish": "The mechanism is poorly understood."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v11",
+          "french": "hypothèse",
+          "english": "hypothesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v11.mp3",
+          "exampleFrench": "Cette hypothèse est plausible.",
+          "exampleEnglish": "This hypothesis is plausible."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v12",
+          "french": "vérifier",
+          "english": "to test",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v12.mp3",
+          "exampleFrench": "Il faut vérifier l'hypothèse.",
+          "exampleEnglish": "The hypothesis must be tested."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v13",
+          "french": "causal",
+          "english": "causal",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v13.mp3",
+          "exampleFrench": "Le lien causal reste incertain.",
+          "exampleEnglish": "The causal link remains uncertain."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v14",
+          "french": "indirect",
+          "english": "indirect",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v14.mp3",
+          "exampleFrench": "L'effet indirect est plus fort.",
+          "exampleEnglish": "The indirect effect is stronger."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v15",
+          "french": "expliquer",
+          "english": "to explain",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v15.mp3",
+          "exampleFrench": "Les auteurs expliquent le décalage.",
+          "exampleEnglish": "The authors explain the gap."
+        },
+        {
+          "id": "c1-u5-l3-vocab-v16",
+          "french": "prudence",
+          "english": "caution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l3-vocab-v16.mp3",
+          "exampleFrench": "La prudence méthodologique s'impose.",
+          "exampleEnglish": "Methodological caution is required."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u5-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build and apply the lesson language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u5-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : comprendre et réutiliser le langage de la leçon.",
+              "english": "Objective: understand and reuse the lesson language.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u5-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Observez le document et repérez deux mots-clés.",
+              "english": "Look at the document and find two key words.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u5-l3-block-03",
+              "kind": "Explanation",
+              "title": "Cause and consequence",
+              "french": "La chaleur entraîne une hausse de la demande.",
+              "english": "Use entraîner, provoquer and conduire à, then name the mechanism.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l3-block-03.mp3"
+            },
+            {
+              "id": "c1-u5-l3-block-04",
+              "kind": "Explanation",
+              "title": "Correlation and caution",
+              "french": "Le revenu est associé à la santé.",
+              "english": "Use être associé à and corrélation to avoid claiming causation.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l3-block-04.mp3"
+            },
+            {
+              "id": "c1-u5-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La chaleur entraîne une hausse des hospitalisations.",
+              "english": "Heat leads to a rise in hospital admissions.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u5-l3-block-06",
+              "kind": "Reading",
+              "title": "Research note: heat and health",
+              "french": "Les études récentes montrent une association robuste entre les vagues de chaleur et les hospitalisations. Le lien est plus fort chez les personnes âgées et dans les logements mal isolés. Pour autant, une corrélation n'est pas une preuve de causalité. Les chercheurs proposent plusieurs mécanismes : déshydratation, stress cardiovasculaire et sommeil perturbé. Ils soulignent aussi un facteur indirect, la qualité du logement, qui explique une partie des écarts entre quartiers. Une intervention ciblée sur l'isolation pourrait donc réduire l'effet, mais son efficacité reste à mesurer. Le rapport recommande de combiner plusieurs indicateurs et de suivre les résultats sur plusieurs années.",
+              "english": "Recent studies show a robust association between heatwaves and hospital admissions. The link is stronger among older people and in poorly insulated homes. Yet a correlation is not proof of causation. The researchers propose several mechanisms: dehydration, cardiovascular stress and disturbed sleep. They also highlight an indirect factor, housing quality, which explains part of the differences between neighbourhoods. A targeted insulation intervention could therefore reduce the effect, but its effectiveness remains to be measured. The report recommends combining several indicators and tracking results over several years.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l3-block-06.mp3"
+            },
+            {
+              "id": "c1-u5-l3-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La chaleur entraîne une hausse des hospitalisations.",
+              "english": "Heat leads to a rise in hospital admissions.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l3-block-07.mp3"
+            },
+            {
+              "id": "c1-u5-l3-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La chaleur entraîne une hausse des hospitalisations.",
+              "english": "Heat leads to a rise in hospital admissions.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l3-block-08.mp3"
+            },
+            {
+              "id": "c1-u5-l3-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Write a cautious paragraph explaining one possible causal pathway.",
+              "english": "Write a cautious paragraph explaining one possible causal pathway.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l3-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u5-l3-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u5-l3-ex-mc-01",
+                "c1-u5-l3-ex-mc-02",
+                "c1-u5-l3-ex-fb-01",
+                "c1-u5-l3-ex-wo-01",
+                "c1-u5-l3-ex-tr-01",
+                "c1-u5-l3-ex-dict-01",
+                "c1-u5-l3-ex-read-01",
+                "c1-u5-l3-ex-read-02",
+                "c1-u5-l3-ex-read-03",
+                "c1-u5-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u5-l3-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Résumez la leçon en une phrase.",
+              "english": "Summarise the lesson in one sentence.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u5-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « cause ».",
+          "french": "La chaleur entraîne une hausse des hospitalisations.",
+          "options": [
+            "cause",
+            "consequence",
+            "to lead to",
+            "to cause"
+          ],
+          "answer": "cause",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first option gives the meaning used in the lesson.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La chaleur entraîne une hausse des hospitalisations.",
+          "options": [
+            "La chaleur entraîne une hausse des hospitalisations.",
+            "La conséquence est indirecte.",
+            "La chaleur entraîne une sécheresse.",
+            "La pollution provoque des maladies."
+          ],
+          "answer": "La chaleur entraîne une hausse des hospitalisations.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The model sentence contains the same idea as the lesson.",
+          "audioFile": "media/audio/c1-u5-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u5-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the cautious conclusion.",
+          "french": "Une corrélation ne ___ pas un lien causal.",
+          "options": [
+            "prouve",
+            "montre",
+            "suggère",
+            "explique"
+          ],
+          "answer": "prouve",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The sentence warns against claiming proof.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "La chaleur entraîne une hausse des hospitalisations.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "chaleur",
+            "entraîne",
+            "une",
+            "hausse",
+            "des",
+            "hospitalisations."
+          ],
+          "explanation": "Follow the French word order in the model.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La chaleur entraîne une hausse des hospitalisations.",
+          "options": null,
+          "answer": "Heat leads to a rise in hospital admissions.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keep the meaning and the register.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La chaleur entraîne une hausse des hospitalisations.",
+          "acceptableAnswers": [
+            "La chaleur entraîne une hausse des hospitalisations"
+          ],
+          "tokens": null,
+          "explanation": "Heat leads to a rise in hospital admissions.",
+          "audioFile": "media/audio/c1-u5-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u5-l3-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What kind of link do the studies show?",
+          "french": "Les études récentes montrent une association robuste entre les vagues de chaleur et les hospitalisations. Le lien est plus fort chez les personnes âgées et dans les logements mal isolés. Pour autant, une corrélation n'est pas une preuve de causalité. Les chercheurs proposent plusieurs mécanismes : déshydratation, stress cardiovasculaire et sommeil perturbé. Ils soulignent aussi un facteur indirect, la qualité du logement, qui explique une partie des écarts entre quartiers. Une intervention ciblée sur l'isolation pourrait donc réduire l'effet, mais son efficacité reste à mesurer. Le rapport recommande de combiner plusieurs indicateurs et de suivre les résultats sur plusieurs années.",
+          "options": [
+            "An association",
+            "Proof of causation",
+            "No link",
+            "A political agreement"
+          ],
+          "answer": "An association",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first sentence says association.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l3-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Which factor explains part of the differences?",
+          "french": "Les études récentes montrent une association robuste entre les vagues de chaleur et les hospitalisations. Le lien est plus fort chez les personnes âgées et dans les logements mal isolés. Pour autant, une corrélation n'est pas une preuve de causalité. Les chercheurs proposent plusieurs mécanismes : déshydratation, stress cardiovasculaire et sommeil perturbé. Ils soulignent aussi un facteur indirect, la qualité du logement, qui explique une partie des écarts entre quartiers. Une intervention ciblée sur l'isolation pourrait donc réduire l'effet, mais son efficacité reste à mesurer. Le rapport recommande de combiner plusieurs indicateurs et de suivre les résultats sur plusieurs années.",
+          "options": [
+            "Housing quality",
+            "Age only",
+            "Sleep only",
+            "The weather"
+          ],
+          "answer": "Housing quality",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The note calls housing quality an indirect factor.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l3-ex-read-03",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What does the report recommend?",
+          "french": "Les études récentes montrent une association robuste entre les vagues de chaleur et les hospitalisations. Le lien est plus fort chez les personnes âgées et dans les logements mal isolés. Pour autant, une corrélation n'est pas une preuve de causalité. Les chercheurs proposent plusieurs mécanismes : déshydratation, stress cardiovasculaire et sommeil perturbé. Ils soulignent aussi un facteur indirect, la qualité du logement, qui explique une partie des écarts entre quartiers. Une intervention ciblée sur l'isolation pourrait donc réduire l'effet, mais son efficacité reste à mesurer. Le rapport recommande de combiner plusieurs indicateurs et de suivre les résultats sur plusieurs années.",
+          "options": [
+            "Combining indicators",
+            "Stopping research",
+            "Ignoring uncertainty",
+            "A single measure"
+          ],
+          "answer": "Combining indicators",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The final sentence recommends several indicators.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a cautious paragraph explaining one possible causal pathway. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La chaleur entraîne une hausse des hospitalisations.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the model and the lesson language.",
+          "audioFile": null,
+          "checklist": [
+            "I named a mechanism.",
+            "I avoided overclaiming.",
+            "I mentioned an alternative explanation."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u5-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La chaleur entraîne une hausse des hospitalisations.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u5-l3-block-05"
+        },
+        {
+          "id": "c1-u5-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Write a cautious paragraph explaining one possible causal pathway.",
+          "englishGuidance": "Write a cautious paragraph explaining one possible causal pathway.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l4",
+      "unitId": "c1-u5",
+      "title": "The research meeting",
+      "topic": "Research meeting",
+      "summary": "Reformulate, disagree precisely and reach a qualified agreement.",
+      "objectives": [
+        "Understand the key idea.",
+        "Use the new language accurately.",
+        "Apply it in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u5-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u5-l4-grammar-01",
+          "title": "Meeting moves",
+          "explanation": "Use reformuler, revenir à and mettre en priorité to guide a discussion.",
+          "examples": [
+            "Si je reformule, vous contestez la méthode.",
+            "Revenons à la question de l'échantillon."
+          ]
+        },
+        {
+          "id": "c1-u5-l4-grammar-02",
+          "title": "Qualified agreement",
+          "explanation": "Use dans l'ensemble, sous réserve que and à condition que for partial agreement.",
+          "examples": [
+            "Dans l'ensemble, je suis d'accord, sous réserve que le calendrier soit réaliste."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u5-l4-vocab-v01",
+          "french": "réunion",
+          "english": "meeting",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v01.mp3",
+          "exampleFrench": "La réunion commence à neuf heures.",
+          "exampleEnglish": "The meeting starts at nine."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v02",
+          "french": "ordre du jour",
+          "english": "agenda",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v02.mp3",
+          "exampleFrench": "L'ordre du jour est chargé.",
+          "exampleEnglish": "The agenda is full."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v03",
+          "french": "constat",
+          "english": "finding",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v03.mp3",
+          "exampleFrench": "Le constat fait consensus.",
+          "exampleEnglish": "The finding is agreed."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v04",
+          "french": "désaccord",
+          "english": "disagreement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v04.mp3",
+          "exampleFrench": "Un désaccord persiste.",
+          "exampleEnglish": "A disagreement remains."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v05",
+          "french": "proposition",
+          "english": "proposal",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v05.mp3",
+          "exampleFrench": "La proposition est discutable.",
+          "exampleEnglish": "The proposal is debatable."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v06",
+          "french": "réserve",
+          "english": "reservation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v06.mp3",
+          "exampleFrench": "Nous avons une réserve méthodologique.",
+          "exampleEnglish": "We have a methodological reservation."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v07",
+          "french": "approfondir",
+          "english": "to examine further",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v07.mp3",
+          "exampleFrench": "Il faut approfondir l'analyse.",
+          "exampleEnglish": "The analysis must be examined further."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v08",
+          "french": "priorité",
+          "english": "priority",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v08.mp3",
+          "exampleFrench": "La priorité est la qualité des données.",
+          "exampleEnglish": "The priority is data quality."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v09",
+          "french": "décision",
+          "english": "decision",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v09.mp3",
+          "exampleFrench": "La décision est reportée.",
+          "exampleEnglish": "The decision is postponed."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v10",
+          "french": "calendrier",
+          "english": "schedule",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v10.mp3",
+          "exampleFrench": "Le calendrier est réaliste.",
+          "exampleEnglish": "The schedule is realistic."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v11",
+          "french": "responsable",
+          "english": "lead",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v11.mp3",
+          "exampleFrench": "La responsable du projet tranche.",
+          "exampleEnglish": "The project lead decides."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v12",
+          "french": "méthode",
+          "english": "method",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v12.mp3",
+          "exampleFrench": "La méthode doit être explicitée.",
+          "exampleEnglish": "The method must be made explicit."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v13",
+          "french": "échantillon",
+          "english": "sample",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v13.mp3",
+          "exampleFrench": "L'échantillon est limité.",
+          "exampleEnglish": "The sample is limited."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v14",
+          "french": "valider",
+          "english": "to approve",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v14.mp3",
+          "exampleFrench": "Le comité valide le protocole.",
+          "exampleEnglish": "The committee approves the protocol."
+        },
+        {
+          "id": "c1-u5-l4-vocab-v15",
+          "french": "reformuler",
+          "english": "to rephrase",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v15.mp3",
+          "exampleFrench": "Pouvez-vous reformuler la question ?",
+          "exampleEnglish": "Can you rephrase the question?"
+        },
+        {
+          "id": "c1-u5-l4-vocab-v16",
+          "french": "accord",
+          "english": "agreement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l4-vocab-v16.mp3",
+          "exampleFrench": "Un accord partiel se dessine.",
+          "exampleEnglish": "A partial agreement is emerging."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u5-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build and apply the lesson language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u5-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : comprendre et réutiliser le langage de la leçon.",
+              "english": "Objective: understand and reuse the lesson language.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u5-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Observez le document et repérez deux mots-clés.",
+              "english": "Look at the document and find two key words.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u5-l4-block-03",
+              "kind": "Explanation",
+              "title": "Meeting moves",
+              "french": "Si je reformule, vous contestez la méthode.",
+              "english": "Use reformuler, revenir à and mettre en priorité to guide a discussion.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l4-block-03.mp3"
+            },
+            {
+              "id": "c1-u5-l4-block-04",
+              "kind": "Explanation",
+              "title": "Qualified agreement",
+              "french": "Dans l'ensemble, je suis d'accord, sous réserve que le calendrier soit réaliste.",
+              "english": "Use dans l'ensemble, sous réserve que and à condition que for partial agreement.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l4-block-04.mp3"
+            },
+            {
+              "id": "c1-u5-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La priorité est la qualité des données.",
+              "english": "The priority is data quality.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u5-l4-block-06",
+              "kind": "Dialogue",
+              "title": "The research meeting",
+              "french": "Directrice : Si je reformule, vous contestez la méthode. Chercheur : Pas la méthode, mais l'échantillon. Directrice : Revenons à la priorité : la qualité des données. Chercheur : Dans l'ensemble, je suis d'accord, à condition que le calendrier reste réaliste.",
+              "english": "Director: If I rephrase, you are challenging the method. Researcher: Not the method, but the sample. Director: Let us return to the priority: data quality. Researcher: On the whole I agree, provided the schedule remains realistic.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l4-block-06.mp3"
+            },
+            {
+              "id": "c1-u5-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La priorité est la qualité des données.",
+              "english": "The priority is data quality.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l4-block-07.mp3"
+            },
+            {
+              "id": "c1-u5-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La priorité est la qualité des données.",
+              "english": "The priority is data quality.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l4-block-08.mp3"
+            },
+            {
+              "id": "c1-u5-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Write a short meeting summary with one decision and one reservation.",
+              "english": "Write a short meeting summary with one decision and one reservation.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u5-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u5-l4-ex-mc-01",
+                "c1-u5-l4-ex-mc-02",
+                "c1-u5-l4-ex-fb-01",
+                "c1-u5-l4-ex-wo-01",
+                "c1-u5-l4-ex-tr-01",
+                "c1-u5-l4-ex-dict-01",
+                "c1-u5-l4-ex-dialogue-01",
+                "c1-u5-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u5-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Résumez la leçon en une phrase.",
+              "english": "Summarise the lesson in one sentence.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u5-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « réunion ».",
+          "french": "La priorité est la qualité des données.",
+          "options": [
+            "meeting",
+            "agenda",
+            "finding",
+            "disagreement"
+          ],
+          "answer": "meeting",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first option gives the meaning used in the lesson.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La priorité est la qualité des données.",
+          "options": [
+            "La priorité est la qualité des données.",
+            "L'ordre du jour est chargé.",
+            "Le constat fait consensus.",
+            "Un désaccord persiste."
+          ],
+          "answer": "La priorité est la qualité des données.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The model sentence contains the same idea as the lesson.",
+          "audioFile": "media/audio/c1-u5-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u5-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the qualified agreement.",
+          "french": "Je suis d'accord, ___ que le calendrier soit réaliste.",
+          "options": [
+            "à condition",
+            "bien que",
+            "parce",
+            "afin"
+          ],
+          "answer": "à condition",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The phrase is à condition que plus subjunctive.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "La priorité est la qualité des données.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "priorité",
+            "est",
+            "la",
+            "qualité",
+            "des",
+            "données."
+          ],
+          "explanation": "Follow the French word order in the model.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La priorité est la qualité des données.",
+          "options": null,
+          "answer": "The priority is data quality.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keep the meaning and the register.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La priorité est la qualité des données.",
+          "acceptableAnswers": [
+            "La priorité est la qualité des données"
+          ],
+          "tokens": null,
+          "explanation": "The priority is data quality.",
+          "audioFile": "media/audio/c1-u5-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u5-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the phrase that marks a qualified agreement.",
+          "french": "Dans l'ensemble, je suis d'accord, ___ le calendrier reste réaliste.",
+          "options": [
+            "à condition que",
+            "parce que",
+            "afin de",
+            "pendant que"
+          ],
+          "answer": "à condition que",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The formal meeting register uses à condition que plus the subjunctive.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short meeting summary with one decision and one reservation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La priorité est la qualité des données.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the model and the lesson language.",
+          "audioFile": null,
+          "checklist": [
+            "I named the decision.",
+            "I recorded a reservation.",
+            "I used formal register."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u5-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La priorité est la qualité des données.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u5-l4-block-05"
+        },
+        {
+          "id": "c1-u5-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Write a short meeting summary with one decision and one reservation.",
+          "englishGuidance": "Write a short meeting summary with one decision and one reservation.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l5",
+      "unitId": "c1-u5",
+      "title": "The data report",
+      "topic": "Data report",
+      "summary": "Write a short report that separates findings, limitations and recommendations.",
+      "objectives": [
+        "Understand the key idea.",
+        "Use the new language accurately.",
+        "Apply it in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u5-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u5-l5-grammar-01",
+          "title": "Report structure",
+          "explanation": "Move from constat to méthode, résultats, limites and recommandation.",
+          "examples": [
+            "Le constat ouvre le rapport.",
+            "La recommandation découle des résultats."
+          ]
+        },
+        {
+          "id": "c1-u5-l5-grammar-02",
+          "title": "Nominalisation",
+          "explanation": "Turn verbs into nouns to compress information: observer -> observation, augmenter -> augmentation.",
+          "examples": [
+            "L'observation des données confirme la tendance.",
+            "L'augmentation des coûts inquiète les ménages."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u5-l5-vocab-v01",
+          "french": "constat",
+          "english": "finding",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v01.mp3",
+          "exampleFrench": "Le constat principal est clair.",
+          "exampleEnglish": "The main finding is clear."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v02",
+          "french": "donnée",
+          "english": "data",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v02.mp3",
+          "exampleFrench": "Les données couvrent cinq ans.",
+          "exampleEnglish": "The data cover five years."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v03",
+          "french": "méthode",
+          "english": "method",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v03.mp3",
+          "exampleFrench": "La méthode est décrite.",
+          "exampleEnglish": "The method is described."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v04",
+          "french": "échantillon",
+          "english": "sample",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v04.mp3",
+          "exampleFrench": "L'échantillon reste limité.",
+          "exampleEnglish": "The sample remains limited."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v05",
+          "french": "indicateur",
+          "english": "indicator",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v05.mp3",
+          "exampleFrench": "Cet indicateur est discuté.",
+          "exampleEnglish": "This indicator is debated."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v06",
+          "french": "évolution",
+          "english": "change",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v06.mp3",
+          "exampleFrench": "L'évolution est lente.",
+          "exampleEnglish": "The change is slow."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v07",
+          "french": "écart",
+          "english": "gap",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v07.mp3",
+          "exampleFrench": "L'écart persiste.",
+          "exampleEnglish": "The gap persists."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v08",
+          "french": "interprétation",
+          "english": "interpretation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v08.mp3",
+          "exampleFrench": "L'interprétation doit rester prudente.",
+          "exampleEnglish": "The interpretation must remain cautious."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v09",
+          "french": "recommandation",
+          "english": "recommendation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v09.mp3",
+          "exampleFrench": "La recommandation est ciblée.",
+          "exampleEnglish": "The recommendation is targeted."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v10",
+          "french": "limite",
+          "english": "limitation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v10.mp3",
+          "exampleFrench": "Les limites sont explicites.",
+          "exampleEnglish": "The limitations are explicit."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v11",
+          "french": "source",
+          "english": "source",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v11.mp3",
+          "exampleFrench": "La source est citée.",
+          "exampleEnglish": "The source is cited."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v12",
+          "french": "période",
+          "english": "period",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v12.mp3",
+          "exampleFrench": "La période est courte.",
+          "exampleEnglish": "The period is short."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v13",
+          "french": "mesure",
+          "english": "measure",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v13.mp3",
+          "exampleFrench": "La mesure sera évaluée.",
+          "exampleEnglish": "The measure will be evaluated."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v14",
+          "french": "conclusion",
+          "english": "conclusion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v14.mp3",
+          "exampleFrench": "La conclusion reste conditionnelle.",
+          "exampleEnglish": "The conclusion remains conditional."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v15",
+          "french": "public",
+          "english": "audience",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v15.mp3",
+          "exampleFrench": "Le public est non spécialiste.",
+          "exampleEnglish": "The audience is non-specialist."
+        },
+        {
+          "id": "c1-u5-l5-vocab-v16",
+          "french": "clarté",
+          "english": "clarity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l5-vocab-v16.mp3",
+          "exampleFrench": "La clarté prime.",
+          "exampleEnglish": "Clarity comes first."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u5-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build and apply the lesson language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u5-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : comprendre et réutiliser le langage de la leçon.",
+              "english": "Objective: understand and reuse the lesson language.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u5-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Observez le document et repérez deux mots-clés.",
+              "english": "Look at the document and find two key words.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u5-l5-block-03",
+              "kind": "Explanation",
+              "title": "Report structure",
+              "french": "Le constat ouvre le rapport.",
+              "english": "Move from constat to méthode, résultats, limites and recommandation.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l5-block-03.mp3"
+            },
+            {
+              "id": "c1-u5-l5-block-04",
+              "kind": "Explanation",
+              "title": "Nominalisation",
+              "french": "L'observation des données confirme la tendance.",
+              "english": "Turn verbs into nouns to compress information: observer -> observation, augmenter -> augmentation.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l5-block-04.mp3"
+            },
+            {
+              "id": "c1-u5-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Les données montrent une évolution lente mais régulière.",
+              "english": "The data show a slow but steady change.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u5-l5-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Les données montrent une évolution lente mais régulière.",
+              "english": "The data show a slow but steady change.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l5-block-06.mp3"
+            },
+            {
+              "id": "c1-u5-l5-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Les données montrent une évolution lente mais régulière.",
+              "english": "The data show a slow but steady change.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l5-block-07.mp3"
+            },
+            {
+              "id": "c1-u5-l5-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Write a 180-word data report for a non-specialist audience.",
+              "english": "Write a 180-word data report for a non-specialist audience.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l5-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u5-l5-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u5-l5-ex-mc-01",
+                "c1-u5-l5-ex-mc-02",
+                "c1-u5-l5-ex-fb-01",
+                "c1-u5-l5-ex-wo-01",
+                "c1-u5-l5-ex-tr-01",
+                "c1-u5-l5-ex-dict-01",
+                "c1-u5-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u5-l5-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Résumez la leçon en une phrase.",
+              "english": "Summarise the lesson in one sentence.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u5-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « constat ».",
+          "french": "Les données montrent une évolution lente mais régulière.",
+          "options": [
+            "finding",
+            "data",
+            "method",
+            "sample"
+          ],
+          "answer": "finding",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first option gives the meaning used in the lesson.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Les données montrent une évolution lente mais régulière.",
+          "options": [
+            "Les données montrent une évolution lente mais régulière.",
+            "Les données couvrent cinq ans.",
+            "La méthode est décrite.",
+            "L'échantillon reste limité."
+          ],
+          "answer": "Les données montrent une évolution lente mais régulière.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The model sentence contains the same idea as the lesson.",
+          "audioFile": "media/audio/c1-u5-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u5-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the report phrase.",
+          "french": "La recommandation découle ___ résultats.",
+          "options": [
+            "des",
+            "de",
+            "du",
+            "aux"
+          ],
+          "answer": "des",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Découler de takes de plus the article.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Les données montrent une évolution lente mais régulière.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Les",
+            "données",
+            "montrent",
+            "une",
+            "évolution",
+            "lente",
+            "mais",
+            "régulière."
+          ],
+          "explanation": "Follow the French word order in the model.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Les données montrent une évolution lente mais régulière.",
+          "options": null,
+          "answer": "The data show a slow but steady change.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keep the meaning and the register.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Les données montrent une évolution lente mais régulière.",
+          "acceptableAnswers": [
+            "Les données montrent une évolution lente mais régulière"
+          ],
+          "tokens": null,
+          "explanation": "The data show a slow but steady change.",
+          "audioFile": "media/audio/c1-u5-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u5-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 180-word data report for a non-specialist audience. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Les données montrent une évolution lente mais régulière.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the model and the lesson language.",
+          "audioFile": null,
+          "checklist": [
+            "I stated the main finding.",
+            "I named a limitation.",
+            "I made one recommendation.",
+            "I kept the language clear."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u5-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Les données montrent une évolution lente mais régulière.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u5-l5-block-05"
+        },
+        {
+          "id": "c1-u5-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Write a 180-word data report for a non-specialist audience.",
+          "englishGuidance": "Write a 180-word data report for a non-specialist audience.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l6",
+      "unitId": "c1-u5",
+      "title": "Consolidation: present findings",
+      "topic": "Presenting findings",
+      "summary": "Synthesise a report for a decision-maker and recommend a measured next step.",
+      "objectives": [
+        "Understand the key idea.",
+        "Use the new language accurately.",
+        "Apply it in a short task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u5-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u5-l6-grammar-01",
+          "title": "Synthesis",
+          "explanation": "Use en somme, au total and il ressort que to close a report.",
+          "examples": [
+            "En somme, la tendance est claire mais lente.",
+            "Il ressort de l'analyse que l'écart se réduit."
+          ]
+        },
+        {
+          "id": "c1-u5-l6-grammar-02",
+          "title": "Conditional recommendation",
+          "explanation": "Use il serait prudent de and nous recommandons de for measured advice.",
+          "examples": [
+            "Il serait prudent d'élargir l'échantillon.",
+            "Nous recommandons de poursuivre l'évaluation."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u5-l6-vocab-v01",
+          "french": "synthèse",
+          "english": "synthesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v01.mp3",
+          "exampleFrench": "La synthèse est équilibrée.",
+          "exampleEnglish": "The synthesis is balanced."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v02",
+          "french": "recul",
+          "english": "perspective",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v02.mp3",
+          "exampleFrench": "Le recul aide à conclure.",
+          "exampleEnglish": "Perspective helps to conclude."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v03",
+          "french": "nuance",
+          "english": "nuance",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v03.mp3",
+          "exampleFrench": "Une nuance s'impose.",
+          "exampleEnglish": "A nuance is needed."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v04",
+          "french": "priorité",
+          "english": "priority",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v04.mp3",
+          "exampleFrench": "La priorité reste la fiabilité.",
+          "exampleEnglish": "Reliability remains the priority."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v05",
+          "french": "recommandation",
+          "english": "recommendation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v05.mp3",
+          "exampleFrench": "La recommandation est mesurée.",
+          "exampleEnglish": "The recommendation is measured."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v06",
+          "french": "décideur",
+          "english": "decision-maker",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v06.mp3",
+          "exampleFrench": "Le décideur attend une réponse claire.",
+          "exampleEnglish": "The decision-maker expects a clear answer."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v07",
+          "french": "preuve",
+          "english": "evidence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v07.mp3",
+          "exampleFrench": "La preuve reste partielle.",
+          "exampleEnglish": "The evidence remains partial."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v08",
+          "french": "incertitude",
+          "english": "uncertainty",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v08.mp3",
+          "exampleFrench": "L'incertitude est assumée.",
+          "exampleEnglish": "The uncertainty is acknowledged."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v09",
+          "french": "conclusion",
+          "english": "conclusion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v09.mp3",
+          "exampleFrench": "La conclusion est conditionnelle.",
+          "exampleEnglish": "The conclusion is conditional."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v10",
+          "french": "limite",
+          "english": "limitation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v10.mp3",
+          "exampleFrench": "La limite est reconnue.",
+          "exampleEnglish": "The limitation is acknowledged."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v11",
+          "french": "appui",
+          "english": "support",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v11.mp3",
+          "exampleFrench": "La décision s'appuie sur les données.",
+          "exampleEnglish": "The decision relies on the data."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v12",
+          "french": "clair",
+          "english": "clear",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v12.mp3",
+          "exampleFrench": "Le message doit être clair.",
+          "exampleEnglish": "The message must be clear."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v13",
+          "french": "prudent",
+          "english": "cautious",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v13.mp3",
+          "exampleFrench": "Le ton reste prudent.",
+          "exampleEnglish": "The tone remains cautious."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v14",
+          "french": "public",
+          "english": "audience",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v14.mp3",
+          "exampleFrench": "Le public est divers.",
+          "exampleEnglish": "The audience is diverse."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v15",
+          "french": "question",
+          "english": "question",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v15.mp3",
+          "exampleFrench": "La question reste ouverte.",
+          "exampleEnglish": "The question remains open."
+        },
+        {
+          "id": "c1-u5-l6-vocab-v16",
+          "french": "transmettre",
+          "english": "to convey",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u5-l6-vocab-v16.mp3",
+          "exampleFrench": "Il faut transmettre l'essentiel.",
+          "exampleEnglish": "The key point must be conveyed."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u5-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build and apply the lesson language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u5-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Objectif : comprendre et réutiliser le langage de la leçon.",
+              "english": "Objective: understand and reuse the lesson language.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u5-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Observez le document et repérez deux mots-clés.",
+              "english": "Look at the document and find two key words.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u5-l6-block-03",
+              "kind": "Explanation",
+              "title": "Synthesis",
+              "french": "En somme, la tendance est claire mais lente.",
+              "english": "Use en somme, au total and il ressort que to close a report.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l6-block-03.mp3"
+            },
+            {
+              "id": "c1-u5-l6-block-04",
+              "kind": "Explanation",
+              "title": "Conditional recommendation",
+              "french": "Il serait prudent d'élargir l'échantillon.",
+              "english": "Use il serait prudent de and nous recommandons de for measured advice.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l6-block-04.mp3"
+            },
+            {
+              "id": "c1-u5-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "En somme, la tendance est claire mais lente.",
+              "english": "In sum, the trend is clear but slow.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u5-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "En somme, la tendance est claire mais lente.",
+              "english": "In sum, the trend is clear but slow.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l6-block-06.mp3"
+            },
+            {
+              "id": "c1-u5-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "En somme, la tendance est claire mais lente.",
+              "english": "In sum, the trend is clear but slow.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l6-block-07.mp3"
+            },
+            {
+              "id": "c1-u5-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Write a 120-word briefing that states one finding, one limitation and one recommendation.",
+              "english": "Write a 120-word briefing that states one finding, one limitation and one recommendation.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u5-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u5-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u5-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u5-l6-ex-mc-01",
+                "c1-u5-l6-ex-mc-02",
+                "c1-u5-l6-ex-fb-01",
+                "c1-u5-l6-ex-wo-01",
+                "c1-u5-l6-ex-tr-01",
+                "c1-u5-l6-ex-dict-01",
+                "c1-u5-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u5-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Résumez la leçon en une phrase.",
+              "english": "Summarise the lesson in one sentence.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u5-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « synthèse ».",
+          "french": "En somme, la tendance est claire mais lente.",
+          "options": [
+            "synthesis",
+            "perspective",
+            "nuance",
+            "priority"
+          ],
+          "answer": "synthesis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first option gives the meaning used in the lesson.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "En somme, la tendance est claire mais lente.",
+          "options": [
+            "En somme, la tendance est claire mais lente.",
+            "Le recul aide à conclure.",
+            "Une nuance s'impose.",
+            "La priorité reste la fiabilité."
+          ],
+          "answer": "En somme, la tendance est claire mais lente.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The model sentence contains the same idea as the lesson.",
+          "audioFile": "media/audio/c1-u5-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u5-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the cautious recommendation.",
+          "french": "Il serait prudent ___ élargir l'échantillon.",
+          "options": [
+            "d'",
+            "de",
+            "à",
+            "pour"
+          ],
+          "answer": "d'",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Élargir begins with a vowel, so de becomes d'.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "En somme, la tendance est claire mais lente.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "En",
+            "somme,",
+            "la",
+            "tendance",
+            "est",
+            "claire",
+            "mais",
+            "lente."
+          ],
+          "explanation": "Follow the French word order in the model.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "En somme, la tendance est claire mais lente.",
+          "options": null,
+          "answer": "In sum, the trend is clear but slow.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keep the meaning and the register.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u5-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "En somme, la tendance est claire mais lente.",
+          "acceptableAnswers": [
+            "En somme, la tendance est claire mais lente"
+          ],
+          "tokens": null,
+          "explanation": "In sum, the trend is clear but slow.",
+          "audioFile": "media/audio/c1-u5-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u5-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 120-word briefing that states one finding, one limitation and one recommendation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "En somme, la tendance est claire mais lente.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the model and the lesson language.",
+          "audioFile": null,
+          "checklist": [
+            "I stated the finding.",
+            "I named the limitation.",
+            "I recommended a next step.",
+            "I kept a cautious tone."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u5-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "En somme, la tendance est claire mais lente.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u5-l6-block-05"
+        },
+        {
+          "id": "c1-u5-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Write a 120-word briefing that states one finding, one limitation and one recommendation.",
+          "englishGuidance": "Write a 120-word briefing that states one finding, one limitation and one recommendation.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "c1-u5-can-01",
+      "level": "C1",
+      "mode": "Reception",
+      "skills": [
+        "Recognition",
+        "Meaning"
+      ],
+      "text": "Interpret a climate or research summary and separate evidence from interpretation.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u5-can-02",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe and compare data accurately without overclaiming.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u5-can-03",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a possible causal pathway while acknowledging uncertainty.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u5-can-04",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Take part in a research meeting, reformulate and qualify agreement.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u5-can-05",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a clear data report for a non-specialist audience.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u5-can-06",
+      "level": "C1",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Synthesise findings and recommend a measured next step.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "c1-u5-edge-01",
+      "fromId": "c1-u5-l1",
+      "toId": "c1-u5-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u5-edge-02",
+      "fromId": "c1-u5-l2",
+      "toId": "c1-u5-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u5-edge-03",
+      "fromId": "c1-u5-l3",
+      "toId": "c1-u5-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u5-edge-04",
+      "fromId": "c1-u5-l4",
+      "toId": "c1-u5-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u5-edge-05",
+      "fromId": "c1-u5-l5",
+      "toId": "c1-u5-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u5-edge-06",
+      "fromId": "c1-u5-l6",
+      "toId": "c1-u5-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u5-edge-07",
+      "fromId": "c1-u5-in-01-check-01",
+      "toId": "c1-u5-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u5-edge-08",
+      "fromId": "c1-u5-in-02-check-01",
+      "toId": "c1-u5-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u5-edge-09",
+      "fromId": "c1-u5-in-03-check-01",
+      "toId": "c1-u5-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u5-edge-10",
+      "fromId": "c1-u5-in-04-check-01",
+      "toId": "c1-u5-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u5-edge-11",
+      "fromId": "c1-u5-in-05-check-01",
+      "toId": "c1-u5-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u5-edge-12",
+      "fromId": "c1-u5-in-06-check-01",
+      "toId": "c1-u5-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u5-edge-13",
+      "fromId": "c1-u5-task-01",
+      "toId": "c1-u5-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u5-edge-14",
+      "fromId": "c1-u5-l2-ex-fb-01",
+      "toId": "c1-u5-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "c1-u5-edge-15",
+      "fromId": "c1-u5-l2-ex-writ-01",
+      "toId": "c1-u5-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u5-edge-16",
+      "fromId": "c1-u5-l4-ex-writ-01",
+      "toId": "c1-u5-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u5-edge-17",
+      "fromId": "c1-u5-l5-ex-writ-01",
+      "toId": "c1-u5-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u5-edge-18",
+      "fromId": "c1-u5-l6-ex-writ-01",
+      "toId": "c1-u5-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "c1-u5-in-01",
+      "lessonId": "c1-u5-l1",
+      "title": "Climate and evidence input",
+      "mode": "Reading",
+      "french": "Le rapport indique une baisse des émissions, mais les auteurs reconnaissent une incertitude sur la vitesse du changement.",
+      "english": "The report indicates a fall in emissions, but the authors acknowledge uncertainty about the speed of change.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u5-l1-vocab-v01",
+        "c1-u5-l1-vocab-v02",
+        "c1-u5-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u5-l1-grammar-01",
+        "c1-u5-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u5-can-01"
+      ],
+      "checks": [
+        {
+          "id": "c1-u5-in-01-check-01",
+          "prompt": "What does the report indicate?",
+          "options": [
+            "A fall in emissions",
+            "A rise in temperature",
+            "A new model",
+            "A political agreement"
+          ],
+          "answer": "A fall in emissions",
+          "explanation": "The first sentence states the finding.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u5-in-01-check-02",
+          "prompt": "What do the authors acknowledge?",
+          "options": [
+            "Uncertainty",
+            "Certainty",
+            "A mistake",
+            "A delay"
+          ],
+          "answer": "Uncertainty",
+          "explanation": "The report recognises uncertainty.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the difference between the finding and the uncertainty.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    },
+    {
+      "id": "c1-u5-in-02",
+      "lessonId": "c1-u5-l2",
+      "title": "Reading data input",
+      "mode": "Reading",
+      "french": "Entre 2019 et 2024, la part des ménages équipés est passée de 62 % à 78 %. La hausse est plus forte en ville qu'à la campagne.",
+      "english": "Between 2019 and 2024, the share of equipped households rose from 62% to 78%. The rise is stronger in towns than in the countryside.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u5-l2-vocab-v01",
+        "c1-u5-l2-vocab-v02",
+        "c1-u5-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u5-l2-grammar-01",
+        "c1-u5-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u5-can-02"
+      ],
+      "checks": [
+        {
+          "id": "c1-u5-in-02-check-01",
+          "prompt": "What happened between 2019 and 2024?",
+          "options": [
+            "The share rose",
+            "The share fell",
+            "It stayed stable",
+            "It doubled"
+          ],
+          "answer": "The share rose",
+          "explanation": "The figures rise from 62% to 78%.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u5-in-02-check-02",
+          "prompt": "Where is the rise stronger?",
+          "options": [
+            "In towns",
+            "In the countryside",
+            "It is equal",
+            "The text does not say"
+          ],
+          "answer": "In towns",
+          "explanation": "The comparison says plus forte en ville.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Describe the chart to someone who cannot see it.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    },
+    {
+      "id": "c1-u5-in-03",
+      "lessonId": "c1-u5-l3",
+      "title": "Cause and effect input",
+      "mode": "Reading",
+      "french": "Le rapport associe la chaleur à une hausse des hospitalisations, sans prouver un lien causal. Il propose un mécanisme et recommande de suivre plusieurs indicateurs.",
+      "english": "The report links heat to a rise in admissions without proving a causal link. It proposes a mechanism and recommends tracking several indicators.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u5-l3-vocab-v01",
+        "c1-u5-l3-vocab-v02",
+        "c1-u5-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u5-l3-grammar-01",
+        "c1-u5-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u5-can-03"
+      ],
+      "checks": [
+        {
+          "id": "c1-u5-in-03-check-01",
+          "prompt": "What does the report avoid claiming?",
+          "options": [
+            "A proven causal link",
+            "An association",
+            "A mechanism",
+            "A recommendation"
+          ],
+          "answer": "A proven causal link",
+          "explanation": "The text explicitly says without proving causation.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u5-in-03-check-02",
+          "prompt": "What does it recommend?",
+          "options": [
+            "Tracking several indicators",
+            "A single measure",
+            "Ending the study",
+            "Ignoring housing"
+          ],
+          "answer": "Tracking several indicators",
+          "explanation": "The final sentence gives this recommendation.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain why the report avoids a causal claim.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    },
+    {
+      "id": "c1-u5-in-04",
+      "lessonId": "c1-u5-l4",
+      "title": "The research meeting input",
+      "mode": "Reading",
+      "french": "Compte rendu : le comité valide le protocole sous réserve d'un échantillon plus large. La décision finale est reportée au mois prochain.",
+      "english": "Minutes: the committee approves the protocol subject to a larger sample. The final decision is postponed to next month.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u5-l4-vocab-v01",
+        "c1-u5-l4-vocab-v02",
+        "c1-u5-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u5-l4-grammar-01",
+        "c1-u5-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u5-can-04"
+      ],
+      "checks": [
+        {
+          "id": "c1-u5-in-04-check-01",
+          "prompt": "What does the committee approve?",
+          "options": [
+            "The protocol",
+            "The final report",
+            "The budget",
+            "The sample"
+          ],
+          "answer": "The protocol",
+          "explanation": "The minutes say the protocol is approved.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u5-in-04-check-02",
+          "prompt": "What is the reservation?",
+          "options": [
+            "A larger sample",
+            "A smaller budget",
+            "A new method",
+            "A shorter schedule"
+          ],
+          "answer": "A larger sample",
+          "explanation": "The approval is subject to a larger sample.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise the decision and the reservation for an absent colleague.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    },
+    {
+      "id": "c1-u5-in-05",
+      "lessonId": "c1-u5-l5",
+      "title": "The data report input",
+      "mode": "Reading",
+      "french": "Rapport : entre 2019 et 2024, l'écart entre les quartiers a diminué de trois points. Les données restent limitées aux ménages urbains. La recommandation est d'élargir l'échantillon avant toute décision nationale.",
+      "english": "Report: between 2019 and 2024, the gap between neighbourhoods fell by three points. The data remain limited to urban households. The recommendation is to widen the sample before any national decision.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u5-l5-vocab-v01",
+        "c1-u5-l5-vocab-v02",
+        "c1-u5-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u5-l5-grammar-01",
+        "c1-u5-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u5-can-05"
+      ],
+      "checks": [
+        {
+          "id": "c1-u5-in-05-check-01",
+          "prompt": "What happened to the gap?",
+          "options": [
+            "It fell by three points",
+            "It rose by three points",
+            "It stayed stable",
+            "It doubled"
+          ],
+          "answer": "It fell by three points",
+          "explanation": "The report gives a fall of three points.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u5-in-05-check-02",
+          "prompt": "What is the limitation?",
+          "options": [
+            "Urban households only",
+            "Too many years",
+            "A small budget",
+            "No recommendation"
+          ],
+          "answer": "Urban households only",
+          "explanation": "The data are limited to urban households.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Present the finding and the limitation in two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    },
+    {
+      "id": "c1-u5-in-06",
+      "lessonId": "c1-u5-l6",
+      "title": "Consolidation: present findings input",
+      "mode": "Reading",
+      "french": "Note de synthèse : la baisse est réelle mais lente. Les données urbaines ne permettent pas de conclure pour les zones rurales. Il serait prudent d'élargir l'échantillon avant une décision nationale.",
+      "english": "Brief: the fall is real but slow. Urban data do not allow conclusions for rural areas. It would be prudent to widen the sample before a national decision.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u5-l6-vocab-v01",
+        "c1-u5-l6-vocab-v02",
+        "c1-u5-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u5-l6-grammar-01",
+        "c1-u5-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u5-can-06"
+      ],
+      "checks": [
+        {
+          "id": "c1-u5-in-06-check-01",
+          "prompt": "What is the main finding?",
+          "options": [
+            "A real but slow fall",
+            "A rapid rise",
+            "No change",
+            "A data error"
+          ],
+          "answer": "A real but slow fall",
+          "explanation": "The brief says the fall is real but slow.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u5-in-06-check-02",
+          "prompt": "What is recommended?",
+          "options": [
+            "Widening the sample",
+            "A national decision now",
+            "Ending the study",
+            "Ignoring rural areas"
+          ],
+          "answer": "Widening the sample",
+          "explanation": "The brief recommends widening the sample.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Give a one-minute briefing with the finding, limitation and recommendation.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1 academic"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "c1-u5-task-01",
+      "lessonId": "c1-u5-l6",
+      "title": "Data report and briefing",
+      "scenarioEnglish": "You are presenting a short research report to a non-specialist decision-maker.",
+      "inputIds": [
+        "c1-u5-in-03",
+        "c1-u5-in-05"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez un rapport de données de 220 à 260 mots : constat, méthode, résultat principal, limite et recommandation prudente.",
+      "modelText": "Le rapport examine l'évolution de l'écart entre quartiers entre 2019 et 2024. La méthode combine des données administratives et une enquête locale. Le résultat principal est une baisse de trois points, plus marquée en ville. La limite est la couverture urbaine de l'échantillon. Nous recommandons d'élargir l'échantillon avant toute décision nationale et de suivre les résultats sur deux années supplémentaires.",
+      "rubric": [
+        {
+          "id": "c1-u5-task-01-rub-01",
+          "text": "The report states a clear main finding.",
+          "guidance": "Check that the finding is measurable."
+        },
+        {
+          "id": "c1-u5-task-01-rub-02",
+          "text": "The method and limitation are named.",
+          "guidance": "Look for the sample and its coverage."
+        },
+        {
+          "id": "c1-u5-task-01-rub-03",
+          "text": "The recommendation is cautious and specific.",
+          "guidance": "Check for a measured next step."
+        },
+        {
+          "id": "c1-u5-task-01-rub-04",
+          "text": "The register is formal and the structure is clear.",
+          "guidance": "Check connectors and paragraph order."
+        }
+      ],
+      "canDoIds": [
+        "c1-u5-can-06"
+      ],
+      "reflectionPrompt": "Which limitation most affected your recommendation?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "c1-u5-spiral-01",
+      "fromLessonId": "c1-u5-l3",
+      "toLessonId": "c1-u3-l2",
+      "itemIds": [
+        "c1-u3-l2-ex-mc-01"
+      ],
+      "note": "Reuse hedging language when discussing causal claims."
+    },
+    {
+      "id": "c1-u5-spiral-02",
+      "fromLessonId": "c1-u5-l6",
+      "toLessonId": "b2-u4-l3",
+      "itemIds": [
+        "b2-u4-l3-ex-mc-01"
+      ],
+      "note": "Recycle conditional hypotheses when recommending a next step."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "c1-u5-cumcheck-01",
+    "title": "Environment and data cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "c1-u5-l1-ex-mc-01",
+      "c1-u5-l1-ex-mc-02",
+      "c1-u5-l1-ex-fb-01",
+      "c1-u5-l1-ex-wo-01",
+      "c1-u5-l1-ex-tr-01",
+      "c1-u5-l1-ex-dict-01",
+      "c1-u5-l2-ex-mc-01",
+      "c1-u5-l2-ex-mc-02",
+      "c1-u5-l2-ex-fb-01",
+      "c1-u5-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "c1-u5-can-01",
+      "c1-u5-can-02",
+      "c1-u5-can-03",
+      "c1-u5-can-04",
+      "c1-u5-can-05",
+      "c1-u5-can-06"
+    ]
+  }
+}

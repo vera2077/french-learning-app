@@ -1,0 +1,3735 @@
+{
+  "id": "a1-u4",
+  "title": "Food, café and shopping",
+  "description": "Order at a café, shop at a market and talk about food quantities and preferences.",
+  "canDo": [
+    "Understand a simple café menu and prices.",
+    "Order politely with je voudrais and s'il vous plaît.",
+    "Recognise common food and drink words with partitive articles.",
+    "Ask for quantities and prices at a market.",
+    "Write a simple shopping list with il faut and avoir besoin de.",
+    "Handle a café order and a market exchange in speech."
+  ],
+  "lessons": [
+    {
+      "id": "a1-u4-l1",
+      "unitId": "a1-u4",
+      "title": "At the café",
+      "topic": "Café food and drinks",
+      "summary": "Name café items and use partitive articles.",
+      "objectives": [
+        "Name six café items.",
+        "Use du, de la and des.",
+        "Ask for something politely."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u4-l1-grammar-01",
+          "title": "Partitive articles",
+          "explanation": "Use du before a masculine noun, de la before a feminine noun, and des before a plural noun to mean 'some'.",
+          "examples": [
+            "Je voudrais du café.",
+            "Elle prend de la limonade.",
+            "Nous mangeons des croissants."
+          ]
+        },
+        {
+          "id": "a1-u4-l1-grammar-02",
+          "title": "Un, une or partitive",
+          "explanation": "Use un or une for one item, and du, de la or des for an unspecified amount.",
+          "examples": [
+            "un café",
+            "une tasse",
+            "du lait"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u4-l1-vocab-v01",
+          "french": "café",
+          "english": "coffee",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v01.mp3",
+          "exampleFrench": "Je prends un café.",
+          "exampleEnglish": "I am having a coffee."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v02",
+          "french": "thé",
+          "english": "tea",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v02.mp3",
+          "exampleFrench": "Elle boit un thé.",
+          "exampleEnglish": "She is drinking a tea."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v03",
+          "french": "chocolat chaud",
+          "english": "hot chocolate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v03.mp3",
+          "exampleFrench": "Le chocolat chaud est sucré.",
+          "exampleEnglish": "The hot chocolate is sweet."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v04",
+          "french": "jus d'orange",
+          "english": "orange juice",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v04.mp3",
+          "exampleFrench": "J'aime le jus d'orange.",
+          "exampleEnglish": "I like orange juice."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v05",
+          "french": "eau",
+          "english": "water",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v05.mp3",
+          "exampleFrench": "Je voudrais de l'eau.",
+          "exampleEnglish": "I would like some water."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v06",
+          "french": "limonade",
+          "english": "lemonade",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v06.mp3",
+          "exampleFrench": "La limonade est fraîche.",
+          "exampleEnglish": "The lemonade is fresh."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v07",
+          "french": "croissant",
+          "english": "croissant",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v07.mp3",
+          "exampleFrench": "Le croissant est chaud.",
+          "exampleEnglish": "The croissant is warm."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v08",
+          "french": "baguette",
+          "english": "baguette",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v08.mp3",
+          "exampleFrench": "Une baguette, s'il vous plaît.",
+          "exampleEnglish": "A baguette, please."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v09",
+          "french": "sandwich",
+          "english": "sandwich",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v09.mp3",
+          "exampleFrench": "Le sandwich au fromage coûte cinq euros.",
+          "exampleEnglish": "The cheese sandwich costs five euros."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v10",
+          "french": "gâteau",
+          "english": "cake",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v10.mp3",
+          "exampleFrench": "Le gâteau est délicieux.",
+          "exampleEnglish": "The cake is delicious."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v11",
+          "french": "sucre",
+          "english": "sugar",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v11.mp3",
+          "exampleFrench": "Sans sucre, s'il vous plaît.",
+          "exampleEnglish": "No sugar, please."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v12",
+          "french": "lait",
+          "english": "milk",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v12.mp3",
+          "exampleFrench": "Un café avec du lait.",
+          "exampleEnglish": "A coffee with milk."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v13",
+          "french": "tasse",
+          "english": "cup",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v13.mp3",
+          "exampleFrench": "La tasse est petite.",
+          "exampleEnglish": "The cup is small."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v14",
+          "french": "verre",
+          "english": "glass",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v14.mp3",
+          "exampleFrench": "Un verre d'eau, s'il vous plaît.",
+          "exampleEnglish": "A glass of water, please."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v15",
+          "french": "addition",
+          "english": "bill",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v15.mp3",
+          "exampleFrench": "L'addition, s'il vous plaît.",
+          "exampleEnglish": "The bill, please."
+        },
+        {
+          "id": "a1-u4-l1-vocab-v16",
+          "french": "serveur",
+          "english": "waiter",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l1-vocab-v16.mp3",
+          "exampleFrench": "Le serveur est aimable.",
+          "exampleEnglish": "The waiter is friendly."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u4-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet café vocabulary and partitive articles.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u4-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : commander au café.",
+              "english": "Order food and drink at a café.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u4-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Bienvenue au café !",
+              "english": "Welcome to the café!",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u4-l1-block-03",
+              "kind": "Explanation",
+              "title": "Partitive articles",
+              "french": "Je voudrais du café.",
+              "english": "Use du before a masculine noun, de la before a feminine noun, and des before a plural noun to mean 'some'.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l1-block-03.mp3"
+            },
+            {
+              "id": "a1-u4-l1-block-04",
+              "kind": "Explanation",
+              "title": "Un, une or partitive",
+              "french": "un café",
+              "english": "Use un or une for one item, and du, de la or des for an unspecified amount.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l1-block-04.mp3"
+            },
+            {
+              "id": "a1-u4-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je voudrais un café et un croissant, s'il vous plaît.",
+              "english": "I would like a coffee and a croissant, please.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u4-l1-block-06",
+              "kind": "Dialogue",
+              "title": "Au café",
+              "french": "— Bonjour, je voudrais un café, s'il vous plaît.\n— Et avec un croissant ?\n— Oui, un croissant. Merci.\n— Très bien. C'est tout ?\n— Oui, l'addition, s'il vous plaît.",
+              "english": "— Hello, I would like a coffee, please.\n— And with a croissant?\n— Yes, a croissant. Thank you.\n— Very good. Is that all?\n— Yes, the bill, please.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l1-block-06.mp3"
+            },
+            {
+              "id": "a1-u4-l1-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le café est chaud et le croissant est frais.",
+              "english": "The coffee is hot and the croissant is fresh.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l1-block-07.mp3"
+            },
+            {
+              "id": "a1-u4-l1-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je prends du thé et une baguette. Le serveur apporte l'addition.",
+              "english": "I have tea and a baguette. The waiter brings the bill.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l1-block-08.mp3"
+            },
+            {
+              "id": "a1-u4-l1-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Commandez une boisson et un snack.",
+              "english": "Order one drink and one snack.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l1-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u4-l1-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u4-l1-ex-mc-01",
+                "a1-u4-l1-ex-mc-02",
+                "a1-u4-l1-ex-fb-01",
+                "a1-u4-l1-ex-wo-01",
+                "a1-u4-l1-ex-tr-01",
+                "a1-u4-l1-ex-dict-01",
+                "a1-u4-l1-ex-dialogue-01",
+                "a1-u4-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u4-l1-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le café, le thé et les croissants.",
+              "english": "Today: coffee, tea and croissants.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u4-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « croissant ».",
+          "french": "Le croissant est chaud.",
+          "options": [
+            "croissant",
+            "sandwich",
+            "cake",
+            "bread"
+          ],
+          "answer": "croissant",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un croissant is a croissant.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le café est chaud et le croissant est frais.",
+          "options": [
+            "Le café est chaud et le croissant est frais.",
+            "Le thé est froid et le gâteau est sucré.",
+            "Le sandwich est cher et l'eau est fraîche.",
+            "La limonade est bonne et le serveur est occupé."
+          ],
+          "answer": "Le café est chaud et le croissant est frais.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear café, chaud, croissant and frais.",
+          "audioFile": "media/audio/a1-u4-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u4-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct partitive article.",
+          "french": "Je voudrais ___ café.",
+          "options": [
+            "du",
+            "de la",
+            "des",
+            "un"
+          ],
+          "answer": "du",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Café is masculine, so use du for some coffee.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I would like a coffee'.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais un café",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "un",
+            "café"
+          ],
+          "explanation": "Je voudrais, then un café.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je prends du thé.",
+          "options": null,
+          "answer": "I am having some tea.",
+          "acceptableAnswers": [
+            "I am having some tea",
+            "I have some tea"
+          ],
+          "tokens": null,
+          "explanation": "Prendre means to have here.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais un café et un croissant.",
+          "acceptableAnswers": [
+            "Je voudrais un café et un croissant"
+          ],
+          "tokens": null,
+          "explanation": "I would like a coffee and a croissant.",
+          "audioFile": "media/audio/a1-u4-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u4-l1-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the polite order.",
+          "french": "___ un café, s'il vous plaît.",
+          "options": [
+            "Je voudrais",
+            "Je suis",
+            "Où est",
+            "Combien"
+          ],
+          "answer": "Je voudrais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je voudrais is the polite form for ordering in this café context.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences ordering food at a café. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais un café et un croissant, s'il vous plaît.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use je voudrais and café vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I ordered a drink.",
+            "I ordered a snack.",
+            "I used s'il vous plaît.",
+            "I checked articles."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u4-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je voudrais un café et un croissant, s'il vous plaît.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u4-l1-block-05"
+        },
+        {
+          "id": "a1-u4-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Commandez une boisson et un snack.",
+          "englishGuidance": "Order one drink and one snack.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u4-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "Hear du and de la",
+          "french": "Je voudrais du café. Je voudrais de la limonade.",
+          "englishGuidance": "Say both orders and listen for the article change before the noun.",
+          "checklist": [
+            "Did I hear du before café?",
+            "Did I hear de la before limonade?",
+            "Did I keep the liaison clear?"
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u4-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Order with a steady rhythm",
+          "french": "Je voudrais un café et un croissant, s'il vous plaît.",
+          "englishGuidance": "Say the order in two groups and keep an even rhythm through the polite ending.",
+          "checklist": [
+            "Did I group the order?",
+            "Did I keep the rhythm?",
+            "Did I finish the polite phrase clearly?"
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l2",
+      "unitId": "a1-u4",
+      "title": "I would like",
+      "topic": "Polite requests",
+      "summary": "Order politely with je voudrais and ask for others.",
+      "objectives": [
+        "Use je voudrais.",
+        "Add s'il vous plaît.",
+        "Ask what someone else wants."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u4-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u4-l2-grammar-01",
+          "title": "Je voudrais + noun",
+          "explanation": "Je voudrais means 'I would like'. Put a noun after it: je voudrais un café. It is more polite than je veux.",
+          "examples": [
+            "Je voudrais un café.",
+            "Je voudrais une tasse de thé.",
+            "Je voudrais un sandwich."
+          ]
+        },
+        {
+          "id": "a1-u4-l2-grammar-02",
+          "title": "Polite questions",
+          "explanation": "Add s'il vous plaît to a request. Use et pour vous ? to ask the other person what they want.",
+          "examples": [
+            "Un café, s'il vous plaît.",
+            "Et pour vous ?",
+            "Pardon, je voudrais commander."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u4-l2-vocab-v01",
+          "french": "je voudrais",
+          "english": "I would like",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v01.mp3",
+          "exampleFrench": "Je voudrais un café.",
+          "exampleEnglish": "I would like a coffee."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v02",
+          "french": "s'il vous plaît",
+          "english": "please",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v02.mp3",
+          "exampleFrench": "Un thé, s'il vous plaît.",
+          "exampleEnglish": "A tea, please."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v03",
+          "french": "merci",
+          "english": "thank you",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v03.mp3",
+          "exampleFrench": "Merci beaucoup.",
+          "exampleEnglish": "Thank you very much."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v04",
+          "french": "un café",
+          "english": "a coffee",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v04.mp3",
+          "exampleFrench": "Je voudrais un café.",
+          "exampleEnglish": "I would like a coffee."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v05",
+          "french": "une tasse de thé",
+          "english": "a cup of tea",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v05.mp3",
+          "exampleFrench": "Une tasse de thé, s'il vous plaît.",
+          "exampleEnglish": "A cup of tea, please."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v06",
+          "french": "un verre d'eau",
+          "english": "a glass of water",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v06.mp3",
+          "exampleFrench": "Je voudrais un verre d'eau.",
+          "exampleEnglish": "I would like a glass of water."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v07",
+          "french": "un croissant",
+          "english": "a croissant",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v07.mp3",
+          "exampleFrench": "Je voudrais un croissant.",
+          "exampleEnglish": "I would like a croissant."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v08",
+          "french": "un sandwich au fromage",
+          "english": "a cheese sandwich",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v08.mp3",
+          "exampleFrench": "Je voudrais un sandwich au fromage.",
+          "exampleEnglish": "I would like a cheese sandwich."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v09",
+          "french": "sans sucre",
+          "english": "without sugar",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v09.mp3",
+          "exampleFrench": "Un café sans sucre.",
+          "exampleEnglish": "A coffee without sugar."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v10",
+          "french": "avec du lait",
+          "english": "with milk",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v10.mp3",
+          "exampleFrench": "Un thé avec du lait.",
+          "exampleEnglish": "A tea with milk."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v11",
+          "french": "pour moi",
+          "english": "for me",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v11.mp3",
+          "exampleFrench": "Un café pour moi.",
+          "exampleEnglish": "A coffee for me."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v12",
+          "french": "et pour vous",
+          "english": "and for you",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v12.mp3",
+          "exampleFrench": "Et pour vous, monsieur ?",
+          "exampleEnglish": "And for you, sir?"
+        },
+        {
+          "id": "a1-u4-l2-vocab-v13",
+          "french": "commander",
+          "english": "to order",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v13.mp3",
+          "exampleFrench": "Je voudrais commander.",
+          "exampleEnglish": "I would like to order."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v14",
+          "french": "l'addition",
+          "english": "the bill",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v14.mp3",
+          "exampleFrench": "L'addition, s'il vous plaît.",
+          "exampleEnglish": "The bill, please."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v15",
+          "french": "pourboire",
+          "english": "tip",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v15.mp3",
+          "exampleFrench": "Le pourboire est inclus.",
+          "exampleEnglish": "The tip is included."
+        },
+        {
+          "id": "a1-u4-l2-vocab-v16",
+          "french": "pardon",
+          "english": "excuse me",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l2-vocab-v16.mp3",
+          "exampleFrench": "Pardon, je voudrais un café.",
+          "exampleEnglish": "Excuse me, I would like a coffee."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u4-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Learn polite ordering phrases.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u4-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : je voudrais.",
+              "english": "Make polite requests.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u4-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce que vous voudriez ?",
+              "english": "What would you like?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u4-l2-block-03",
+              "kind": "Explanation",
+              "title": "Je voudrais + noun",
+              "french": "Je voudrais un café.",
+              "english": "Je voudrais means 'I would like'. Put a noun after it: je voudrais un café. It is more polite than je veux.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l2-block-03.mp3"
+            },
+            {
+              "id": "a1-u4-l2-block-04",
+              "kind": "Explanation",
+              "title": "Polite questions",
+              "french": "Un café, s'il vous plaît.",
+              "english": "Add s'il vous plaît to a request. Use et pour vous ? to ask the other person what they want.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l2-block-04.mp3"
+            },
+            {
+              "id": "a1-u4-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je voudrais une tasse de thé sans sucre, s'il vous plaît.",
+              "english": "I would like a cup of tea without sugar, please.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u4-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Et pour vous, madame ? Je voudrais un verre d'eau.",
+              "english": "And for you, madam? I would like a glass of water.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l2-block-06.mp3"
+            },
+            {
+              "id": "a1-u4-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Pardon, je voudrais commander. Un café et un croissant, s'il vous plaît.",
+              "english": "Excuse me, I would like to order. A coffee and a croissant, please.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l2-block-07.mp3"
+            },
+            {
+              "id": "a1-u4-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Commandez pour vous et pour un ami.",
+              "english": "Order for yourself and a friend.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u4-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u4-l2-ex-mc-01",
+                "a1-u4-l2-ex-mc-02",
+                "a1-u4-l2-ex-fb-01",
+                "a1-u4-l2-ex-wo-01",
+                "a1-u4-l2-ex-tr-01",
+                "a1-u4-l2-ex-dict-01",
+                "a1-u4-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u4-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : je voudrais, s'il vous plaît, et pour vous.",
+              "english": "Today: I would like, please, and for you.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u4-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « je voudrais ».",
+          "french": "Je voudrais un café.",
+          "options": [
+            "I would like",
+            "I have",
+            "I do not want",
+            "I pay"
+          ],
+          "answer": "I would like",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je voudrais is the polite 'I would like'.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je voudrais un thé avec du lait.",
+          "options": [
+            "Je voudrais un thé avec du lait.",
+            "Je voudrais un café sans sucre.",
+            "Je voudrais un verre d'eau.",
+            "Je voudrais un sandwich au fromage."
+          ],
+          "answer": "Je voudrais un thé avec du lait.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear thé and avec du lait.",
+          "audioFile": "media/audio/a1-u4-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u4-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the polite request.",
+          "french": "___ un café, s'il vous plaît.",
+          "options": [
+            "Je voudrais",
+            "Je veux",
+            "J'ai",
+            "Je prends"
+          ],
+          "answer": "Je voudrais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je voudrais is the polite request form.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I would like a glass of water'.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais un verre d'eau",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "un",
+            "verre",
+            "d'eau"
+          ],
+          "explanation": "Je voudrais, then un verre d'eau.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Et pour vous ?",
+          "options": null,
+          "answer": "And for you?",
+          "acceptableAnswers": [
+            "And for you"
+          ],
+          "tokens": null,
+          "explanation": "Et pour vous asks what the other person wants.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais un thé, s'il vous plaît.",
+          "acceptableAnswers": [
+            "Je voudrais un thé, s'il vous plaît"
+          ],
+          "tokens": null,
+          "explanation": "I would like a tea, please.",
+          "audioFile": "media/audio/a1-u4-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u4-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short café order for two people. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais une tasse de thé sans sucre, s'il vous plaît.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use polite requests and café vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I used je voudrais twice.",
+            "I used s'il vous plaît.",
+            "I named two items.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u4-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je voudrais une tasse de thé sans sucre, s'il vous plaît.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u4-l2-block-05"
+        },
+        {
+          "id": "a1-u4-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Commandez pour vous et pour un ami.",
+          "englishGuidance": "Order for yourself and a friend.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l3",
+      "unitId": "a1-u4",
+      "title": "Food and quantities",
+      "topic": "Food staples and quantities",
+      "summary": "Talk about food amounts with partitives and quantity words.",
+      "objectives": [
+        "Name staple foods.",
+        "Use du, de la and des.",
+        "Use un kilo de and une bouteille de."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u4-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u4-l3-grammar-01",
+          "title": "Partitive and quantity",
+          "explanation": "Use du, de la or des for an unspecified amount. After a quantity, use de: un kilo de pommes, une bouteille d'eau.",
+          "examples": [
+            "Je voudrais du fromage.",
+            "Un kilo de tomates.",
+            "Une bouteille d'eau."
+          ]
+        },
+        {
+          "id": "a1-u4-l3-grammar-02",
+          "title": "Negative with de",
+          "explanation": "After a negative, du, de la and des usually become de: je ne mange pas de viande.",
+          "examples": [
+            "Je ne mange pas de viande.",
+            "Il n'y a pas de pain.",
+            "Nous n'achetons pas de poisson."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u4-l3-vocab-v01",
+          "french": "pain",
+          "english": "bread",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v01.mp3",
+          "exampleFrench": "Le pain est frais.",
+          "exampleEnglish": "The bread is fresh."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v02",
+          "french": "fromage",
+          "english": "cheese",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v02.mp3",
+          "exampleFrench": "J'achète du fromage.",
+          "exampleEnglish": "I buy some cheese."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v03",
+          "french": "beurre",
+          "english": "butter",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v03.mp3",
+          "exampleFrench": "Il y a du beurre dans le frigo.",
+          "exampleEnglish": "There is some butter in the fridge."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v04",
+          "french": "œuf",
+          "english": "egg",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v04.mp3",
+          "exampleFrench": "Je mange un œuf.",
+          "exampleEnglish": "I eat an egg."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v05",
+          "french": "riz",
+          "english": "rice",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v05.mp3",
+          "exampleFrench": "Nous cuisinons du riz.",
+          "exampleEnglish": "We cook some rice."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v06",
+          "french": "pâtes",
+          "english": "pasta",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v06.mp3",
+          "exampleFrench": "Les pâtes sont prêtes.",
+          "exampleEnglish": "The pasta is ready."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v07",
+          "french": "pomme de terre",
+          "english": "potato",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v07.mp3",
+          "exampleFrench": "Une pomme de terre, s'il vous plaît.",
+          "exampleEnglish": "A potato, please."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v08",
+          "french": "tomate",
+          "english": "tomato",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v08.mp3",
+          "exampleFrench": "La tomate est rouge.",
+          "exampleEnglish": "The tomato is red."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v09",
+          "french": "salade",
+          "english": "salad",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v09.mp3",
+          "exampleFrench": "Je voudrais de la salade.",
+          "exampleEnglish": "I would like some salad."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v10",
+          "french": "viande",
+          "english": "meat",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v10.mp3",
+          "exampleFrench": "Il mange de la viande.",
+          "exampleEnglish": "He eats some meat."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v11",
+          "french": "poisson",
+          "english": "fish",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v11.mp3",
+          "exampleFrench": "Le poisson est frais.",
+          "exampleEnglish": "The fish is fresh."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v12",
+          "french": "kilo",
+          "english": "kilogram",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v12.mp3",
+          "exampleFrench": "Un kilo de pommes.",
+          "exampleEnglish": "A kilo of apples."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v13",
+          "french": "litre",
+          "english": "litre",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v13.mp3",
+          "exampleFrench": "Un litre de lait.",
+          "exampleEnglish": "A litre of milk."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v14",
+          "french": "bouteille",
+          "english": "bottle",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v14.mp3",
+          "exampleFrench": "Une bouteille d'eau.",
+          "exampleEnglish": "A bottle of water."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v15",
+          "french": "paquet",
+          "english": "packet",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v15.mp3",
+          "exampleFrench": "Un paquet de pâtes.",
+          "exampleEnglish": "A packet of pasta."
+        },
+        {
+          "id": "a1-u4-l3-vocab-v16",
+          "french": "morceau",
+          "english": "piece",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l3-vocab-v16.mp3",
+          "exampleFrench": "Un morceau de fromage.",
+          "exampleEnglish": "A piece of cheese."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u4-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Learn food quantities and partitives.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u4-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : les aliments et les quantités.",
+              "english": "Talk about food quantities.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u4-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce qu'il y a dans le frigo ?",
+              "english": "What is in the fridge?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u4-l3-block-03",
+              "kind": "Explanation",
+              "title": "Partitive and quantity",
+              "french": "Je voudrais du fromage.",
+              "english": "Use du, de la or des for an unspecified amount. After a quantity, use de: un kilo de pommes, une bouteille d'eau.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l3-block-03.mp3"
+            },
+            {
+              "id": "a1-u4-l3-block-04",
+              "kind": "Explanation",
+              "title": "Negative with de",
+              "french": "Je ne mange pas de viande.",
+              "english": "After a negative, du, de la and des usually become de: je ne mange pas de viande.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l3-block-04.mp3"
+            },
+            {
+              "id": "a1-u4-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "J'achète un kilo de tomates, un paquet de pâtes et une bouteille d'eau.",
+              "english": "I buy a kilo of tomatoes, a packet of pasta and a bottle of water.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u4-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Il y a du fromage, du pain et des œufs dans la cuisine.",
+              "english": "There is some cheese, some bread and some eggs in the kitchen.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l3-block-06.mp3"
+            },
+            {
+              "id": "a1-u4-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je voudrais un morceau de fromage et une salade, mais pas de viande.",
+              "english": "I would like a piece of cheese and a salad, but no meat.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l3-block-07.mp3"
+            },
+            {
+              "id": "a1-u4-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Dites ce que vous achetez pour un repas.",
+              "english": "Say what you buy for a meal.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u4-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u4-l3-ex-mc-01",
+                "a1-u4-l3-ex-mc-02",
+                "a1-u4-l3-ex-fb-01",
+                "a1-u4-l3-ex-wo-01",
+                "a1-u4-l3-ex-tr-01",
+                "a1-u4-l3-ex-dict-01",
+                "a1-u4-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u4-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : du, de la, des et les quantités.",
+              "english": "Today: some and quantities.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u4-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « fromage ».",
+          "french": "J'achète du fromage.",
+          "options": [
+            "cheese",
+            "bread",
+            "butter",
+            "fish"
+          ],
+          "answer": "cheese",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le fromage means cheese.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Il y a du pain et des œufs.",
+          "options": [
+            "Il y a du pain et des œufs.",
+            "Il y a du riz et de la viande.",
+            "Il n'y a pas de fromage.",
+            "Il y a une bouteille de lait."
+          ],
+          "answer": "Il y a du pain et des œufs.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear du pain and des œufs.",
+          "audioFile": "media/audio/a1-u4-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u4-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct quantity word.",
+          "french": "Un kilo ___ tomates.",
+          "options": [
+            "de",
+            "des",
+            "du",
+            "la"
+          ],
+          "answer": "de",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "After a quantity, use de: un kilo de tomates.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I would like some salad'.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais de la salade",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "de",
+            "la",
+            "salade"
+          ],
+          "explanation": "Je voudrais, then de la salade.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je ne mange pas de viande.",
+          "options": null,
+          "answer": "I do not eat meat.",
+          "acceptableAnswers": [
+            "I do not eat meat",
+            "I don't eat meat"
+          ],
+          "tokens": null,
+          "explanation": "The negative uses de before viande.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Un kilo de pommes et une bouteille d'eau.",
+          "acceptableAnswers": [
+            "Un kilo de pommes et une bouteille d'eau"
+          ],
+          "tokens": null,
+          "explanation": "A kilo of apples and a bottle of water.",
+          "audioFile": "media/audio/a1-u4-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u4-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short shopping list for one meal. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'achète un kilo de tomates, un paquet de pâtes et une bouteille d'eau.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use food and quantity vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I named four foods.",
+            "I used quantities.",
+            "I used du, de la or des.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u4-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "J'achète un kilo de tomates, un paquet de pâtes et une bouteille d'eau.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u4-l3-block-05"
+        },
+        {
+          "id": "a1-u4-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Dites ce que vous achetez pour un repas.",
+          "englishGuidance": "Say what you buy for a meal.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l4",
+      "unitId": "a1-u4",
+      "title": "At the market",
+      "topic": "Market shopping and prices",
+      "summary": "Buy fruit and vegetables and ask about prices.",
+      "objectives": [
+        "Name market produce.",
+        "Ask c'est combien ?",
+        "Say prices in euros."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u4-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u4-l4-grammar-01",
+          "title": "Combien de",
+          "explanation": "Combien de means 'how many' or 'how much'. Use it before a noun: combien de pommes ?",
+          "examples": [
+            "Combien de tomates ?",
+            "Combien de fromage ?",
+            "Combien coûte la salade ?"
+          ]
+        },
+        {
+          "id": "a1-u4-l4-grammar-02",
+          "title": "Prices",
+          "explanation": "Say prices with c'est or ça coûte: c'est trois euros. For cents, add et cinquante centimes.",
+          "examples": [
+            "C'est deux euros.",
+            "Ça coûte cinq euros cinquante.",
+            "C'est combien ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u4-l4-vocab-v01",
+          "french": "marché",
+          "english": "market",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v01.mp3",
+          "exampleFrench": "Le marché est ouvert le samedi.",
+          "exampleEnglish": "The market is open on Saturday."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v02",
+          "french": "fruit",
+          "english": "fruit",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v02.mp3",
+          "exampleFrench": "J'achète des fruits.",
+          "exampleEnglish": "I buy some fruit."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v03",
+          "french": "légume",
+          "english": "vegetable",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v03.mp3",
+          "exampleFrench": "Les légumes sont frais.",
+          "exampleEnglish": "The vegetables are fresh."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v04",
+          "french": "pomme",
+          "english": "apple",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v04.mp3",
+          "exampleFrench": "La pomme est verte.",
+          "exampleEnglish": "The apple is green."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v05",
+          "french": "banane",
+          "english": "banana",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v05.mp3",
+          "exampleFrench": "Une banane, s'il vous plaît.",
+          "exampleEnglish": "A banana, please."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v06",
+          "french": "fraise",
+          "english": "strawberry",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v06.mp3",
+          "exampleFrench": "Les fraises sont sucrées.",
+          "exampleEnglish": "The strawberries are sweet."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v07",
+          "french": "carotte",
+          "english": "carrot",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v07.mp3",
+          "exampleFrench": "Un kilo de carottes.",
+          "exampleEnglish": "A kilo of carrots."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v08",
+          "french": "oignon",
+          "english": "onion",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v08.mp3",
+          "exampleFrench": "L'oignon est fort.",
+          "exampleEnglish": "The onion is strong."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v09",
+          "french": "prix",
+          "english": "price",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v09.mp3",
+          "exampleFrench": "Le prix est correct.",
+          "exampleEnglish": "The price is fair."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v10",
+          "french": "euro",
+          "english": "euro",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v10.mp3",
+          "exampleFrench": "Ça coûte trois euros.",
+          "exampleEnglish": "It costs three euros."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v11",
+          "french": "centime",
+          "english": "cent",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v11.mp3",
+          "exampleFrench": "Cinquante centimes, s'il vous plaît.",
+          "exampleEnglish": "Fifty cents, please."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v12",
+          "french": "combien",
+          "english": "how much; how many",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v12.mp3",
+          "exampleFrench": "Combien coûte la salade ?",
+          "exampleEnglish": "How much does the salad cost?"
+        },
+        {
+          "id": "a1-u4-l4-vocab-v13",
+          "french": "c'est combien",
+          "english": "how much is it",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v13.mp3",
+          "exampleFrench": "C'est combien, les tomates ?",
+          "exampleEnglish": "How much are the tomatoes?"
+        },
+        {
+          "id": "a1-u4-l4-vocab-v14",
+          "french": "pas cher",
+          "english": "cheap",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v14.mp3",
+          "exampleFrench": "Les carottes ne sont pas chères.",
+          "exampleEnglish": "The carrots are cheap."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v15",
+          "french": "cher",
+          "english": "expensive",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v15.mp3",
+          "exampleFrench": "Le fromage est cher.",
+          "exampleEnglish": "The cheese is expensive."
+        },
+        {
+          "id": "a1-u4-l4-vocab-v16",
+          "french": "kilo de",
+          "english": "kilo of",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l4-vocab-v16.mp3",
+          "exampleFrench": "Un kilo de pommes.",
+          "exampleEnglish": "A kilo of apples."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u4-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Practise market vocabulary and prices.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u4-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : au marché.",
+              "english": "Buy produce and ask prices.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u4-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Bienvenue au marché !",
+              "english": "Welcome to the market!",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u4-l4-block-03",
+              "kind": "Explanation",
+              "title": "Combien de",
+              "french": "Combien de tomates ?",
+              "english": "Combien de means 'how many' or 'how much'. Use it before a noun: combien de pommes ?",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l4-block-03.mp3"
+            },
+            {
+              "id": "a1-u4-l4-block-04",
+              "kind": "Explanation",
+              "title": "Prices",
+              "french": "C'est deux euros.",
+              "english": "Say prices with c'est or ça coûte: c'est trois euros. For cents, add et cinquante centimes.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l4-block-04.mp3"
+            },
+            {
+              "id": "a1-u4-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je voudrais un kilo de pommes et trois carottes. C'est combien ?",
+              "english": "I would like a kilo of apples and three carrots. How much is it?",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u4-l4-block-06",
+              "kind": "Dialogue",
+              "title": "Au marché",
+              "french": "— Bonjour, je voudrais un kilo de pommes.\n— Voilà. Et avec ça ?\n— Trois carottes, s'il vous plaît. C'est combien ?\n— Quatre euros cinquante.\n— Très bien, merci.",
+              "english": "— Hello, I would like a kilo of apples.\n— Here you are. And with that?\n— Three carrots, please. How much is it?\n— Four euros fifty.\n— Very good, thank you.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l4-block-06.mp3"
+            },
+            {
+              "id": "a1-u4-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Les fraises sont à quatre euros le kilo.",
+              "english": "The strawberries are four euros a kilo.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l4-block-07.mp3"
+            },
+            {
+              "id": "a1-u4-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "C'est combien, les tomates ? Deux euros le kilo. Je prends un kilo.",
+              "english": "How much are the tomatoes? Two euros a kilo. I'll take a kilo.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l4-block-08.mp3"
+            },
+            {
+              "id": "a1-u4-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Achetez trois fruits ou légumes au marché.",
+              "english": "Buy three fruits or vegetables at the market.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u4-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u4-l4-ex-mc-01",
+                "a1-u4-l4-ex-mc-02",
+                "a1-u4-l4-ex-fb-01",
+                "a1-u4-l4-ex-wo-01",
+                "a1-u4-l4-ex-tr-01",
+                "a1-u4-l4-ex-dict-01",
+                "a1-u4-l4-ex-dialogue-01",
+                "a1-u4-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u4-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le marché, les prix, combien.",
+              "english": "Today: the market, prices, how much.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u4-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « fraise ».",
+          "french": "La fraise est sucrée.",
+          "options": [
+            "strawberry",
+            "apple",
+            "carrot",
+            "onion"
+          ],
+          "answer": "strawberry",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une fraise means strawberry.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Les fraises sont à quatre euros le kilo.",
+          "options": [
+            "Les fraises sont à quatre euros le kilo.",
+            "Les pommes sont à deux euros le kilo.",
+            "Les carottes sont à trois euros le kilo.",
+            "Les tomates sont à cinq euros le kilo."
+          ],
+          "answer": "Les fraises sont à quatre euros le kilo.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear fraises and quatre euros.",
+          "audioFile": "media/audio/a1-u4-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u4-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the price question.",
+          "french": "C'est ___ , les tomates ?",
+          "options": [
+            "combien",
+            "comment",
+            "où",
+            "qui"
+          ],
+          "answer": "combien",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "C'est combien asks the price.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I would like a kilo of apples'.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais un kilo de pommes",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "un",
+            "kilo",
+            "de",
+            "pommes"
+          ],
+          "explanation": "Je voudrais, then un kilo de pommes.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "C'est combien ?",
+          "options": null,
+          "answer": "How much is it?",
+          "acceptableAnswers": [
+            "How much is it",
+            "How much is that"
+          ],
+          "tokens": null,
+          "explanation": "C'est combien asks the price.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Un kilo de carottes, s'il vous plaît.",
+          "acceptableAnswers": [
+            "Un kilo de carottes, s'il vous plaît"
+          ],
+          "tokens": null,
+          "explanation": "A kilo of carrots, please.",
+          "audioFile": "media/audio/a1-u4-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u4-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the customer's price question.",
+          "french": "___ , les pommes ?",
+          "options": [
+            "C'est combien",
+            "Où êtes-vous",
+            "Qui est-ce",
+            "Comment allez-vous"
+          ],
+          "answer": "C'est combien",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "At a market stall, c'est combien asks the price in a neutral, spoken context.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short market dialogue between a customer and a seller. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais un kilo de pommes et trois carottes. C'est combien ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use market vocabulary and price questions.",
+          "audioFile": null,
+          "checklist": [
+            "I asked a price.",
+            "I named two produce items.",
+            "I used je voudrais.",
+            "I checked numbers."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u4-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je voudrais un kilo de pommes et trois carottes. C'est combien ?",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u4-l4-block-05"
+        },
+        {
+          "id": "a1-u4-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Achetez trois fruits ou légumes au marché.",
+          "englishGuidance": "Buy three fruits or vegetables at the market.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l5",
+      "unitId": "a1-u4",
+      "title": "A shopping list",
+      "topic": "Lists and needs",
+      "summary": "Write a shopping list with il faut and avoir besoin de.",
+      "objectives": [
+        "Write a list.",
+        "Use il faut + infinitive.",
+        "Use avoir besoin de."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u4-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u4-l5-grammar-01",
+          "title": "Il faut + infinitive",
+          "explanation": "Il faut means 'it is necessary'. Follow it with an infinitive: il faut acheter du pain.",
+          "examples": [
+            "Il faut acheter du lait.",
+            "Il faut prendre un kilo de riz.",
+            "Il faut ajouter une bouteille d'eau."
+          ]
+        },
+        {
+          "id": "a1-u4-l5-grammar-02",
+          "title": "Avoir besoin de",
+          "explanation": "Avoir besoin de means 'to need'. Use de before a noun: j'ai besoin de fromage.",
+          "examples": [
+            "J'ai besoin de pain.",
+            "Nous avons besoin d'eau.",
+            "Elle a besoin d'un paquet de riz."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u4-l5-vocab-v01",
+          "french": "liste",
+          "english": "list",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v01.mp3",
+          "exampleFrench": "J'écris une liste.",
+          "exampleEnglish": "I write a list."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v02",
+          "french": "courses",
+          "english": "shopping",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v02.mp3",
+          "exampleFrench": "Je fais les courses.",
+          "exampleEnglish": "I do the shopping."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v03",
+          "french": "acheter",
+          "english": "to buy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v03.mp3",
+          "exampleFrench": "Je dois acheter du pain.",
+          "exampleEnglish": "I must buy some bread."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v04",
+          "french": "prendre",
+          "english": "to take",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v04.mp3",
+          "exampleFrench": "Je prends un kilo de tomates.",
+          "exampleEnglish": "I take a kilo of tomatoes."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v05",
+          "french": "avoir besoin de",
+          "english": "to need",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v05.mp3",
+          "exampleFrench": "J'ai besoin de lait.",
+          "exampleEnglish": "I need milk."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v06",
+          "french": "il faut",
+          "english": "it is necessary",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v06.mp3",
+          "exampleFrench": "Il faut acheter du fromage.",
+          "exampleEnglish": "It is necessary to buy cheese."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v07",
+          "french": "ajouter",
+          "english": "to add",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v07.mp3",
+          "exampleFrench": "Ajoutez une bouteille d'eau.",
+          "exampleEnglish": "Add a bottle of water."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v08",
+          "french": "bouteille d'eau",
+          "english": "bottle of water",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v08.mp3",
+          "exampleFrench": "Une bouteille d'eau, s'il vous plaît.",
+          "exampleEnglish": "A bottle of water, please."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v09",
+          "french": "paquet de",
+          "english": "packet of",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v09.mp3",
+          "exampleFrench": "Un paquet de riz.",
+          "exampleEnglish": "A packet of rice."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v10",
+          "french": "boîte",
+          "english": "tin; box",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v10.mp3",
+          "exampleFrench": "Une boîte de tomates.",
+          "exampleEnglish": "A tin of tomatoes."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v11",
+          "french": "demi-kilo",
+          "english": "half a kilo",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v11.mp3",
+          "exampleFrench": "Un demi-kilo de fromage.",
+          "exampleEnglish": "Half a kilo of cheese."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v12",
+          "french": "magasin",
+          "english": "shop",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v12.mp3",
+          "exampleFrench": "Le magasin est fermé.",
+          "exampleEnglish": "The shop is closed."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v13",
+          "french": "total",
+          "english": "total",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v13.mp3",
+          "exampleFrench": "Le total est dix euros.",
+          "exampleEnglish": "The total is ten euros."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v14",
+          "french": "liste de courses",
+          "english": "shopping list",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v14.mp3",
+          "exampleFrench": "Ma liste de courses est courte.",
+          "exampleEnglish": "My shopping list is short."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v15",
+          "french": "besoin",
+          "english": "need",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v15.mp3",
+          "exampleFrench": "J'ai besoin de pain.",
+          "exampleEnglish": "I need bread."
+        },
+        {
+          "id": "a1-u4-l5-vocab-v16",
+          "french": "fermé",
+          "english": "closed",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l5-vocab-v16.mp3",
+          "exampleFrench": "Le magasin est fermé le dimanche.",
+          "exampleEnglish": "The shop is closed on Sunday."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u4-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Learn to plan a shopping list.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u4-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : la liste de courses.",
+              "english": "Plan shopping with a list.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u4-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce qu'il faut acheter ?",
+              "english": "What do we need to buy?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u4-l5-block-03",
+              "kind": "Explanation",
+              "title": "Il faut + infinitive",
+              "french": "Il faut acheter du lait.",
+              "english": "Il faut means 'it is necessary'. Follow it with an infinitive: il faut acheter du pain.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l5-block-03.mp3"
+            },
+            {
+              "id": "a1-u4-l5-block-04",
+              "kind": "Explanation",
+              "title": "Avoir besoin de",
+              "french": "J'ai besoin de pain.",
+              "english": "Avoir besoin de means 'to need'. Use de before a noun: j'ai besoin de fromage.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l5-block-04.mp3"
+            },
+            {
+              "id": "a1-u4-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Ma liste est courte : il faut acheter du pain, du fromage et une bouteille d'eau.",
+              "english": "My list is short: I need to buy bread, cheese and a bottle of water.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u4-l5-block-06",
+              "kind": "Reading",
+              "title": "Ma liste de courses",
+              "french": "Le samedi, je vais au marché avec ma liste. J'ai besoin de pain, de fromage et de tomates. Je prends un kilo de pommes et un demi-kilo de carottes. Il faut aussi une bouteille d'eau et un paquet de riz. Le fromage est un peu cher, mais il est très bon. Le total est douze euros. Au café, je commande un sandwich et un jus d'orange. Je mange dehors parce que le marché est agréable.",
+              "english": "On Saturdays, I go to the market with my list. I need bread, cheese and tomatoes. I take a kilo of apples and half a kilo of carrots. I also need a bottle of water and a packet of rice. The cheese is a little expensive, but it is very good. The total is twelve euros. At the café, I order a sandwich and an orange juice. I eat outside because the market is pleasant.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l5-block-06.mp3"
+            },
+            {
+              "id": "a1-u4-l5-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "J'ai besoin de riz et d'un paquet de pâtes.",
+              "english": "I need rice and a packet of pasta.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l5-block-07.mp3"
+            },
+            {
+              "id": "a1-u4-l5-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Il faut acheter un demi-kilo de fromage. Ajoutez une boîte de tomates.",
+              "english": "We need to buy half a kilo of cheese. Add a tin of tomatoes.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l5-block-08.mp3"
+            },
+            {
+              "id": "a1-u4-l5-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez votre liste de courses pour trois repas.",
+              "english": "Write your shopping list for three meals.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l5-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u4-l5-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u4-l5-ex-mc-01",
+                "a1-u4-l5-ex-mc-02",
+                "a1-u4-l5-ex-fb-01",
+                "a1-u4-l5-ex-wo-01",
+                "a1-u4-l5-ex-tr-01",
+                "a1-u4-l5-ex-dict-01",
+                "a1-u4-l5-ex-read-01",
+                "a1-u4-l5-ex-read-02",
+                "a1-u4-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u4-l5-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : il faut, avoir besoin de, la liste.",
+              "english": "Today: it is necessary, to need, the list.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u4-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « liste ».",
+          "french": "Ma liste est sur la table.",
+          "options": [
+            "list",
+            "shop",
+            "price",
+            "meal"
+          ],
+          "answer": "list",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une liste means list.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "J'ai besoin de riz et d'un paquet de pâtes.",
+          "options": [
+            "J'ai besoin de riz et d'un paquet de pâtes.",
+            "J'ai besoin de pain et d'un kilo de tomates.",
+            "Il faut acheter du fromage et de l'eau.",
+            "La liste est sur la table."
+          ],
+          "answer": "J'ai besoin de riz et d'un paquet de pâtes.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear riz and paquet de pâtes.",
+          "audioFile": "media/audio/a1-u4-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u4-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form.",
+          "french": "Il faut ___ du pain.",
+          "options": [
+            "acheter",
+            "achète",
+            "acheté",
+            "achat"
+          ],
+          "answer": "acheter",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il faut is followed by an infinitive: acheter.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I need some milk'.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai besoin de lait",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "besoin",
+            "de",
+            "lait"
+          ],
+          "explanation": "J'ai besoin de, then lait.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Il faut acheter du fromage.",
+          "options": null,
+          "answer": "We need to buy some cheese.",
+          "acceptableAnswers": [
+            "We need to buy some cheese",
+            "It is necessary to buy some cheese"
+          ],
+          "tokens": null,
+          "explanation": "Il faut expresses necessity.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai besoin d'une bouteille d'eau.",
+          "acceptableAnswers": [
+            "J'ai besoin d'une bouteille d'eau"
+          ],
+          "tokens": null,
+          "explanation": "I need a bottle of water.",
+          "audioFile": "media/audio/a1-u4-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u4-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "When does the writer go to the market?",
+          "french": "Le samedi, je vais au marché avec ma liste. J'ai besoin de pain, de fromage et de tomates. Je prends un kilo de pommes et un demi-kilo de carottes. Il faut aussi une bouteille d'eau et un paquet de riz. Le fromage est un peu cher, mais il est très bon. Le total est douze euros. Au café, je commande un sandwich et un jus d'orange. Je mange dehors parce que le marché est agréable.",
+          "options": [
+            "On Saturdays",
+            "On Sundays",
+            "On Mondays",
+            "Every day"
+          ],
+          "answer": "On Saturdays",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text begins Le samedi.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What is a little expensive?",
+          "french": "Le samedi, je vais au marché avec ma liste. J'ai besoin de pain, de fromage et de tomates. Je prends un kilo de pommes et un demi-kilo de carottes. Il faut aussi une bouteille d'eau et un paquet de riz. Le fromage est un peu cher, mais il est très bon. Le total est douze euros. Au café, je commande un sandwich et un jus d'orange. Je mange dehors parce que le marché est agréable.",
+          "options": [
+            "The cheese",
+            "The bread",
+            "The rice",
+            "The water"
+          ],
+          "answer": "The cheese",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le fromage est un peu cher.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a shopping list and two sentences explaining your needs. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Ma liste est courte : il faut acheter du pain, du fromage et une bouteille d'eau.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use list vocabulary and necessity phrases.",
+          "audioFile": null,
+          "checklist": [
+            "I listed five items.",
+            "I used il faut.",
+            "I used avoir besoin de.",
+            "I checked quantities."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u4-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Ma liste est courte : il faut acheter du pain, du fromage et une bouteille d'eau.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u4-l5-block-05"
+        },
+        {
+          "id": "a1-u4-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez votre liste de courses pour trois repas.",
+          "englishGuidance": "Write your shopping list for three meals.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l6",
+      "unitId": "a1-u4",
+      "title": "Food review",
+      "topic": "Meals and preferences",
+      "summary": "Review food vocabulary and talk about meals you like.",
+      "objectives": [
+        "Name three meals.",
+        "Use food and quantity words.",
+        "Say what you prefer."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u4-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u4-l6-grammar-01",
+          "title": "Review: partitive articles",
+          "explanation": "Use du, de la or des for an unspecified amount, and de after a quantity or a negative.",
+          "examples": [
+            "Je mange du pain.",
+            "Un kilo de tomates.",
+            "Je ne bois pas de café."
+          ]
+        },
+        {
+          "id": "a1-u4-l6-grammar-02",
+          "title": "Aimer and préférer",
+          "explanation": "Use j'aime + noun to say you like something. Use je préfère + noun to say you prefer it.",
+          "examples": [
+            "J'aime la cuisine française.",
+            "Je préfère le thé.",
+            "Nous aimons les desserts."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u4-l6-vocab-v01",
+          "french": "petit-déjeuner",
+          "english": "breakfast",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v01.mp3",
+          "exampleFrench": "Le petit-déjeuner est à huit heures.",
+          "exampleEnglish": "Breakfast is at eight."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v02",
+          "french": "déjeuner",
+          "english": "lunch",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v02.mp3",
+          "exampleFrench": "Le déjeuner est à midi.",
+          "exampleEnglish": "Lunch is at noon."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v03",
+          "french": "dîner",
+          "english": "dinner",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v03.mp3",
+          "exampleFrench": "Le dîner est à sept heures.",
+          "exampleEnglish": "Dinner is at seven."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v04",
+          "french": "repas",
+          "english": "meal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v04.mp3",
+          "exampleFrench": "Le repas est simple.",
+          "exampleEnglish": "The meal is simple."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v05",
+          "french": "entrée",
+          "english": "starter",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v05.mp3",
+          "exampleFrench": "L'entrée est une salade.",
+          "exampleEnglish": "The starter is a salad."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v06",
+          "french": "plat",
+          "english": "main course",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v06.mp3",
+          "exampleFrench": "Le plat est du poisson.",
+          "exampleEnglish": "The main course is fish."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v07",
+          "french": "dessert",
+          "english": "dessert",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v07.mp3",
+          "exampleFrench": "Le dessert est un gâteau.",
+          "exampleEnglish": "Dessert is a cake."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v08",
+          "french": "cuisine",
+          "english": "cooking; kitchen",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v08.mp3",
+          "exampleFrench": "J'aime la cuisine française.",
+          "exampleEnglish": "I like French cooking."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v09",
+          "french": "goût",
+          "english": "taste",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v09.mp3",
+          "exampleFrench": "Le goût est sucré.",
+          "exampleEnglish": "The taste is sweet."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v10",
+          "french": "sucré",
+          "english": "sweet",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v10.mp3",
+          "exampleFrench": "Le gâteau est sucré.",
+          "exampleEnglish": "The cake is sweet."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v11",
+          "french": "salé",
+          "english": "salty",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v11.mp3",
+          "exampleFrench": "Le fromage est salé.",
+          "exampleEnglish": "The cheese is salty."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v12",
+          "french": "délicieux",
+          "english": "delicious",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v12.mp3",
+          "exampleFrench": "Le repas est délicieux.",
+          "exampleEnglish": "The meal is delicious."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v13",
+          "french": "frais",
+          "english": "fresh",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v13.mp3",
+          "exampleFrench": "Le pain est frais.",
+          "exampleEnglish": "The bread is fresh."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v14",
+          "french": "manger",
+          "english": "to eat",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v14.mp3",
+          "exampleFrench": "Je mange une salade.",
+          "exampleEnglish": "I eat a salad."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v15",
+          "french": "boire",
+          "english": "to drink",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v15.mp3",
+          "exampleFrench": "Je bois de l'eau.",
+          "exampleEnglish": "I drink water."
+        },
+        {
+          "id": "a1-u4-l6-vocab-v16",
+          "french": "préférer",
+          "english": "to prefer",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u4-l6-vocab-v16.mp3",
+          "exampleFrench": "Je préfère le thé.",
+          "exampleEnglish": "I prefer tea."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u4-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Review the food unit.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u4-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : les repas et les préférences.",
+              "english": "Review food and talk about preferences.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u4-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce que vous aimez manger ?",
+              "english": "What do you like to eat?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u4-l6-block-03",
+              "kind": "Explanation",
+              "title": "Review: partitive articles",
+              "french": "Je mange du pain.",
+              "english": "Use du, de la or des for an unspecified amount, and de after a quantity or a negative.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l6-block-03.mp3"
+            },
+            {
+              "id": "a1-u4-l6-block-04",
+              "kind": "Explanation",
+              "title": "Aimer and préférer",
+              "french": "J'aime la cuisine française.",
+              "english": "Use j'aime + noun to say you like something. Use je préfère + noun to say you prefer it.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l6-block-04.mp3"
+            },
+            {
+              "id": "a1-u4-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "J'aime le petit-déjeuner : je prends du pain, du beurre et un café.",
+              "english": "I like breakfast: I have bread, butter and a coffee.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u4-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je préfère le poisson, mais je ne mange pas de viande.",
+              "english": "I prefer fish, but I do not eat meat.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l6-block-06.mp3"
+            },
+            {
+              "id": "a1-u4-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le repas est délicieux : une salade, du poisson et un dessert sucré.",
+              "english": "The meal is delicious: a salad, fish and a sweet dessert.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l6-block-07.mp3"
+            },
+            {
+              "id": "a1-u4-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez vos trois repas préférés.",
+              "english": "Describe your three favourite meals.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u4-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u4-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u4-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u4-l6-ex-mc-01",
+                "a1-u4-l6-ex-mc-02",
+                "a1-u4-l6-ex-fb-01",
+                "a1-u4-l6-ex-wo-01",
+                "a1-u4-l6-ex-tr-01",
+                "a1-u4-l6-ex-dict-01",
+                "a1-u4-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u4-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les repas, les goûts et les préférences.",
+              "english": "Today: meals, tastes and preferences.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u4-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « dessert ».",
+          "french": "Le dessert est sucré.",
+          "options": [
+            "dessert",
+            "starter",
+            "main course",
+            "breakfast"
+          ],
+          "answer": "dessert",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le dessert means dessert.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je préfère le poisson, mais je ne mange pas de viande.",
+          "options": [
+            "Je préfère le poisson, mais je ne mange pas de viande.",
+            "Je préfère la viande, mais je ne mange pas de poisson.",
+            "J'aime le dessert et le café.",
+            "Je prends une salade et de l'eau."
+          ],
+          "answer": "Je préfère le poisson, mais je ne mange pas de viande.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear poisson, viande and the negative.",
+          "audioFile": "media/audio/a1-u4-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u4-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct partitive article.",
+          "french": "Je mange ___ pain.",
+          "options": [
+            "du",
+            "de la",
+            "des",
+            "un"
+          ],
+          "answer": "du",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Pain is masculine, so use du.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I prefer tea'.",
+          "french": null,
+          "options": null,
+          "answer": "Je préfère le thé",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "préfère",
+            "le",
+            "thé"
+          ],
+          "explanation": "Je préfère, then le thé.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le repas est délicieux.",
+          "options": null,
+          "answer": "The meal is delicious.",
+          "acceptableAnswers": [
+            "The meal is delicious"
+          ],
+          "tokens": null,
+          "explanation": "Le repas means the meal.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u4-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'aime le pain et le fromage.",
+          "acceptableAnswers": [
+            "J'aime le pain et le fromage"
+          ],
+          "tokens": null,
+          "explanation": "I like bread and cheese.",
+          "audioFile": "media/audio/a1-u4-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u4-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write five sentences about your meals and preferences. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'aime le petit-déjeuner : je prends du pain, du beurre et un café.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Review food words and preference phrases.",
+          "audioFile": null,
+          "checklist": [
+            "I named three meals.",
+            "I used food vocabulary.",
+            "I used j'aime or je préfère.",
+            "I checked partitives."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u4-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "J'aime le petit-déjeuner : je prends du pain, du beurre et un café.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u4-l6-block-05"
+        },
+        {
+          "id": "a1-u4-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez vos trois repas préférés.",
+          "englishGuidance": "Describe your three favourite meals.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "a1-u4-can-01",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Recognition",
+        "Meaning"
+      ],
+      "text": "Understand a simple café menu and prices.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u4-can-02",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production",
+        "Meaning"
+      ],
+      "text": "Order politely with je voudrais and s'il vous plaît.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u4-can-03",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Recognition",
+        "Grammar"
+      ],
+      "text": "Recognise common food and drink words with partitive articles.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u4-can-04",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production",
+        "Meaning"
+      ],
+      "text": "Ask for quantities and prices at a market.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u4-can-05",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a simple shopping list with il faut and avoir besoin de.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u4-can-06",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production",
+        "Listening"
+      ],
+      "text": "Handle a café order and a market exchange in speech.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "a1-u4-edge-01",
+      "fromId": "a1-u4-l1",
+      "toId": "a1-u4-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u4-edge-02",
+      "fromId": "a1-u4-l2",
+      "toId": "a1-u4-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u4-edge-03",
+      "fromId": "a1-u4-l3",
+      "toId": "a1-u4-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u4-edge-04",
+      "fromId": "a1-u4-l4",
+      "toId": "a1-u4-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u4-edge-05",
+      "fromId": "a1-u4-l5",
+      "toId": "a1-u4-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u4-edge-06",
+      "fromId": "a1-u4-l6",
+      "toId": "a1-u4-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u4-edge-07",
+      "fromId": "a1-u4-in-01-check-01",
+      "toId": "a1-u4-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u4-edge-08",
+      "fromId": "a1-u4-in-02-check-01",
+      "toId": "a1-u4-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u4-edge-09",
+      "fromId": "a1-u4-in-03-check-01",
+      "toId": "a1-u4-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u4-edge-10",
+      "fromId": "a1-u4-in-04-check-01",
+      "toId": "a1-u4-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u4-edge-11",
+      "fromId": "a1-u4-in-05-check-01",
+      "toId": "a1-u4-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u4-edge-12",
+      "fromId": "a1-u4-in-06-check-01",
+      "toId": "a1-u4-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u4-edge-13",
+      "fromId": "a1-u4-task-01",
+      "toId": "a1-u4-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u4-edge-14",
+      "fromId": "a1-u4-l2-ex-fb-01",
+      "toId": "a1-u4-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "a1-u4-edge-15",
+      "fromId": "a1-u4-l2-ex-writ-01",
+      "toId": "a1-u4-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u4-edge-16",
+      "fromId": "a1-u4-l4-ex-writ-01",
+      "toId": "a1-u4-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u4-edge-17",
+      "fromId": "a1-u4-l5-ex-writ-01",
+      "toId": "a1-u4-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u4-edge-18",
+      "fromId": "a1-u4-l6-ex-writ-01",
+      "toId": "a1-u4-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "a1-u4-in-01",
+      "lessonId": "a1-u4-l1",
+      "title": "Le menu du café",
+      "mode": "Reading",
+      "french": "Café : 2 €. Thé : 2 € 50. Chocolat chaud : 3 €. Croissant : 1 € 50. Sandwich au fromage : 5 €. Gâteau : 4 €.",
+      "english": "Coffee: €2. Tea: €2.50. Hot chocolate: €3. Croissant: €1.50. Cheese sandwich: €5. Cake: €4.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u4-l1-vocab-v01",
+        "a1-u4-l1-vocab-v02",
+        "a1-u4-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u4-l1-grammar-01",
+        "a1-u4-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u4-can-01"
+      ],
+      "checks": [
+        {
+          "id": "a1-u4-in-01-check-01",
+          "prompt": "How much is the coffee?",
+          "options": [
+            "2 €",
+            "2 € 50",
+            "3 €",
+            "5 €"
+          ],
+          "answer": "2 €",
+          "explanation": "The menu says Café : 2 €.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u4-in-01-check-02",
+          "prompt": "What costs five euros?",
+          "options": [
+            "The cheese sandwich",
+            "The cake",
+            "The tea",
+            "The croissant"
+          ],
+          "answer": "The cheese sandwich",
+          "explanation": "Sandwich au fromage : 5 €.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Tell a partner what you would order and why.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u4-in-02",
+      "lessonId": "a1-u4-l2",
+      "title": "À la terrasse",
+      "mode": "Listening",
+      "french": "— Bonjour, je voudrais un café et un croissant.\n— Et pour vous, monsieur ?\n— Je voudrais un thé avec du lait, s'il vous plaît.",
+      "english": "— Hello, I would like a coffee and a croissant.\n— And for you, sir?\n— I would like a tea with milk, please.",
+      "audioFile": "media/audio/a1-u4-in-02.mp3",
+      "vocabularyIds": [
+        "a1-u4-l2-vocab-v01",
+        "a1-u4-l2-vocab-v02",
+        "a1-u4-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u4-l2-grammar-01",
+        "a1-u4-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u4-can-02"
+      ],
+      "checks": [
+        {
+          "id": "a1-u4-in-02-check-01",
+          "prompt": "What does the first person order?",
+          "options": [
+            "A coffee and a croissant",
+            "A tea and a cake",
+            "A sandwich and water",
+            "A hot chocolate"
+          ],
+          "answer": "A coffee and a croissant",
+          "explanation": "The first speaker says un café et un croissant.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u4-in-02-check-02",
+          "prompt": "What does the second person want?",
+          "options": [
+            "Tea with milk",
+            "Coffee without sugar",
+            "Orange juice",
+            "Lemonade"
+          ],
+          "answer": "Tea with milk",
+          "explanation": "The second speaker says un thé avec du lait.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Practise the two orders with a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u4-in-03",
+      "lessonId": "a1-u4-l3",
+      "title": "Pour le dîner",
+      "mode": "Reading",
+      "french": "Pour le dîner, j'ai besoin d'un kilo de pommes de terre, d'un morceau de fromage et d'une salade. Il y a du pain, mais il n'y a pas de poisson. J'achète aussi une bouteille d'eau.",
+      "english": "For dinner, I need a kilo of potatoes, a piece of cheese and a salad. There is some bread, but there is no fish. I also buy a bottle of water.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u4-l3-vocab-v01",
+        "a1-u4-l3-vocab-v02",
+        "a1-u4-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u4-l3-grammar-01",
+        "a1-u4-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u4-can-03"
+      ],
+      "checks": [
+        {
+          "id": "a1-u4-in-03-check-01",
+          "prompt": "What is missing for dinner?",
+          "options": [
+            "Fish",
+            "Bread",
+            "Cheese",
+            "Salad"
+          ],
+          "answer": "Fish",
+          "explanation": "The text says il n'y a pas de poisson.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u4-in-03-check-02",
+          "prompt": "How many potatoes?",
+          "options": [
+            "One kilo",
+            "Half a kilo",
+            "Two kilos",
+            "None"
+          ],
+          "answer": "One kilo",
+          "explanation": "Un kilo de pommes de terre.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Tell a partner what you need for dinner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u4-in-04",
+      "lessonId": "a1-u4-l4",
+      "title": "Prix du marché",
+      "mode": "Listening",
+      "french": "Les pommes sont à trois euros le kilo. Les carottes sont à deux euros le kilo. Les fraises sont à cinq euros. Le fromage est à douze euros le kilo.",
+      "english": "Apples are three euros a kilo. Carrots are two euros a kilo. Strawberries are five euros. Cheese is twelve euros a kilo.",
+      "audioFile": "media/audio/a1-u4-in-04.mp3",
+      "vocabularyIds": [
+        "a1-u4-l4-vocab-v01",
+        "a1-u4-l4-vocab-v02",
+        "a1-u4-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u4-l4-grammar-01",
+        "a1-u4-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u4-can-04"
+      ],
+      "checks": [
+        {
+          "id": "a1-u4-in-04-check-01",
+          "prompt": "How much are the apples?",
+          "options": [
+            "Three euros a kilo",
+            "Two euros a kilo",
+            "Five euros",
+            "Twelve euros"
+          ],
+          "answer": "Three euros a kilo",
+          "explanation": "Les pommes sont à trois euros le kilo.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u4-in-04-check-02",
+          "prompt": "What is the most expensive?",
+          "options": [
+            "The cheese",
+            "The apples",
+            "The carrots",
+            "The strawberries"
+          ],
+          "answer": "The cheese",
+          "explanation": "The cheese is twelve euros a kilo.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Compare the prices with a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u4-in-05",
+      "lessonId": "a1-u4-l5",
+      "title": "La liste de Léa",
+      "mode": "Reading",
+      "french": "Léa a besoin de pain, de fromage et de tomates. Il faut aussi acheter un paquet de riz et une bouteille d'eau. Le magasin est fermé le dimanche.",
+      "english": "Léa needs bread, cheese and tomatoes. She also needs to buy a packet of rice and a bottle of water. The shop is closed on Sunday.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u4-l5-vocab-v01",
+        "a1-u4-l5-vocab-v02",
+        "a1-u4-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u4-l5-grammar-01",
+        "a1-u4-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u4-can-05"
+      ],
+      "checks": [
+        {
+          "id": "a1-u4-in-05-check-01",
+          "prompt": "What does Léa need?",
+          "options": [
+            "Bread, cheese and tomatoes",
+            "Fish and rice",
+            "Only water",
+            "Cake and tea"
+          ],
+          "answer": "Bread, cheese and tomatoes",
+          "explanation": "The text lists pain, fromage and tomates.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u4-in-05-check-02",
+          "prompt": "When is the shop closed?",
+          "options": [
+            "Sunday",
+            "Saturday",
+            "Monday",
+            "Friday"
+          ],
+          "answer": "Sunday",
+          "explanation": "Le magasin est fermé le dimanche.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Explain Léa's list to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u4-in-06",
+      "lessonId": "a1-u4-l6",
+      "title": "Mes repas",
+      "mode": "Reading",
+      "french": "Le matin, je prends un café et du pain. À midi, je mange une salade et du poisson. Le soir, je préfère une soupe et un dessert. Je ne bois pas de thé.",
+      "english": "In the morning, I have a coffee and some bread. At noon, I eat a salad and some fish. In the evening, I prefer a soup and a dessert. I do not drink tea.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u4-l6-vocab-v01",
+        "a1-u4-l6-vocab-v02",
+        "a1-u4-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u4-l6-grammar-01",
+        "a1-u4-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u4-can-06"
+      ],
+      "checks": [
+        {
+          "id": "a1-u4-in-06-check-01",
+          "prompt": "What does the writer have at noon?",
+          "options": [
+            "Salad and fish",
+            "Bread and coffee",
+            "Soup and dessert",
+            "Tea and cake"
+          ],
+          "answer": "Salad and fish",
+          "explanation": "À midi, je mange une salade et du poisson.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u4-in-06-check-02",
+          "prompt": "What does the writer not drink?",
+          "options": [
+            "Tea",
+            "Coffee",
+            "Water",
+            "Juice"
+          ],
+          "answer": "Tea",
+          "explanation": "Je ne bois pas de thé.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Compare your meals with the writer's.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "a1-u4-task-01",
+      "lessonId": "a1-u4-l6",
+      "title": "Café order and shopping list",
+      "scenarioEnglish": "You are spending a morning in town. Order at a café, then buy food for dinner at the market.",
+      "inputIds": [
+        "a1-u4-in-01",
+        "a1-u4-in-05"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez un court dialogue au café, puis une liste de courses pour le dîner. Utilisez je voudrais, il faut et des quantités.",
+      "modelText": "Au café : Je voudrais un café et un croissant, s'il vous plaît. L'addition, s'il vous plaît. Liste de courses : il faut acheter un kilo de tomates, un paquet de pâtes et une bouteille d'eau. J'ai besoin de fromage pour le dîner.",
+      "rubric": [
+        {
+          "id": "a1-u4-task-01-rub-01",
+          "text": "The café order is polite and clear.",
+          "guidance": "Look for je voudrais and s'il vous plaît."
+        },
+        {
+          "id": "a1-u4-task-01-rub-02",
+          "text": "The list includes at least four items.",
+          "guidance": "Check food words and quantities."
+        },
+        {
+          "id": "a1-u4-task-01-rub-03",
+          "text": "The text uses il faut or avoir besoin de.",
+          "guidance": "Check the necessity phrase."
+        },
+        {
+          "id": "a1-u4-task-01-rub-04",
+          "text": "Articles and prices are checked.",
+          "guidance": "Read aloud and check du, de la, des and de."
+        }
+      ],
+      "canDoIds": [
+        "a1-u4-can-06"
+      ],
+      "reflectionPrompt": "Which order was easiest to write, and why?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "a1-u4-spiral-01",
+      "fromLessonId": "a1-u4-l1",
+      "toLessonId": "a1-u1-l1",
+      "itemIds": [
+        "a1-u1-l1-ex-mc-01"
+      ],
+      "note": "Recycle greetings and politeness in a café order."
+    },
+    {
+      "id": "a1-u4-spiral-02",
+      "fromLessonId": "a1-u4-l6",
+      "toLessonId": "a1-u3-l1",
+      "itemIds": [
+        "a1-u3-l1-ex-mc-01"
+      ],
+      "note": "Recycle room vocabulary while talking about meals at home."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "a1-u4-cumcheck-01",
+    "title": "Food and shopping cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "a1-u4-l1-ex-mc-01",
+      "a1-u4-l1-ex-mc-02",
+      "a1-u4-l1-ex-fb-01",
+      "a1-u4-l1-ex-wo-01",
+      "a1-u4-l1-ex-tr-01",
+      "a1-u4-l1-ex-dict-01",
+      "a1-u4-l1-ex-dialogue-01",
+      "a1-u4-l2-ex-mc-01",
+      "a1-u4-l2-ex-mc-02",
+      "a1-u4-l2-ex-fb-01"
+    ],
+    "canDoIds": [
+      "a1-u4-can-01",
+      "a1-u4-can-02",
+      "a1-u4-can-03",
+      "a1-u4-can-04",
+      "a1-u4-can-05",
+      "a1-u4-can-06"
+    ]
+  }
+}

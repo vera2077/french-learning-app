@@ -1,0 +1,3793 @@
+{
+  "id": "b2-u2",
+  "title": "Society and inequality",
+  "description": "Analyse social facts, argue with concession, debate and write an op-ed about inequality.",
+  "canDo": [
+    "Understand a social-data article and distinguish finding from interpretation.",
+    "Use the subjunctive after necessity, doubt and concession.",
+    "Build a balanced argument with concession, evidence and conclusion.",
+    "Take part in a structured debate, reformulating and refuting.",
+    "Write a structured op-ed with a thesis, evidence and proposal.",
+    "Mediate social data for a general audience without overclaiming."
+  ],
+  "lessons": [
+    {
+      "id": "b2-u2-l1",
+      "unitId": "b2-u2",
+      "title": "Social facts",
+      "topic": "Describing inequality with evidence",
+      "summary": "Read social data and distinguish a fact from an interpretation.",
+      "objectives": [
+        "Name key social indicators.",
+        "Describe a trend with numbers.",
+        "Avoid overgeneralising from one figure."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u2-l1-grammar-01",
+          "title": "Reporting figures",
+          "explanation": "Use a verb and a precise indicator: le revenu médian a augmenté de 3 %.",
+          "examples": [
+            "Le taux de pauvreté a baissé de deux points.",
+            "L'écart entre les ménages s'est creusé."
+          ]
+        },
+        {
+          "id": "b2-u2-l1-grammar-02",
+          "title": "Qualifying a finding",
+          "explanation": "Distinguish constat, tendance and hypothèse.",
+          "examples": [
+            "Le constat est clair ; la tendance reste discutée.",
+            "Cette hypothèse doit être testée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u2-l1-vocab-v01",
+          "french": "inégalité",
+          "english": "inequality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v01.mp3",
+          "exampleFrench": "L'inégalité des revenus augmente.",
+          "exampleEnglish": "Income inequality is rising."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v02",
+          "french": "richesse",
+          "english": "wealth",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v02.mp3",
+          "exampleFrench": "La richesse reste concentrée.",
+          "exampleEnglish": "Wealth remains concentrated."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v03",
+          "french": "pauvreté",
+          "english": "poverty",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v03.mp3",
+          "exampleFrench": "La pauvreté touche les familles précaires.",
+          "exampleEnglish": "Poverty affects vulnerable families."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v04",
+          "french": "écart",
+          "english": "gap",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v04.mp3",
+          "exampleFrench": "L'écart entre les quartiers se creuse.",
+          "exampleEnglish": "The gap between neighbourhoods is widening."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v05",
+          "french": "revenu",
+          "english": "income",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v05.mp3",
+          "exampleFrench": "Le revenu médian a peu changé.",
+          "exampleEnglish": "Median income has changed little."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v06",
+          "french": "logement",
+          "english": "housing",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v06.mp3",
+          "exampleFrench": "Le logement coûte trop cher.",
+          "exampleEnglish": "Housing costs too much."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v07",
+          "french": "précaire",
+          "english": "precarious",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v07.mp3",
+          "exampleFrench": "Un emploi précaire offre peu de sécurité.",
+          "exampleEnglish": "A precarious job offers little security."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v08",
+          "french": "statistique",
+          "english": "statistic",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v08.mp3",
+          "exampleFrench": "Cette statistique résume la tendance.",
+          "exampleEnglish": "This statistic sums up the trend."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v09",
+          "french": "enquête",
+          "english": "survey",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v09.mp3",
+          "exampleFrench": "L'enquête a interrogé deux mille ménages.",
+          "exampleEnglish": "The survey interviewed two thousand households."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v10",
+          "french": "constat",
+          "english": "finding",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v10.mp3",
+          "exampleFrench": "Le constat est inquiétant.",
+          "exampleEnglish": "The finding is worrying."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v11",
+          "french": "tendance",
+          "english": "trend",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v11.mp3",
+          "exampleFrench": "La tendance s'est inversée depuis 2020.",
+          "exampleEnglish": "The trend has reversed since 2020."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v12",
+          "french": "hausse",
+          "english": "rise",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v12.mp3",
+          "exampleFrench": "La hausse des loyers pèse sur les jeunes.",
+          "exampleEnglish": "The rise in rents weighs on young people."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v13",
+          "french": "baisse",
+          "english": "fall",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v13.mp3",
+          "exampleFrench": "La baisse du chômage reste fragile.",
+          "exampleEnglish": "The fall in unemployment remains fragile."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v14",
+          "french": "ménage",
+          "english": "household",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v14.mp3",
+          "exampleFrench": "Chaque ménage reçoit une aide.",
+          "exampleEnglish": "Each household receives support."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v15",
+          "french": "classe sociale",
+          "english": "social class",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v15.mp3",
+          "exampleFrench": "La classe sociale influence le parcours.",
+          "exampleEnglish": "Social class influences the path."
+        },
+        {
+          "id": "b2-u2-l1-vocab-v16",
+          "french": "mobilité",
+          "english": "mobility",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l1-vocab-v16.mp3",
+          "exampleFrench": "La mobilité sociale progresse lentement.",
+          "exampleEnglish": "Social mobility is progressing slowly."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u2-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet social indicators and qualified description.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u2-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Lire des données sociales et distinguer un fait d'une interprétation.",
+              "english": "Read social data and distinguish fact from interpretation.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u2-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quels indicateurs décrivent le mieux les inégalités ?",
+              "english": "Which indicators best describe inequality?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u2-l1-block-03",
+              "kind": "Explanation",
+              "title": "Reporting figures",
+              "french": "Le taux de pauvreté a baissé de deux points.",
+              "english": "Use a verb and a precise indicator: le revenu médian a augmenté de 3 %.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l1-block-03.mp3"
+            },
+            {
+              "id": "b2-u2-l1-block-04",
+              "kind": "Explanation",
+              "title": "Qualifying a finding",
+              "french": "Le constat est clair ; la tendance reste discutée.",
+              "english": "Distinguish constat, tendance and hypothèse.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l1-block-04.mp3"
+            },
+            {
+              "id": "b2-u2-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le revenu médian a augmenté, mais les loyers ont augmenté plus vite.",
+              "english": "Median income rose, but rents rose faster.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u2-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "L'enquête montre que l'écart entre les quartiers s'est creusé depuis 2020.",
+              "english": "The survey shows that the gap between neighbourhoods has widened since 2020.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l1-block-06.mp3"
+            },
+            {
+              "id": "b2-u2-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Décrivez une tendance en une phrase, avec un chiffre et une limite.",
+              "english": "Describe a trend in one sentence, with a figure and a limitation.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l1-block-07.mp3"
+            },
+            {
+              "id": "b2-u2-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Résumez le constat principal en trois phrases.",
+              "english": "Summarise the main finding in three sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u2-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u2-l1-ex-mc-01",
+                "b2-u2-l1-ex-mc-02",
+                "b2-u2-l1-ex-fb-01",
+                "b2-u2-l1-ex-wo-01",
+                "b2-u2-l1-ex-tr-01",
+                "b2-u2-l1-ex-dict-01",
+                "b2-u2-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u2-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Un chiffre seul ne suffit pas : il faut le comparer et le qualifier.",
+              "english": "A figure alone is not enough: it must be compared and qualified.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u2-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « inégalité ».",
+          "french": "Le revenu médian a augmenté, mais les loyers ont augmenté plus vite.",
+          "options": [
+            "inequality",
+            "equality",
+            "income",
+            "housing"
+          ],
+          "answer": "inequality",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Inégalité means inequality.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "L'enquête montre que l'écart entre les quartiers s'est creusé depuis 2020.",
+          "options": [
+            "The survey shows that the gap between neighbourhoods has widened since 2020.",
+            "The survey shows that rents have fallen since 2020.",
+            "The survey shows that income is equal everywhere.",
+            "The survey shows that poverty has disappeared.",
+            "L'enquête montre que l'écart entre les quartiers s'est creusé depuis 2020."
+          ],
+          "answer": "L'enquête montre que l'écart entre les quartiers s'est creusé depuis 2020.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear écart, quartiers and creusé.",
+          "audioFile": "media/audio/b2-u2-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u2-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct comparative.",
+          "french": "Les loyers ont augmenté plus ___ que les revenus.",
+          "options": [
+            "vite",
+            "rapide",
+            "vites",
+            "rapidement"
+          ],
+          "answer": "vite",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Plus modifies the adverb vite.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to describe the trend.",
+          "french": null,
+          "options": null,
+          "answer": "L'écart entre les quartiers s'est creusé",
+          "acceptableAnswers": null,
+          "tokens": [
+            "L'écart",
+            "entre",
+            "les",
+            "quartiers",
+            "s'est",
+            "creusé"
+          ],
+          "explanation": "The reflexive passé composé agrees with écart.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le constat est clair, mais la tendance reste discutée.",
+          "options": null,
+          "answer": "The finding is clear, but the trend remains debated.",
+          "acceptableAnswers": [
+            "The finding is clear, but the trend remains debated"
+          ],
+          "tokens": null,
+          "explanation": "Constat means finding; tendance means trend.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le revenu médian a augmenté de trois pour cent.",
+          "acceptableAnswers": [
+            "Le revenu médian a augmenté de trois pour cent"
+          ],
+          "tokens": null,
+          "explanation": "Median income rose by three percent.",
+          "audioFile": "media/audio/b2-u2-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u2-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short data paragraph: one finding, one figure and one limitation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le revenu médian a augmenté, mais les loyers ont augmenté plus vite.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use constat, tendance and a precise indicator.",
+          "audioFile": null,
+          "checklist": [
+            "I named the indicator.",
+            "I gave a figure.",
+            "I added a limitation.",
+            "I avoided overgeneralising."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u2-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le revenu médian a augmenté, mais les loyers ont augmenté plus vite.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u2-l1-block-05"
+        },
+        {
+          "id": "b2-u2-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Résumez le constat principal en trois phrases.",
+          "englishGuidance": "Summarise the main finding in three sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u2-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "income and inequality",
+          "french": "revenu / inégalité",
+          "englishGuidance": "Contrast the nasal vowel in revenu with the closed e in inégalité.",
+          "checklist": [
+            "I heard the difference.",
+            "I repeated both words.",
+            "I used one in a sentence."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u2-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Stress the contrast",
+          "french": "Le revenu a augmenté, mais les loyers ont augmenté plus vite.",
+          "englishGuidance": "Stress augmenté and plus vite to mark the contrast.",
+          "checklist": [
+            "I stressed the contrast.",
+            "I kept a steady rhythm.",
+            "I paused before mais."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l2",
+      "unitId": "b2-u2",
+      "title": "The subjunctive",
+      "topic": "Expressing necessity, doubt and judgement",
+      "summary": "Use the subjunctive after expressions of necessity, doubt and emotion.",
+      "objectives": [
+        "Recognise common subjunctive triggers.",
+        "Form the present subjunctive of regular verbs.",
+        "Choose between indicative and subjunctive."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u2-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u2-l2-grammar-01",
+          "title": "Triggers of the subjunctive",
+          "explanation": "After il faut que, bien que, douter que, souhaiter que and regretter que, use the subjunctive.",
+          "examples": [
+            "Il faut que la ville agisse vite.",
+            "Bien que le budget soit limité, le projet continue.",
+            "Je doute que cette mesure suffise."
+          ]
+        },
+        {
+          "id": "b2-u2-l2-grammar-02",
+          "title": "Forming the present subjunctive",
+          "explanation": "For most verbs, take the ils form of the present, remove -ent, and add e, es, e, ions, iez, ent.",
+          "examples": [
+            "qu'ils fassent -> que je fasse",
+            "qu'ils soient -> que je sois",
+            "qu'ils aillent -> que j'aille"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u2-l2-vocab-v01",
+          "french": "il faut que",
+          "english": "it is necessary that",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v01.mp3",
+          "exampleFrench": "Il faut que la ville agisse.",
+          "exampleEnglish": "It is necessary that the city act."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v02",
+          "french": "bien que",
+          "english": "although",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v02.mp3",
+          "exampleFrench": "Bien que le budget soit limité, le projet avance.",
+          "exampleEnglish": "Although the budget is limited, the project is moving forward."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v03",
+          "french": "quoique",
+          "english": "although",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v03.mp3",
+          "exampleFrench": "Quoique contestée, la mesure est maintenue.",
+          "exampleEnglish": "Although contested, the measure is maintained."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v04",
+          "french": "douter que",
+          "english": "to doubt that",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v04.mp3",
+          "exampleFrench": "Je doute que cette solution suffise.",
+          "exampleEnglish": "I doubt that this solution will be enough."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v05",
+          "french": "regretter que",
+          "english": "to regret that",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v05.mp3",
+          "exampleFrench": "Nous regrettons que les délais soient si longs.",
+          "exampleEnglish": "We regret that the delays are so long."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v06",
+          "french": "souhaiter que",
+          "english": "to wish that",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v06.mp3",
+          "exampleFrench": "Les habitants souhaitent que le quartier change.",
+          "exampleEnglish": "Residents wish the neighbourhood would change."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v07",
+          "french": "craindre que",
+          "english": "to fear that",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v07.mp3",
+          "exampleFrench": "Je crains que la réforme ne crée des perdants.",
+          "exampleEnglish": "I fear the reform will create losers."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v08",
+          "french": "nécessité",
+          "english": "necessity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v08.mp3",
+          "exampleFrench": "La nécessité d'agir fait consensus.",
+          "exampleEnglish": "The need to act is widely agreed."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v09",
+          "french": "incertitude",
+          "english": "uncertainty",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v09.mp3",
+          "exampleFrench": "L'incertitude pèse sur les décisions.",
+          "exampleEnglish": "Uncertainty weighs on decisions."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v10",
+          "french": "obligation",
+          "english": "obligation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v10.mp3",
+          "exampleFrench": "Cette obligation s'applique aux employeurs.",
+          "exampleEnglish": "This obligation applies to employers."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v11",
+          "french": "possibilité",
+          "english": "possibility",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v11.mp3",
+          "exampleFrench": "Une autre possibilité reste ouverte.",
+          "exampleEnglish": "Another possibility remains open."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v12",
+          "french": "doute",
+          "english": "doubt",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v12.mp3",
+          "exampleFrench": "Le doute persiste malgré les chiffres.",
+          "exampleEnglish": "Doubt persists despite the figures."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v13",
+          "french": "volonté",
+          "english": "will",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v13.mp3",
+          "exampleFrench": "La volonté politique est indispensable.",
+          "exampleEnglish": "Political will is essential."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v14",
+          "french": "émotion",
+          "english": "emotion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v14.mp3",
+          "exampleFrench": "L'émotion domine parfois le débat.",
+          "exampleEnglish": "Emotion sometimes dominates the debate."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v15",
+          "french": "jugement",
+          "english": "judgement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v15.mp3",
+          "exampleFrench": "Le jugement doit rester nuancé.",
+          "exampleEnglish": "Judgement must remain nuanced."
+        },
+        {
+          "id": "b2-u2-l2-vocab-v16",
+          "french": "hypothèse",
+          "english": "hypothesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l2-vocab-v16.mp3",
+          "exampleFrench": "Cette hypothèse mérite un test.",
+          "exampleEnglish": "This hypothesis deserves a test."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u2-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet subjunctive triggers and forms.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u2-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Utiliser le subjonctif après la nécessité, le doute et le jugement.",
+              "english": "Use the subjunctive after necessity, doubt and judgement.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u2-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelles décisions publiques vous semblent nécessaires ?",
+              "english": "Which public decisions seem necessary to you?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u2-l2-block-03",
+              "kind": "Explanation",
+              "title": "Triggers of the subjunctive",
+              "french": "Il faut que la ville agisse vite.",
+              "english": "After il faut que, bien que, douter que, souhaiter que and regretter que, use the subjunctive.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l2-block-03.mp3"
+            },
+            {
+              "id": "b2-u2-l2-block-04",
+              "kind": "Explanation",
+              "title": "Forming the present subjunctive",
+              "french": "qu'ils fassent -> que je fasse",
+              "english": "For most verbs, take the ils form of the present, remove -ent, and add e, es, e, ions, iez, ent.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l2-block-04.mp3"
+            },
+            {
+              "id": "b2-u2-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Il faut que les loyers restent abordables, bien que le marché soit tendu.",
+              "english": "Rents must remain affordable, although the market is tight.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u2-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je crains que la réforme ne soit adoptée sans évaluation indépendante.",
+              "english": "I fear the reform will be adopted without an independent evaluation.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l2-block-06.mp3"
+            },
+            {
+              "id": "b2-u2-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Transformez deux phrases avec il faut que et bien que.",
+              "english": "Transform two sentences with il faut que and bien que.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l2-block-07.mp3"
+            },
+            {
+              "id": "b2-u2-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez une recommandation en utilisant trois déclencheurs du subjonctif.",
+              "english": "Write a recommendation using three subjunctive triggers.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u2-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u2-l2-ex-mc-01",
+                "b2-u2-l2-ex-mc-02",
+                "b2-u2-l2-ex-fb-01",
+                "b2-u2-l2-ex-wo-01",
+                "b2-u2-l2-ex-tr-01",
+                "b2-u2-l2-ex-dict-01",
+                "b2-u2-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u2-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Le subjonctif exprime la nécessité, le doute ou le jugement, pas un simple fait.",
+              "english": "The subjunctive expresses necessity, doubt or judgement, not a simple fact.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u2-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « nécessité ».",
+          "french": "Il faut que les loyers restent abordables, bien que le marché soit tendu.",
+          "options": [
+            "necessity",
+            "possibility",
+            "uncertainty",
+            "emotion"
+          ],
+          "answer": "necessity",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Nécessité means necessity.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je crains que la réforme ne soit adoptée sans évaluation indépendante.",
+          "options": [
+            "I fear the reform will be adopted without an independent evaluation.",
+            "I hope the reform will be adopted quickly.",
+            "I doubt the reform will be evaluated.",
+            "I regret that the reform has been abandoned.",
+            "Je crains que la réforme ne soit adoptée sans évaluation indépendante."
+          ],
+          "answer": "Je crains que la réforme ne soit adoptée sans évaluation indépendante.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear crains que and sans évaluation indépendante.",
+          "audioFile": "media/audio/b2-u2-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u2-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct subjunctive form.",
+          "french": "Il faut que la ville ___ vite.",
+          "options": [
+            "agisse",
+            "agit",
+            "agira",
+            "agissait"
+          ],
+          "answer": "agisse",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il faut que triggers the subjunctive agisse.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to express a doubt.",
+          "french": null,
+          "options": null,
+          "answer": "Je doute que cette solution suffise",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "doute",
+            "que",
+            "cette",
+            "solution",
+            "suffise"
+          ],
+          "explanation": "Douter que triggers the subjunctive suffise.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Bien que le budget soit limité, le projet avance.",
+          "options": null,
+          "answer": "Although the budget is limited, the project is moving forward.",
+          "acceptableAnswers": [
+            "Although the budget is limited, the project is moving forward"
+          ],
+          "tokens": null,
+          "explanation": "Bien que triggers the subjunctive soit.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Il faut que les loyers restent abordables.",
+          "acceptableAnswers": [
+            "Il faut que les loyers restent abordables"
+          ],
+          "tokens": null,
+          "explanation": "Rents must remain affordable.",
+          "audioFile": "media/audio/b2-u2-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u2-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a formal recommendation with two subjunctive triggers. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Il faut que les loyers restent abordables, bien que le marché soit tendu.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the subjunctive after necessity and concession.",
+          "audioFile": null,
+          "checklist": [
+            "I used il faut que.",
+            "I used bien que or douter que.",
+            "I checked the subjunctive endings.",
+            "I kept a formal tone."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u2-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Il faut que les loyers restent abordables, bien que le marché soit tendu.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u2-l2-block-05"
+        },
+        {
+          "id": "b2-u2-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez une recommandation en utilisant trois déclencheurs du subjonctif.",
+          "englishGuidance": "Write a recommendation using three subjunctive triggers.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l3",
+      "unitId": "b2-u2",
+      "title": "Building an argument",
+      "topic": "Concession and evidence",
+      "summary": "Build a balanced argument with concession, evidence and a clear conclusion.",
+      "objectives": [
+        "State a thesis precisely.",
+        "Concede a valid objection.",
+        "Use connectors to structure reasoning."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u2-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u2-l3-grammar-01",
+          "title": "Concession and contrast",
+          "explanation": "Use certes ... mais, bien que and en revanche to acknowledge and answer an objection.",
+          "examples": [
+            "Certes, le coût est élevé, mais l'inaction coûterait davantage.",
+            "En revanche, les petites villes manquent de moyens."
+          ]
+        },
+        {
+          "id": "b2-u2-l3-grammar-02",
+          "title": "Structuring reasoning",
+          "explanation": "Sequence a thesis, evidence, objection, response and conclusion with d'abord, or, toutefois, par conséquent.",
+          "examples": [
+            "D'abord, les faits ; or, une objection demeure ; par conséquent, la mesure doit être ajustée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u2-l3-vocab-v01",
+          "french": "argument",
+          "english": "argument",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v01.mp3",
+          "exampleFrench": "Votre argument manque de preuves.",
+          "exampleEnglish": "Your argument lacks evidence."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v02",
+          "french": "thèse",
+          "english": "thesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v02.mp3",
+          "exampleFrench": "La thèse principale est claire.",
+          "exampleEnglish": "The main thesis is clear."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v03",
+          "french": "concession",
+          "english": "concession",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v03.mp3",
+          "exampleFrench": "La concession ouvre la discussion.",
+          "exampleEnglish": "The concession opens the discussion."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v04",
+          "french": "objection",
+          "english": "objection",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v04.mp3",
+          "exampleFrench": "L'objection est recevable.",
+          "exampleEnglish": "The objection is valid."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v05",
+          "french": "preuve",
+          "english": "evidence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v05.mp3",
+          "exampleFrench": "Cette preuve change le débat.",
+          "exampleEnglish": "This evidence changes the debate."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v06",
+          "french": "exemple",
+          "english": "example",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v06.mp3",
+          "exampleFrench": "Un exemple concret renforce l'idée.",
+          "exampleEnglish": "A concrete example strengthens the idea."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v07",
+          "french": "nuance",
+          "english": "nuance",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v07.mp3",
+          "exampleFrench": "La nuance évite la caricature.",
+          "exampleEnglish": "Nuance avoids caricature."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v08",
+          "french": "conclusion",
+          "english": "conclusion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v08.mp3",
+          "exampleFrench": "La conclusion découle des faits.",
+          "exampleEnglish": "The conclusion follows from the facts."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v09",
+          "french": "certes",
+          "english": "admittedly",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v09.mp3",
+          "exampleFrench": "Certes, le coût est élevé.",
+          "exampleEnglish": "Admittedly, the cost is high."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v10",
+          "french": "toutefois",
+          "english": "however",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v10.mp3",
+          "exampleFrench": "Toutefois, les bénéfices sont réels.",
+          "exampleEnglish": "However, the benefits are real."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v11",
+          "french": "néanmoins",
+          "english": "nevertheless",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v11.mp3",
+          "exampleFrench": "Néanmoins, le risque demeure.",
+          "exampleEnglish": "Nevertheless, the risk remains."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v12",
+          "french": "en revanche",
+          "english": "on the other hand",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v12.mp3",
+          "exampleFrench": "En revanche, les petites villes progressent.",
+          "exampleEnglish": "On the other hand, small towns are progressing."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v13",
+          "french": "par conséquent",
+          "english": "consequently",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v13.mp3",
+          "exampleFrench": "Par conséquent, la mesure doit être révisée.",
+          "exampleEnglish": "Consequently, the measure must be revised."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v14",
+          "french": "ainsi",
+          "english": "thus",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v14.mp3",
+          "exampleFrench": "Ainsi, le diagnostic est confirmé.",
+          "exampleEnglish": "Thus, the diagnosis is confirmed."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v15",
+          "french": "or",
+          "english": "yet",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v15.mp3",
+          "exampleFrench": "Or, les données contredisent cette idée.",
+          "exampleEnglish": "Yet the data contradict this idea."
+        },
+        {
+          "id": "b2-u2-l3-vocab-v16",
+          "french": "hiérarchiser",
+          "english": "to prioritise",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l3-vocab-v16.mp3",
+          "exampleFrench": "Il faut hiérarchiser les urgences.",
+          "exampleEnglish": "We must prioritise emergencies."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u2-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet concession, evidence and structuring.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u2-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Construire un argument équilibré avec concession, preuve et conclusion.",
+              "english": "Build a balanced argument with concession, evidence and conclusion.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u2-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle objection vous convainc le plus dans ce débat ?",
+              "english": "Which objection is most convincing in this debate?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u2-l3-block-03",
+              "kind": "Explanation",
+              "title": "Concession and contrast",
+              "french": "Certes, le coût est élevé, mais l'inaction coûterait davantage.",
+              "english": "Use certes ... mais, bien que and en revanche to acknowledge and answer an objection.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l3-block-03.mp3"
+            },
+            {
+              "id": "b2-u2-l3-block-04",
+              "kind": "Explanation",
+              "title": "Structuring reasoning",
+              "french": "D'abord, les faits ; or, une objection demeure ; par conséquent, la mesure doit être ajustée.",
+              "english": "Sequence a thesis, evidence, objection, response and conclusion with d'abord, or, toutefois, par conséquent.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l3-block-04.mp3"
+            },
+            {
+              "id": "b2-u2-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Certes, la réforme coûte cher, mais elle réduit les inégalités les plus graves.",
+              "english": "Admittedly, the reform is costly, but it reduces the most serious inequalities.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u2-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "L'orateur concède que le calendrier est serré, puis répond avec deux études locales.",
+              "english": "The speaker concedes that the timetable is tight, then responds with two local studies.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l3-block-06.mp3"
+            },
+            {
+              "id": "b2-u2-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Ajoutez une concession et une réponse à une thèse simple.",
+              "english": "Add a concession and a response to a simple thesis.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l3-block-07.mp3"
+            },
+            {
+              "id": "b2-u2-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Rédigez un paragraphe argumenté avec une concession et une preuve.",
+              "english": "Write an argument paragraph with one concession and one piece of evidence.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u2-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u2-l3-ex-mc-01",
+                "b2-u2-l3-ex-mc-02",
+                "b2-u2-l3-ex-fb-01",
+                "b2-u2-l3-ex-wo-01",
+                "b2-u2-l3-ex-tr-01",
+                "b2-u2-l3-ex-dict-01",
+                "b2-u2-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u2-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Une bonne argumentation ne cache pas l'objection : elle la traite.",
+              "english": "A good argument does not hide the objection: it addresses it.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u2-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « concession ».",
+          "french": "Certes, la réforme coûte cher, mais elle réduit les inégalités les plus graves.",
+          "options": [
+            "concession",
+            "conclusion",
+            "evidence",
+            "thesis"
+          ],
+          "answer": "concession",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Concession means concession.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "L'orateur concède que le calendrier est serré, puis répond avec deux études locales.",
+          "options": [
+            "The speaker concedes that the timetable is tight, then responds with two local studies.",
+            "The speaker rejects the timetable and refuses to answer.",
+            "The speaker ignores the studies and ends the debate.",
+            "The speaker accepts the reform without evidence.",
+            "L'orateur concède que le calendrier est serré, puis répond avec deux études locales."
+          ],
+          "answer": "L'orateur concède que le calendrier est serré, puis répond avec deux études locales.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear concède, calendrier serré and deux études.",
+          "audioFile": "media/audio/b2-u2-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u2-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct connector.",
+          "french": "Certes, le coût est élevé, ___ les bénéfices sont réels.",
+          "options": [
+            "mais",
+            "donc",
+            "car",
+            "or"
+          ],
+          "answer": "mais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Certes ... mais introduces concession and contrast.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to state a concession.",
+          "french": null,
+          "options": null,
+          "answer": "Certes le coût est élevé mais le besoin est urgent",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Certes",
+            "le",
+            "coût",
+            "est",
+            "élevé",
+            "mais",
+            "le",
+            "besoin",
+            "est",
+            "urgent"
+          ],
+          "explanation": "Certes ... mais frames the concession.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La conclusion découle des faits, non des impressions.",
+          "options": null,
+          "answer": "The conclusion follows from the facts, not from impressions.",
+          "acceptableAnswers": [
+            "The conclusion follows from the facts, not from impressions"
+          ],
+          "tokens": null,
+          "explanation": "Découler de means to follow from.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Une objection recevable renforce l'argument.",
+          "acceptableAnswers": [
+            "Une objection recevable renforce l'argument"
+          ],
+          "tokens": null,
+          "explanation": "A valid objection strengthens the argument.",
+          "audioFile": "media/audio/b2-u2-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u2-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 120-word argument with a thesis, concession, evidence and conclusion. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Certes, la réforme coûte cher, mais elle réduit les inégalités les plus graves.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use certes, toutefois and par conséquent.",
+          "audioFile": null,
+          "checklist": [
+            "My thesis is precise.",
+            "I conceded a real objection.",
+            "I cited evidence.",
+            "My conclusion follows."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u2-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Certes, la réforme coûte cher, mais elle réduit les inégalités les plus graves.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u2-l3-block-05"
+        },
+        {
+          "id": "b2-u2-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Rédigez un paragraphe argumenté avec une concession et une preuve.",
+          "englishGuidance": "Write an argument paragraph with one concession and one piece of evidence.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l4",
+      "unitId": "b2-u2",
+      "title": "The debate",
+      "topic": "Taking part in a structured debate",
+      "summary": "Reformulate, concede and refute in a formal debate.",
+      "objectives": [
+        "Reformulate an opponent's point.",
+        "Concede one element before refuting.",
+        "Use formal debate phrases."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u2-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u2-l4-grammar-01",
+          "title": "Reformulating",
+          "explanation": "Use si je vous entends bien, vous soutenez que... to check understanding.",
+          "examples": [
+            "Si je vous entends bien, vous contestez la méthode, pas l'objectif.",
+            "Autrement dit, vous proposez un délai plus long."
+          ]
+        },
+        {
+          "id": "b2-u2-l4-grammar-02",
+          "title": "Conceding and refuting",
+          "explanation": "Use je concède que... mais..., or objecter que... to balance.",
+          "examples": [
+            "Je concède que le calendrier est serré, mais le coût de l'attente est plus élevé.",
+            "On peut objecter que la mesure est injuste."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u2-l4-vocab-v01",
+          "french": "débat",
+          "english": "debate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v01.mp3",
+          "exampleFrench": "Le débat a duré deux heures.",
+          "exampleEnglish": "The debate lasted two hours."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v02",
+          "french": "tribune",
+          "english": "opinion piece",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v02.mp3",
+          "exampleFrench": "Sa tribune a été largement partagée.",
+          "exampleEnglish": "Her opinion piece was widely shared."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v03",
+          "french": "intervenant",
+          "english": "speaker",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v03.mp3",
+          "exampleFrench": "Chaque intervenant dispose de cinq minutes.",
+          "exampleEnglish": "Each speaker has five minutes."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v04",
+          "french": "modérateur",
+          "english": "moderator",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v04.mp3",
+          "exampleFrench": "Le modérateur recentre la discussion.",
+          "exampleEnglish": "The moderator refocuses the discussion."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v05",
+          "french": "question",
+          "english": "question",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v05.mp3",
+          "exampleFrench": "La question porte sur les priorités.",
+          "exampleEnglish": "The question concerns priorities."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v06",
+          "french": "réponse",
+          "english": "answer",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v06.mp3",
+          "exampleFrench": "La réponse reste incomplète.",
+          "exampleEnglish": "The answer remains incomplete."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v07",
+          "french": "réfutation",
+          "english": "refutation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v07.mp3",
+          "exampleFrench": "La réfutation s'appuie sur une étude.",
+          "exampleEnglish": "The refutation relies on a study."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v08",
+          "french": "accord",
+          "english": "agreement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v08.mp3",
+          "exampleFrench": "Un accord partiel s'est dégagé.",
+          "exampleEnglish": "Partial agreement emerged."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v09",
+          "french": "désaccord",
+          "english": "disagreement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v09.mp3",
+          "exampleFrench": "Le désaccord porte sur les moyens.",
+          "exampleEnglish": "The disagreement concerns the means."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v10",
+          "french": "reformuler",
+          "english": "to rephrase",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v10.mp3",
+          "exampleFrench": "Pouvez-vous reformuler votre objection ?",
+          "exampleEnglish": "Can you rephrase your objection?"
+        },
+        {
+          "id": "b2-u2-l4-vocab-v11",
+          "french": "concéder",
+          "english": "to concede",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v11.mp3",
+          "exampleFrench": "Je concède que le calendrier est serré.",
+          "exampleEnglish": "I concede that the timetable is tight."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v12",
+          "french": "objecter",
+          "english": "to object",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v12.mp3",
+          "exampleFrench": "On peut objecter que le coût est élevé.",
+          "exampleEnglish": "One can object that the cost is high."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v13",
+          "french": "interpeller",
+          "english": "to challenge",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v13.mp3",
+          "exampleFrench": "Le public interpelle les élus.",
+          "exampleEnglish": "The public challenges the elected officials."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v14",
+          "french": "conclure",
+          "english": "to conclude",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v14.mp3",
+          "exampleFrench": "La séance se conclut sans vote.",
+          "exampleEnglish": "The session concludes without a vote."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v15",
+          "french": "synthèse",
+          "english": "synthesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v15.mp3",
+          "exampleFrench": "La synthèse reprend les points communs.",
+          "exampleEnglish": "The synthesis captures the common ground."
+        },
+        {
+          "id": "b2-u2-l4-vocab-v16",
+          "french": "prise de parole",
+          "english": "speaking turn",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l4-vocab-v16.mp3",
+          "exampleFrench": "Chaque prise de parole est limitée.",
+          "exampleEnglish": "Each speaking turn is limited."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u2-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet debate moves and formal phrases.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u2-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Participer à un débat structuré en reformulant, concédant et réfutant.",
+              "english": "Take part in a structured debate by reformulating, conceding and refuting.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u2-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Comment reformulez-vous une objection avant d'y répondre ?",
+              "english": "How do you reformulate an objection before answering it?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u2-l4-block-03",
+              "kind": "Explanation",
+              "title": "Reformulating",
+              "french": "Si je vous entends bien, vous contestez la méthode, pas l'objectif.",
+              "english": "Use si je vous entends bien, vous soutenez que... to check understanding.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l4-block-03.mp3"
+            },
+            {
+              "id": "b2-u2-l4-block-04",
+              "kind": "Explanation",
+              "title": "Conceding and refuting",
+              "french": "Je concède que le calendrier est serré, mais le coût de l'attente est plus élevé.",
+              "english": "Use je concède que... mais..., or objecter que... to balance.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l4-block-04.mp3"
+            },
+            {
+              "id": "b2-u2-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Si je vous entends bien, vous craignez un effet injuste ; je concède ce risque, mais les garanties prévues le limitent.",
+              "english": "If I understand you correctly, you fear an unfair effect; I concede that risk, but the safeguards limit it.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u2-l4-block-06",
+              "kind": "Dialogue",
+              "title": "Debate exchange",
+              "french": "Modératrice : Madame, vous avez la parole.\nIntervenante : Si je vous entends bien, vous proposez de repousser la réforme.\nOpposant : Oui, parce que le calendrier est irréaliste.\nIntervenante : Je concède que le calendrier est serré, mais reporter encore augmenterait l'incertitude pour les locataires.\nOpposant : On peut objecter que la mesure reste injuste.\nIntervenante : Certes, mais les garanties prévues limitent cet effet.",
+              "english": "Moderator: You have the floor.\nSpeaker: If I understand you correctly, you propose postponing the reform.\nOpponent: Yes, because the timetable is unrealistic.\nSpeaker: I concede the timetable is tight, but delaying again would increase uncertainty for tenants.\nOpponent: One can object that the measure remains unfair.\nSpeaker: Admittedly, but the safeguards limit that effect.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l4-block-06.mp3"
+            },
+            {
+              "id": "b2-u2-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La modératrice demande que chaque intervenant reformule la position précédente avant de répondre.",
+              "english": "The moderator asks each speaker to reformulate the previous position before responding.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l4-block-07.mp3"
+            },
+            {
+              "id": "b2-u2-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Reformulez une objection, concédez un point, puis réfutez-la.",
+              "english": "Reformulate an objection, concede a point, then refute it.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l4-block-08.mp3"
+            },
+            {
+              "id": "b2-u2-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Préparez trois prises de parole pour un débat sur le logement.",
+              "english": "Prepare three speaking turns for a debate on housing.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u2-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u2-l4-ex-mc-01",
+                "b2-u2-l4-ex-mc-02",
+                "b2-u2-l4-ex-fb-01",
+                "b2-u2-l4-ex-wo-01",
+                "b2-u2-l4-ex-tr-01",
+                "b2-u2-l4-ex-dict-01",
+                "b2-u2-l4-ex-dialogue-01",
+                "b2-u2-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u2-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Reformuler avant de réfuter montre que l'on a compris l'objection.",
+              "english": "Reformulating before refuting shows you understood the objection.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u2-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « réfutation ».",
+          "french": "Si je vous entends bien, vous craignez un effet injuste ; je concède ce risque, mais les garanties prévues le limitent.",
+          "options": [
+            "refutation",
+            "question",
+            "agreement",
+            "synthesis"
+          ],
+          "answer": "refutation",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Réfutation means refutation.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La modératrice demande que chaque intervenant reformule la position précédente avant de répondre.",
+          "options": [
+            "The moderator asks each speaker to reformulate the previous position before responding.",
+            "The moderator asks speakers to ignore the previous position.",
+            "The moderator cancels the debate after one hour.",
+            "The moderator asks the audience to vote immediately.",
+            "La modératrice demande que chaque intervenant reformule la position précédente avant de répondre."
+          ],
+          "answer": "La modératrice demande que chaque intervenant reformule la position précédente avant de répondre.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear modératrice, reformule and position précédente.",
+          "audioFile": "media/audio/b2-u2-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u2-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the reformulation phrase.",
+          "french": "Si je vous entends ___, vous contestez la méthode.",
+          "options": [
+            "bien",
+            "bon",
+            "mal",
+            "mieux"
+          ],
+          "answer": "bien",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Si je vous entends bien is the fixed reformulation phrase.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to concede a point.",
+          "french": null,
+          "options": null,
+          "answer": "Je concède que le calendrier est serré",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "concède",
+            "que",
+            "le",
+            "calendrier",
+            "est",
+            "serré"
+          ],
+          "explanation": "Concéder que introduces the concession.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La synthèse reprend les points communs sans effacer les désaccords.",
+          "options": null,
+          "answer": "The synthesis captures the common ground without erasing disagreements.",
+          "acceptableAnswers": [
+            "The synthesis captures the common ground without erasing disagreements"
+          ],
+          "tokens": null,
+          "explanation": "Sans effacer means without erasing.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Pouvez-vous reformuler votre objection ?",
+          "acceptableAnswers": [
+            "Pouvez-vous reformuler votre objection "
+          ],
+          "tokens": null,
+          "explanation": "Can you rephrase your objection?",
+          "audioFile": "media/audio/b2-u2-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u2-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the phrase that reformulates the objection.",
+          "french": "Si je vous entends ___, vous proposez de repousser la réforme.",
+          "options": [
+            "bien",
+            "bon",
+            "mal",
+            "mieux"
+          ],
+          "answer": "bien",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In this formal debate register, si je vous entends bien checks the opponent's position.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write opening notes for a debate: position, concession and one refutation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Si je vous entends bien, vous craignez un effet injuste ; je concède ce risque, mais les garanties prévues le limitent.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use formal debate phrases.",
+          "audioFile": null,
+          "checklist": [
+            "I stated my position.",
+            "I reformulated the objection.",
+            "I conceded one point.",
+            "I refuted with evidence."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u2-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Si je vous entends bien, vous craignez un effet injuste ; je concède ce risque, mais les garanties prévues le limitent.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u2-l4-block-05"
+        },
+        {
+          "id": "b2-u2-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Préparez trois prises de parole pour un débat sur le logement.",
+          "englishGuidance": "Prepare three speaking turns for a debate on housing.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u2-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "concede and refute",
+          "french": "concéder / contester",
+          "englishGuidance": "Contrast the open e in concéder with the nasal in contester.",
+          "checklist": [
+            "I heard the contrast.",
+            "I repeated both verbs.",
+            "I used one in a debate phrase."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u2-l4-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Concession then refutation",
+          "french": "Je concède que le calendrier est serré, mais reporter augmenterait l'incertitude.",
+          "englishGuidance": "Pause after serré, then stress augmenterait.",
+          "checklist": [
+            "I paused after the concession.",
+            "I stressed the refutation.",
+            "I kept a formal tone."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l5",
+      "unitId": "b2-u2",
+      "title": "The op-ed",
+      "topic": "Writing a persuasive opinion article",
+      "summary": "Write a structured op-ed with a thesis, evidence and a call to action.",
+      "objectives": [
+        "Write a precise headline and hook.",
+        "Build a thesis with concessions.",
+        "End with a concrete proposal."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u2-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u2-l5-grammar-01",
+          "title": "Op-ed structure",
+          "explanation": "A headline, hook, thesis, two arguments with evidence, a concession, a proposal and a call to action.",
+          "examples": [
+            "Le logement n'est pas une marchandise comme les autres.",
+            "Une réforme juste est possible."
+          ]
+        },
+        {
+          "id": "b2-u2-l5-grammar-02",
+          "title": "Persuasive nominalisation",
+          "explanation": "Nominalise actions to sound analytical: augmenter -> l'augmentation, réformer -> la réforme.",
+          "examples": [
+            "L'augmentation des loyers pèse sur les ménages.",
+            "La réforme du marché doit être évaluée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u2-l5-vocab-v01",
+          "french": "éditorial",
+          "english": "editorial",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v01.mp3",
+          "exampleFrench": "L'éditorial défend une position.",
+          "exampleEnglish": "The editorial defends a position."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v02",
+          "french": "opinion",
+          "english": "opinion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v02.mp3",
+          "exampleFrench": "L'opinion publique évolue.",
+          "exampleEnglish": "Public opinion is changing."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v03",
+          "french": "lecteur",
+          "english": "reader",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v03.mp3",
+          "exampleFrench": "Le lecteur attend des preuves.",
+          "exampleEnglish": "The reader expects evidence."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v04",
+          "french": "audience",
+          "english": "audience",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v04.mp3",
+          "exampleFrench": "L'audience visée est large.",
+          "exampleEnglish": "The target audience is broad."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v05",
+          "french": "titre",
+          "english": "headline",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v05.mp3",
+          "exampleFrench": "Le titre doit être précis.",
+          "exampleEnglish": "The headline must be precise."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v06",
+          "french": "accroche",
+          "english": "hook",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v06.mp3",
+          "exampleFrench": "L'accroche pose le problème.",
+          "exampleEnglish": "The hook sets out the problem."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v07",
+          "french": "appel",
+          "english": "call",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v07.mp3",
+          "exampleFrench": "L'appel à l'action termine le texte.",
+          "exampleEnglish": "The call to action ends the text."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v08",
+          "french": "proposition",
+          "english": "proposal",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v08.mp3",
+          "exampleFrench": "La proposition est concrète.",
+          "exampleEnglish": "The proposal is concrete."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v09",
+          "french": "mesure",
+          "english": "measure",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v09.mp3",
+          "exampleFrench": "Cette mesure cible les loyers.",
+          "exampleEnglish": "This measure targets rents."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v10",
+          "french": "politique",
+          "english": "policy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v10.mp3",
+          "exampleFrench": "La politique publique doit être évaluée.",
+          "exampleEnglish": "Public policy must be evaluated."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v11",
+          "french": "justice",
+          "english": "justice",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v11.mp3",
+          "exampleFrench": "La justice sociale est au cœur du débat.",
+          "exampleEnglish": "Social justice is at the heart of the debate."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v12",
+          "french": "solidarité",
+          "english": "solidarity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v12.mp3",
+          "exampleFrench": "La solidarité ne se décrète pas.",
+          "exampleEnglish": "Solidarity cannot be decreed."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v13",
+          "french": "responsabilité",
+          "english": "responsibility",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v13.mp3",
+          "exampleFrench": "La responsabilité est partagée.",
+          "exampleEnglish": "Responsibility is shared."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v14",
+          "french": "réforme",
+          "english": "reform",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v14.mp3",
+          "exampleFrench": "La réforme divise les partis.",
+          "exampleEnglish": "The reform divides the parties."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v15",
+          "french": "débat public",
+          "english": "public debate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v15.mp3",
+          "exampleFrench": "Le débat public manque de données.",
+          "exampleEnglish": "Public debate lacks data."
+        },
+        {
+          "id": "b2-u2-l5-vocab-v16",
+          "french": "société civile",
+          "english": "civil society",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l5-vocab-v16.mp3",
+          "exampleFrench": "La société civile réclame des garanties.",
+          "exampleEnglish": "Civil society demands guarantees."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u2-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet op-ed structure and persuasive style.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u2-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Rédiger une tribune structurée avec thèse, preuves et appel à l'action.",
+              "english": "Write a structured op-ed with thesis, evidence and call to action.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u2-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel titre rendrait ce problème urgent sans exagérer ?",
+              "english": "Which headline would make this problem urgent without exaggerating?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u2-l5-block-03",
+              "kind": "Explanation",
+              "title": "Op-ed structure",
+              "french": "Le logement n'est pas une marchandise comme les autres.",
+              "english": "A headline, hook, thesis, two arguments with evidence, a concession, a proposal and a call to action.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l5-block-03.mp3"
+            },
+            {
+              "id": "b2-u2-l5-block-04",
+              "kind": "Explanation",
+              "title": "Persuasive nominalisation",
+              "french": "L'augmentation des loyers pèse sur les ménages.",
+              "english": "Nominalise actions to sound analytical: augmenter -> l'augmentation, réformer -> la réforme.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l5-block-04.mp3"
+            },
+            {
+              "id": "b2-u2-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le logement n'est pas une marchandise comme les autres : il conditionne la stabilité des familles.",
+              "english": "Housing is not a commodity like any other: it conditions family stability.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u2-l5-block-06",
+              "kind": "Reading",
+              "title": "Housing and stability",
+              "french": "Le logement n'est pas une marchandise comme les autres. Il conditionne la stabilité des familles, la santé des enfants et la possibilité de travailler. Pourtant, dans les zones tendues, les loyers ont augmenté plus vite que les revenus pendant une décennie. Les ménages modestes consacrent une part croissante de leur budget au loyer, et les jeunes actifs renoncent parfois à changer de ville pour un emploi. Certes, l'encadrement des loyers ne résout pas la pénurie. Mais il réduit les hausses brutales et protège les locataires les plus fragiles. Une politique sérieuse devrait combiner encadrement, construction et publication annuelle des données. Elle devrait aussi évaluer ses effets quartier par quartier, car une mesure uniforme peut produire des résultats inégaux.",
+              "english": "Housing is not a commodity like any other. It conditions family stability, children's health and the ability to work. Yet in tense areas, rents have risen faster than incomes for a decade. Low-income households spend a growing share of their budget on rent, and young workers sometimes give up moving city for a job. Admittedly, rent control does not solve the shortage. But it reduces sudden increases and protects the most vulnerable tenants. A serious policy should combine rent control, construction and annual data publication. It should also evaluate its effects neighbourhood by neighbourhood, because a uniform measure can produce unequal results.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l5-block-06.mp3"
+            },
+            {
+              "id": "b2-u2-l5-block-07",
+              "kind": "Reading",
+              "title": "From diagnosis to proposal",
+              "french": "Le débat public gagne à distinguer le constat de la proposition. Constater que les loyers augmentent ne dit pas quelle mesure adopter. Une tribune crédible reconnaît cette différence et précise ses hypothèses. Elle indique qui paie, qui bénéficie et comment la mesure sera évaluée. Sans ces précisions, l'opinion se divise entre indignation et soupçon. Avec elles, un compromis devient possible : les propriétaires obtiennent de la visibilité, les locataires une protection, et les collectivités un cadre pour construire.",
+              "english": "Public debate benefits from distinguishing finding from proposal. Observing that rents are rising does not say which measure to adopt. A credible op-ed recognises this difference and states its assumptions. It indicates who pays, who benefits and how the measure will be evaluated. Without these details, opinion divides between outrage and suspicion. With them, a compromise becomes possible: owners gain visibility, tenants protection, and local authorities a framework for building.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l5-block-07.mp3"
+            },
+            {
+              "id": "b2-u2-l5-block-08",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La tribune propose que les loyers soient encadrés dans les zones tendues et que les données soient publiées chaque année.",
+              "english": "The op-ed proposes that rents be capped in tense areas and that data be published every year.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l5-block-08.mp3"
+            },
+            {
+              "id": "b2-u2-l5-block-09",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Rédigez une accroche de deux phrases et une proposition concrète.",
+              "english": "Write a two-sentence hook and one concrete proposal.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l5-block-09.mp3"
+            },
+            {
+              "id": "b2-u2-l5-block-10",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Rédigez une tribune de 250 à 300 mots.",
+              "english": "Write a 250–300-word op-ed.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l5-block-10.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u2-l5-block-11",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u2-l5-ex-mc-01",
+                "b2-u2-l5-ex-mc-02",
+                "b2-u2-l5-ex-fb-01",
+                "b2-u2-l5-ex-wo-01",
+                "b2-u2-l5-ex-tr-01",
+                "b2-u2-l5-ex-dict-01",
+                "b2-u2-l5-ex-read-01",
+                "b2-u2-l5-ex-read-02",
+                "b2-u2-l5-ex-read-03",
+                "b2-u2-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u2-l5-block-12",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Une tribune convainc par une thèse claire, des preuves et une proposition réalisable.",
+              "english": "An op-ed persuades through a clear thesis, evidence and a feasible proposal.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u2-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « éditorial ».",
+          "french": "Le logement n'est pas une marchandise comme les autres : il conditionne la stabilité des familles.",
+          "options": [
+            "editorial",
+            "survey",
+            "debate",
+            "novel"
+          ],
+          "answer": "editorial",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Éditorial means editorial.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La tribune propose que les loyers soient encadrés dans les zones tendues et que les données soient publiées chaque année.",
+          "options": [
+            "The op-ed proposes that rents be capped in tense areas and that data be published every year.",
+            "The op-ed proposes that all rent controls be abolished.",
+            "The op-ed proposes that data be hidden from the public.",
+            "The op-ed proposes that families leave the city.",
+            "La tribune propose que les loyers soient encadrés dans les zones tendues et que les données soient publiées chaque année."
+          ],
+          "answer": "La tribune propose que les loyers soient encadrés dans les zones tendues et que les données soient publiées chaque année.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear loyers encadrés, zones tendues and données publiées.",
+          "audioFile": "media/audio/b2-u2-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u2-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct nominalisation.",
+          "french": "L'___ des loyers pèse sur les ménages.",
+          "options": [
+            "augmentation",
+            "augmenter",
+            "augmenté",
+            "augmente"
+          ],
+          "answer": "augmentation",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "After l' we need the noun augmentation.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to state the thesis.",
+          "french": null,
+          "options": null,
+          "answer": "Le logement n'est pas une marchandise comme les autres",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "logement",
+            "n'est",
+            "pas",
+            "une",
+            "marchandise",
+            "comme",
+            "les",
+            "autres"
+          ],
+          "explanation": "The thesis is a complete negative statement.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Une réforme juste doit être évaluée avant d'être généralisée.",
+          "options": null,
+          "answer": "A fair reform must be evaluated before being rolled out.",
+          "acceptableAnswers": [
+            "A fair reform must be evaluated before being rolled out"
+          ],
+          "tokens": null,
+          "explanation": "Généraliser means to roll out or generalise.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Les données doivent être publiées chaque année.",
+          "acceptableAnswers": [
+            "Les données doivent être publiées chaque année"
+          ],
+          "tokens": null,
+          "explanation": "The data must be published every year.",
+          "audioFile": "media/audio/b2-u2-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u2-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What does the first block identify as the main problem?",
+          "french": "Le logement n'est pas une marchandise comme les autres. Il conditionne la stabilité des familles, la santé des enfants et la possibilité de travailler. Pourtant, dans les zones tendues, les loyers ont augmenté plus vite que les revenus pendant une décennie. Les ménages modestes consacrent une part croissante de leur budget au loyer, et les jeunes actifs renoncent parfois à changer de ville pour un emploi. Certes, l'encadrement des loyers ne résout pas la pénurie. Mais il réduit les hausses brutales et protège les locataires les plus fragiles. Une politique sérieuse devrait combiner encadrement, construction et publication annuelle des données. Elle devrait aussi évaluer ses effets quartier par quartier, car une mesure uniforme peut produire des résultats inégaux.",
+          "options": [
+            "Rents rising faster than incomes",
+            "Falling construction costs",
+            "Too much public data",
+            "Shortage of landlords"
+          ],
+          "answer": "Rents rising faster than incomes",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first block states rents rose faster than incomes for a decade.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "According to the second block, what should a credible op-ed state?",
+          "french": "Le logement n'est pas une marchandise comme les autres. Il conditionne la stabilité des familles, la santé des enfants et la possibilité de travailler. Pourtant, dans les zones tendues, les loyers ont augmenté plus vite que les revenus pendant une décennie. Les ménages modestes consacrent une part croissante de leur budget au loyer, et les jeunes actifs renoncent parfois à changer de ville pour un emploi. Certes, l'encadrement des loyers ne résout pas la pénurie. Mais il réduit les hausses brutales et protège les locataires les plus fragiles. Une politique sérieuse devrait combiner encadrement, construction et publication annuelle des données. Elle devrait aussi évaluer ses effets quartier par quartier, car une mesure uniforme peut produire des résultats inégaux.",
+          "options": [
+            "Who pays, who benefits and how it will be evaluated",
+            "Only the author's opinion",
+            "Only the headline",
+            "Nothing about costs"
+          ],
+          "answer": "Who pays, who benefits and how it will be evaluated",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The second block lists these three clarifications.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l5-ex-read-03",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What compromise does the second block describe?",
+          "french": "Le logement n'est pas une marchandise comme les autres. Il conditionne la stabilité des familles, la santé des enfants et la possibilité de travailler. Pourtant, dans les zones tendues, les loyers ont augmenté plus vite que les revenus pendant une décennie. Les ménages modestes consacrent une part croissante de leur budget au loyer, et les jeunes actifs renoncent parfois à changer de ville pour un emploi. Certes, l'encadrement des loyers ne résout pas la pénurie. Mais il réduit les hausses brutales et protège les locataires les plus fragiles. Une politique sérieuse devrait combiner encadrement, construction et publication annuelle des données. Elle devrait aussi évaluer ses effets quartier par quartier, car une mesure uniforme peut produire des résultats inégaux.",
+          "options": [
+            "Visibility for owners, protection for tenants, a framework for building",
+            "Higher rents for everyone",
+            "An end to public debate",
+            "A ban on construction"
+          ],
+          "answer": "Visibility for owners, protection for tenants, a framework for building",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The final sentence names the three parts.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 250–300-word op-ed on housing inequality. Include a headline, thesis, evidence, concession, proposal and call to action. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le logement n'est pas une marchandise comme les autres : il conditionne la stabilité des familles.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the op-ed structure and formal connectors.",
+          "audioFile": null,
+          "checklist": [
+            "My headline is precise.",
+            "My thesis is arguable.",
+            "I used evidence and a concession.",
+            "I ended with a concrete proposal."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u2-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le logement n'est pas une marchandise comme les autres : il conditionne la stabilité des familles.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u2-l5-block-05"
+        },
+        {
+          "id": "b2-u2-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Rédigez une tribune de 250 à 300 mots.",
+          "englishGuidance": "Write a 250–300-word op-ed.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l6",
+      "unitId": "b2-u2",
+      "title": "Review",
+      "topic": "Consolidating B2 argumentation",
+      "summary": "Review social facts, subjunctive, concession, debate and op-ed writing.",
+      "objectives": [
+        "Recall the unit's key language.",
+        "Diagnose weak points in an argument.",
+        "Plan a revision task."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u2-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u2-l6-grammar-01",
+          "title": "Subjunctive review",
+          "explanation": "Use the subjunctive after necessity, doubt, concession and emotion.",
+          "examples": [
+            "Il faut que nous évaluions la mesure.",
+            "Bien que les chiffres soient incertains, le constat demeure."
+          ]
+        },
+        {
+          "id": "b2-u2-l6-grammar-02",
+          "title": "Argument review",
+          "explanation": "Check thesis, evidence, concession, response and conclusion.",
+          "examples": [
+            "La thèse est claire ; la preuve est datée ; la concession est réelle."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u2-l6-vocab-v01",
+          "french": "bilan",
+          "english": "assessment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v01.mp3",
+          "exampleFrench": "Le bilan reste mitigé.",
+          "exampleEnglish": "The assessment remains mixed."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v02",
+          "french": "acquis",
+          "english": "achievement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v02.mp3",
+          "exampleFrench": "Les acquis doivent être consolidés.",
+          "exampleEnglish": "The achievements must be consolidated."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v03",
+          "french": "perspective",
+          "english": "perspective",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v03.mp3",
+          "exampleFrench": "Une perspective plus large s'impose.",
+          "exampleEnglish": "A broader perspective is needed."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v04",
+          "french": "chantier",
+          "english": "project",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v04.mp3",
+          "exampleFrench": "Ce chantier demande des années.",
+          "exampleEnglish": "This project will take years."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v05",
+          "french": "priorité",
+          "english": "priority",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v05.mp3",
+          "exampleFrench": "La priorité est le logement abordable.",
+          "exampleEnglish": "The priority is affordable housing."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v06",
+          "french": "compromis",
+          "english": "compromise",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v06.mp3",
+          "exampleFrench": "Un compromis est possible.",
+          "exampleEnglish": "A compromise is possible."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v07",
+          "french": "coalition",
+          "english": "coalition",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v07.mp3",
+          "exampleFrench": "La coalition rassemble des acteurs divers.",
+          "exampleEnglish": "The coalition brings together diverse actors."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v08",
+          "french": "levier",
+          "english": "lever",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v08.mp3",
+          "exampleFrench": "La fiscalité est un levier puissant.",
+          "exampleEnglish": "Taxation is a powerful lever."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v09",
+          "french": "indicateur",
+          "english": "indicator",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v09.mp3",
+          "exampleFrench": "Cet indicateur mesure la pauvreté.",
+          "exampleEnglish": "This indicator measures poverty."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v10",
+          "french": "évaluation",
+          "english": "evaluation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v10.mp3",
+          "exampleFrench": "L'évaluation doit être indépendante.",
+          "exampleEnglish": "The evaluation must be independent."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v11",
+          "french": "suivi",
+          "english": "monitoring",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v11.mp3",
+          "exampleFrench": "Le suivi est confié à une agence.",
+          "exampleEnglish": "Monitoring is entrusted to an agency."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v12",
+          "french": "mise en œuvre",
+          "english": "implementation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v12.mp3",
+          "exampleFrench": "La mise en œuvre prendra deux ans.",
+          "exampleEnglish": "Implementation will take two years."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v13",
+          "french": "citoyen",
+          "english": "citizen",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v13.mp3",
+          "exampleFrench": "Le citoyen doit pouvoir contesté.",
+          "exampleEnglish": "The citizen must be able to challenge."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v14",
+          "french": "institution",
+          "english": "institution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v14.mp3",
+          "exampleFrench": "Les institutions perdent la confiance.",
+          "exampleEnglish": "Institutions are losing trust."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v15",
+          "french": "confiance",
+          "english": "trust",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v15.mp3",
+          "exampleFrench": "La confiance se construit lentement.",
+          "exampleEnglish": "Trust is built slowly."
+        },
+        {
+          "id": "b2-u2-l6-vocab-v16",
+          "french": "avenir",
+          "english": "future",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u2-l6-vocab-v16.mp3",
+          "exampleFrench": "L'avenir dépend des choix présents.",
+          "exampleEnglish": "The future depends on present choices."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u2-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate the unit's language and argument skills.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u2-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Consolider les faits sociaux, le subjonctif, la concession et la tribune.",
+              "english": "Consolidate social facts, the subjunctive, concession and the op-ed.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u2-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle partie de votre argument est la plus fragile ?",
+              "english": "Which part of your argument is weakest?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u2-l6-block-03",
+              "kind": "Explanation",
+              "title": "Subjunctive review",
+              "french": "Il faut que nous évaluions la mesure.",
+              "english": "Use the subjunctive after necessity, doubt, concession and emotion.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l6-block-03.mp3"
+            },
+            {
+              "id": "b2-u2-l6-block-04",
+              "kind": "Explanation",
+              "title": "Argument review",
+              "french": "La thèse est claire ; la preuve est datée ; la concession est réelle.",
+              "english": "Check thesis, evidence, concession, response and conclusion.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l6-block-04.mp3"
+            },
+            {
+              "id": "b2-u2-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le bilan est mitigé : les acquis sont réels, mais la mise en œuvre reste inégale.",
+              "english": "The assessment is mixed: achievements are real, but implementation remains uneven.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u2-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le bilan du programme est mitigé : les loyers ont ralenti, mais la construction reste insuffisante.",
+              "english": "The programme's assessment is mixed: rents have slowed, but construction remains insufficient.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l6-block-06.mp3"
+            },
+            {
+              "id": "b2-u2-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Révisez un paragraphe : ajoutez une preuve, une concession et une conclusion.",
+              "english": "Revise a paragraph: add evidence, a concession and a conclusion.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l6-block-07.mp3"
+            },
+            {
+              "id": "b2-u2-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez un plan de révision en trois priorités.",
+              "english": "Write a revision plan with three priorities.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u2-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u2-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u2-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u2-l6-ex-mc-01",
+                "b2-u2-l6-ex-mc-02",
+                "b2-u2-l6-ex-fb-01",
+                "b2-u2-l6-ex-wo-01",
+                "b2-u2-l6-ex-tr-01",
+                "b2-u2-l6-ex-dict-01",
+                "b2-u2-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u2-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Un argument solide relie constat, preuve, objection et proposition.",
+              "english": "A strong argument links finding, evidence, objection and proposal.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u2-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « bilan ».",
+          "french": "Le bilan est mitigé : les acquis sont réels, mais la mise en œuvre reste inégale.",
+          "options": [
+            "assessment",
+            "budget",
+            "debate",
+            "policy"
+          ],
+          "answer": "assessment",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Bilan means assessment or review.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le bilan du programme est mitigé : les loyers ont ralenti, mais la construction reste insuffisante.",
+          "options": [
+            "The programme's assessment is mixed: rents have slowed, but construction remains insufficient.",
+            "The programme has ended because rents rose sharply.",
+            "Construction is now sufficient everywhere.",
+            "The assessment is entirely positive.",
+            "Le bilan du programme est mitigé : les loyers ont ralenti, mais la construction reste insuffisante."
+          ],
+          "answer": "Le bilan du programme est mitigé : les loyers ont ralenti, mais la construction reste insuffisante.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear bilan mitigé, loyers ralenti and construction insuffisante.",
+          "audioFile": "media/audio/b2-u2-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u2-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct subjunctive form.",
+          "french": "Bien que les chiffres ___ incertains, le constat demeure.",
+          "options": [
+            "soient",
+            "sont",
+            "seront",
+            "étaient"
+          ],
+          "answer": "soient",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Bien que triggers the subjunctive soient.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to state a balanced assessment.",
+          "french": null,
+          "options": null,
+          "answer": "Le bilan est mitigé mais les acquis sont réels",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "bilan",
+            "est",
+            "mitigé",
+            "mais",
+            "les",
+            "acquis",
+            "sont",
+            "réels"
+          ],
+          "explanation": "Mitigé means mixed; the contrast is marked by mais.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La mise en œuvre reste inégale et le suivi doit être renforcé.",
+          "options": null,
+          "answer": "Implementation remains uneven and monitoring must be strengthened.",
+          "acceptableAnswers": [
+            "Implementation remains uneven and monitoring must be strengthened"
+          ],
+          "tokens": null,
+          "explanation": "Mise en œuvre means implementation.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u2-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Un compromis durable exige un suivi indépendant.",
+          "acceptableAnswers": [
+            "Un compromis durable exige un suivi indépendant"
+          ],
+          "tokens": null,
+          "explanation": "A lasting compromise requires independent monitoring.",
+          "audioFile": "media/audio/b2-u2-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u2-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 150-word assessment of your own argument, naming two strengths and two improvements. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le bilan est mitigé : les acquis sont réels, mais la mise en œuvre reste inégale.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use bilan, acquis and priorité.",
+          "audioFile": null,
+          "checklist": [
+            "I named two strengths.",
+            "I named two improvements.",
+            "I used the unit's vocabulary.",
+            "I set a next step."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u2-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le bilan est mitigé : les acquis sont réels, mais la mise en œuvre reste inégale.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u2-l6-block-05"
+        },
+        {
+          "id": "b2-u2-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez un plan de révision en trois priorités.",
+          "englishGuidance": "Write a revision plan with three priorities.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "b2-u2-can-01",
+      "level": "B2",
+      "mode": "Reception",
+      "skills": [
+        "Recognition"
+      ],
+      "text": "Understand a social-data article and distinguish finding from interpretation.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u2-can-02",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Grammar"
+      ],
+      "text": "Use the subjunctive after necessity, doubt and concession.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u2-can-03",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Build a balanced argument with concession, evidence and conclusion.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u2-can-04",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Take part in a structured debate, reformulating and refuting.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u2-can-05",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a structured op-ed with a thesis, evidence and proposal.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u2-can-06",
+      "level": "B2",
+      "mode": "Mediation",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Mediate social data for a general audience without overclaiming.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "b2-u2-edge-01",
+      "fromId": "b2-u2-l1",
+      "toId": "b2-u2-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u2-edge-02",
+      "fromId": "b2-u2-l2",
+      "toId": "b2-u2-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u2-edge-03",
+      "fromId": "b2-u2-l3",
+      "toId": "b2-u2-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u2-edge-04",
+      "fromId": "b2-u2-l4",
+      "toId": "b2-u2-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u2-edge-05",
+      "fromId": "b2-u2-l5",
+      "toId": "b2-u2-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u2-edge-06",
+      "fromId": "b2-u2-l6",
+      "toId": "b2-u2-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u2-edge-07",
+      "fromId": "b2-u2-in-01-check-01",
+      "toId": "b2-u2-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u2-edge-08",
+      "fromId": "b2-u2-in-02-check-01",
+      "toId": "b2-u2-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u2-edge-09",
+      "fromId": "b2-u2-in-03-check-01",
+      "toId": "b2-u2-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u2-edge-10",
+      "fromId": "b2-u2-in-04-check-01",
+      "toId": "b2-u2-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u2-edge-11",
+      "fromId": "b2-u2-in-05-check-01",
+      "toId": "b2-u2-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u2-edge-12",
+      "fromId": "b2-u2-in-06-check-01",
+      "toId": "b2-u2-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u2-edge-13",
+      "fromId": "b2-u2-task-01",
+      "toId": "b2-u2-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u2-edge-14",
+      "fromId": "b2-u2-l2-ex-fb-01",
+      "toId": "b2-u2-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "b2-u2-edge-15",
+      "fromId": "b2-u2-l2-ex-writ-01",
+      "toId": "b2-u2-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u2-edge-16",
+      "fromId": "b2-u2-l4-ex-writ-01",
+      "toId": "b2-u2-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u2-edge-17",
+      "fromId": "b2-u2-l5-ex-writ-01",
+      "toId": "b2-u2-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u2-edge-18",
+      "fromId": "b2-u2-l6-ex-writ-01",
+      "toId": "b2-u2-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "b2-u2-in-01",
+      "lessonId": "b2-u2-l1",
+      "title": "Housing cost survey",
+      "mode": "Reading",
+      "french": "Selon une enquête récente, le loyer médian a augmenté de 8 % en cinq ans, tandis que le revenu médian a progressé de 3 %. L'écart est plus marqué dans les grandes villes. Les ménages modestes consacrent désormais un tiers de leur revenu au logement.",
+      "english": "A recent survey finds that median rent rose 8% in five years while median income rose 3%. The gap is wider in large cities. Low-income households now spend a third of their income on housing.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u2-l1-vocab-v01",
+        "b2-u2-l1-vocab-v02",
+        "b2-u2-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u2-l1-grammar-01",
+        "b2-u2-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u2-can-01"
+      ],
+      "checks": [
+        {
+          "id": "b2-u2-in-01-check-01",
+          "prompt": "What rose faster?",
+          "options": [
+            "Rent",
+            "Income",
+            "Both equally",
+            "Neither"
+          ],
+          "answer": "Rent",
+          "explanation": "Rent rose 8% and income 3%.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u2-in-01-check-02",
+          "prompt": "Where is the gap wider?",
+          "options": [
+            "In large cities",
+            "In small villages",
+            "In rural areas",
+            "Everywhere equally"
+          ],
+          "answer": "In large cities",
+          "explanation": "The text says the gap is more marked in large cities.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the finding to someone who has not read the survey.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    },
+    {
+      "id": "b2-u2-in-02",
+      "lessonId": "b2-u2-l2",
+      "title": "Council meeting",
+      "mode": "Listening",
+      "french": "Plusieurs habitants demandent que la mairie ouvre une permanence le samedi. Le maire doute que cette mesure suffise, mais il accepte que le conseil étudie la proposition.",
+      "english": "Several residents ask that the town hall open a Saturday drop-in. The mayor doubts this measure will be enough, but accepts that the council study the proposal.",
+      "audioFile": "media/audio/b2-u2-in-02.mp3",
+      "vocabularyIds": [
+        "b2-u2-l2-vocab-v01",
+        "b2-u2-l2-vocab-v02",
+        "b2-u2-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u2-l2-grammar-01",
+        "b2-u2-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u2-can-02"
+      ],
+      "checks": [
+        {
+          "id": "b2-u2-in-02-check-01",
+          "prompt": "What do residents ask for?",
+          "options": [
+            "A Saturday drop-in",
+            "Longer opening hours",
+            "Lower rents",
+            "A new council"
+          ],
+          "answer": "A Saturday drop-in",
+          "explanation": "They ask that the town hall open a Saturday drop-in.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u2-in-02-check-02",
+          "prompt": "How does the mayor react?",
+          "options": [
+            "He doubts it will be enough",
+            "He rejects the idea",
+            "He promises funding",
+            "He cancels the meeting"
+          ],
+          "answer": "He doubts it will be enough",
+          "explanation": "The mayor doubts that this measure will suffice.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Report the mayor's position without taking sides.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    },
+    {
+      "id": "b2-u2-in-03",
+      "lessonId": "b2-u2-l3",
+      "title": "Op-ed excerpt",
+      "mode": "Reading",
+      "french": "Certes, la mobilité sociale progresse, mais elle reste lente. Les données montrent que le quartier de naissance pèse encore sur le parcours. Toutefois, les programmes de mentorat locaux améliorent les résultats. Par conséquent, ces dispositifs méritent un financement stable.",
+      "english": "Admittedly, social mobility is progressing, but it remains slow. Data show that the neighbourhood of birth still weighs on the path. However, local mentoring programmes improve outcomes. Consequently, these schemes deserve stable funding.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u2-l3-vocab-v01",
+        "b2-u2-l3-vocab-v02",
+        "b2-u2-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u2-l3-grammar-01",
+        "b2-u2-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u2-can-03"
+      ],
+      "checks": [
+        {
+          "id": "b2-u2-in-03-check-01",
+          "prompt": "What qualifies the progress?",
+          "options": [
+            "It remains slow",
+            "It has stopped",
+            "It is universal",
+            "It is temporary"
+          ],
+          "answer": "It remains slow",
+          "explanation": "The text says progress remains slow.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u2-in-03-check-02",
+          "prompt": "What does the author recommend?",
+          "options": [
+            "Stable funding for mentoring",
+            "Ending all programmes",
+            "Ignoring the data",
+            "Moving families"
+          ],
+          "answer": "Stable funding for mentoring",
+          "explanation": "The conclusion calls for stable funding.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise the argument for a busy reader in two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    },
+    {
+      "id": "b2-u2-in-04",
+      "lessonId": "b2-u2-l4",
+      "title": "Debate extract",
+      "mode": "Listening",
+      "french": "Intervenante : Si je vous entends bien, vous proposez de repousser la réforme. Je concède que le calendrier est serré, mais reporter encore augmenterait l'incertitude pour les locataires.",
+      "english": "Speaker: If I understand you correctly, you propose postponing the reform. I concede that the timetable is tight, but delaying again would increase uncertainty for tenants.",
+      "audioFile": "media/audio/b2-u2-in-04.mp3",
+      "vocabularyIds": [
+        "b2-u2-l4-vocab-v01",
+        "b2-u2-l4-vocab-v02",
+        "b2-u2-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u2-l4-grammar-01",
+        "b2-u2-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u2-can-04"
+      ],
+      "checks": [
+        {
+          "id": "b2-u2-in-04-check-01",
+          "prompt": "What does the speaker concede?",
+          "options": [
+            "The timetable is tight",
+            "The reform is unnecessary",
+            "Tenants oppose it",
+            "The budget is unlimited"
+          ],
+          "answer": "The timetable is tight",
+          "explanation": "She concedes that the timetable is tight.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u2-in-04-check-02",
+          "prompt": "What is her refutation?",
+          "options": [
+            "Delay would increase uncertainty",
+            "Delay would lower costs",
+            "Tenants want delay",
+            "The reform is perfect"
+          ],
+          "answer": "Delay would increase uncertainty",
+          "explanation": "She argues delay would increase uncertainty.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Report the exchange neutrally to someone who missed the debate.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    },
+    {
+      "id": "b2-u2-in-05",
+      "lessonId": "b2-u2-l5",
+      "title": "Housing op-ed",
+      "mode": "Reading",
+      "french": "Le logement n'est pas une marchandise comme les autres. Il conditionne la stabilité des familles, la santé des enfants et la possibilité de travailler. Pourtant, dans les zones tendues, les loyers ont augmenté plus vite que les revenus pendant une décennie. Certes, l'encadrement des loyers ne résout pas la pénurie. Mais il réduit les hausses brutales et protège les locataires les plus fragiles. Une politique sérieuse devrait combiner encadrement, construction et publication annuelle des données.",
+      "english": "Housing is not a commodity like any other. It conditions family stability, children's health and the ability to work. Yet in tense areas, rents have risen faster than incomes for a decade. Admittedly, rent control does not solve the shortage. But it reduces sudden increases and protects the most vulnerable tenants. A serious policy should combine rent control, construction and annual data publication.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u2-l5-vocab-v01",
+        "b2-u2-l5-vocab-v02",
+        "b2-u2-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u2-l5-grammar-01",
+        "b2-u2-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u2-can-05"
+      ],
+      "checks": [
+        {
+          "id": "b2-u2-in-05-check-01",
+          "prompt": "What is the author's thesis?",
+          "options": [
+            "Housing is not an ordinary commodity",
+            "Rents should rise faster",
+            "Construction should stop",
+            "Tenants should leave"
+          ],
+          "answer": "Housing is not an ordinary commodity",
+          "explanation": "The opening sentence states the thesis.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u2-in-05-check-02",
+          "prompt": "What concession does the author make?",
+          "options": [
+            "Rent control does not solve the shortage",
+            "Rents are falling",
+            "Data are unnecessary",
+            "Families are stable"
+          ],
+          "answer": "Rent control does not solve the shortage",
+          "explanation": "The author concedes this limitation.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u2-in-05-check-03",
+          "prompt": "What policy mix is proposed?",
+          "options": [
+            "Rent control, construction and data",
+            "Only rent control",
+            "Only construction",
+            "No policy"
+          ],
+          "answer": "Rent control, construction and data",
+          "explanation": "The final sentence lists all three.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the op-ed's proposal to a neighbour in three sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    },
+    {
+      "id": "b2-u2-in-06",
+      "lessonId": "b2-u2-l6",
+      "title": "Programme review",
+      "mode": "Reading",
+      "french": "Le bilan du programme est mitigé. Les loyers ont ralenti dans les quartiers couverts, mais la construction reste insuffisante. Les associations demandent que le suivi soit indépendant et que les données soient publiées.",
+      "english": "The programme's assessment is mixed. Rents have slowed in covered neighbourhoods, but construction remains insufficient. Associations ask that monitoring be independent and data be published.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u2-l6-vocab-v01",
+        "b2-u2-l6-vocab-v02",
+        "b2-u2-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u2-l6-grammar-01",
+        "b2-u2-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u2-can-06"
+      ],
+      "checks": [
+        {
+          "id": "b2-u2-in-06-check-01",
+          "prompt": "What improved?",
+          "options": [
+            "Rents slowed",
+            "Construction doubled",
+            "Data disappeared",
+            "Associations left"
+          ],
+          "answer": "Rents slowed",
+          "explanation": "The text says rents slowed.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u2-in-06-check-02",
+          "prompt": "What do associations request?",
+          "options": [
+            "Independent monitoring and published data",
+            "Higher rents",
+            "Less construction",
+            "An end to evaluation"
+          ],
+          "answer": "Independent monitoring and published data",
+          "explanation": "They ask for independent monitoring and published data.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Present the review in one sentence, including one limitation.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "b2-u2-task-01",
+      "lessonId": "b2-u2-l6",
+      "title": "Op-ed on housing inequality",
+      "scenarioEnglish": "A local paper invites readers to argue a position on housing inequality.",
+      "inputIds": [
+        "b2-u2-in-01",
+        "b2-u2-in-05"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez une tribune de 250 à 300 mots sur les inégalités de logement. Présentez une thèse, des preuves, une concession et une proposition.",
+      "modelText": "Le logement n'est pas une marchandise comme les autres. Dans les zones tendues, les loyers ont augmenté plus vite que les revenus pendant une décennie, et les ménages modestes y consacrent une part croissante de leur budget. Certes, l'encadrement des loyers ne résout pas la pénurie. Mais il réduit les hausses brutales et protège les locataires les plus fragiles. Une politique sérieuse devrait combiner encadrement, construction et publication annuelle des données. Elle devrait aussi évaluer ses effets quartier par quartier, car une mesure uniforme peut produire des résultats inégaux. Sans ces précisions, le débat public se divise entre indignation et soupçon. Avec elles, un compromis devient possible : les propriétaires obtiennent de la visibilité, les locataires une protection, et les collectivités un cadre pour construire.",
+      "rubric": [
+        {
+          "id": "b2-u2-task-01-rub-01",
+          "text": "The op-ed states an arguable thesis.",
+          "guidance": "Look for a claim that could be contested."
+        },
+        {
+          "id": "b2-u2-task-01-rub-02",
+          "text": "The argument uses evidence and a concession.",
+          "guidance": "Check for data and a real objection."
+        },
+        {
+          "id": "b2-u2-task-01-rub-03",
+          "text": "The proposal is concrete and feasible.",
+          "guidance": "Look for a named measure and who implements it."
+        },
+        {
+          "id": "b2-u2-task-01-rub-04",
+          "text": "The call to action is clear and proportionate.",
+          "guidance": "Check the final sentence."
+        }
+      ],
+      "canDoIds": [
+        "b2-u2-can-06"
+      ],
+      "reflectionPrompt": "Which objection was hardest to answer, and why?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "b2-u2-spiral-01",
+      "fromLessonId": "b2-u2-l3",
+      "toLessonId": "b1-u5-l1",
+      "itemIds": [
+        "b1-u5-l1-ex-mc-01"
+      ],
+      "note": "Recycle opinion and media vocabulary while building an argument."
+    },
+    {
+      "id": "b2-u2-spiral-02",
+      "fromLessonId": "b2-u2-l5",
+      "toLessonId": "b1-u3-l1",
+      "itemIds": [
+        "b1-u3-l1-ex-mc-01"
+      ],
+      "note": "Recycle education vocabulary in the op-ed evidence."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "b2-u2-cumcheck-01",
+    "title": "Society and inequality cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "b2-u2-l1-ex-mc-01",
+      "b2-u2-l1-ex-mc-02",
+      "b2-u2-l1-ex-fb-01",
+      "b2-u2-l1-ex-wo-01",
+      "b2-u2-l1-ex-tr-01",
+      "b2-u2-l1-ex-dict-01",
+      "b2-u2-l2-ex-mc-01",
+      "b2-u2-l2-ex-mc-02",
+      "b2-u2-l2-ex-fb-01",
+      "b2-u2-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "b2-u2-can-01",
+      "b2-u2-can-02",
+      "b2-u2-can-03",
+      "b2-u2-can-04",
+      "b2-u2-can-05",
+      "b2-u2-can-06"
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+﻿<Window x:Class="FrenchLearningApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="French Learning" Height="760" Width="1100" MinWidth="900" MinHeight="650"
+        Icon="pack://application:,,,/Assets/app-icon.ico"
+        Background="{DynamicResource PageBackgroundBrush}"
+        Foreground="{DynamicResource InkBrush}"
+        FontFamily="{DynamicResource UiFontFamily}"
+        FontSize="{DynamicResource BodyFontSize}"
+        KeyDown="Window_KeyDown">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="224" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" Background="{DynamicResource SurfaceBrush}"
+                BorderThickness="0,0,1,0" BorderBrush="{DynamicResource LineBrush}" Padding="18,22">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Top" Margin="0,0,0,26">
+                    <TextBlock Text="French Learning" Style="{StaticResource PageTitleTextStyle}"
+                               FontSize="{DynamicResource TitleFontSize}" TextWrapping="Wrap"
+                               ToolTip="French Learning"/>
+                    <TextBlock Text="Offline. Learn at your own pace."
+                               Style="{StaticResource CaptionTextStyle}" TextWrapping="Wrap"
+                               Margin="0,6,0,0"/>
+                </StackPanel>
+                <ItemsControl ItemsSource="{Binding NavigationItems}" KeyboardNavigation.TabNavigation="Continue">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Button Content="{Binding Label}"
+                                    Command="{Binding DataContext.NavigateCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                                    CommandParameter="{Binding Route}"
+                                    Style="{StaticResource SecondaryButtonStyle}"
+                                    HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                                    BorderThickness="0" Padding="12,10" Margin="0,2"
+                                    ToolTip="{Binding Label}"
+                                    AutomationProperties.Name="{Binding Label}"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </DockPanel>
+        </Border>
+
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Button x:Name="SkipToContentButton" Content="Skip to content" Grid.Row="0"
+                    Command="{Binding SkipToContentCommand}"
+                    HorizontalAlignment="Right" Padding="10,5" Margin="12,8,12,0"
+                    AutomationProperties.Name="Skip to content">
+                <Button.Style>
+                    <Style TargetType="Button" BasedOn="{StaticResource GhostButtonStyle}">
+                        <Setter Property="Opacity" Value="0"/>
+                        <Style.Triggers>
+                            <Trigger Property="IsKeyboardFocused" Value="True">
+                                <Setter Property="Opacity" Value="1"/>
+                            </Trigger>
+                        </Style.Triggers>
+                    </Style>
+                </Button.Style>
+            </Button>
+
+            <Border x:Name="StartupNoticeBanner" Grid.Row="1" Margin="12,8,12,0" Padding="12,10"
+                    Background="{DynamicResource WarmPaleBrush}" BorderBrush="{DynamicResource WarmBrush}"
+                    BorderThickness="1" CornerRadius="{DynamicResource ControlRadius}">
+                <Border.Style>
+                    <Style TargetType="Border">
+                        <Setter Property="Visibility" Value="Visible"/>
+                        <Style.Triggers>
+                            <DataTrigger Binding="{Binding StartupNotice}" Value="">
+                                <Setter Property="Visibility" Value="Collapsed"/>
+                            </DataTrigger>
+                            <DataTrigger Binding="{Binding StartupNotice}" Value="{x:Null}">
+                                <Setter Property="Visibility" Value="Collapsed"/>
+                            </DataTrigger>
+                        </Style.Triggers>
+                    </Style>
+                </Border.Style>
+                <TextBlock Text="{Binding StartupNotice}" TextWrapping="Wrap"
+                           Foreground="{DynamicResource InkBrush}"
+                           Style="{StaticResource BodyTextStyle}"
+                           AutomationProperties.Name="Startup notice"/>
+            </Border>
+
+            <Border x:Name="RouteFocusTarget" Grid.Row="2" Focusable="True"
+                    AutomationProperties.Name="Route content">
+                <ContentControl x:Name="MainContent" Content="{Binding CurrentView}"
+                                AutomationProperties.Name="{Binding Content.Title, ElementName=MainContent, FallbackValue='Main content'}"/>
+            </Border>
+
+            <Border Grid.Row="3" Background="{DynamicResource SurfaceBrush}"
+                    BorderBrush="{DynamicResource LineBrush}" BorderThickness="0,1,0,0" Padding="18,8">
+                <TextBlock Text="{Binding Content.DataContext.StatusText, ElementName=MainContent}"
+                           TextWrapping="Wrap" Foreground="{DynamicResource InkSoftBrush}"
+                           Style="{StaticResource CaptionTextStyle}"
+                           AutomationProperties.Name="Application status"
+                           AutomationProperties.LiveSetting="Polite"/>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

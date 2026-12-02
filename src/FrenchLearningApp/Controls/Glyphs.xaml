@@ -1,0 +1,16 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Small, dependency-free icon geometries drawn on a 24x24 grid. -->
+    <PathGeometry x:Key="IconPlay" Figures="M 7,4 L 20,12 L 7,20 Z"/>
+    <PathGeometry x:Key="IconPause" Figures="M 6,4 H 10 V 20 H 6 Z M 14,4 H 18 V 20 H 14 Z"/>
+    <PathGeometry x:Key="IconStop" Figures="M 6,6 H 18 V 18 H 6 Z"/>
+    <PathGeometry x:Key="IconPrevious" Figures="M 19,5 V 19 L 8,12 Z M 5,5 H 8 V 19 H 5 Z"/>
+    <PathGeometry x:Key="IconNext" Figures="M 5,5 V 19 L 16,12 Z M 16,5 H 19 V 19 H 16 Z"/>
+    <PathGeometry x:Key="IconAudio" Figures="M 4,9 H 8 L 13,5 V 19 L 8,15 H 4 Z"/>
+    <PathGeometry x:Key="IconAudioWave" Figures="M 16,9 A 5,5 0 0 1 16,15 M 19,6 A 9,9 0 0 1 19,18"/>
+    <PathGeometry x:Key="IconSearch" Figures="M 10,3 A 7,7 0 1 0 10,17 A 7,7 0 1 0 10,3 Z M 15,15 L 21,21"/>
+    <PathGeometry x:Key="IconReplay" Figures="M 19,12 A 7,7 0 1 1 12,5 L 12,9 M 12,5 L 8,8 M 12,5 L 16,8"/>
+    <PathGeometry x:Key="IconBook" Figures="M12,6 C8,3 3,4 3,7 L3,19 C3,16 8,15 12,18 L12,6 Z M12,6 C16,3 21,4 21,7 L21,19 C21,16 16,15 12,18 L12,6 Z"/>
+
+</ResourceDictionary>

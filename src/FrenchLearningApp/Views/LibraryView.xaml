@@ -1,0 +1,126 @@
+<UserControl x:Class="FrenchLearningApp.Views.LibraryView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             d:DesignHeight="650" d:DesignWidth="900"
+             Background="{DynamicResource PageBackgroundBrush}"
+             AutomationProperties.Name="Input library">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/FrenchLearningApp;component/Themes/FrenchTheme.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <Style x:Key="LibraryItemContainerStyle" TargetType="ListBoxItem"
+                   BasedOn="{StaticResource ListBoxItemStyle}">
+                <Setter Property="AutomationProperties.Name"
+                        Value="{Binding Title, StringFormat='Input: {0}'}"/>
+            </Style>
+            <Style x:Key="LibraryCurrentStyle" TargetType="Border" BasedOn="{StaticResource HeroCardStyle}">
+                <Setter Property="Visibility" Value="Visible"/>
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding CurrentItem}" Value="{x:Null}">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+            <Style x:Key="LibraryBusyStyle" TargetType="ProgressBar" BasedOn="{StaticResource SubtleProgressStyle}">
+                <Setter Property="Visibility" Value="Collapsed"/>
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding IsBusy}" Value="True">
+                        <Setter Property="Visibility" Value="Visible"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <Grid Margin="{DynamicResource PageMargin}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <ContentControl Content="{Binding}" ContentTemplate="{StaticResource PageHeaderTemplate}"/>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <StackPanel MaxWidth="900">
+                <Border Style="{StaticResource SoftCardStyle}" Padding="18,16" Margin="0,0,0,16">
+                    <StackPanel>
+                        <TextBlock Text="{Binding UnitTitle}" Style="{StaticResource SectionTextStyle}"/>
+                        <TextBlock Text="Short original reading and listening texts with local comprehension checks. Status is based on retained local evidence; checks do not complete a lesson or certify a level."
+                                   Style="{StaticResource CaptionTextStyle}" Margin="0,6,0,0"/>
+                        <ProgressBar Width="120" Margin="0,10,0,0" IsIndeterminate="True"
+                                     Style="{StaticResource LibraryBusyStyle}"
+                                     AutomationProperties.Name="Loading input library"/>
+                    </StackPanel>
+                </Border>
+
+                <ContentControl Content="No input items are available for this unit yet."
+                                ContentTemplate="{StaticResource EmptyStateTemplate}"
+                                MaxWidth="560" HorizontalAlignment="Left" Margin="0,0,0,14">
+                    <ContentControl.Style>
+                        <Style TargetType="ContentControl">
+                            <Setter Property="Visibility" Value="Collapsed"/>
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding Items.Count}" Value="0">
+                                    <Setter Property="Visibility" Value="Visible"/>
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </ContentControl.Style>
+                </ContentControl>
+
+                <ListBox x:Name="LibraryItemsList" ItemsSource="{Binding Items}"
+                         SelectedItem="{Binding SelectedItem}" Style="{StaticResource ListBoxStyle}"
+                         ItemContainerStyle="{StaticResource LibraryItemContainerStyle}"
+                         MaxHeight="220" Margin="0,0,0,16">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel>
+                                <TextBlock Text="{Binding Title}" Style="{StaticResource BodyTextStyle}"/>
+                                <TextBlock Style="{StaticResource MicroTextStyle}" Margin="0,3,0,0">
+                                    <Run Text="{Binding ModeLabel, Mode=OneWay}"/>
+                                    <Run Text=" · "/>
+                                    <Run Text="{Binding DifficultyBand, Mode=OneWay}"/>
+                                    <Run Text=" · "/>
+                                    <Run Text="{Binding CheckCount, Mode=OneWay}"/>
+                                    <Run Text=" checks"/>
+                                </TextBlock>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+
+                <Border x:Name="LibraryCurrentPanel" Style="{StaticResource LibraryCurrentStyle}"
+                        Margin="0,0,0,16">
+                    <StackPanel>
+                        <TextBlock Text="{Binding CurrentItem.Title}" Style="{StaticResource SectionTextStyle}"
+                                   FontSize="{DynamicResource SectionFontSize}" Margin="0,0,0,8"/>
+                        <TextBlock Text="{Binding CurrentItem.French}" Style="{StaticResource FrenchTextStyle}"
+                                   Margin="0,0,0,8"/>
+                        <TextBlock Text="{Binding CurrentItem.English}" Style="{StaticResource BodyTextStyle}"
+                                   Foreground="{DynamicResource InkSoftBrush}"/>
+                        <TextBlock Style="{StaticResource CaptionTextStyle}" Margin="0,10,0,0">
+                            <Run Text="Linked can-do outcomes: "/>
+                            <Run Text="{Binding CurrentItem.CanDoCount, Mode=OneWay}"/>
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+
+                <StackPanel Orientation="Horizontal">
+                    <Button x:Name="StartChecksButton" Content="Start checks"
+                            Command="{Binding StartChecksCommand}" Style="{StaticResource PrimaryButtonStyle}"
+                            Margin="0,0,10,0" AutomationProperties.Name="Start library checks"/>
+                    <Button x:Name="LibraryBackButton" Content="Back" Command="{Binding BackCommand}"
+                            Style="{StaticResource SecondaryButtonStyle}"
+                            AutomationProperties.Name="Back from library"/>
+                </StackPanel>
+
+                <TextBlock Text="{Binding StatusText}" Style="{StaticResource MutedTextStyle}"
+                           Margin="0,14,0,0" AutomationProperties.Name="Library status"/>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

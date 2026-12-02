@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{20ADA2FC-8BAA-477D-9653-23153C3D6DED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrenchLearningApp", "src\FrenchLearningApp\FrenchLearningApp.csproj", "{9E561375-CF56-4731-9C9A-AA55EF8C4495}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FrenchLearningApp.Core", "src\FrenchLearningApp.Core\FrenchLearningApp.Core.csproj", "{4D387536-71F8-486C-A13C-F0955AD9E322}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E561375-CF56-4731-9C9A-AA55EF8C4495}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E561375-CF56-4731-9C9A-AA55EF8C4495}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E561375-CF56-4731-9C9A-AA55EF8C4495}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E561375-CF56-4731-9C9A-AA55EF8C4495}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D387536-71F8-486C-A13C-F0955AD9E322}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D387536-71F8-486C-A13C-F0955AD9E322}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D387536-71F8-486C-A13C-F0955AD9E322}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D387536-71F8-486C-A13C-F0955AD9E322}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9E561375-CF56-4731-9C9A-AA55EF8C4495} = {20ADA2FC-8BAA-477D-9653-23153C3D6DED}
+		{4D387536-71F8-486C-A13C-F0955AD9E322} = {20ADA2FC-8BAA-477D-9653-23153C3D6DED}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,3698 @@
+{
+  "id": "c1-u4",
+  "title": "Ethics, policy and global affairs",
+  "description": "Weigh values, map stakeholders, negotiate conditions and write a justified policy brief.",
+  "canDo": [
+    "Identify the values and trade-offs in a policy dilemma.",
+    "Explain a policy option and its justification clearly.",
+    "Compare policy options using explicit criteria.",
+    "Negotiate a conditional agreement with stakeholders.",
+    "Write a justified policy brief with a clear recommendation.",
+    "Mediate competing interests and explain the resulting trade-off."
+  ],
+  "lessons": [
+    {
+      "id": "c1-u4-l1",
+      "unitId": "c1-u4",
+      "title": "Values and dilemmas",
+      "topic": "Ethics in public decisions",
+      "summary": "Name the values in tension and frame the consequence without exaggerating.",
+      "objectives": [
+        "Identify two values in conflict.",
+        "Use conditional framing.",
+        "State a provisional judgement."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u4-l1-grammar-01",
+          "title": "Values and dilemmas",
+          "explanation": "A dilemma sets two legitimate values against each other; a strong argument names the conflict instead of hiding it.",
+          "examples": [
+            "La dignité humaine limite ce que la majorité peut décider.",
+            "L'équité peut exiger un traitement différencié."
+          ]
+        },
+        {
+          "id": "c1-u4-l1-grammar-02",
+          "title": "Conditional framing",
+          "explanation": "Use si + imparfait with the conditional to explore a consequence without claiming it will happen.",
+          "examples": [
+            "Si la mesure était adoptée, elle réduirait le non-recours.",
+            "Si le seuil baissait, davantage de ménages seraient éligibles."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u4-l1-vocab-v01",
+          "french": "valeur",
+          "english": "value",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v01.mp3",
+          "exampleFrench": "La valeur de la dignité guide cette décision.",
+          "exampleEnglish": "The value of dignity guides this decision."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v02",
+          "french": "dilemme",
+          "english": "dilemma",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v02.mp3",
+          "exampleFrench": "Le dilemme oppose deux devoirs.",
+          "exampleEnglish": "The dilemma pits two duties against each other."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v03",
+          "french": "principe",
+          "english": "principle",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v03.mp3",
+          "exampleFrench": "Ce principe protège les plus vulnérables.",
+          "exampleEnglish": "This principle protects the most vulnerable."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v04",
+          "french": "conviction",
+          "english": "conviction",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v04.mp3",
+          "exampleFrench": "Sa conviction reste mesurée.",
+          "exampleEnglish": "Her conviction remains measured."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v05",
+          "french": "compromis",
+          "english": "compromise",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v05.mp3",
+          "exampleFrench": "Le compromis exige des concessions.",
+          "exampleEnglish": "Compromise requires concessions."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v06",
+          "french": "intégrité",
+          "english": "integrity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v06.mp3",
+          "exampleFrench": "L'intégrité du processus est contestée.",
+          "exampleEnglish": "The integrity of the process is contested."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v07",
+          "french": "dignité",
+          "english": "dignity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v07.mp3",
+          "exampleFrench": "La dignité humaine n'est pas négociable.",
+          "exampleEnglish": "Human dignity is not negotiable."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v08",
+          "french": "autonomie",
+          "english": "autonomy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v08.mp3",
+          "exampleFrench": "L'autonomie des patients doit être respectée.",
+          "exampleEnglish": "Patients' autonomy must be respected."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v09",
+          "french": "solidarité",
+          "english": "solidarity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v09.mp3",
+          "exampleFrench": "La solidarité justifie une contribution plus élevée.",
+          "exampleEnglish": "Solidarity justifies a higher contribution."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v10",
+          "french": "équité",
+          "english": "fairness",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v10.mp3",
+          "exampleFrench": "L'équité n'est pas identique à l'égalité.",
+          "exampleEnglish": "Fairness is not the same as equality."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v11",
+          "french": "transparence",
+          "english": "transparency",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v11.mp3",
+          "exampleFrench": "La transparence permet un débat informé.",
+          "exampleEnglish": "Transparency enables an informed debate."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v12",
+          "french": "responsabilité",
+          "english": "responsibility",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v12.mp3",
+          "exampleFrench": "La responsabilité incombe au ministère.",
+          "exampleEnglish": "Responsibility lies with the ministry."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v13",
+          "french": "conflit",
+          "english": "conflict",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v13.mp3",
+          "exampleFrench": "Le conflit oppose efficacité et équité.",
+          "exampleEnglish": "The conflict pits efficiency against fairness."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v14",
+          "french": "pression",
+          "english": "pressure",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v14.mp3",
+          "exampleFrench": "La pression politique s'intensifie.",
+          "exampleEnglish": "Political pressure is increasing."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v15",
+          "french": "choix",
+          "english": "choice",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v15.mp3",
+          "exampleFrench": "Ce choix a des conséquences durables.",
+          "exampleEnglish": "This choice has lasting consequences."
+        },
+        {
+          "id": "c1-u4-l1-vocab-v16",
+          "french": "conséquence",
+          "english": "consequence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l1-vocab-v16.mp3",
+          "exampleFrench": "La conséquence principale est le coût humain.",
+          "exampleEnglish": "The main consequence is the human cost."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u4-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Identify values and conditional consequences.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u4-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Nommer les valeurs en tension dans une décision publique.",
+              "english": "Name the values in tension in a public decision.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u4-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle valeur prime quand deux devoirs se contredisent ?",
+              "english": "Which value prevails when two duties conflict?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u4-l1-block-03",
+              "kind": "Explanation",
+              "title": "Values and dilemmas",
+              "french": "La dignité humaine limite ce que la majorité peut décider.",
+              "english": "A dilemma sets two legitimate values against each other; a strong argument names the conflict instead of hiding it.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l1-block-03.mp3"
+            },
+            {
+              "id": "c1-u4-l1-block-04",
+              "kind": "Explanation",
+              "title": "Conditional framing",
+              "french": "Si la mesure était adoptée, elle réduirait le non-recours.",
+              "english": "Use si + imparfait with the conditional to explore a consequence without claiming it will happen.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l1-block-04.mp3"
+            },
+            {
+              "id": "c1-u4-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La dignité humaine limite ce que la majorité peut décider.",
+              "english": "Human dignity limits what the majority may decide.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u4-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Si la mesure était adoptée, elle réduirait le non-recours.",
+              "english": "If the measure were adopted, it would reduce non-take-up.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l1-block-06.mp3"
+            },
+            {
+              "id": "c1-u4-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Expliquez le dilemme sans le simplifier.",
+              "english": "Explain the dilemma without simplifying it.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l1-block-07.mp3"
+            },
+            {
+              "id": "c1-u4-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Formulez une position provisoire et justifiez-la.",
+              "english": "State a provisional position and justify it.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u4-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u4-l1-ex-mc-01",
+                "c1-u4-l1-ex-mc-02",
+                "c1-u4-l1-ex-fb-01",
+                "c1-u4-l1-ex-wo-01",
+                "c1-u4-l1-ex-tr-01",
+                "c1-u4-l1-ex-dict-01",
+                "c1-u4-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u4-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Une décision légitime doit nommer le conflit qu'elle tranche.",
+              "english": "A legitimate decision must name the conflict it resolves.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u4-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « valeur ».",
+          "french": "La dignité humaine limite ce que la majorité peut décider.",
+          "options": [
+            "value",
+            "valley",
+            "validity",
+            "variety"
+          ],
+          "answer": "value",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Valeur means value in this ethical context.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Si la mesure était adoptée, elle réduirait le non-recours.",
+          "options": [
+            "Si la mesure était adoptée, elle réduirait le non-recours.",
+            "Une phrase différente sans rapport.",
+            "Le contraire de la phrase entendue.",
+            "Un détail qui n'est pas mentionné."
+          ],
+          "answer": "Si la mesure était adoptée, elle réduirait le non-recours.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Dignité humaine is the key phrase.",
+          "audioFile": "media/audio/c1-u4-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u4-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complétez la phrase conditionnelle.",
+          "french": "Si la mesure ___ adoptée, elle réduirait le non-recours.",
+          "options": [
+            "était",
+            "est",
+            "sera",
+            "serait"
+          ],
+          "answer": "était",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "After si, use the imperfect, not the conditional.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "What order?",
+          "french": null,
+          "options": null,
+          "answer": "La dignité humaine limite ce que la majorité peut décider.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "dignité",
+            "humaine",
+            "limite",
+            "ce",
+            "que",
+            "la",
+            "majorité",
+            "peut",
+            "décider."
+          ],
+          "explanation": "Put the words in the order of the model sentence.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La dignité humaine limite ce que la majorité peut décider.",
+          "options": null,
+          "answer": "Human dignity limits what the majority may decide.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Dignité humaine and limite are the key words.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La dignité humaine limite ce que la majorité peut décider.",
+          "acceptableAnswers": [
+            "La dignité humaine limite ce que la majorité peut décider"
+          ],
+          "tokens": null,
+          "explanation": "Human dignity limits what the majority may decide.",
+          "audioFile": "media/audio/c1-u4-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u4-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short ethical framing of a policy dilemma. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La dignité humaine limite ce que la majorité peut décider.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Frame the tension rather than resolving it too quickly.",
+          "audioFile": null,
+          "checklist": [
+            "I named two values.",
+            "I used a conditional consequence.",
+            "I stated a provisional position."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u4-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La dignité humaine limite ce que la majorité peut décider.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u4-l1-block-05"
+        },
+        {
+          "id": "c1-u4-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Formulez une position provisoire et justifiez-la.",
+          "englishGuidance": "State a provisional position and justify it.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l2",
+      "unitId": "c1-u4",
+      "title": "Policy options",
+      "topic": "Designing and comparing measures",
+      "summary": "Compare instruments by cost, fairness and feasibility.",
+      "objectives": [
+        "Compare three policy instruments.",
+        "Use modal nuance.",
+        "Recommend a provisional option."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u4-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u4-l2-grammar-01",
+          "title": "Modal nuance",
+          "explanation": "Devoir marks obligation, pouvoir marks possibility, and the conditional softens a recommendation.",
+          "examples": [
+            "Le ministère devrait publier les critères.",
+            "Une réforme pourrait réduire les inégalités.",
+            "Il faudrait évaluer l'impact avant de décider."
+          ]
+        },
+        {
+          "id": "c1-u4-l2-grammar-02",
+          "title": "Comparing options",
+          "explanation": "Use davantage de, moins de, autant de and comparative adjectives to weigh options without overstating.",
+          "examples": [
+            "Cette option coûte davantage mais protège mieux les usagers.",
+            "La subvention est moins coûteuse qu'une nouvelle administration."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u4-l2-vocab-v01",
+          "french": "politique",
+          "english": "policy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v01.mp3",
+          "exampleFrench": "La politique publique doit être évaluée.",
+          "exampleEnglish": "Public policy must be evaluated."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v02",
+          "french": "mesure",
+          "english": "measure",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v02.mp3",
+          "exampleFrench": "Cette mesure cible les ménages modestes.",
+          "exampleEnglish": "This measure targets low-income households."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v03",
+          "french": "réforme",
+          "english": "reform",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v03.mp3",
+          "exampleFrench": "La réforme simplifie l'accès aux soins.",
+          "exampleEnglish": "The reform simplifies access to care."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v04",
+          "french": "subvention",
+          "english": "subsidy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v04.mp3",
+          "exampleFrench": "La subvention réduit le prix initial.",
+          "exampleEnglish": "The subsidy lowers the initial price."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v05",
+          "french": "réglementation",
+          "english": "regulation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v05.mp3",
+          "exampleFrench": "La réglementation fixe un seuil minimal.",
+          "exampleEnglish": "The regulation sets a minimum threshold."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v06",
+          "french": "incitation",
+          "english": "incentive",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v06.mp3",
+          "exampleFrench": "L'incitation reste plus souple qu'une interdiction.",
+          "exampleEnglish": "An incentive is more flexible than a ban."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v07",
+          "french": "budget",
+          "english": "budget",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v07.mp3",
+          "exampleFrench": "Le budget disponible est limité.",
+          "exampleEnglish": "The available budget is limited."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v08",
+          "french": "coût",
+          "english": "cost",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v08.mp3",
+          "exampleFrench": "Le coût administratif reste élevé.",
+          "exampleEnglish": "The administrative cost remains high."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v09",
+          "french": "bénéfice",
+          "english": "benefit",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v09.mp3",
+          "exampleFrench": "Le bénéfice social justifie l'effort.",
+          "exampleEnglish": "The social benefit justifies the effort."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v10",
+          "french": "efficacité",
+          "english": "efficiency",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v10.mp3",
+          "exampleFrench": "L'efficacité ne suffit pas à légitimer une mesure.",
+          "exampleEnglish": "Efficiency alone does not legitimise a measure."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v11",
+          "french": "équilibre",
+          "english": "balance",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v11.mp3",
+          "exampleFrench": "Il faut trouver un équilibre entre les deux.",
+          "exampleEnglish": "A balance must be found between the two."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v12",
+          "french": "priorité",
+          "english": "priority",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v12.mp3",
+          "exampleFrench": "La priorité est de protéger les plus fragiles.",
+          "exampleEnglish": "The priority is to protect the most vulnerable."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v13",
+          "french": "option",
+          "english": "option",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v13.mp3",
+          "exampleFrench": "Chaque option présente un risque distinct.",
+          "exampleEnglish": "Each option carries a distinct risk."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v14",
+          "french": "financement",
+          "english": "funding",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v14.mp3",
+          "exampleFrench": "Le financement repose sur une taxe progressive.",
+          "exampleEnglish": "Funding relies on a progressive tax."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v15",
+          "french": "seuil",
+          "english": "threshold",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v15.mp3",
+          "exampleFrench": "Le seuil d'éligibilité sera relevé.",
+          "exampleEnglish": "The eligibility threshold will be raised."
+        },
+        {
+          "id": "c1-u4-l2-vocab-v16",
+          "french": "mise en œuvre",
+          "english": "implementation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l2-vocab-v16.mp3",
+          "exampleFrench": "La mise en œuvre prendra deux ans.",
+          "exampleEnglish": "Implementation will take two years."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u4-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Compare policy instruments.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u4-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Comparer plusieurs instruments politiques.",
+              "english": "Compare several policy instruments.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u4-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Faut-il interdire, taxer ou subventionner ?",
+              "english": "Should the state ban, tax or subsidise?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u4-l2-block-03",
+              "kind": "Explanation",
+              "title": "Modal nuance",
+              "french": "Le ministère devrait publier les critères.",
+              "english": "Devoir marks obligation, pouvoir marks possibility, and the conditional softens a recommendation.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l2-block-03.mp3"
+            },
+            {
+              "id": "c1-u4-l2-block-04",
+              "kind": "Explanation",
+              "title": "Comparing options",
+              "french": "Cette option coûte davantage mais protège mieux les usagers.",
+              "english": "Use davantage de, moins de, autant de and comparative adjectives to weigh options without overstating.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l2-block-04.mp3"
+            },
+            {
+              "id": "c1-u4-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Une réforme pourrait réduire les inégalités sans augmenter le budget.",
+              "english": "A reform could reduce inequalities without increasing the budget.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u4-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Il faudrait évaluer l'impact avant de décider.",
+              "english": "The impact should be assessed before deciding.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l2-block-06.mp3"
+            },
+            {
+              "id": "c1-u4-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Classez les options selon trois critères.",
+              "english": "Rank the options against three criteria.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l2-block-07.mp3"
+            },
+            {
+              "id": "c1-u4-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Justifiez votre classement en une phrase.",
+              "english": "Justify your ranking in one sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u4-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u4-l2-ex-mc-01",
+                "c1-u4-l2-ex-mc-02",
+                "c1-u4-l2-ex-fb-01",
+                "c1-u4-l2-ex-wo-01",
+                "c1-u4-l2-ex-tr-01",
+                "c1-u4-l2-ex-dict-01",
+                "c1-u4-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u4-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Chaque instrument distribue les coûts et les bénéfices différemment.",
+              "english": "Each instrument distributes costs and benefits differently.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u4-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « subvention ».",
+          "french": "Une réforme pourrait réduire les inégalités sans augmenter le budget.",
+          "options": [
+            "subsidy",
+            "subscription",
+            "summary",
+            "subject"
+          ],
+          "answer": "subsidy",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Subvention means subsidy.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Il faudrait évaluer l'impact avant de décider.",
+          "options": [
+            "Il faudrait évaluer l'impact avant de décider.",
+            "Une phrase différente sans rapport.",
+            "Le contraire de la phrase entendue.",
+            "Un détail qui n'est pas mentionné."
+          ],
+          "answer": "Il faudrait évaluer l'impact avant de décider.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Réforme and inégalités are the key words.",
+          "audioFile": "media/audio/c1-u4-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u4-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complétez la recommandation polie.",
+          "french": "Il ___ évaluer l'impact avant de décider.",
+          "options": [
+            "faudrait",
+            "faut",
+            "fallait",
+            "faudra"
+          ],
+          "answer": "faudrait",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The conditional softens the recommendation.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Chaque instrument distribue les coûts et les bénéfices différemment.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Chaque",
+            "instrument",
+            "distribue",
+            "les",
+            "coûts",
+            "et",
+            "les",
+            "bénéfices",
+            "différemment."
+          ],
+          "explanation": "Put the words in the order of the model sentence.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Chaque instrument distribue les coûts et les bénéfices différemment.",
+          "options": null,
+          "answer": "Each instrument distributes costs and benefits differently.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Coûts and bénéfices are the key words.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Chaque instrument distribue les coûts et les bénéfices différemment.",
+          "acceptableAnswers": [
+            "Chaque instrument distribue les coûts et les bénéfices différemment"
+          ],
+          "tokens": null,
+          "explanation": "Each instrument distributes costs and benefits differently.",
+          "audioFile": "media/audio/c1-u4-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u4-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short comparison of two policy options. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Une réforme pourrait réduire les inégalités sans augmenter le budget.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare like with like and state the criterion.",
+          "audioFile": null,
+          "checklist": [
+            "I compared two instruments.",
+            "I used a modal verb.",
+            "I named one trade-off."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u4-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Une réforme pourrait réduire les inégalités sans augmenter le budget.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u4-l2-block-05"
+        },
+        {
+          "id": "c1-u4-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Justifiez votre classement en une phrase.",
+          "englishGuidance": "Justify your ranking in one sentence.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l3",
+      "unitId": "c1-u4",
+      "title": "Stakeholders",
+      "topic": "Who decides, who is affected",
+      "summary": "Map actors, interests and influence before proposing a measure.",
+      "objectives": [
+        "Identify stakeholders and interests.",
+        "Distinguish consultation from decision.",
+        "Explain accountability."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u4-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u4-l3-grammar-01",
+          "title": "Stakeholder analysis",
+          "explanation": "Name the actor, its interest and its capacity to influence; avoid treating 'the public' as a single voice.",
+          "examples": [
+            "Les associations d'usagers demandent un délai plus long.",
+            "Le syndicat dispose d'une capacité de mobilisation réelle."
+          ]
+        },
+        {
+          "id": "c1-u4-l3-grammar-02",
+          "title": "Nominalisation",
+          "explanation": "Nominalisation compresses a process into a noun but can hide who acts; balance it with active verbs.",
+          "examples": [
+            "La consultation des parties prenantes a précédé la décision.",
+            "La mise en œuvre exige une coordination interministérielle."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u4-l3-vocab-v01",
+          "french": "partie prenante",
+          "english": "stakeholder",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v01.mp3",
+          "exampleFrench": "Chaque partie prenante doit être consultée.",
+          "exampleEnglish": "Each stakeholder must be consulted."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v02",
+          "french": "citoyen",
+          "english": "citizen",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v02.mp3",
+          "exampleFrench": "Le citoyen attend une réponse claire.",
+          "exampleEnglish": "The citizen expects a clear answer."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v03",
+          "french": "association",
+          "english": "association",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v03.mp3",
+          "exampleFrench": "L'association représente les usagers.",
+          "exampleEnglish": "The association represents users."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v04",
+          "french": "entreprise",
+          "english": "company",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v04.mp3",
+          "exampleFrench": "L'entreprise craint une hausse des coûts.",
+          "exampleEnglish": "The company fears higher costs."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v05",
+          "french": "syndicat",
+          "english": "union",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v05.mp3",
+          "exampleFrench": "Le syndicat demande des garanties.",
+          "exampleEnglish": "The union asks for guarantees."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v06",
+          "french": "ministère",
+          "english": "ministry",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v06.mp3",
+          "exampleFrench": "Le ministère pilote la consultation.",
+          "exampleEnglish": "The ministry leads the consultation."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v07",
+          "french": "collectivité",
+          "english": "local authority",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v07.mp3",
+          "exampleFrench": "La collectivité gère le service public.",
+          "exampleEnglish": "The local authority runs the public service."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v08",
+          "french": "usager",
+          "english": "user",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v08.mp3",
+          "exampleFrench": "L'usager signale un problème d'accès.",
+          "exampleEnglish": "The user reports an access problem."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v09",
+          "french": "expert",
+          "english": "expert",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v09.mp3",
+          "exampleFrench": "L'expert nuance les chiffres avancés.",
+          "exampleEnglish": "The expert qualifies the figures presented."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v10",
+          "french": "lobby",
+          "english": "lobby",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v10.mp3",
+          "exampleFrench": "Le lobby défend un intérêt sectoriel.",
+          "exampleEnglish": "The lobby defends a sectoral interest."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v11",
+          "french": "consultation",
+          "english": "consultation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v11.mp3",
+          "exampleFrench": "La consultation dure six semaines.",
+          "exampleEnglish": "The consultation lasts six weeks."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v12",
+          "french": "concertation",
+          "english": "dialogue",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v12.mp3",
+          "exampleFrench": "La concertation a permis un accord partiel.",
+          "exampleEnglish": "The dialogue produced a partial agreement."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v13",
+          "french": "intérêt",
+          "english": "interest",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v13.mp3",
+          "exampleFrench": "L'intérêt général prime sur les intérêts privés.",
+          "exampleEnglish": "The general interest takes precedence over private interests."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v14",
+          "french": "pouvoir",
+          "english": "power",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v14.mp3",
+          "exampleFrench": "Le pouvoir de décision reste centralisé.",
+          "exampleEnglish": "Decision-making power remains centralised."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v15",
+          "french": "représentation",
+          "english": "representation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v15.mp3",
+          "exampleFrench": "La représentation des territoires est inégale.",
+          "exampleEnglish": "The representation of regions is unequal."
+        },
+        {
+          "id": "c1-u4-l3-vocab-v16",
+          "french": "redevabilité",
+          "english": "accountability",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l3-vocab-v16.mp3",
+          "exampleFrench": "La redevabilité exige un compte rendu public.",
+          "exampleEnglish": "Accountability requires a public report."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u4-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Map stakeholders and interests.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u4-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Cartographier les parties prenantes et leurs intérêts.",
+              "english": "Map stakeholders and their interests.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u4-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qui doit être consulté avant la décision ?",
+              "english": "Who must be consulted before the decision?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u4-l3-block-03",
+              "kind": "Explanation",
+              "title": "Stakeholder analysis",
+              "french": "Les associations d'usagers demandent un délai plus long.",
+              "english": "Name the actor, its interest and its capacity to influence; avoid treating 'the public' as a single voice.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l3-block-03.mp3"
+            },
+            {
+              "id": "c1-u4-l3-block-04",
+              "kind": "Explanation",
+              "title": "Nominalisation",
+              "french": "La consultation des parties prenantes a précédé la décision.",
+              "english": "Nominalisation compresses a process into a noun but can hide who acts; balance it with active verbs.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l3-block-04.mp3"
+            },
+            {
+              "id": "c1-u4-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Les associations d'usagers demandent un délai plus long.",
+              "english": "Users' associations are asking for more time.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u4-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La consultation ne transfère pas le pouvoir de décision.",
+              "english": "Consultation does not transfer decision-making power.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l3-block-06.mp3"
+            },
+            {
+              "id": "c1-u4-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Nommez un acteur, son intérêt et son pouvoir.",
+              "english": "Name one actor, its interest and its power.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l3-block-07.mp3"
+            },
+            {
+              "id": "c1-u4-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez pourquoi la redevabilité compte.",
+              "english": "Explain why accountability matters.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u4-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u4-l3-ex-mc-01",
+                "c1-u4-l3-ex-mc-02",
+                "c1-u4-l3-ex-fb-01",
+                "c1-u4-l3-ex-wo-01",
+                "c1-u4-l3-ex-tr-01",
+                "c1-u4-l3-ex-dict-01",
+                "c1-u4-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u4-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Une politique légitime distingue ceux qui parlent de ceux qui décident.",
+              "english": "A legitimate policy distinguishes those who speak from those who decide.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u4-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « redevabilité ».",
+          "french": "Les associations d'usagers demandent un délai plus long.",
+          "options": [
+            "accountability",
+            "reliability",
+            "responsibility",
+            "readability"
+          ],
+          "answer": "accountability",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Redevabilité means accountability.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La consultation ne transfère pas le pouvoir de décision.",
+          "options": [
+            "La consultation ne transfère pas le pouvoir de décision.",
+            "Une phrase différente sans rapport.",
+            "Le contraire de la phrase entendue.",
+            "Un détail qui n'est pas mentionné."
+          ],
+          "answer": "La consultation ne transfère pas le pouvoir de décision.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Associations d'usagers is the key phrase.",
+          "audioFile": "media/audio/c1-u4-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u4-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complétez avec le pronom relatif.",
+          "french": "Les associations ___ représentent les usagers demandent un délai.",
+          "options": [
+            "qui",
+            "que",
+            "dont",
+            "où"
+          ],
+          "answer": "qui",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Qui is the subject of représenter.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "La consultation ne transfère pas le pouvoir de décision.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "consultation",
+            "ne",
+            "transfère",
+            "pas",
+            "le",
+            "pouvoir",
+            "de",
+            "décision."
+          ],
+          "explanation": "Put the words in the order of the model sentence.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La consultation ne transfère pas le pouvoir de décision.",
+          "options": null,
+          "answer": "Consultation does not transfer decision-making power.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Consultation and pouvoir de décision are the key words.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La consultation ne transfère pas le pouvoir de décision.",
+          "acceptableAnswers": [
+            "La consultation ne transfère pas le pouvoir de décision"
+          ],
+          "tokens": null,
+          "explanation": "Consultation does not transfer decision-making power.",
+          "audioFile": "media/audio/c1-u4-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u4-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a stakeholder map in four short paragraphs. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Les associations d'usagers demandent un délai plus long.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Avoid treating the public as one actor.",
+          "audioFile": null,
+          "checklist": [
+            "I named four actors.",
+            "I stated each interest.",
+            "I distinguished consultation from decision."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u4-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Les associations d'usagers demandent un délai plus long.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u4-l3-block-05"
+        },
+        {
+          "id": "c1-u4-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez pourquoi la redevabilité compte.",
+          "englishGuidance": "Explain why accountability matters.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l4",
+      "unitId": "c1-u4",
+      "title": "The negotiation",
+      "topic": "Negotiating competing interests",
+      "summary": "Make a firm demand, hear an objection and propose a conditional agreement.",
+      "objectives": [
+        "Use conditional negotiation language.",
+        "Concede without abandoning the main demand.",
+        "State the next step."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u4-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u4-l4-grammar-01",
+          "title": "Conditional negotiation",
+          "explanation": "Use the conditional and polite formulas to keep a demand firm without closing the discussion.",
+          "examples": [
+            "Pourriez-vous envisager un délai plus court ?",
+            "Nous serions prêts à accepter cette condition."
+          ]
+        },
+        {
+          "id": "c1-u4-l4-grammar-02",
+          "title": "Concession with bien que",
+          "explanation": "Bien que takes the subjunctive and signals that a real objection has been heard.",
+          "examples": [
+            "Bien que le coût soit élevé, la mesure reste justifiée.",
+            "Bien que les avis divergent, un compromis est possible."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u4-l4-vocab-v01",
+          "french": "négociation",
+          "english": "negotiation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v01.mp3",
+          "exampleFrench": "La négociation reprend demain matin.",
+          "exampleEnglish": "The negotiation resumes tomorrow morning."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v02",
+          "french": "concession",
+          "english": "concession",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v02.mp3",
+          "exampleFrench": "Cette concession a un prix politique.",
+          "exampleEnglish": "That concession has a political price."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v03",
+          "french": "exigence",
+          "english": "demand",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v03.mp3",
+          "exampleFrench": "L'exigence principale porte sur le calendrier.",
+          "exampleEnglish": "The main demand concerns the timetable."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v04",
+          "french": "marge",
+          "english": "margin",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v04.mp3",
+          "exampleFrench": "La marge de manœuvre est étroite.",
+          "exampleEnglish": "The room for manoeuvre is narrow."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v05",
+          "french": "accord",
+          "english": "agreement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v05.mp3",
+          "exampleFrench": "L'accord reste provisoire.",
+          "exampleEnglish": "The agreement remains provisional."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v06",
+          "french": "désaccord",
+          "english": "disagreement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v06.mp3",
+          "exampleFrench": "Le désaccord porte sur le financement.",
+          "exampleEnglish": "The disagreement concerns funding."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v07",
+          "french": "terrain d'entente",
+          "english": "common ground",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v07.mp3",
+          "exampleFrench": "Le terrain d'entente existe sur les objectifs.",
+          "exampleEnglish": "Common ground exists on the objectives."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v08",
+          "french": "condition",
+          "english": "condition",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v08.mp3",
+          "exampleFrench": "Cette condition est non négociable.",
+          "exampleEnglish": "This condition is non-negotiable."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v09",
+          "french": "contrepartie",
+          "english": "trade-off",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v09.mp3",
+          "exampleFrench": "La contrepartie doit être explicite.",
+          "exampleEnglish": "The trade-off must be explicit."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v10",
+          "french": "calendrier",
+          "english": "timetable",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v10.mp3",
+          "exampleFrench": "Le calendrier prévoit trois étapes.",
+          "exampleEnglish": "The timetable provides for three stages."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v11",
+          "french": "médiation",
+          "english": "mediation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v11.mp3",
+          "exampleFrench": "La médiation évite une rupture ouverte.",
+          "exampleEnglish": "Mediation avoids an open break."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v12",
+          "french": "arbitrage",
+          "english": "arbitration",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v12.mp3",
+          "exampleFrench": "L'arbitrage revient à la ministre.",
+          "exampleEnglish": "Arbitration falls to the minister."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v13",
+          "french": "confiance",
+          "english": "trust",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v13.mp3",
+          "exampleFrench": "La confiance se construit par des actes.",
+          "exampleEnglish": "Trust is built through actions."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v14",
+          "french": "rupture",
+          "english": "breakdown",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v14.mp3",
+          "exampleFrench": "Une rupture aurait des effets durables.",
+          "exampleEnglish": "A breakdown would have lasting effects."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v15",
+          "french": "signature",
+          "english": "signature",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v15.mp3",
+          "exampleFrench": "La signature est prévue vendredi.",
+          "exampleEnglish": "The signature is scheduled for Friday."
+        },
+        {
+          "id": "c1-u4-l4-vocab-v16",
+          "french": "suivi",
+          "english": "follow-up",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l4-vocab-v16.mp3",
+          "exampleFrench": "Le suivi sera confié à un comité indépendant.",
+          "exampleEnglish": "Follow-up will be entrusted to an independent committee."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u4-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Negotiate a conditional agreement.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u4-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Négocier une condition sans fermer la discussion.",
+              "english": "Negotiate a condition without closing the discussion.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u4-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle condition est non négociable ?",
+              "english": "Which condition is non-negotiable?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u4-l4-block-03",
+              "kind": "Explanation",
+              "title": "Conditional negotiation",
+              "french": "Pourriez-vous envisager un délai plus court ?",
+              "english": "Use the conditional and polite formulas to keep a demand firm without closing the discussion.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l4-block-03.mp3"
+            },
+            {
+              "id": "c1-u4-l4-block-04",
+              "kind": "Explanation",
+              "title": "Concession with bien que",
+              "french": "Bien que le coût soit élevé, la mesure reste justifiée.",
+              "english": "Bien que takes the subjunctive and signals that a real objection has been heard.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l4-block-04.mp3"
+            },
+            {
+              "id": "c1-u4-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Nous serions prêts à accepter un délai plus court.",
+              "english": "We would be ready to accept a shorter delay.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u4-l4-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Bien que le coût soit élevé, la mesure reste justifiée.",
+              "english": "Although the cost is high, the measure remains justified.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l4-block-06.mp3"
+            },
+            {
+              "id": "c1-u4-l4-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Formulez une demande ferme mais polie.",
+              "english": "Make a firm but polite demand.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l4-block-07.mp3"
+            },
+            {
+              "id": "c1-u4-l4-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Proposez une contrepartie précise.",
+              "english": "Propose a precise trade-off.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l4-block-08.mp3"
+            },
+            {
+              "id": "c1-u4-l4-block-90",
+              "kind": "Dialogue",
+              "title": "Negotiating a condition",
+              "french": "Syndicat : Nous demandons six mois. Ministère : Nous proposons trois mois et une évaluation indépendante. Syndicat : Nous accepterions trois mois à condition que le seuil soit révisé. Ministère : Le seuil ne changera pas avant la signature.",
+              "english": "Union: We ask for six months. Ministry: We propose three months and an independent evaluation. Union: We would accept three months provided the threshold is revised. Ministry: The threshold will not change before signature.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l4-block-90.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u4-l4-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u4-l4-ex-mc-01",
+                "c1-u4-l4-ex-mc-02",
+                "c1-u4-l4-ex-fb-01",
+                "c1-u4-l4-ex-wo-01",
+                "c1-u4-l4-ex-tr-01",
+                "c1-u4-l4-ex-dict-01",
+                "c1-u4-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u4-l4-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Un accord durable nomme la concession et la contrepartie.",
+              "english": "A lasting agreement names the concession and the trade-off.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u4-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « contrepartie ».",
+          "french": "Nous serions prêts à accepter un délai plus court.",
+          "options": [
+            "trade-off",
+            "counterpart",
+            "contract",
+            "condition"
+          ],
+          "answer": "trade-off",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Contrepartie means the corresponding concession or trade-off.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Bien que le coût soit élevé, la mesure reste justifiée.",
+          "options": [
+            "Bien que le coût soit élevé, la mesure reste justifiée.",
+            "Une phrase différente sans rapport.",
+            "Le contraire de la phrase entendue.",
+            "Un détail qui n'est pas mentionné."
+          ],
+          "answer": "Bien que le coût soit élevé, la mesure reste justifiée.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The conditional serions is the key form.",
+          "audioFile": "media/audio/c1-u4-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u4-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complétez la concession.",
+          "french": "Bien que le coût ___ élevé, la mesure reste justifiée.",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "serait"
+          ],
+          "answer": "soit",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Bien que requires the subjunctive.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Un accord durable nomme la concession et la contrepartie.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Un",
+            "accord",
+            "durable",
+            "nomme",
+            "la",
+            "concession",
+            "et",
+            "la",
+            "contrepartie."
+          ],
+          "explanation": "Put the words in the order of the model sentence.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Un accord durable nomme la concession et la contrepartie.",
+          "options": null,
+          "answer": "A lasting agreement names the concession and the trade-off.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Concession and contrepartie are the key words.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Un accord durable nomme la concession et la contrepartie.",
+          "acceptableAnswers": [
+            "Un accord durable nomme la concession et la contrepartie"
+          ],
+          "tokens": null,
+          "explanation": "A lasting agreement names the concession and the trade-off.",
+          "audioFile": "media/audio/c1-u4-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u4-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short negotiation exchange with one concession and one condition. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Nous serions prêts à accepter un délai plus court.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keep the register formal and the trade-off explicit.",
+          "audioFile": null,
+          "checklist": [
+            "I made a firm demand.",
+            "I conceded one point.",
+            "I stated a condition."
+          ]
+        },
+        {
+          "type": "DialogueCompletion",
+          "id": "c1-u4-l4-ex-dialogue-01",
+          "prompt": "Choose the phrase that makes a conditional concession.",
+          "french": "Nous accepterions le délai ___ l'évaluation reste indépendante.",
+          "answer": "à condition que",
+          "options": [
+            "à condition que",
+            "parce que",
+            "afin de",
+            "pendant que"
+          ],
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The formal negotiation register uses à condition que followed by the subjunctive.",
+          "skill": "Production",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u4-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Nous serions prêts à accepter un délai plus court.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u4-l4-block-05"
+        },
+        {
+          "id": "c1-u4-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Proposez une contrepartie précise.",
+          "englishGuidance": "Propose a precise trade-off.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "c1-u4-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "Contrepartie and condition",
+          "french": "contrepartie / contre-partie",
+          "englishGuidance": "Listen for the linked rhythm in contrepartie.",
+          "checklist": [
+            "I heard one word.",
+            "I kept the final vowel clear.",
+            "I repeated the phrase."
+          ],
+          "guidance": "Contrepartie is one word in this context.",
+          "modelItemId": null
+        },
+        {
+          "id": "c1-u4-l4-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Conditional concession rhythm",
+          "french": "Nous accepterions trois mois à condition que le seuil soit révisé.",
+          "englishGuidance": "Pause after mois, then link à condition que.",
+          "checklist": [
+            "I paused after mois.",
+            "I linked the condition.",
+            "I kept the register formal."
+          ],
+          "guidance": "Keep the conditional and subjunctive clear.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l5",
+      "unitId": "c1-u4",
+      "title": "The policy brief",
+      "topic": "Writing a justified recommendation",
+      "summary": "Synthesise evidence, choose a criterion and recommend one option with limits.",
+      "objectives": [
+        "Structure a short policy brief.",
+        "Use impersonal recommendation language.",
+        "Connect evidence to a criterion."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u4-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u4-l5-grammar-01",
+          "title": "Impersonal policy writing",
+          "explanation": "The passive and impersonal constructions create distance, but the agent must remain identifiable when responsibility matters.",
+          "examples": [
+            "Il est recommandé de relever le seuil.",
+            "La mesure sera évaluée après douze mois."
+          ]
+        },
+        {
+          "id": "c1-u4-l5-grammar-02",
+          "title": "Recommendation and justification",
+          "explanation": "A recommendation states the action, the criterion and the expected effect; a brief separates evidence from judgement.",
+          "examples": [
+            "Nous recommandons un seuil progressif afin de limiter le non-recours.",
+            "Cette option répond au critère d'équité mais pas à celui de faisabilité."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u4-l5-vocab-v01",
+          "french": "note",
+          "english": "brief",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v01.mp3",
+          "exampleFrench": "La note synthétise les options.",
+          "exampleEnglish": "The brief summarises the options."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v02",
+          "french": "synthèse",
+          "english": "synthesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v02.mp3",
+          "exampleFrench": "La synthèse distingue faits et interprétations.",
+          "exampleEnglish": "The synthesis separates facts from interpretations."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v03",
+          "french": "recommandation",
+          "english": "recommendation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v03.mp3",
+          "exampleFrench": "La recommandation doit être justifiée.",
+          "exampleEnglish": "The recommendation must be justified."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v04",
+          "french": "justification",
+          "english": "justification",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v04.mp3",
+          "exampleFrench": "La justification s'appuie sur des critères explicites.",
+          "exampleEnglish": "The justification relies on explicit criteria."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v05",
+          "french": "critère",
+          "english": "criterion",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v05.mp3",
+          "exampleFrench": "Ce critère mesure l'équité d'accès.",
+          "exampleEnglish": "This criterion measures fairness of access."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v06",
+          "french": "indicateur",
+          "english": "indicator",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v06.mp3",
+          "exampleFrench": "L'indicateur principal est le taux de non-recours.",
+          "exampleEnglish": "The main indicator is the non-take-up rate."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v07",
+          "french": "scénario",
+          "english": "scenario",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v07.mp3",
+          "exampleFrench": "Le scénario médian réduit les inégalités.",
+          "exampleEnglish": "The median scenario reduces inequalities."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v08",
+          "french": "hypothèse",
+          "english": "assumption",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v08.mp3",
+          "exampleFrench": "Cette hypothèse reste fragile.",
+          "exampleEnglish": "This assumption remains fragile."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v09",
+          "french": "risque",
+          "english": "risk",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v09.mp3",
+          "exampleFrench": "Le risque politique est sous-estimé.",
+          "exampleEnglish": "The political risk is underestimated."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v10",
+          "french": "faisabilité",
+          "english": "feasibility",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v10.mp3",
+          "exampleFrench": "La faisabilité juridique doit être vérifiée.",
+          "exampleEnglish": "Legal feasibility must be checked."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v11",
+          "french": "impact",
+          "english": "impact",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v11.mp3",
+          "exampleFrench": "L'impact social sera évalué après un an.",
+          "exampleEnglish": "The social impact will be assessed after one year."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v12",
+          "french": "échéance",
+          "english": "deadline",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v12.mp3",
+          "exampleFrench": "L'échéance électorale contraint le calendrier.",
+          "exampleEnglish": "The electoral deadline constrains the timetable."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v13",
+          "french": "destinataire",
+          "english": "recipient",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v13.mp3",
+          "exampleFrench": "Le destinataire de la note est le cabinet.",
+          "exampleEnglish": "The recipient of the brief is the minister's office."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v14",
+          "french": "annexe",
+          "english": "annex",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v14.mp3",
+          "exampleFrench": "L'annexe détaille les coûts.",
+          "exampleEnglish": "The annex details the costs."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v15",
+          "french": "conclusion",
+          "english": "conclusion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v15.mp3",
+          "exampleFrench": "La conclusion recommande une mise en œuvre progressive.",
+          "exampleEnglish": "The conclusion recommends gradual implementation."
+        },
+        {
+          "id": "c1-u4-l5-vocab-v16",
+          "french": "préconisation",
+          "english": "recommendation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l5-vocab-v16.mp3",
+          "exampleFrench": "La préconisation principale porte sur le seuil.",
+          "exampleEnglish": "The main recommendation concerns the threshold."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u4-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Write a justified policy brief.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u4-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Rédiger une note qui recommande et justifie.",
+              "english": "Write a brief that recommends and justifies.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u4-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel critère doit guider la recommandation ?",
+              "english": "Which criterion should guide the recommendation?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u4-l5-block-03",
+              "kind": "Explanation",
+              "title": "Impersonal policy writing",
+              "french": "Il est recommandé de relever le seuil.",
+              "english": "The passive and impersonal constructions create distance, but the agent must remain identifiable when responsibility matters.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l5-block-03.mp3"
+            },
+            {
+              "id": "c1-u4-l5-block-04",
+              "kind": "Explanation",
+              "title": "Recommendation and justification",
+              "french": "Nous recommandons un seuil progressif afin de limiter le non-recours.",
+              "english": "A recommendation states the action, the criterion and the expected effect; a brief separates evidence from judgement.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l5-block-04.mp3"
+            },
+            {
+              "id": "c1-u4-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Nous recommandons un seuil progressif afin de limiter le non-recours.",
+              "english": "We recommend a progressive threshold to limit non-take-up.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u4-l5-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Cette option répond au critère d'équité mais pas à celui de faisabilité.",
+              "english": "This option meets the fairness criterion but not feasibility.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l5-block-06.mp3"
+            },
+            {
+              "id": "c1-u4-l5-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Rédigez une recommandation en une phrase.",
+              "english": "Write a recommendation in one sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l5-block-07.mp3"
+            },
+            {
+              "id": "c1-u4-l5-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Ajoutez une condition et une limite.",
+              "english": "Add a condition and a limit.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l5-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u4-l5-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u4-l5-ex-mc-01",
+                "c1-u4-l5-ex-mc-02",
+                "c1-u4-l5-ex-fb-01",
+                "c1-u4-l5-ex-wo-01",
+                "c1-u4-l5-ex-tr-01",
+                "c1-u4-l5-ex-dict-01",
+                "c1-u4-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u4-l5-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Une note utile distingue les faits, l'interprétation et le choix.",
+              "english": "A useful brief separates facts, interpretation and choice.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u4-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « préconisation ».",
+          "french": "Nous recommandons un seuil progressif afin de limiter le non-recours.",
+          "options": [
+            "recommendation",
+            "preconception",
+            "prediction",
+            "condition"
+          ],
+          "answer": "recommendation",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Préconisation means recommendation.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Cette option répond au critère d'équité mais pas à celui de faisabilité.",
+          "options": [
+            "Cette option répond au critère d'équité mais pas à celui de faisabilité.",
+            "Une phrase différente sans rapport.",
+            "Le contraire de la phrase entendue.",
+            "Un détail qui n'est pas mentionné."
+          ],
+          "answer": "Cette option répond au critère d'équité mais pas à celui de faisabilité.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Recommandons and non-recours are the key words.",
+          "audioFile": "media/audio/c1-u4-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u4-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complétez la tournure impersonnelle.",
+          "french": "Il ___ recommandé de relever le seuil.",
+          "options": [
+            "est",
+            "soit",
+            "sera",
+            "était"
+          ],
+          "answer": "est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il est recommandé is the impersonal present.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Une note utile distingue les faits, l'interprétation et le choix.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Une",
+            "note",
+            "utile",
+            "distingue",
+            "les",
+            "faits,",
+            "l'interprétation",
+            "et",
+            "le",
+            "choix."
+          ],
+          "explanation": "Put the words in the order of the model sentence.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Une note utile distingue les faits, l'interprétation et le choix.",
+          "options": null,
+          "answer": "A useful brief separates facts, interpretation and choice.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Faits, interprétation and choix are the key words.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Une note utile distingue les faits, l'interprétation et le choix.",
+          "acceptableAnswers": [
+            "Une note utile distingue les faits, l'interprétation et le choix"
+          ],
+          "tokens": null,
+          "explanation": "A useful brief separates facts, interpretation and choice.",
+          "audioFile": "media/audio/c1-u4-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u4-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 180–220-word policy brief with a clear recommendation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Nous recommandons un seuil progressif afin de limiter le non-recours.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Separate evidence from judgement and avoid overclaiming.",
+          "audioFile": null,
+          "checklist": [
+            "I stated the criterion.",
+            "I used evidence.",
+            "I named a limit or condition."
+          ]
+        },
+        {
+          "type": "ReadingComprehension",
+          "id": "c1-u4-l5-ex-read-01",
+          "prompt": "What is the main problem described in the note?",
+          "french": "Le non-recours au dispositif d'aide au logement atteint 32 %. Les ménages modestes ignorent souvent leurs droits. Une simplification administrative réduirait le non-recours, mais coûterait 18 millions d'euros la première année. Une campagne d'information coûte moins cher mais produit des effets plus lents. La note recommande une simplification progressive, évaluée après douze mois.",
+          "answer": "Non-take-up of housing support",
+          "options": [
+            "Non-take-up of housing support",
+            "High rents",
+            "A lack of campaigns",
+            "Slow payments"
+          ],
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The first sentence identifies non-take-up as the problem.",
+          "skill": "Meaning",
+          "audioFile": null
+        },
+        {
+          "type": "ReadingComprehension",
+          "id": "c1-u4-l5-ex-read-02",
+          "prompt": "Why is the information campaign not the main recommendation?",
+          "french": "Le non-recours au dispositif d'aide au logement atteint 32 %. Les ménages modestes ignorent souvent leurs droits. Une simplification administrative réduirait le non-recours, mais coûterait 18 millions d'euros la première année. Une campagne d'information coûte moins cher mais produit des effets plus lents. La note recommande une simplification progressive, évaluée après douze mois.",
+          "answer": "Its effects are slower",
+          "options": [
+            "Its effects are slower",
+            "It is illegal",
+            "It costs more",
+            "It targets everyone"
+          ],
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text says the campaign is cheaper but slower.",
+          "skill": "Meaning",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u4-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Nous recommandons un seuil progressif afin de limiter le non-recours.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u4-l5-block-05"
+        },
+        {
+          "id": "c1-u4-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Ajoutez une condition et une limite.",
+          "englishGuidance": "Add a condition and a limit.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l6",
+      "unitId": "c1-u4",
+      "title": "Consolidation: recommend and justify",
+      "topic": "Integrating the unit",
+      "summary": "Recommend one option, justify it against criteria and acknowledge its limit.",
+      "objectives": [
+        "Synthesise the unit.",
+        "Recommend with conditions.",
+        "Reflect on the process."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "c1-u4-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "c1-u4-l6-grammar-01",
+          "title": "Recommend and justify",
+          "explanation": "A final recommendation should combine a clear choice, a condition and a limit.",
+          "examples": [
+            "Je recommande cette option à condition que l'évaluation soit indépendante.",
+            "Cette solution reste préférable, même si elle exige du temps."
+          ]
+        },
+        {
+          "id": "c1-u4-l6-grammar-02",
+          "title": "Emphasis and nuance",
+          "explanation": "Use ce qui, ce que and precisely placed adverbs to emphasise the decisive point without exaggeration.",
+          "examples": [
+            "Ce qui compte, c'est la confiance des usagers.",
+            "La décision est certes difficile, mais elle est nécessaire."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u4-l6-vocab-v01",
+          "french": "bilan",
+          "english": "review",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v01.mp3",
+          "exampleFrench": "Le bilan tirera les leçons de l'expérience.",
+          "exampleEnglish": "The review will draw lessons from the experience."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v02",
+          "french": "décision",
+          "english": "decision",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v02.mp3",
+          "exampleFrench": "La décision sera annoncée publiquement.",
+          "exampleEnglish": "The decision will be announced publicly."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v03",
+          "french": "gouvernance",
+          "english": "governance",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v03.mp3",
+          "exampleFrench": "La gouvernance associe plusieurs niveaux.",
+          "exampleEnglish": "Governance involves several levels."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v04",
+          "french": "légitimité",
+          "english": "legitimacy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v04.mp3",
+          "exampleFrench": "La légitimité dépend de la procédure suivie.",
+          "exampleEnglish": "Legitimacy depends on the procedure followed."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v05",
+          "french": "consensus",
+          "english": "consensus",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v05.mp3",
+          "exampleFrench": "Le consensus reste partiel.",
+          "exampleEnglish": "The consensus remains partial."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v06",
+          "french": "dissensus",
+          "english": "dissensus",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v06.mp3",
+          "exampleFrench": "Le dissensus porte sur la répartition.",
+          "exampleEnglish": "The dissensus concerns distribution."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v07",
+          "french": "objection",
+          "english": "objection",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v07.mp3",
+          "exampleFrench": "L'objection doit recevoir une réponse motivée.",
+          "exampleEnglish": "The objection must receive a reasoned response."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v08",
+          "french": "amendement",
+          "english": "amendment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v08.mp3",
+          "exampleFrench": "L'amendement modifie le seuil proposé.",
+          "exampleEnglish": "The amendment changes the proposed threshold."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v09",
+          "french": "évaluation",
+          "english": "evaluation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v09.mp3",
+          "exampleFrench": "L'évaluation sera indépendante.",
+          "exampleEnglish": "The evaluation will be independent."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v10",
+          "french": "leçon",
+          "english": "lesson",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v10.mp3",
+          "exampleFrench": "La leçon principale concerne la concertation.",
+          "exampleEnglish": "The main lesson concerns consultation."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v11",
+          "french": "perspective",
+          "english": "perspective",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v11.mp3",
+          "exampleFrench": "Cette perspective éclaire le débat.",
+          "exampleEnglish": "This perspective illuminates the debate."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v12",
+          "french": "engagement",
+          "english": "commitment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v12.mp3",
+          "exampleFrench": "L'engagement politique doit être tenu.",
+          "exampleEnglish": "The political commitment must be kept."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v13",
+          "french": "conciliation",
+          "english": "reconciliation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v13.mp3",
+          "exampleFrench": "La conciliation des intérêts reste difficile.",
+          "exampleEnglish": "Reconciling interests remains difficult."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v14",
+          "french": "délibération",
+          "english": "deliberation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v14.mp3",
+          "exampleFrench": "La délibération a clarifié les désaccords.",
+          "exampleEnglish": "Deliberation clarified the disagreements."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v15",
+          "french": "issue",
+          "english": "outcome",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v15.mp3",
+          "exampleFrench": "L'issue du processus reste incertaine.",
+          "exampleEnglish": "The outcome of the process remains uncertain."
+        },
+        {
+          "id": "c1-u4-l6-vocab-v16",
+          "french": "recul",
+          "english": "hindsight",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u4-l6-vocab-v16.mp3",
+          "exampleFrench": "Avec du recul, la méthode était risquée.",
+          "exampleEnglish": "In hindsight, the method was risky."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u4-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Recommend and justify.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u4-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Recommander une option et en expliciter les limites.",
+              "english": "Recommend one option and state its limits.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u4-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle décision résiste le mieux au désaccord ?",
+              "english": "Which decision best withstands disagreement?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u4-l6-block-03",
+              "kind": "Explanation",
+              "title": "Recommend and justify",
+              "french": "Je recommande cette option à condition que l'évaluation soit indépendante.",
+              "english": "A final recommendation should combine a clear choice, a condition and a limit.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l6-block-03.mp3"
+            },
+            {
+              "id": "c1-u4-l6-block-04",
+              "kind": "Explanation",
+              "title": "Emphasis and nuance",
+              "french": "Ce qui compte, c'est la confiance des usagers.",
+              "english": "Use ce qui, ce que and precisely placed adverbs to emphasise the decisive point without exaggeration.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l6-block-04.mp3"
+            },
+            {
+              "id": "c1-u4-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je recommande cette option à condition que l'évaluation soit indépendante.",
+              "english": "I recommend this option provided the evaluation is independent.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "c1-u4-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La décision est certes difficile, mais elle est nécessaire.",
+              "english": "The decision is admittedly difficult, but it is necessary.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l6-block-06.mp3"
+            },
+            {
+              "id": "c1-u4-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Résumez le choix en deux phrases.",
+              "english": "Summarise the choice in two sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l6-block-07.mp3"
+            },
+            {
+              "id": "c1-u4-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez ce qui reste incertain.",
+              "english": "Explain what remains uncertain.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u4-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u4-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u4-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u4-l6-ex-mc-01",
+                "c1-u4-l6-ex-mc-02",
+                "c1-u4-l6-ex-fb-01",
+                "c1-u4-l6-ex-wo-01",
+                "c1-u4-l6-ex-tr-01",
+                "c1-u4-l6-ex-dict-01",
+                "c1-u4-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "c1-u4-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Une recommandation solide nomme aussi ce qu'elle ne résout pas.",
+              "english": "A strong recommendation also names what it does not resolve.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u4-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « légitimité ».",
+          "french": "Je recommande cette option à condition que l'évaluation soit indépendante.",
+          "options": [
+            "legitimacy",
+            "legality",
+            "liberty",
+            "literacy"
+          ],
+          "answer": "legitimacy",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Légitimité means legitimacy.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La décision est certes difficile, mais elle est nécessaire.",
+          "options": [
+            "La décision est certes difficile, mais elle est nécessaire.",
+            "Une phrase différente sans rapport.",
+            "Le contraire de la phrase entendue.",
+            "Un détail qui n'est pas mentionné."
+          ],
+          "answer": "La décision est certes difficile, mais elle est nécessaire.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "À condition que takes the subjunctive.",
+          "audioFile": "media/audio/c1-u4-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u4-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complétez la condition.",
+          "french": "Je recommande cette option à condition que l'évaluation ___ indépendante.",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "serait"
+          ],
+          "answer": "soit",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "À condition que requires the subjunctive.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Une recommandation solide nomme aussi ce qu'elle ne résout pas.",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Une",
+            "recommandation",
+            "solide",
+            "nomme",
+            "aussi",
+            "ce",
+            "qu'elle",
+            "ne",
+            "résout",
+            "pas."
+          ],
+          "explanation": "Put the words in the order of the model sentence.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Une recommandation solide nomme aussi ce qu'elle ne résout pas.",
+          "options": null,
+          "answer": "A strong recommendation also names what it does not resolve.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Recommandation and résout are the key words.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u4-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Une recommandation solide nomme aussi ce qu'elle ne résout pas.",
+          "acceptableAnswers": [
+            "Une recommandation solide nomme aussi ce qu'elle ne résout pas"
+          ],
+          "tokens": null,
+          "explanation": "A strong recommendation also names what it does not resolve.",
+          "audioFile": "media/audio/c1-u4-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u4-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a final recommendation of 200–250 words that integrates the unit. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je recommande cette option à condition que l'évaluation soit indépendante.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "A final recommendation should be decisive without pretending certainty.",
+          "audioFile": null,
+          "checklist": [
+            "I chose one option.",
+            "I justified it against criteria.",
+            "I named a condition and a limit."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u4-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je recommande cette option à condition que l'évaluation soit indépendante.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "c1-u4-l6-block-05"
+        },
+        {
+          "id": "c1-u4-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez ce qui reste incertain.",
+          "englishGuidance": "Explain what remains uncertain.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "c1-u4-can-01",
+      "level": "C1",
+      "mode": "Reception",
+      "skills": [
+        "Recognition"
+      ],
+      "text": "Identify the values and trade-offs in a policy dilemma.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u4-can-02",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a policy option and its justification clearly.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u4-can-03",
+      "level": "C1",
+      "mode": "Reception",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Compare policy options using explicit criteria.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u4-can-04",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Negotiate a conditional agreement with stakeholders.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u4-can-05",
+      "level": "C1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a justified policy brief with a clear recommendation.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "c1-u4-can-06",
+      "level": "C1",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Mediate competing interests and explain the resulting trade-off.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "c1-u4-edge-01",
+      "fromId": "c1-u4-l1",
+      "toId": "c1-u4-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u4-edge-02",
+      "fromId": "c1-u4-l2",
+      "toId": "c1-u4-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u4-edge-03",
+      "fromId": "c1-u4-l3",
+      "toId": "c1-u4-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u4-edge-04",
+      "fromId": "c1-u4-l4",
+      "toId": "c1-u4-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u4-edge-05",
+      "fromId": "c1-u4-l5",
+      "toId": "c1-u4-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u4-edge-06",
+      "fromId": "c1-u4-l6",
+      "toId": "c1-u4-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "c1-u4-edge-07",
+      "fromId": "c1-u4-in-01-check-01",
+      "toId": "c1-u4-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u4-edge-08",
+      "fromId": "c1-u4-in-02-check-01",
+      "toId": "c1-u4-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u4-edge-09",
+      "fromId": "c1-u4-in-03-check-01",
+      "toId": "c1-u4-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u4-edge-10",
+      "fromId": "c1-u4-in-04-check-01",
+      "toId": "c1-u4-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u4-edge-11",
+      "fromId": "c1-u4-in-05-check-01",
+      "toId": "c1-u4-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u4-edge-12",
+      "fromId": "c1-u4-in-06-check-01",
+      "toId": "c1-u4-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u4-edge-13",
+      "fromId": "c1-u4-task-01",
+      "toId": "c1-u4-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u4-edge-14",
+      "fromId": "c1-u4-l2-ex-fb-01",
+      "toId": "c1-u4-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "c1-u4-edge-15",
+      "fromId": "c1-u4-l2-ex-writ-01",
+      "toId": "c1-u4-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u4-edge-16",
+      "fromId": "c1-u4-l4-ex-writ-01",
+      "toId": "c1-u4-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u4-edge-17",
+      "fromId": "c1-u4-l5-ex-writ-01",
+      "toId": "c1-u4-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "c1-u4-edge-18",
+      "fromId": "c1-u4-l6-ex-writ-01",
+      "toId": "c1-u4-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "c1-u4-in-01",
+      "lessonId": "c1-u4-l1",
+      "title": "Ethics committee note",
+      "mode": "Reading",
+      "french": "Le comité doit choisir entre protéger la vie privée et prévenir un risque grave. Aucune option ne supprime le danger ; il s'agit de décider quelle limite est acceptable et qui devra en répondre publiquement.",
+      "english": "The committee must choose between protecting privacy and preventing serious harm. Neither option removes the danger; the question is which limit is acceptable and who must answer for it publicly.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u4-l1-vocab-v01",
+        "c1-u4-l1-vocab-v02",
+        "c1-u4-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u4-l1-grammar-01",
+        "c1-u4-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u4-can-01"
+      ],
+      "checks": [
+        {
+          "id": "c1-u4-in-01-check-01",
+          "prompt": "What is the dilemma?",
+          "options": [
+            "Privacy versus risk prevention",
+            "Cost versus speed",
+            "Local versus national",
+            "Experts versus citizens"
+          ],
+          "answer": "Privacy versus risk prevention",
+          "explanation": "The text sets privacy against preventing serious harm.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u4-in-01-check-02",
+          "prompt": "What does the text refuse to claim?",
+          "options": [
+            "That one option removes all danger",
+            "That privacy matters",
+            "That the public needs an answer",
+            "That a committee decides"
+          ],
+          "answer": "That one option removes all danger",
+          "explanation": "It says neither option removes the danger.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the trade-off to a colleague.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1"
+    },
+    {
+      "id": "c1-u4-in-02",
+      "lessonId": "c1-u4-l2",
+      "title": "Consultation paper",
+      "mode": "Reading",
+      "french": "Trois options sont proposées : une interdiction, une taxe progressive et une subvention ciblée. L'interdiction protège rapidement mais frappe les petits acteurs ; la taxe dégage des recettes mais peut être contournée ; la subvention aide les ménages modestes sans garantir une baisse durable des prix.",
+      "english": "Three options are proposed: a ban, a progressive tax and a targeted subsidy. A ban protects quickly but hits small actors; a tax raises revenue but can be avoided; a subsidy helps low-income households without guaranteeing a lasting price fall.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u4-l2-vocab-v01",
+        "c1-u4-l2-vocab-v02",
+        "c1-u4-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u4-l2-grammar-01",
+        "c1-u4-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u4-can-02"
+      ],
+      "checks": [
+        {
+          "id": "c1-u4-in-02-check-01",
+          "prompt": "Which option acts fastest?",
+          "options": [
+            "The ban",
+            "The tax",
+            "The subsidy",
+            "None"
+          ],
+          "answer": "The ban",
+          "explanation": "The text says the ban protects quickly.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u4-in-02-check-02",
+          "prompt": "What is the subsidy's limitation?",
+          "options": [
+            "It may not lower prices durably",
+            "It raises no revenue",
+            "It is illegal",
+            "It only helps companies"
+          ],
+          "answer": "It may not lower prices durably",
+          "explanation": "The text says it does not guarantee a lasting fall.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain which option you would test first and why.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1"
+    },
+    {
+      "id": "c1-u4-in-03",
+      "lessonId": "c1-u4-l3",
+      "title": "Consultation summary",
+      "mode": "Reading",
+      "french": "La ministère a consulté les associations, les syndicats et deux collectivités. Tous demandent davantage de temps. Le ministère promet un compte rendu public, mais conserve la décision finale. Les usagers craignent que la consultation ne serve qu'à légitimer un choix déjà fait.",
+      "english": "The ministry consulted associations, unions and two local authorities. All ask for more time. The ministry promises a public report but keeps the final decision. Users fear consultation will only legitimise a choice already made.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u4-l3-vocab-v01",
+        "c1-u4-l3-vocab-v02",
+        "c1-u4-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u4-l3-grammar-01",
+        "c1-u4-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u4-can-03"
+      ],
+      "checks": [
+        {
+          "id": "c1-u4-in-03-check-01",
+          "prompt": "Who keeps the final decision?",
+          "options": [
+            "The ministry",
+            "The associations",
+            "The unions",
+            "The local authorities"
+          ],
+          "answer": "The ministry",
+          "explanation": "The text says the ministry keeps the final decision.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u4-in-03-check-02",
+          "prompt": "What do users fear?",
+          "options": [
+            "That consultation is only legitimisation",
+            "That the report is secret",
+            "That unions decide",
+            "That local authorities refuse"
+          ],
+          "answer": "That consultation is only legitimisation",
+          "explanation": "The last sentence states this fear.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the difference between consultation and co-decision.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1"
+    },
+    {
+      "id": "c1-u4-in-04",
+      "lessonId": "c1-u4-l4",
+      "title": "Negotiation brief",
+      "mode": "Reading",
+      "french": "Le syndicat exige un délai de six mois. Le ministère propose trois mois et une évaluation indépendante. Les associations accepteraient trois mois si le seuil était révisé. La ministre refuse de modifier le seuil avant la signature.",
+      "english": "The union demands six months. The ministry proposes three months and an independent evaluation. Associations would accept three months if the threshold were revised. The minister refuses to change the threshold before signature.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u4-l4-vocab-v01",
+        "c1-u4-l4-vocab-v02",
+        "c1-u4-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u4-l4-grammar-01",
+        "c1-u4-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u4-can-04"
+      ],
+      "checks": [
+        {
+          "id": "c1-u4-in-04-check-01",
+          "prompt": "What does the ministry offer?",
+          "options": [
+            "Three months and an evaluation",
+            "Six months and a threshold",
+            "No delay",
+            "A new minister"
+          ],
+          "answer": "Three months and an evaluation",
+          "explanation": "The text lists three months and an independent evaluation.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u4-in-04-check-02",
+          "prompt": "What is the minister's non-negotiable point?",
+          "options": [
+            "The threshold before signature",
+            "The evaluation",
+            "The union's delay",
+            "The associations' role"
+          ],
+          "answer": "The threshold before signature",
+          "explanation": "The last sentence says she refuses to change it.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the possible trade-off to a colleague.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1"
+    },
+    {
+      "id": "c1-u4-in-05",
+      "lessonId": "c1-u4-l5",
+      "title": "Housing support note",
+      "mode": "Reading",
+      "french": "Le non-recours au dispositif d'aide au logement atteint 32 %. Les ménages modestes ignorent souvent leurs droits. Une simplification administrative réduirait le non-recours, mais coûterait 18 millions d'euros la première année. Une campagne d'information coûte moins cher mais produit des effets plus lents. La note recommande une simplification progressive, évaluée après douze mois.",
+      "english": "Non-take-up of housing support reaches 32%. Low-income households often do not know their rights. Administrative simplification would reduce non-take-up but cost 18 million euros in the first year. An information campaign is cheaper but slower. The brief recommends gradual simplification, evaluated after twelve months.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u4-l5-vocab-v01",
+        "c1-u4-l5-vocab-v02",
+        "c1-u4-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u4-l5-grammar-01",
+        "c1-u4-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u4-can-05"
+      ],
+      "checks": [
+        {
+          "id": "c1-u4-in-05-check-01",
+          "prompt": "What is the main problem?",
+          "options": [
+            "Non-take-up of housing support",
+            "High rents",
+            "A lack of campaigns",
+            "Slow payments"
+          ],
+          "answer": "Non-take-up of housing support",
+          "explanation": "The first sentence identifies the problem.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u4-in-05-check-02",
+          "prompt": "Why is the campaign not the main recommendation?",
+          "options": [
+            "Its effects are slower",
+            "It is illegal",
+            "It costs more",
+            "It targets everyone"
+          ],
+          "answer": "Its effects are slower",
+          "explanation": "The text says it is cheaper but slower.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the recommendation and its main risk.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1"
+    },
+    {
+      "id": "c1-u4-in-06",
+      "lessonId": "c1-u4-l6",
+      "title": "Decision memo",
+      "mode": "Reading",
+      "french": "Après consultation, la simplification progressive reste l'option la plus équitable, mais sa faisabilité dépend d'un accord budgétaire. La ministre peut l'annoncer maintenant ou attendre le prochain budget. Les associations préfèrent une annonce immédiate ; le ministère craint un engagement sans financement.",
+      "english": "After consultation, gradual simplification remains the fairest option, but its feasibility depends on a budget agreement. The minister can announce it now or wait for the next budget. Associations prefer an immediate announcement; the ministry fears a commitment without funding.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "c1-u4-l6-vocab-v01",
+        "c1-u4-l6-vocab-v02",
+        "c1-u4-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "c1-u4-l6-grammar-01",
+        "c1-u4-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "c1-u4-can-06"
+      ],
+      "checks": [
+        {
+          "id": "c1-u4-in-06-check-01",
+          "prompt": "Which option is considered fairest?",
+          "options": [
+            "Gradual simplification",
+            "Immediate announcement",
+            "Waiting for the budget",
+            "No consultation"
+          ],
+          "answer": "Gradual simplification",
+          "explanation": "The text calls it the fairest option.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "c1-u4-in-06-check-02",
+          "prompt": "What is the ministry's fear?",
+          "options": [
+            "A commitment without funding",
+            "Too much consultation",
+            "Losing the evaluation",
+            "A public report"
+          ],
+          "answer": "A commitment without funding",
+          "explanation": "The last sentence states this fear.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Recommend an announcement timing and justify it.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "C1"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "c1-u4-task-01",
+      "lessonId": "c1-u4-l6",
+      "title": "Policy brief on housing support",
+      "scenarioEnglish": "A ministry asks for a short, justified recommendation on reducing non-take-up of housing support.",
+      "inputIds": [
+        "c1-u4-in-05",
+        "c1-u4-in-06"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez une note de 250 à 300 mots : choisissez une option, justifiez-la selon des critères explicites et nommez une condition et une limite.",
+      "modelText": "La note recommande une simplification progressive du dispositif. Ce choix répond au critère d'équité d'accès, car il réduit les démarches et rend le droit plus lisible. Il reste faisable à condition qu'un accord budgétaire soit trouvé et qu'une évaluation indépendante soit prévue après douze mois. La principale limite est que la simplification ne supprime pas les causes sociales du non-recours. Une campagne d'information devrait donc compléter la réforme. Enfin, l'annonce doit inclure un calendrier et un financement identifiables pour préserver la crédibilité de l'engagement.",
+      "rubric": [
+        {
+          "id": "c1-u4-task-01-rub-01",
+          "text": "The brief states a clear recommendation.",
+          "guidance": "Look for one selected option, not a list."
+        },
+        {
+          "id": "c1-u4-task-01-rub-02",
+          "text": "The justification uses explicit criteria.",
+          "guidance": "Check fairness, feasibility and scrutiny."
+        },
+        {
+          "id": "c1-u4-task-01-rub-03",
+          "text": "A condition and a limit are named.",
+          "guidance": "Look for budget, evaluation and social causes."
+        },
+        {
+          "id": "c1-u4-task-01-rub-04",
+          "text": "The register is formal and measured.",
+          "guidance": "Check impersonal phrasing and qualified claims."
+        }
+      ],
+      "canDoIds": [
+        "c1-u4-can-06"
+      ],
+      "reflectionPrompt": "Which criterion was hardest to balance, and why?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "c1-u4-spiral-01",
+      "fromLessonId": "c1-u4-l1",
+      "toLessonId": "c1-u3-l1",
+      "itemIds": [
+        "c1-u3-l1-ex-mc-01"
+      ],
+      "note": "Reuse academic hedging when framing an ethical dilemma."
+    },
+    {
+      "id": "c1-u4-spiral-02",
+      "fromLessonId": "c1-u4-l6",
+      "toLessonId": "b2-u5-l1",
+      "itemIds": [
+        "b2-u5-l1-ex-mc-01"
+      ],
+      "note": "Recycle institutional vocabulary in the final recommendation."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "c1-u4-cumcheck-01",
+    "title": "Ethics and policy cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "c1-u4-l1-ex-mc-01",
+      "c1-u4-l1-ex-mc-02",
+      "c1-u4-l1-ex-fb-01",
+      "c1-u4-l1-ex-wo-01",
+      "c1-u4-l1-ex-tr-01",
+      "c1-u4-l1-ex-dict-01",
+      "c1-u4-l2-ex-mc-01",
+      "c1-u4-l2-ex-mc-02",
+      "c1-u4-l2-ex-fb-01",
+      "c1-u4-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "c1-u4-can-01",
+      "c1-u4-can-02",
+      "c1-u4-can-03",
+      "c1-u4-can-04",
+      "c1-u4-can-05",
+      "c1-u4-can-06"
+    ]
+  }
+}

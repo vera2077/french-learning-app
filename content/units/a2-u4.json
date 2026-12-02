@@ -1,0 +1,3738 @@
+{
+  "id": "a2-u4",
+  "title": "Health, body and appointments",
+  "description": "Describe symptoms, make an appointment, understand medicine instructions and talk about healthy habits.",
+  "canDo": [
+    "Understand a short description of a symptom and its duration.",
+    "Understand simple advice on a health notice or medicine label.",
+    "Describe symptoms and ask for an appointment.",
+    "Give simple advice about medicine or healthy habits.",
+    "Write a short health routine or appointment message.",
+    "Explain a medicine instruction or health notice to someone else."
+  ],
+  "lessons": [
+    {
+      "id": "a2-u4-l1",
+      "unitId": "a2-u4",
+      "title": "The body",
+      "topic": "Body vocabulary",
+      "summary": "Name the main parts of the body and say where it hurts.",
+      "objectives": [
+        "Name ten body parts",
+        "Use avoir mal à correctly",
+        "Ask where someone has pain"
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u4-l1-grammar-01",
+          "title": "Avoir mal à",
+          "explanation": "Use avoir mal à + body part. à contracts to au with masculine singular and aux with plural.",
+          "examples": [
+            "J'ai mal à la tête.",
+            "Il a mal au dos.",
+            "Elle a mal aux dents."
+          ]
+        },
+        {
+          "id": "a2-u4-l1-grammar-02",
+          "title": "Depuis",
+          "explanation": "Use depuis with a duration or starting point: depuis hier, depuis deux jours.",
+          "examples": [
+            "J'ai mal depuis hier.",
+            "Il tousse depuis trois jours.",
+            "Elle est fatiguée depuis lundi."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u4-l1-vocab-v01",
+          "french": "tête",
+          "english": "head",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v01.mp3",
+          "exampleFrench": "J'ai mal à la tête.",
+          "exampleEnglish": "I have a headache."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v02",
+          "french": "dos",
+          "english": "back",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v02.mp3",
+          "exampleFrench": "Mon dos est douloureux.",
+          "exampleEnglish": "My back is sore."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v03",
+          "french": "gorge",
+          "english": "throat",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v03.mp3",
+          "exampleFrench": "J'ai mal à la gorge.",
+          "exampleEnglish": "I have a sore throat."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v04",
+          "french": "ventre",
+          "english": "stomach",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v04.mp3",
+          "exampleFrench": "Le ventre est gonflé.",
+          "exampleEnglish": "The stomach is swollen."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v05",
+          "french": "jambe",
+          "english": "leg",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v05.mp3",
+          "exampleFrench": "Ma jambe est lourde.",
+          "exampleEnglish": "My leg feels heavy."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v06",
+          "french": "bras",
+          "english": "arm",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v06.mp3",
+          "exampleFrench": "Il porte un sac sur le bras.",
+          "exampleEnglish": "He carries a bag on his arm."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v07",
+          "french": "main",
+          "english": "hand",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v07.mp3",
+          "exampleFrench": "Lavez-vous les mains.",
+          "exampleEnglish": "Wash your hands."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v08",
+          "french": "pied",
+          "english": "foot",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v08.mp3",
+          "exampleFrench": "J'ai mal au pied.",
+          "exampleEnglish": "My foot hurts."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v09",
+          "french": "œil",
+          "english": "eye",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v09.mp3",
+          "exampleFrench": "J'ai un œil rouge.",
+          "exampleEnglish": "I have a red eye."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v10",
+          "french": "oreille",
+          "english": "ear",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v10.mp3",
+          "exampleFrench": "L'oreille gauche est sensible.",
+          "exampleEnglish": "The left ear is sensitive."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v11",
+          "french": "nez",
+          "english": "nose",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v11.mp3",
+          "exampleFrench": "Mon nez coule.",
+          "exampleEnglish": "My nose is running."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v12",
+          "french": "bouche",
+          "english": "mouth",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v12.mp3",
+          "exampleFrench": "Ouvrez la bouche.",
+          "exampleEnglish": "Open your mouth."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v13",
+          "french": "dent",
+          "english": "tooth",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v13.mp3",
+          "exampleFrench": "La dent du fond fait mal.",
+          "exampleEnglish": "The back tooth hurts."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v14",
+          "french": "doigt",
+          "english": "finger",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v14.mp3",
+          "exampleFrench": "Le doigt est coupé.",
+          "exampleEnglish": "The finger is cut."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v15",
+          "french": "épaule",
+          "english": "shoulder",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v15.mp3",
+          "exampleFrench": "Mon épaule est raide.",
+          "exampleEnglish": "My shoulder is stiff."
+        },
+        {
+          "id": "a2-u4-l1-vocab-v16",
+          "french": "genou",
+          "english": "knee",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l1-vocab-v16.mp3",
+          "exampleFrench": "Le genou est enflé.",
+          "exampleEnglish": "The knee is swollen."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u4-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Nommer le corps et localiser la douleur.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u4-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Je vais nommer les parties du corps.",
+              "english": "I will name body parts.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u4-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Montrez votre main et votre pied.",
+              "english": "Point to your hand and foot.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u4-l1-block-03",
+              "kind": "Explanation",
+              "title": "Avoir mal à",
+              "french": "J'ai mal à la tête.",
+              "english": "Use avoir mal à + body part. à contracts to au with masculine singular and aux with plural.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l1-block-03.mp3"
+            },
+            {
+              "id": "a2-u4-l1-block-04",
+              "kind": "Explanation",
+              "title": "Depuis",
+              "french": "J'ai mal depuis hier.",
+              "english": "Use depuis with a duration or starting point: depuis hier, depuis deux jours.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l1-block-04.mp3"
+            },
+            {
+              "id": "a2-u4-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "J'ai mal à la tête.",
+              "english": "I have a headache.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u4-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le médecin demande : où avez-vous mal ?",
+              "english": "The doctor asks: where does it hurt?",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l1-block-06.mp3"
+            },
+            {
+              "id": "a2-u4-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Montrez la partie du corps qui fait mal.",
+              "english": "Point to the body part that hurts.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l1-block-07.mp3"
+            },
+            {
+              "id": "a2-u4-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Dites où vous avez mal, en une phrase.",
+              "english": "Say where you have pain in one sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u4-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u4-l1-ex-mc-01",
+                "a2-u4-l1-ex-mc-02",
+                "a2-u4-l1-ex-fb-01",
+                "a2-u4-l1-ex-wo-01",
+                "a2-u4-l1-ex-tr-01",
+                "a2-u4-l1-ex-dict-01",
+                "a2-u4-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u4-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : la tête, le dos et les jambes.",
+              "english": "Today: head, back and legs.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u4-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « tête ».",
+          "french": "J'ai mal à la tête.",
+          "options": [
+            "head",
+            "hand",
+            "foot",
+            "back"
+          ],
+          "answer": "head",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Tête means head.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le médecin demande : où avez-vous mal ?",
+          "options": [
+            "J'ai mal au ventre.",
+            "J'ai mal à la tête.",
+            "J'ai mal aux dents.",
+            "J'ai mal au dos.",
+            "Le médecin demande : où avez-vous mal ?"
+          ],
+          "answer": "Le médecin demande : où avez-vous mal ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear ventre, the stomach.",
+          "audioFile": "media/audio/a2-u4-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u4-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of avoir mal à.",
+          "french": "J'ai mal ___ tête.",
+          "options": [
+            "à la",
+            "au",
+            "aux",
+            "à"
+          ],
+          "answer": "à la",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Tête is feminine, so use à la.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai mal au dos",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "mal",
+            "au",
+            "dos"
+          ],
+          "explanation": "Use avoir mal au + masculine noun.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "J'ai mal à la gorge.",
+          "options": null,
+          "answer": "I have a sore throat.",
+          "acceptableAnswers": [
+            "I have a sore throat",
+            "My throat hurts"
+          ],
+          "tokens": null,
+          "explanation": "Avoir mal à la gorge means to have a sore throat.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai mal à la tête et au dos.",
+          "acceptableAnswers": [
+            "J'ai mal à la tête et au dos"
+          ],
+          "tokens": null,
+          "explanation": "I have a headache and a sore back.",
+          "audioFile": "media/audio/a2-u4-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u4-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences saying where you have pain. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai mal à la tête.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the body vocabulary and the grammar box.",
+          "audioFile": null,
+          "checklist": [
+            "I named three body parts.",
+            "I used avoir mal à correctly.",
+            "I checked au, à la and aux."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u4-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "J'ai mal à la tête.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u4-l1-block-05"
+        },
+        {
+          "id": "a2-u4-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Dites où vous avez mal, en une phrase.",
+          "englishGuidance": "Say where you have pain in one sentence.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u4-l2",
+      "unitId": "a2-u4",
+      "title": "Aches and pains",
+      "topic": "Symptoms",
+      "summary": "Describe common symptoms and say how long they have lasted.",
+      "objectives": [
+        "Describe five symptoms",
+        "Use depuis with a duration",
+        "Understand a short symptom message"
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u4-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u4-l2-grammar-01",
+          "title": "Avoir mal au, à la, aux",
+          "explanation": "Choose au for masculine singular, à la for feminine singular, aux for plural.",
+          "examples": [
+            "J'ai mal au genou.",
+            "J'ai mal à la gorge.",
+            "J'ai mal aux pieds."
+          ]
+        },
+        {
+          "id": "a2-u4-l2-grammar-02",
+          "title": "Questions about pain",
+          "explanation": "Ask où, depuis quand and comment to understand a symptom.",
+          "examples": [
+            "Où avez-vous mal ?",
+            "Depuis quand ?",
+            "Comment vous sentez-vous ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u4-l2-vocab-v01",
+          "french": "avoir mal à la tête",
+          "english": "to have a headache",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v01.mp3",
+          "exampleFrench": "J'ai mal à la tête depuis hier.",
+          "exampleEnglish": "I have had a headache since yesterday."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v02",
+          "french": "avoir mal au dos",
+          "english": "to have a sore back",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v02.mp3",
+          "exampleFrench": "Elle a mal au dos.",
+          "exampleEnglish": "She has a sore back."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v03",
+          "french": "avoir mal à la gorge",
+          "english": "to have a sore throat",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v03.mp3",
+          "exampleFrench": "Il a mal à la gorge.",
+          "exampleEnglish": "He has a sore throat."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v04",
+          "french": "avoir mal au ventre",
+          "english": "to have a stomach ache",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v04.mp3",
+          "exampleFrench": "J'ai mal au ventre.",
+          "exampleEnglish": "I have a stomach ache."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v05",
+          "french": "avoir mal aux dents",
+          "english": "to have toothache",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v05.mp3",
+          "exampleFrench": "Mon frère a mal aux dents.",
+          "exampleEnglish": "My brother has toothache."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v06",
+          "french": "avoir mal aux pieds",
+          "english": "to have sore feet",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v06.mp3",
+          "exampleFrench": "Après la marche, j'ai mal aux pieds.",
+          "exampleEnglish": "After the walk, my feet hurt."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v07",
+          "french": "fièvre",
+          "english": "fever",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v07.mp3",
+          "exampleFrench": "J'ai de la fièvre.",
+          "exampleEnglish": "I have a fever."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v08",
+          "french": "toux",
+          "english": "cough",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v08.mp3",
+          "exampleFrench": "La toux est sèche.",
+          "exampleEnglish": "The cough is dry."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v09",
+          "french": "rhume",
+          "english": "cold",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v09.mp3",
+          "exampleFrench": "J'ai un rhume.",
+          "exampleEnglish": "I have a cold."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v10",
+          "french": "fatigue",
+          "english": "tiredness",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v10.mp3",
+          "exampleFrench": "La fatigue augmente le soir.",
+          "exampleEnglish": "The tiredness increases in the evening."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v11",
+          "french": "douleur",
+          "english": "pain",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v11.mp3",
+          "exampleFrench": "La douleur est forte.",
+          "exampleEnglish": "The pain is severe."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v12",
+          "french": "migraine",
+          "english": "migraine",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v12.mp3",
+          "exampleFrench": "Une migraine me réveille.",
+          "exampleEnglish": "A migraine wakes me up."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v13",
+          "french": "crampe",
+          "english": "cramp",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v13.mp3",
+          "exampleFrench": "J'ai une crampe à la jambe.",
+          "exampleEnglish": "I have a cramp in my leg."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v14",
+          "french": "blessure",
+          "english": "injury",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v14.mp3",
+          "exampleFrench": "La blessure est petite.",
+          "exampleEnglish": "The injury is small."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v15",
+          "french": "symptôme",
+          "english": "symptom",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v15.mp3",
+          "exampleFrench": "Ce symptôme est courant.",
+          "exampleEnglish": "This symptom is common."
+        },
+        {
+          "id": "a2-u4-l2-vocab-v16",
+          "french": "se sentir mal",
+          "english": "to feel unwell",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l2-vocab-v16.mp3",
+          "exampleFrench": "Je me sens mal après le repas.",
+          "exampleEnglish": "I feel unwell after the meal."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u4-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Décrire des symptômes et leur durée.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u4-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Je vais décrire des symptômes simples.",
+              "english": "I will describe simple symptoms.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u4-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Depuis quand avez-vous mal ?",
+              "english": "Since when have you had pain?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u4-l2-block-03",
+              "kind": "Explanation",
+              "title": "Avoir mal au, à la, aux",
+              "french": "J'ai mal au genou.",
+              "english": "Choose au for masculine singular, à la for feminine singular, aux for plural.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l2-block-03.mp3"
+            },
+            {
+              "id": "a2-u4-l2-block-04",
+              "kind": "Explanation",
+              "title": "Questions about pain",
+              "french": "Où avez-vous mal ?",
+              "english": "Ask où, depuis quand and comment to understand a symptom.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l2-block-04.mp3"
+            },
+            {
+              "id": "a2-u4-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "J'ai mal à la tête depuis hier.",
+              "english": "I have had a headache since yesterday.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u4-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "J'ai de la fièvre et une toux sèche.",
+              "english": "I have a fever and a dry cough.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l2-block-06.mp3"
+            },
+            {
+              "id": "a2-u4-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Décrivez deux symptômes.",
+              "english": "Describe two symptoms.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l2-block-07.mp3"
+            },
+            {
+              "id": "a2-u4-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez un message de trois phrases à votre médecin.",
+              "english": "Write a three-sentence message to your doctor.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u4-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u4-l2-ex-mc-01",
+                "a2-u4-l2-ex-mc-02",
+                "a2-u4-l2-ex-fb-01",
+                "a2-u4-l2-ex-wo-01",
+                "a2-u4-l2-ex-tr-01",
+                "a2-u4-l2-ex-dict-01",
+                "a2-u4-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u4-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : la douleur, la fièvre et la fatigue.",
+              "english": "Today: pain, fever and tiredness.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u4-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « fièvre ».",
+          "french": "J'ai mal à la tête depuis hier.",
+          "options": [
+            "fever",
+            "cough",
+            "cold",
+            "pain"
+          ],
+          "answer": "fever",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Fièvre means fever.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "J'ai de la fièvre et une toux sèche.",
+          "options": [
+            "J'ai une toux sèche.",
+            "J'ai un rhume.",
+            "J'ai mal aux dents.",
+            "J'ai une crampe.",
+            "J'ai de la fièvre et une toux sèche."
+          ],
+          "answer": "J'ai de la fièvre et une toux sèche.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear toux sèche, a dry cough.",
+          "audioFile": "media/audio/a2-u4-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u4-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with depuis.",
+          "french": "J'ai mal ___ hier.",
+          "options": [
+            "depuis",
+            "pour",
+            "dans",
+            "avec"
+          ],
+          "answer": "depuis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Depuis marks the starting point.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai mal à la tête depuis hier",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "mal",
+            "à",
+            "la",
+            "tête",
+            "depuis",
+            "hier"
+          ],
+          "explanation": "Start with the symptom, then depuis.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Elle a de la fièvre depuis deux jours.",
+          "options": null,
+          "answer": "She has had a fever for two days.",
+          "acceptableAnswers": [
+            "She has had a fever for two days",
+            "She has a fever for two days"
+          ],
+          "tokens": null,
+          "explanation": "Depuis deux jours means for two days.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai un rhume et une toux sèche.",
+          "acceptableAnswers": [
+            "J'ai un rhume et une toux sèche"
+          ],
+          "tokens": null,
+          "explanation": "I have a cold and a dry cough.",
+          "audioFile": "media/audio/a2-u4-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u4-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short message to a doctor describing two symptoms and their duration. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai mal à la tête depuis hier.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the symptom vocabulary and depuis.",
+          "audioFile": null,
+          "checklist": [
+            "I described two symptoms.",
+            "I used depuis.",
+            "I asked for advice."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u4-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "J'ai mal à la tête depuis hier.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u4-l2-block-05"
+        },
+        {
+          "id": "a2-u4-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez un message de trois phrases à votre médecin.",
+          "englishGuidance": "Write a three-sentence message to your doctor.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u4-l3",
+      "unitId": "a2-u4",
+      "title": "At the doctor",
+      "topic": "Appointments",
+      "summary": "Make an appointment, describe symptoms and understand simple instructions.",
+      "objectives": [
+        "Ask for an appointment",
+        "Describe symptoms clearly",
+        "Understand a prescription instruction"
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u4-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u4-l3-grammar-01",
+          "title": "At the doctor",
+          "explanation": "Use je voudrais + infinitive and j'ai besoin de to make a polite request.",
+          "examples": [
+            "Je voudrais un rendez-vous.",
+            "J'ai besoin d'un examen.",
+            "Je peux venir demain ?"
+          ]
+        },
+        {
+          "id": "a2-u4-l3-grammar-02",
+          "title": "The imperative for advice",
+          "explanation": "Give advice with the imperative: prenez, reposez-vous, ne prenez pas.",
+          "examples": [
+            "Prenez ce comprimé.",
+            "Reposez-vous aujourd'hui.",
+            "Ne prenez pas ce sirop."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u4-l3-vocab-v01",
+          "french": "médecin",
+          "english": "doctor",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v01.mp3",
+          "exampleFrench": "Je vois le médecin demain.",
+          "exampleEnglish": "I am seeing the doctor tomorrow."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v02",
+          "french": "rendez-vous",
+          "english": "appointment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v02.mp3",
+          "exampleFrench": "J'ai un rendez-vous à dix heures.",
+          "exampleEnglish": "I have an appointment at ten."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v03",
+          "french": "cabinet",
+          "english": "doctor's office",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v03.mp3",
+          "exampleFrench": "Le cabinet est au premier étage.",
+          "exampleEnglish": "The office is on the first floor."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v04",
+          "french": "ordonnance",
+          "english": "prescription",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v04.mp3",
+          "exampleFrench": "Le médecin écrit une ordonnance.",
+          "exampleEnglish": "The doctor writes a prescription."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v05",
+          "french": "pharmacie",
+          "english": "pharmacy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v05.mp3",
+          "exampleFrench": "La pharmacie est à côté.",
+          "exampleEnglish": "The pharmacy is next door."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v06",
+          "french": "médicament",
+          "english": "medicine",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v06.mp3",
+          "exampleFrench": "Prenez ce médicament après le repas.",
+          "exampleEnglish": "Take this medicine after the meal."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v07",
+          "french": "comprimé",
+          "english": "tablet",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v07.mp3",
+          "exampleFrench": "Un comprimé le matin.",
+          "exampleEnglish": "One tablet in the morning."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v08",
+          "french": "sirop",
+          "english": "syrup",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v08.mp3",
+          "exampleFrench": "Le sirop calme la toux.",
+          "exampleEnglish": "The syrup soothes the cough."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v09",
+          "french": "repos",
+          "english": "rest",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v09.mp3",
+          "exampleFrench": "Le repos est important.",
+          "exampleEnglish": "Rest is important."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v10",
+          "french": "examen",
+          "english": "examination",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v10.mp3",
+          "exampleFrench": "L'examen est rapide.",
+          "exampleEnglish": "The examination is quick."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v11",
+          "french": "tension",
+          "english": "blood pressure",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v11.mp3",
+          "exampleFrench": "La tension est normale.",
+          "exampleEnglish": "The blood pressure is normal."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v12",
+          "french": "température",
+          "english": "temperature",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v12.mp3",
+          "exampleFrench": "La température est élevée.",
+          "exampleEnglish": "The temperature is high."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v13",
+          "french": "allergie",
+          "english": "allergy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v13.mp3",
+          "exampleFrench": "J'ai une allergie aux arachides.",
+          "exampleEnglish": "I have a peanut allergy."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v14",
+          "french": "traitement",
+          "english": "treatment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v14.mp3",
+          "exampleFrench": "Le traitement dure cinq jours.",
+          "exampleEnglish": "The treatment lasts five days."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v15",
+          "french": "assurance",
+          "english": "insurance",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v15.mp3",
+          "exampleFrench": "L'assurance couvre la visite.",
+          "exampleEnglish": "Insurance covers the visit."
+        },
+        {
+          "id": "a2-u4-l3-vocab-v16",
+          "french": "urgence",
+          "english": "emergency",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l3-vocab-v16.mp3",
+          "exampleFrench": "En cas d'urgence, appelez le 15.",
+          "exampleEnglish": "In an emergency, call 15."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u4-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Prendre rendez-vous et expliquer un symptôme.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u4-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Je vais demander un rendez-vous.",
+              "english": "I will ask for an appointment.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u4-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Bonjour, je voudrais un rendez-vous.",
+              "english": "Hello, I would like an appointment.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u4-l3-block-03",
+              "kind": "Explanation",
+              "title": "At the doctor",
+              "french": "Je voudrais un rendez-vous.",
+              "english": "Use je voudrais + infinitive and j'ai besoin de to make a polite request.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l3-block-03.mp3"
+            },
+            {
+              "id": "a2-u4-l3-block-04",
+              "kind": "Explanation",
+              "title": "The imperative for advice",
+              "french": "Prenez ce comprimé.",
+              "english": "Give advice with the imperative: prenez, reposez-vous, ne prenez pas.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l3-block-04.mp3"
+            },
+            {
+              "id": "a2-u4-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le médecin me demande depuis quand j'ai mal.",
+              "english": "The doctor asks since when I have had pain.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u4-l3-block-06",
+              "kind": "Dialogue",
+              "title": "Au cabinet",
+              "french": "— Bonjour, j'ai rendez-vous à dix heures.\n— Votre nom, s'il vous plaît ?\n— Marie Dupont.\n— Très bien. Le médecin vous attend.",
+              "english": "— Hello, I have an appointment at ten.\n— Your name, please?\n— Marie Dupont.\n— Very good. The doctor is waiting for you.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l3-block-06.mp3"
+            },
+            {
+              "id": "a2-u4-l3-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je voudrais un rendez-vous demain matin.",
+              "english": "I would like an appointment tomorrow morning.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l3-block-07.mp3"
+            },
+            {
+              "id": "a2-u4-l3-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Demandez un rendez-vous au téléphone.",
+              "english": "Ask for an appointment on the phone.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l3-block-08.mp3"
+            },
+            {
+              "id": "a2-u4-l3-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez trois phrases pour expliquer votre problème.",
+              "english": "Write three sentences explaining your problem.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l3-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u4-l3-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u4-l3-ex-mc-01",
+                "a2-u4-l3-ex-mc-02",
+                "a2-u4-l3-ex-fb-01",
+                "a2-u4-l3-ex-wo-01",
+                "a2-u4-l3-ex-tr-01",
+                "a2-u4-l3-ex-dict-01",
+                "a2-u4-l3-ex-dialogue-01",
+                "a2-u4-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u4-l3-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le rendez-vous, l'examen et l'ordonnance.",
+              "english": "Today: appointment, examination and prescription.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u4-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « ordonnance ».",
+          "french": "Le médecin me demande depuis quand j'ai mal.",
+          "options": [
+            "prescription",
+            "appointment",
+            "pharmacy",
+            "fever"
+          ],
+          "answer": "prescription",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Ordonnance means prescription.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je voudrais un rendez-vous demain matin.",
+          "options": [
+            "Je voudrais un rendez-vous demain.",
+            "Le cabinet est fermé.",
+            "J'ai mal aux dents.",
+            "Prenez ce comprimé.",
+            "Je voudrais un rendez-vous demain matin."
+          ],
+          "answer": "Je voudrais un rendez-vous demain matin.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear rendez-vous demain.",
+          "audioFile": "media/audio/a2-u4-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u4-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct article.",
+          "french": "J'ai besoin ___ ordonnance.",
+          "options": [
+            "d'une",
+            "du",
+            "des",
+            "de"
+          ],
+          "answer": "d'une",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Ordonnance is feminine singular.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais un rendez-vous demain",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "un",
+            "rendez-vous",
+            "demain"
+          ],
+          "explanation": "Start with the polite request.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le médecin me donne une ordonnance.",
+          "options": null,
+          "answer": "The doctor gives me a prescription.",
+          "acceptableAnswers": [
+            "The doctor gives me a prescription"
+          ],
+          "tokens": null,
+          "explanation": "Ordonnance means prescription.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai un rendez-vous au cabinet à dix heures.",
+          "acceptableAnswers": [
+            "J'ai un rendez-vous au cabinet à dix heures"
+          ],
+          "tokens": null,
+          "explanation": "I have an appointment at the office at ten.",
+          "audioFile": "media/audio/a2-u4-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u4-l3-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the question at the reception desk.",
+          "french": "___ votre nom, s'il vous plaît ?",
+          "options": [
+            "Quel est",
+            "Où est",
+            "Combien",
+            "Pourquoi"
+          ],
+          "answer": "Quel est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "At a reception desk, the receptionist asks Quel est votre nom ? in this formal context.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a telephone message asking for an appointment and describing one symptom. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le médecin me demande depuis quand j'ai mal.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use je voudrais and the symptom phrases.",
+          "audioFile": null,
+          "checklist": [
+            "I asked for an appointment.",
+            "I described one symptom.",
+            "I gave a time."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u4-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le médecin me demande depuis quand j'ai mal.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u4-l3-block-05"
+        },
+        {
+          "id": "a2-u4-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez trois phrases pour expliquer votre problème.",
+          "englishGuidance": "Write three sentences explaining your problem.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u4-l4",
+      "unitId": "a2-u4",
+      "title": "Pharmacy advice",
+      "topic": "Medicine instructions",
+      "summary": "Ask for medicine and understand dose, timing and warnings.",
+      "objectives": [
+        "Understand a medicine label",
+        "Ask for advice at the pharmacy",
+        "Explain a dose to someone else"
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u4-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u4-l4-grammar-01",
+          "title": "Dose and frequency",
+          "explanation": "Use un comprimé + time expression: le matin, le soir, toutes les six heures.",
+          "examples": [
+            "Un comprimé le matin.",
+            "Deux fois par jour.",
+            "Toutes les six heures."
+          ]
+        },
+        {
+          "id": "a2-u4-l4-grammar-02",
+          "title": "Advice at the pharmacy",
+          "explanation": "Use il faut + infinitive or the imperative to give clear instructions.",
+          "examples": [
+            "Il faut prendre ce sirop.",
+            "Appliquez la crème.",
+            "Évitez le soleil."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u4-l4-vocab-v01",
+          "french": "pharmacien",
+          "english": "pharmacist",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v01.mp3",
+          "exampleFrench": "Le pharmacien donne un conseil.",
+          "exampleEnglish": "The pharmacist gives advice."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v02",
+          "french": "conseil",
+          "english": "advice",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v02.mp3",
+          "exampleFrench": "Merci pour votre conseil.",
+          "exampleEnglish": "Thank you for your advice."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v03",
+          "french": "dose",
+          "english": "dose",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v03.mp3",
+          "exampleFrench": "Respectez la dose indiquée.",
+          "exampleEnglish": "Follow the stated dose."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v04",
+          "french": "matin",
+          "english": "morning",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v04.mp3",
+          "exampleFrench": "Prenez-le le matin.",
+          "exampleEnglish": "Take it in the morning."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v05",
+          "french": "soir",
+          "english": "evening",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v05.mp3",
+          "exampleFrench": "Un comprimé le soir.",
+          "exampleEnglish": "One tablet in the evening."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v06",
+          "french": "avant le repas",
+          "english": "before the meal",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v06.mp3",
+          "exampleFrench": "Prenez ce sirop avant le repas.",
+          "exampleEnglish": "Take this syrup before the meal."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v07",
+          "french": "après le repas",
+          "english": "after the meal",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v07.mp3",
+          "exampleFrench": "Ce comprimé se prend après le repas.",
+          "exampleEnglish": "This tablet is taken after the meal."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v08",
+          "french": "effet secondaire",
+          "english": "side effect",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v08.mp3",
+          "exampleFrench": "Cet effet secondaire est rare.",
+          "exampleEnglish": "This side effect is rare."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v09",
+          "french": "renouvellement",
+          "english": "renewal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v09.mp3",
+          "exampleFrench": "Le renouvellement est possible.",
+          "exampleEnglish": "The renewal is possible."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v10",
+          "french": "crème",
+          "english": "cream",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v10.mp3",
+          "exampleFrench": "Appliquez la crème deux fois par jour.",
+          "exampleEnglish": "Apply the cream twice a day."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v11",
+          "french": "spray",
+          "english": "spray",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v11.mp3",
+          "exampleFrench": "Un spray dans chaque narine.",
+          "exampleEnglish": "One spray in each nostril."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v12",
+          "french": "pansement",
+          "english": "bandage",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v12.mp3",
+          "exampleFrench": "Changez le pansement demain.",
+          "exampleEnglish": "Change the bandage tomorrow."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v13",
+          "french": "vitamine",
+          "english": "vitamin",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v13.mp3",
+          "exampleFrench": "Cette vitamine soutient l'immunité.",
+          "exampleEnglish": "This vitamin supports immunity."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v14",
+          "french": "hydratation",
+          "english": "hydration",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v14.mp3",
+          "exampleFrench": "L'hydratation est essentielle.",
+          "exampleEnglish": "Hydration is essential."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v15",
+          "french": "sommeil",
+          "english": "sleep",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v15.mp3",
+          "exampleFrench": "Le sommeil aide à récupérer.",
+          "exampleEnglish": "Sleep helps recovery."
+        },
+        {
+          "id": "a2-u4-l4-vocab-v16",
+          "french": "consulter",
+          "english": "to consult",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l4-vocab-v16.mp3",
+          "exampleFrench": "Consultez un médecin si la douleur continue.",
+          "exampleEnglish": "Consult a doctor if the pain continues."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u4-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Comprendre et expliquer un traitement simple.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u4-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Je vais demander un conseil au pharmacien.",
+              "english": "I will ask the pharmacist for advice.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u4-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Bonjour, j'ai une ordonnance.",
+              "english": "Hello, I have a prescription.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u4-l4-block-03",
+              "kind": "Explanation",
+              "title": "Dose and frequency",
+              "french": "Un comprimé le matin.",
+              "english": "Use un comprimé + time expression: le matin, le soir, toutes les six heures.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l4-block-03.mp3"
+            },
+            {
+              "id": "a2-u4-l4-block-04",
+              "kind": "Explanation",
+              "title": "Advice at the pharmacy",
+              "french": "Il faut prendre ce sirop.",
+              "english": "Use il faut + infinitive or the imperative to give clear instructions.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l4-block-04.mp3"
+            },
+            {
+              "id": "a2-u4-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Prenez un comprimé le matin et un le soir.",
+              "english": "Take one tablet in the morning and one in the evening.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u4-l4-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le pharmacien explique la dose et les précautions.",
+              "english": "The pharmacist explains the dose and precautions.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l4-block-06.mp3"
+            },
+            {
+              "id": "a2-u4-l4-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Demandez un médicament pour la toux.",
+              "english": "Ask for a cough medicine.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l4-block-07.mp3"
+            },
+            {
+              "id": "a2-u4-l4-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez les instructions pour un ami.",
+              "english": "Write the instructions for a friend.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l4-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u4-l4-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u4-l4-ex-mc-01",
+                "a2-u4-l4-ex-mc-02",
+                "a2-u4-l4-ex-fb-01",
+                "a2-u4-l4-ex-wo-01",
+                "a2-u4-l4-ex-tr-01",
+                "a2-u4-l4-ex-dict-01",
+                "a2-u4-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u4-l4-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : la dose, le moment et les précautions.",
+              "english": "Today: dose, timing and precautions.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u4-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « comprimé ».",
+          "french": "Prenez un comprimé le matin et un le soir.",
+          "options": [
+            "tablet",
+            "syrup",
+            "cream",
+            "spray"
+          ],
+          "answer": "tablet",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Comprimé means tablet.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le pharmacien explique la dose et les précautions.",
+          "options": [
+            "Appliquez la crème deux fois par jour.",
+            "Prenez un comprimé le soir.",
+            "Utilisez un spray.",
+            "Changez le pansement.",
+            "Le pharmacien explique la dose et les précautions."
+          ],
+          "answer": "Le pharmacien explique la dose et les précautions.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear crème and deux fois par jour.",
+          "audioFile": "media/audio/a2-u4-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u4-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct frequency.",
+          "french": "Prenez un comprimé ___ le repas.",
+          "options": [
+            "après",
+            "dans",
+            "sur",
+            "pour"
+          ],
+          "answer": "après",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Après le repas means after the meal.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Prenez ce comprimé après le repas",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Prenez",
+            "ce",
+            "comprimé",
+            "après",
+            "le",
+            "repas"
+          ],
+          "explanation": "Start with the imperative.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Appliquez la crème matin et soir.",
+          "options": null,
+          "answer": "Apply the cream morning and evening.",
+          "acceptableAnswers": [
+            "Apply the cream morning and evening",
+            "Apply the cream in the morning and evening"
+          ],
+          "tokens": null,
+          "explanation": "Matin et soir means morning and evening.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Un comprimé le matin, un le soir.",
+          "acceptableAnswers": [
+            "Un comprimé le matin, un le soir"
+          ],
+          "tokens": null,
+          "explanation": "One tablet in the morning, one in the evening.",
+          "audioFile": "media/audio/a2-u4-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u4-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four instructions for taking a medicine safely. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Prenez un comprimé le matin et un le soir.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the pharmacy vocabulary and the imperative.",
+          "audioFile": null,
+          "checklist": [
+            "I gave a dose.",
+            "I gave a time.",
+            "I added a warning."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u4-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Prenez un comprimé le matin et un le soir.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u4-l4-block-05"
+        },
+        {
+          "id": "a2-u4-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez les instructions pour un ami.",
+          "englishGuidance": "Write the instructions for a friend.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u4-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "an and on",
+          "french": "matin / menton",
+          "englishGuidance": "Matin ends with a nasal an; menton uses on.",
+          "checklist": [
+            "I made an clear.",
+            "I made on round.",
+            "I repeated both accurately."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u4-l4-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Instruction rhythm",
+          "french": "Prenez ce comprimé après le repas.",
+          "englishGuidance": "Stress the first syllable of each group and pause after comprimé.",
+          "checklist": [
+            "I grouped the words.",
+            "I paused after comprimé.",
+            "I kept a calm pace."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u4-l5",
+      "unitId": "a2-u4",
+      "title": "Healthy habits",
+      "topic": "Well-being",
+      "summary": "Talk about sleep, food, exercise and simple healthy routines.",
+      "objectives": [
+        "Name five healthy habits",
+        "Use il faut and devoir",
+        "Read a health-centre notice"
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u4-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u4-l5-grammar-01",
+          "title": "Il faut + infinitive",
+          "explanation": "Il faut expresses necessity without naming a person.",
+          "examples": [
+            "Il faut dormir sept heures.",
+            "Il faut boire de l'eau.",
+            "Il faut faire une pause."
+          ]
+        },
+        {
+          "id": "a2-u4-l5-grammar-02",
+          "title": "Devoir",
+          "explanation": "Use devoir to say what someone must do: je dois, tu dois, il doit.",
+          "examples": [
+            "Je dois marcher davantage.",
+            "Tu dois te reposer.",
+            "Il doit éviter les écrans."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u4-l5-vocab-v01",
+          "french": "sport",
+          "english": "sport",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v01.mp3",
+          "exampleFrench": "Je fais du sport trois fois par semaine.",
+          "exampleEnglish": "I play sport three times a week."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v02",
+          "french": "marche",
+          "english": "walking",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v02.mp3",
+          "exampleFrench": "La marche est une activité simple.",
+          "exampleEnglish": "Walking is a simple activity."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v03",
+          "french": "vélo",
+          "english": "bicycle",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v03.mp3",
+          "exampleFrench": "Je vais au travail à vélo.",
+          "exampleEnglish": "I go to work by bicycle."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v04",
+          "french": "nager",
+          "english": "to swim",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v04.mp3",
+          "exampleFrench": "J'aime nager le samedi.",
+          "exampleEnglish": "I like swimming on Saturdays."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v05",
+          "french": "dormir",
+          "english": "to sleep",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v05.mp3",
+          "exampleFrench": "Il faut dormir sept heures.",
+          "exampleEnglish": "You need to sleep seven hours."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v06",
+          "french": "manger",
+          "english": "to eat",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v06.mp3",
+          "exampleFrench": "Mangez des légumes chaque jour.",
+          "exampleEnglish": "Eat vegetables every day."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v07",
+          "french": "légumes",
+          "english": "vegetables",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v07.mp3",
+          "exampleFrench": "Les légumes sont frais.",
+          "exampleEnglish": "The vegetables are fresh."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v08",
+          "french": "fruits",
+          "english": "fruit",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v08.mp3",
+          "exampleFrench": "Je mange deux fruits par jour.",
+          "exampleEnglish": "I eat two pieces of fruit a day."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v09",
+          "french": "eau",
+          "english": "water",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v09.mp3",
+          "exampleFrench": "Buvez beaucoup d'eau.",
+          "exampleEnglish": "Drink plenty of water."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v10",
+          "french": "stress",
+          "english": "stress",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v10.mp3",
+          "exampleFrench": "Le stress fatigue le corps.",
+          "exampleEnglish": "Stress tires the body."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v11",
+          "french": "écran",
+          "english": "screen",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v11.mp3",
+          "exampleFrench": "Évitez les écrans le soir.",
+          "exampleEnglish": "Avoid screens in the evening."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v12",
+          "french": "pause",
+          "english": "break",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v12.mp3",
+          "exampleFrench": "Faites une pause toutes les heures.",
+          "exampleEnglish": "Take a break every hour."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v13",
+          "french": "routine",
+          "english": "routine",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v13.mp3",
+          "exampleFrench": "Une routine régulière aide.",
+          "exampleEnglish": "A regular routine helps."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v14",
+          "french": "équilibre",
+          "english": "balance",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v14.mp3",
+          "exampleFrench": "Cherchez un équilibre simple.",
+          "exampleEnglish": "Look for a simple balance."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v15",
+          "french": "forme",
+          "english": "fitness",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v15.mp3",
+          "exampleFrench": "Je suis en bonne forme.",
+          "exampleEnglish": "I am in good shape."
+        },
+        {
+          "id": "a2-u4-l5-vocab-v16",
+          "french": "habitude",
+          "english": "habit",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l5-vocab-v16.mp3",
+          "exampleFrench": "Cette habitude est saine.",
+          "exampleEnglish": "This habit is healthy."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u4-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Parler de habitudes saines et donner des conseils.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u4-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Je vais parler de mes habitudes saines.",
+              "english": "I will talk about healthy habits.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u4-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce que vous faites pour rester en forme ?",
+              "english": "What do you do to stay fit?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u4-l5-block-03",
+              "kind": "Explanation",
+              "title": "Il faut + infinitive",
+              "french": "Il faut dormir sept heures.",
+              "english": "Il faut expresses necessity without naming a person.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l5-block-03.mp3"
+            },
+            {
+              "id": "a2-u4-l5-block-04",
+              "kind": "Explanation",
+              "title": "Devoir",
+              "french": "Je dois marcher davantage.",
+              "english": "Use devoir to say what someone must do: je dois, tu dois, il doit.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l5-block-04.mp3"
+            },
+            {
+              "id": "a2-u4-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Il faut dormir sept heures et marcher chaque jour.",
+              "english": "You need to sleep seven hours and walk every day.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u4-l5-block-06",
+              "kind": "Reading",
+              "title": "A balanced week",
+              "french": "Pour rester en forme, je essaie de bouger chaque jour. Le lundi et le mercredi, je vais au travail à vélo. Le vendredi, je nage pendant trente minutes. Je dors environ sept heures et je mange des légumes à chaque repas. Le soir, je pose mon téléphone loin du lit. Le week-end, je marche avec un ami et je cuisine une soupe. Je ne suis pas parfait, mais cette routine me donne de l'énergie.",
+              "english": "To stay fit, I try to move every day. On Monday and Wednesday, I cycle to work. On Friday, I swim for thirty minutes. I sleep about seven hours and eat vegetables at every meal. In the evening, I put my phone away from the bed. At the weekend, I walk with a friend and cook a soup. I am not perfect, but this routine gives me energy.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l5-block-06.mp3"
+            },
+            {
+              "id": "a2-u4-l5-block-07",
+              "kind": "Reading",
+              "title": "Small changes",
+              "french": "Les grands changements sont difficiles. Commencez par une petite habitude : un verre d'eau au réveil, cinq minutes de marche après le déjeuner ou une pause sans écran. Si l'habitude tient une semaine, gardez-la et ajoutez-en une autre. La régularité compte plus que l'intensité.",
+              "english": "Big changes are difficult. Start with one small habit: a glass of water on waking, a five-minute walk after lunch or a screen-free break. If the habit lasts a week, keep it and add another. Consistency matters more than intensity.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l5-block-07.mp3"
+            },
+            {
+              "id": "a2-u4-l5-block-08",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je dois boire plus d'eau et éviter les écrans le soir.",
+              "english": "I must drink more water and avoid screens in the evening.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l5-block-08.mp3"
+            },
+            {
+              "id": "a2-u4-l5-block-09",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Donnez trois conseils simples.",
+              "english": "Give three simple pieces of advice.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l5-block-09.mp3"
+            },
+            {
+              "id": "a2-u4-l5-block-10",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez votre routine santé en cinq phrases.",
+              "english": "Write your health routine in five sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l5-block-10.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u4-l5-block-11",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u4-l5-ex-mc-01",
+                "a2-u4-l5-ex-mc-02",
+                "a2-u4-l5-ex-fb-01",
+                "a2-u4-l5-ex-wo-01",
+                "a2-u4-l5-ex-tr-01",
+                "a2-u4-l5-ex-dict-01",
+                "a2-u4-l5-ex-read-01",
+                "a2-u4-l5-ex-read-02",
+                "a2-u4-l5-ex-read-03",
+                "a2-u4-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u4-l5-block-12",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le sport, le sommeil et l'équilibre.",
+              "english": "Today: sport, sleep and balance.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u4-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « sommeil ».",
+          "french": "Il faut dormir sept heures et marcher chaque jour.",
+          "options": [
+            "sleep",
+            "stress",
+            "screen",
+            "break"
+          ],
+          "answer": "sleep",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Sommeil means sleep.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je dois boire plus d'eau et éviter les écrans le soir.",
+          "options": [
+            "Il faut boire beaucoup d'eau.",
+            "Il faut éviter les légumes.",
+            "Il faut dormir trois heures.",
+            "Il faut rester devant l'écran.",
+            "Je dois boire plus d'eau et éviter les écrans le soir."
+          ],
+          "answer": "Je dois boire plus d'eau et éviter les écrans le soir.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear boire beaucoup d'eau.",
+          "audioFile": "media/audio/a2-u4-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u4-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct verb.",
+          "french": "Il ___ dormir sept heures.",
+          "options": [
+            "faut",
+            "fait",
+            "est",
+            "a"
+          ],
+          "answer": "faut",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il faut + infinitive expresses necessity.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Il faut faire une pause chaque heure",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Il",
+            "faut",
+            "faire",
+            "une",
+            "pause",
+            "chaque",
+            "heure"
+          ],
+          "explanation": "Start with il faut.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je dois marcher davantage.",
+          "options": null,
+          "answer": "I must walk more.",
+          "acceptableAnswers": [
+            "I must walk more",
+            "I have to walk more"
+          ],
+          "tokens": null,
+          "explanation": "Devoir means must.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je dors sept heures et je marche chaque jour.",
+          "acceptableAnswers": [
+            "Je dors sept heures et je marche chaque jour"
+          ],
+          "tokens": null,
+          "explanation": "I sleep seven hours and walk every day.",
+          "audioFile": "media/audio/a2-u4-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u4-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "How does the writer travel to work?",
+          "french": "Le lundi et le mercredi, je vais au travail à vélo.",
+          "options": [
+            "By bicycle",
+            "By car",
+            "On foot",
+            "By train"
+          ],
+          "answer": "By bicycle",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text says à vélo.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What does the writer do on Friday?",
+          "french": "Le vendredi, je nage pendant trente minutes.",
+          "options": [
+            "Swims for thirty minutes",
+            "Runs for an hour",
+            "Cooks a soup",
+            "Cycles to work"
+          ],
+          "answer": "Swims for thirty minutes",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text says je nage pendant trente minutes.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l5-ex-read-03",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What is the main message of the second text?",
+          "french": "La régularité compte plus que l'intensité.",
+          "options": [
+            "Small regular habits matter most",
+            "Intensity is everything",
+            "Change everything at once",
+            "Rest is unnecessary"
+          ],
+          "answer": "Small regular habits matter most",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text recommends small habits and regularity.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write your healthy routine in five sentences. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Il faut dormir sept heures et marcher chaque jour.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the habit vocabulary and the grammar box.",
+          "audioFile": null,
+          "checklist": [
+            "I named five habits.",
+            "I used il faut or devoir.",
+            "I checked the vocabulary."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u4-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Il faut dormir sept heures et marcher chaque jour.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u4-l5-block-05"
+        },
+        {
+          "id": "a2-u4-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez votre routine santé en cinq phrases.",
+          "englishGuidance": "Write your health routine in five sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u4-l6",
+      "unitId": "a2-u4",
+      "title": "Review",
+      "topic": "Consolidation",
+      "summary": "Review symptoms, appointments, pharmacy advice and healthy habits.",
+      "objectives": [
+        "Summarise a health problem",
+        "Give clear advice",
+        "Write a short health plan"
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u4-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u4-l6-grammar-01",
+          "title": "Sequencing advice",
+          "explanation": "Use d'abord, ensuite, puis and enfin to order a routine.",
+          "examples": [
+            "D'abord, je me lève.",
+            "Ensuite, je marche.",
+            "Enfin, je me couche."
+          ]
+        },
+        {
+          "id": "a2-u4-l6-grammar-02",
+          "title": "Cause and result",
+          "explanation": "Use parce que for cause and donc for result.",
+          "examples": [
+            "Je suis fatigué parce que je dors mal.",
+            "Je dors mal, donc je suis fatigué.",
+            "Je marche parce que c'est bon pour la santé."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u4-l6-vocab-v01",
+          "french": "santé",
+          "english": "health",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v01.mp3",
+          "exampleFrench": "La santé demande de l'attention.",
+          "exampleEnglish": "Health requires attention."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v02",
+          "french": "bien-être",
+          "english": "well-being",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v02.mp3",
+          "exampleFrench": "Le bien-être passe par le repos.",
+          "exampleEnglish": "Well-being comes through rest."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v03",
+          "french": "prévention",
+          "english": "prevention",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v03.mp3",
+          "exampleFrench": "La prévention évite des problèmes.",
+          "exampleEnglish": "Prevention avoids problems."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v04",
+          "french": "bilan",
+          "english": "check-up",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v04.mp3",
+          "exampleFrench": "Je fais un bilan chaque année.",
+          "exampleEnglish": "I have a check-up every year."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v05",
+          "french": "vaccin",
+          "english": "vaccine",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v05.mp3",
+          "exampleFrench": "Le vaccin est recommandé.",
+          "exampleEnglish": "The vaccine is recommended."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v06",
+          "french": "progrès",
+          "english": "progress",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v06.mp3",
+          "exampleFrench": "Je vois un progrès réel.",
+          "exampleEnglish": "I see real progress."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v07",
+          "french": "objectif",
+          "english": "goal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v07.mp3",
+          "exampleFrench": "Mon objectif est de marcher plus.",
+          "exampleEnglish": "My goal is to walk more."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v08",
+          "french": "repas",
+          "english": "meal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v08.mp3",
+          "exampleFrench": "Le repas du soir est léger.",
+          "exampleEnglish": "The evening meal is light."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v09",
+          "french": "activité",
+          "english": "activity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v09.mp3",
+          "exampleFrench": "Cette activité me détend.",
+          "exampleEnglish": "This activity relaxes me."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v10",
+          "french": "médecin traitant",
+          "english": "family doctor",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v10.mp3",
+          "exampleFrench": "Mon médecin traitant me connaît.",
+          "exampleEnglish": "My family doctor knows me."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v11",
+          "french": "pharmacie de garde",
+          "english": "on-call pharmacy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v11.mp3",
+          "exampleFrench": "La pharmacie de garde est ouverte.",
+          "exampleEnglish": "The on-call pharmacy is open."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v12",
+          "french": "douleur chronique",
+          "english": "chronic pain",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v12.mp3",
+          "exampleFrench": "La douleur chronique fatigue.",
+          "exampleEnglish": "Chronic pain is tiring."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v13",
+          "french": "sommeil régulier",
+          "english": "regular sleep",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v13.mp3",
+          "exampleFrench": "Un sommeil régulier aide.",
+          "exampleEnglish": "Regular sleep helps."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v14",
+          "french": "alimentation",
+          "english": "diet",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v14.mp3",
+          "exampleFrench": "Une bonne alimentation compte.",
+          "exampleEnglish": "A good diet matters."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v15",
+          "french": "écoute",
+          "english": "listening",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v15.mp3",
+          "exampleFrench": "L'écoute du corps est utile.",
+          "exampleEnglish": "Listening to your body is useful."
+        },
+        {
+          "id": "a2-u4-l6-vocab-v16",
+          "french": "équipe médicale",
+          "english": "medical team",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u4-l6-vocab-v16.mp3",
+          "exampleFrench": "L'équipe médicale est attentive.",
+          "exampleEnglish": "The medical team is attentive."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u4-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Réviser la santé et produire un plan simple.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u4-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Je vais réviser la santé et les habitudes.",
+              "english": "I will review health and habits.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u4-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel est votre objectif santé ?",
+              "english": "What is your health goal?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u4-l6-block-03",
+              "kind": "Explanation",
+              "title": "Sequencing advice",
+              "french": "D'abord, je me lève.",
+              "english": "Use d'abord, ensuite, puis and enfin to order a routine.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l6-block-03.mp3"
+            },
+            {
+              "id": "a2-u4-l6-block-04",
+              "kind": "Explanation",
+              "title": "Cause and result",
+              "french": "Je suis fatigué parce que je dors mal.",
+              "english": "Use parce que for cause and donc for result.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l6-block-04.mp3"
+            },
+            {
+              "id": "a2-u4-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "D'abord je décris le problème, ensuite je demande un conseil.",
+              "english": "First I describe the problem, then I ask for advice.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u4-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je veux dormir mieux et marcher plus.",
+              "english": "I want to sleep better and walk more.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l6-block-06.mp3"
+            },
+            {
+              "id": "a2-u4-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Résumez un problème de santé en trois phrases.",
+              "english": "Summarise a health problem in three sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l6-block-07.mp3"
+            },
+            {
+              "id": "a2-u4-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez un plan santé simple pour la semaine.",
+              "english": "Write a simple health plan for the week.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u4-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u4-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u4-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u4-l6-ex-mc-01",
+                "a2-u4-l6-ex-mc-02",
+                "a2-u4-l6-ex-fb-01",
+                "a2-u4-l6-ex-wo-01",
+                "a2-u4-l6-ex-tr-01",
+                "a2-u4-l6-ex-dict-01",
+                "a2-u4-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u4-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : réviser, expliquer et planifier.",
+              "english": "Today: review, explain and plan.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u4-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « prévention ».",
+          "french": "D'abord je décris le problème, ensuite je demande un conseil.",
+          "options": [
+            "prevention",
+            "treatment",
+            "appointment",
+            "pain"
+          ],
+          "answer": "prevention",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Prévention means prevention.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je veux dormir mieux et marcher plus.",
+          "options": [
+            "Je fais un bilan chaque année.",
+            "Je ne dors jamais.",
+            "Je bois très peu d'eau.",
+            "J'évite tous les légumes.",
+            "Je veux dormir mieux et marcher plus."
+          ],
+          "answer": "Je veux dormir mieux et marcher plus.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear bilan chaque année.",
+          "audioFile": "media/audio/a2-u4-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u4-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct connector.",
+          "french": "___ je me lève, ensuite je marche.",
+          "options": [
+            "D'abord",
+            "Enfin",
+            "Parce que",
+            "Donc"
+          ],
+          "answer": "D'abord",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "D'abord starts a sequence.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order.",
+          "french": null,
+          "options": null,
+          "answer": "Je dois dormir et marcher davantage",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "dois",
+            "dormir",
+            "et",
+            "marcher",
+            "davantage"
+          ],
+          "explanation": "Start with je dois.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La régularité compte plus que l'intensité.",
+          "options": null,
+          "answer": "Consistency matters more than intensity.",
+          "acceptableAnswers": [
+            "Consistency matters more than intensity",
+            "Regularity matters more than intensity"
+          ],
+          "tokens": null,
+          "explanation": "Régularité means consistency or regularity.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u4-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je dors mieux et je marche chaque jour.",
+          "acceptableAnswers": [
+            "Je dors mieux et je marche chaque jour"
+          ],
+          "tokens": null,
+          "explanation": "I sleep better and walk every day.",
+          "audioFile": "media/audio/a2-u4-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u4-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a simple health plan for the week with three actions. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord je décris le problème, ensuite je demande un conseil.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use d'abord, ensuite, enfin and parce que.",
+          "audioFile": null,
+          "checklist": [
+            "I gave three actions.",
+            "I used sequencing words.",
+            "I explained one reason."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u4-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "D'abord je décris le problème, ensuite je demande un conseil.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u4-l6-block-05"
+        },
+        {
+          "id": "a2-u4-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez un plan santé simple pour la semaine.",
+          "englishGuidance": "Write a simple health plan for the week.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "a2-u4-can-01",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Understand a short description of a symptom and its duration.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u4-can-02",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Understand simple advice on a health notice or medicine label.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u4-can-03",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe symptoms and ask for an appointment.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u4-can-04",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Give simple advice about medicine or healthy habits.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u4-can-05",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a short health routine or appointment message.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u4-can-06",
+      "level": "A2",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a medicine instruction or health notice to someone else.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "a2-u4-edge-01",
+      "fromId": "a2-u4-l1",
+      "toId": "a2-u4-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u4-edge-02",
+      "fromId": "a2-u4-l2",
+      "toId": "a2-u4-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u4-edge-03",
+      "fromId": "a2-u4-l3",
+      "toId": "a2-u4-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u4-edge-04",
+      "fromId": "a2-u4-l4",
+      "toId": "a2-u4-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u4-edge-05",
+      "fromId": "a2-u4-l5",
+      "toId": "a2-u4-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u4-edge-06",
+      "fromId": "a2-u4-l6",
+      "toId": "a2-u4-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u4-edge-07",
+      "fromId": "a2-u4-in-01-check-01",
+      "toId": "a2-u4-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u4-edge-08",
+      "fromId": "a2-u4-in-02-check-01",
+      "toId": "a2-u4-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u4-edge-09",
+      "fromId": "a2-u4-in-03-check-01",
+      "toId": "a2-u4-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u4-edge-10",
+      "fromId": "a2-u4-in-04-check-01",
+      "toId": "a2-u4-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u4-edge-11",
+      "fromId": "a2-u4-in-05-check-01",
+      "toId": "a2-u4-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u4-edge-12",
+      "fromId": "a2-u4-in-06-check-01",
+      "toId": "a2-u4-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u4-edge-13",
+      "fromId": "a2-u4-task-01",
+      "toId": "a2-u4-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u4-edge-14",
+      "fromId": "a2-u4-l2-ex-fb-01",
+      "toId": "a2-u4-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "a2-u4-edge-15",
+      "fromId": "a2-u4-l2-ex-writ-01",
+      "toId": "a2-u4-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u4-edge-16",
+      "fromId": "a2-u4-l4-ex-writ-01",
+      "toId": "a2-u4-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u4-edge-17",
+      "fromId": "a2-u4-l5-ex-writ-01",
+      "toId": "a2-u4-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u4-edge-18",
+      "fromId": "a2-u4-l6-ex-writ-01",
+      "toId": "a2-u4-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "a2-u4-in-01",
+      "lessonId": "a2-u4-l1",
+      "title": "Body and pain notice",
+      "mode": "Reading",
+      "french": "Le corps humain : la tête, le dos, les jambes et les bras. En cas de douleur, montrez la zone au médecin.",
+      "english": "A short notice about body parts and pain.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u4-l1-vocab-v01",
+        "a2-u4-l1-vocab-v02",
+        "a2-u4-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u4-l1-grammar-01",
+        "a2-u4-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u4-can-01"
+      ],
+      "checks": [
+        {
+          "id": "a2-u4-in-01-check-01",
+          "prompt": "Which parts are named?",
+          "options": [
+            "Les jambes et les bras",
+            "Les yeux et les oreilles",
+            "Les dents et les pieds"
+          ],
+          "answer": "Les dents et les pieds",
+          "explanation": "Les mains et les genoux",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u4-in-01-check-02",
+          "prompt": "What should you do with pain?",
+          "options": [
+            "Montrer la zone",
+            "Ignorer la douleur",
+            "Prendre un avion"
+          ],
+          "answer": "Prendre un avion",
+          "explanation": "Dormir dehors",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain to a partner where the pain is.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u4-in-02",
+      "lessonId": "a2-u4-l2",
+      "title": "Aches notice",
+      "mode": "Reading",
+      "french": "Vous avez mal à la tête depuis hier ? Reposez-vous, buvez de l'eau et surveillez la fièvre. Si la douleur continue, consultez un médecin.",
+      "english": "A short notice about headache and fever.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u4-l2-vocab-v01",
+        "a2-u4-l2-vocab-v02",
+        "a2-u4-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u4-l2-grammar-01",
+        "a2-u4-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u4-can-02"
+      ],
+      "checks": [
+        {
+          "id": "a2-u4-in-02-check-01",
+          "prompt": "What should you do first?",
+          "options": [
+            "Rest and drink water",
+            "Go to work",
+            "Take a long walk"
+          ],
+          "answer": "Take a long walk",
+          "explanation": "Eat a large meal",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u4-in-02-check-02",
+          "prompt": "When should you consult a doctor?",
+          "options": [
+            "If the pain continues",
+            "Immediately every time",
+            "After one hour"
+          ],
+          "answer": "After one hour",
+          "explanation": "Never",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the advice to a friend in one sentence.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u4-in-03",
+      "lessonId": "a2-u4-l3",
+      "title": "Appointment call",
+      "mode": "Listening",
+      "french": "Bonjour, le cabinet est ouvert de neuf heures à midi. Pour un rendez-vous, laissez un message avec votre nom et votre numéro.",
+      "english": "A voicemail greeting from a doctor's office.",
+      "audioFile": "media/audio/a2-u4-in-03.mp3",
+      "vocabularyIds": [
+        "a2-u4-l3-vocab-v01",
+        "a2-u4-l3-vocab-v02",
+        "a2-u4-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u4-l3-grammar-01",
+        "a2-u4-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u4-can-03"
+      ],
+      "checks": [
+        {
+          "id": "a2-u4-in-03-check-01",
+          "prompt": "When is the office open?",
+          "options": [
+            "From nine to noon",
+            "From noon to six",
+            "All night"
+          ],
+          "answer": "All night",
+          "explanation": "Only on Sunday",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u4-in-03-check-02",
+          "prompt": "What should you leave?",
+          "options": [
+            "Your name and number",
+            "Your address only",
+            "A prescription"
+          ],
+          "answer": "A prescription",
+          "explanation": "A payment",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Tell a partner how to leave an appointment message.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u4-in-04",
+      "lessonId": "a2-u4-l4",
+      "title": "Pharmacy label",
+      "mode": "Reading",
+      "french": "Traitement : un comprimé matin et soir, après le repas. Ne pas dépasser la dose. En cas d'effet secondaire, consultez le pharmacien.",
+      "english": "A simple medicine label.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u4-l4-vocab-v01",
+        "a2-u4-l4-vocab-v02",
+        "a2-u4-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u4-l4-grammar-01",
+        "a2-u4-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u4-can-04"
+      ],
+      "checks": [
+        {
+          "id": "a2-u4-in-04-check-01",
+          "prompt": "When should you take the tablet?",
+          "options": [
+            "Morning and evening",
+            "At noon only",
+            "Before bed only"
+          ],
+          "answer": "Before bed only",
+          "explanation": "Once a week",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u4-in-04-check-02",
+          "prompt": "What should you do after a side effect?",
+          "options": [
+            "Consult the pharmacist",
+            "Take two more tablets",
+            "Stop all water"
+          ],
+          "answer": "Stop all water",
+          "explanation": "Ignore it",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the label to a partner in two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u4-in-05",
+      "lessonId": "a2-u4-l5",
+      "title": "Health centre notice",
+      "mode": "Listening",
+      "french": "Le centre de santé propose une marche le samedi matin. Inscription gratuite. Apportez une bouteille d'eau et portez des chaussures confortables.",
+      "english": "A short health-centre announcement.",
+      "audioFile": "media/audio/a2-u4-in-05.mp3",
+      "vocabularyIds": [
+        "a2-u4-l5-vocab-v01",
+        "a2-u4-l5-vocab-v02",
+        "a2-u4-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u4-l5-grammar-01",
+        "a2-u4-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u4-can-05"
+      ],
+      "checks": [
+        {
+          "id": "a2-u4-in-05-check-01",
+          "prompt": "When is the walk?",
+          "options": [
+            "Saturday morning",
+            "Sunday evening",
+            "Friday noon"
+          ],
+          "answer": "Friday noon",
+          "explanation": "Every night",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u4-in-05-check-02",
+          "prompt": "What should you bring?",
+          "options": [
+            "Water and comfortable shoes",
+            "A prescription",
+            "A laptop"
+          ],
+          "answer": "A laptop",
+          "explanation": "A meal",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Tell a friend about the walk in one sentence.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u4-in-06",
+      "lessonId": "a2-u4-l6",
+      "title": "Review advice",
+      "mode": "Listening",
+      "french": "Pour mieux dormir, évitez les écrans le soir et couchez-vous à une heure régulière. Si la fatigue continue, parlez-en à votre médecin.",
+      "english": "Short review advice about sleep.",
+      "audioFile": "media/audio/a2-u4-in-06.mp3",
+      "vocabularyIds": [
+        "a2-u4-l6-vocab-v01",
+        "a2-u4-l6-vocab-v02",
+        "a2-u4-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u4-l6-grammar-01",
+        "a2-u4-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u4-can-06"
+      ],
+      "checks": [
+        {
+          "id": "a2-u4-in-06-check-01",
+          "prompt": "What should you avoid in the evening?",
+          "options": [
+            "Screens",
+            "Water",
+            "Walking"
+          ],
+          "answer": "Walking",
+          "explanation": "Vegetables",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u4-in-06-check-02",
+          "prompt": "Who should you talk to if fatigue continues?",
+          "options": [
+            "Your doctor",
+            "A pharmacist only",
+            "A friend only"
+          ],
+          "answer": "A friend only",
+          "explanation": "Nobody",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the sleep advice to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "a2-u4-task-01",
+      "lessonId": "a2-u4-l6",
+      "title": "Appointment request and advice",
+      "scenarioEnglish": "You feel unwell and need an appointment. Later, a friend asks what the pharmacist said.",
+      "inputIds": [
+        "a2-u4-in-03",
+        "a2-u4-in-04"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez un court message pour demander un rendez-vous et expliquer deux symptômes. Ajoutez deux conseils pour un ami.",
+      "modelText": "Bonjour, je voudrais un rendez-vous cette semaine. J'ai mal à la gorge et de la fièvre depuis hier. Pour un ami fatigué : il faut dormir sept heures et boire beaucoup d'eau. Merci.",
+      "rubric": [
+        {
+          "id": "a2-u4-task-01-rub-01",
+          "text": "The appointment request is polite and clear.",
+          "guidance": "Look for je voudrais and a time."
+        },
+        {
+          "id": "a2-u4-task-01-rub-02",
+          "text": "Two symptoms and a duration are described.",
+          "guidance": "Check avoir mal à and depuis."
+        },
+        {
+          "id": "a2-u4-task-01-rub-03",
+          "text": "Two pieces of advice are given.",
+          "guidance": "Look for il faut or the imperative."
+        },
+        {
+          "id": "a2-u4-task-01-rub-04",
+          "text": "The message is checked for clarity.",
+          "guidance": "Read it aloud and shorten long sentences."
+        }
+      ],
+      "canDoIds": [
+        "a2-u4-can-06"
+      ],
+      "reflectionPrompt": "Which symptom phrase was hardest to use accurately?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "a2-u4-spiral-01",
+      "fromLessonId": "a2-u4-l4",
+      "toLessonId": "a2-u3-l1",
+      "itemIds": [
+        "a2-u3-l1-ex-mc-01"
+      ],
+      "note": "Recycle shopping vocabulary while buying medicine."
+    },
+    {
+      "id": "a2-u4-spiral-02",
+      "fromLessonId": "a2-u4-l5",
+      "toLessonId": "a1-u5-l1",
+      "itemIds": [
+        "a1-u5-l1-ex-mc-01"
+      ],
+      "note": "Recycle daily routine verbs in a health routine."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "a2-u4-cumcheck-01",
+    "title": "Health and habits cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "a2-u4-l1-ex-mc-01",
+      "a2-u4-l1-ex-mc-02",
+      "a2-u4-l1-ex-fb-01",
+      "a2-u4-l1-ex-wo-01",
+      "a2-u4-l1-ex-tr-01",
+      "a2-u4-l1-ex-dict-01",
+      "a2-u4-l2-ex-mc-01",
+      "a2-u4-l2-ex-mc-02",
+      "a2-u4-l2-ex-fb-01",
+      "a2-u4-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "a2-u4-can-01",
+      "a2-u4-can-02",
+      "a2-u4-can-03",
+      "a2-u4-can-04",
+      "a2-u4-can-05",
+      "a2-u4-can-06"
+    ]
+  }
+}

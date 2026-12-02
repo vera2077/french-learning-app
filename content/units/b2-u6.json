@@ -1,0 +1,3760 @@
+{
+  "id": "b2-u6",
+  "title": "Arts and culture",
+  "description": "Describe, interpret and evaluate cultural works, then write a structured review.",
+  "canDo": [
+    "Understand a review that evaluates a cultural work.",
+    "Describe the composition and effect of a visual work.",
+    "Interpret symbols and support an interpretation.",
+    "Balance praise and criticism in a critical judgement.",
+    "Write a structured review with a thesis and evidence.",
+    "Compare two works and recommend one to a reader."
+  ],
+  "lessons": [
+    {
+      "id": "b2-u6-l1",
+      "unitId": "b2-u6",
+      "title": "The arts",
+      "topic": "Arts and culture",
+      "summary": "Name art forms and say what a work is about.",
+      "objectives": [
+        "Name common art forms.",
+        "Say where a work is shown.",
+        "Give a first reaction."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u6-l1-grammar-01",
+          "title": "Art forms",
+          "explanation": "Use un/une with art forms and say where they are shown.",
+          "examples": [
+            "Une exposition au musée.",
+            "Un roman contemporain."
+          ]
+        },
+        {
+          "id": "b2-u6-l1-grammar-02",
+          "title": "First reactions",
+          "explanation": "Use trouver and paraître to give a first impression.",
+          "examples": [
+            "Je trouve l'œuvre émouvante.",
+            "Le style paraît simple."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u6-l1-vocab-v01",
+          "french": "œuvre",
+          "english": "work of art",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v01.mp3",
+          "exampleFrench": "Cette œuvre date de 1920.",
+          "exampleEnglish": "This work dates from 1920."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v02",
+          "french": "tableau",
+          "english": "painting",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v02.mp3",
+          "exampleFrench": "Le tableau représente une scène de rue.",
+          "exampleEnglish": "The painting shows a street scene."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v03",
+          "french": "sculpture",
+          "english": "sculpture",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v03.mp3",
+          "exampleFrench": "La sculpture est en bronze.",
+          "exampleEnglish": "The sculpture is made of bronze."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v04",
+          "french": "roman",
+          "english": "novel",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v04.mp3",
+          "exampleFrench": "Ce roman raconte une histoire familiale.",
+          "exampleEnglish": "This novel tells a family story."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v05",
+          "french": "poésie",
+          "english": "poetry",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v05.mp3",
+          "exampleFrench": "Elle écrit de la poésie depuis dix ans.",
+          "exampleEnglish": "She has written poetry for ten years."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v06",
+          "french": "théâtre",
+          "english": "theatre",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v06.mp3",
+          "exampleFrench": "Le théâtre municipal ouvre ce soir.",
+          "exampleEnglish": "The municipal theatre opens tonight."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v07",
+          "french": "musée",
+          "english": "museum",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v07.mp3",
+          "exampleFrench": "Le musée expose des artistes contemporains.",
+          "exampleEnglish": "The museum shows contemporary artists."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v08",
+          "french": "exposition",
+          "english": "exhibition",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v08.mp3",
+          "exampleFrench": "L'exposition attire un large public.",
+          "exampleEnglish": "The exhibition attracts a wide audience."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v09",
+          "french": "création",
+          "english": "creation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v09.mp3",
+          "exampleFrench": "La création de l'artiste surprend.",
+          "exampleEnglish": "The artist's creation surprises."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v10",
+          "french": "artiste",
+          "english": "artist",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v10.mp3",
+          "exampleFrench": "L'artiste travaille avec des matériaux recyclés.",
+          "exampleEnglish": "The artist works with recycled materials."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v11",
+          "french": "public",
+          "english": "audience",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v11.mp3",
+          "exampleFrench": "Le public applaudit longtemps.",
+          "exampleEnglish": "The audience applauds for a long time."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v12",
+          "french": "critique",
+          "english": "review",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v12.mp3",
+          "exampleFrench": "La critique est plutôt favorable.",
+          "exampleEnglish": "The review is rather favourable."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v13",
+          "french": "style",
+          "english": "style",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v13.mp3",
+          "exampleFrench": "Son style est reconnaissable.",
+          "exampleEnglish": "His style is recognisable."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v14",
+          "french": "émotion",
+          "english": "emotion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v14.mp3",
+          "exampleFrench": "L'œuvre provoque une forte émotion.",
+          "exampleEnglish": "The work provokes a strong emotion."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v15",
+          "french": "imaginaire",
+          "english": "imagination",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v15.mp3",
+          "exampleFrench": "Le roman laisse place à l'imaginaire.",
+          "exampleEnglish": "The novel leaves room for imagination."
+        },
+        {
+          "id": "b2-u6-l1-vocab-v16",
+          "french": "culture",
+          "english": "culture",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l1-vocab-v16.mp3",
+          "exampleFrench": "La culture occupe une place importante.",
+          "exampleEnglish": "Culture plays an important role."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u6-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet art vocabulary and give a first reaction.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u6-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Parler des arts et des lieux culturels.",
+              "english": "Talk about the arts and cultural venues.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u6-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel est votre musée préféré ?",
+              "english": "What is your favourite museum?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u6-l1-block-03",
+              "kind": "Explanation",
+              "title": "Art forms",
+              "french": "Une exposition au musée.",
+              "english": "Use un/une with art forms and say where they are shown.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l1-block-03.mp3"
+            },
+            {
+              "id": "b2-u6-l1-block-04",
+              "kind": "Explanation",
+              "title": "First reactions",
+              "french": "Je trouve l'œuvre émouvante.",
+              "english": "Use trouver and paraître to give a first impression.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l1-block-04.mp3"
+            },
+            {
+              "id": "b2-u6-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "L'exposition du musée présente des œuvres de jeunes artistes.",
+              "english": "The museum exhibition shows works by young artists.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u6-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le public applaudit longtemps après la représentation.",
+              "english": "The audience applauds for a long time after the performance.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l1-block-06.mp3"
+            },
+            {
+              "id": "b2-u6-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Cette œuvre provoque une forte émotion.",
+              "english": "This work provokes a strong emotion.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l1-block-07.mp3"
+            },
+            {
+              "id": "b2-u6-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez une œuvre que vous aimez.",
+              "english": "Present a work you like.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u6-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u6-l1-ex-mc-01",
+                "b2-u6-l1-ex-mc-02",
+                "b2-u6-l1-ex-fb-01",
+                "b2-u6-l1-ex-wo-01",
+                "b2-u6-l1-ex-tr-01",
+                "b2-u6-l1-ex-dict-01",
+                "b2-u6-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u6-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les formes d'art et les lieux culturels.",
+              "english": "Today: art forms and cultural venues.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u6-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « œuvre ».",
+          "french": "L'exposition du musée présente des œuvres de jeunes artistes.",
+          "options": [
+            "work of art",
+            "museum",
+            "review",
+            "audience"
+          ],
+          "answer": "work of art",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une œuvre is a work of art.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le public applaudit longtemps après la représentation.",
+          "options": [
+            "Le public applaudit longtemps après la représentation.",
+            "Le musée ferme avant la fin de l'exposition.",
+            "L'artiste refuse de rencontrer le public.",
+            "La critique ignore la nouvelle création."
+          ],
+          "answer": "Le public applaudit longtemps après la représentation.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear public, applaudit and représentation.",
+          "audioFile": "media/audio/b2-u6-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u6-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct article.",
+          "french": "Je visite ___ exposition cet après-midi.",
+          "options": [
+            "une",
+            "un",
+            "des",
+            "le"
+          ],
+          "answer": "une",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Exposition is feminine, so use une.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The audience applauds the artist'.",
+          "french": null,
+          "options": null,
+          "answer": "Le public applaudit l'artiste",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "public",
+            "applaudit",
+            "l'artiste"
+          ],
+          "explanation": "Le public is singular and applaudit agrees.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Cette œuvre provoque une forte émotion.",
+          "options": null,
+          "answer": "This work provokes a strong emotion.",
+          "acceptableAnswers": [
+            "This work provokes a strong emotion",
+            "This work causes a strong emotion"
+          ],
+          "tokens": null,
+          "explanation": "Provoquer means to provoke or cause.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le musée présente une exposition de sculptures.",
+          "acceptableAnswers": [
+            "Le musée présente une exposition de sculptures"
+          ],
+          "tokens": null,
+          "explanation": "The museum is showing an exhibition of sculptures.",
+          "audioFile": "media/audio/b2-u6-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u6-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences about an artwork you like. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "L'exposition du musée présente des œuvres de jeunes artistes.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use art vocabulary and a reaction phrase.",
+          "audioFile": null,
+          "checklist": [
+            "I named the art form.",
+            "I said where it is shown.",
+            "I gave my reaction.",
+            "I checked articles."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u6-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "L'exposition du musée présente des œuvres de jeunes artistes.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u6-l1-block-05"
+        },
+        {
+          "id": "b2-u6-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez une œuvre que vous aimez.",
+          "englishGuidance": "Present a work you like.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u6-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "musée / muser",
+          "french": "Le musée / Il aime muser.",
+          "englishGuidance": "Contrast the clear final vowel of musée with the verb muser.",
+          "checklist": [
+            "I said musée clearly.",
+            "I heard the difference.",
+            "I kept the rhythm."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u6-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Notice rhythm",
+          "french": "Le musée ouvre du mardi au dimanche.",
+          "englishGuidance": "Group the days together and stress dimanche.",
+          "checklist": [
+            "I grouped the days.",
+            "I stressed the last word.",
+            "I paused at the comma."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l2",
+      "unitId": "b2-u6",
+      "title": "Describing a work",
+      "topic": "Visual description",
+      "summary": "Describe composition, colour and detail in a painting.",
+      "objectives": [
+        "Use position and colour words.",
+        "Describe foreground and background.",
+        "Link details to an impression."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u6-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u6-l2-grammar-01",
+          "title": "Position",
+          "explanation": "Use au premier plan and à l'arrière-plan to locate elements.",
+          "examples": [
+            "Une silhouette au premier plan.",
+            "Un arbre à l'arrière-plan."
+          ]
+        },
+        {
+          "id": "b2-u6-l2-grammar-02",
+          "title": "Adjective nuance",
+          "explanation": "Place and choose adjectives to create a precise impression.",
+          "examples": [
+            "Un ton sombre et une lumière vive.",
+            "Une composition équilibrée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u6-l2-vocab-v01",
+          "french": "composition",
+          "english": "composition",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v01.mp3",
+          "exampleFrench": "La composition du tableau est équilibrée.",
+          "exampleEnglish": "The composition of the painting is balanced."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v02",
+          "french": "couleur",
+          "english": "colour",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v02.mp3",
+          "exampleFrench": "Les couleurs sont vives.",
+          "exampleEnglish": "The colours are bright."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v03",
+          "french": "lumière",
+          "english": "light",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v03.mp3",
+          "exampleFrench": "La lumière vient de la gauche.",
+          "exampleEnglish": "The light comes from the left."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v04",
+          "french": "contraste",
+          "english": "contrast",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v04.mp3",
+          "exampleFrench": "Le contraste crée une impression de tension.",
+          "exampleEnglish": "The contrast creates a feeling of tension."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v05",
+          "french": "détail",
+          "english": "detail",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v05.mp3",
+          "exampleFrench": "Un détail change le sens de la scène.",
+          "exampleEnglish": "A detail changes the meaning of the scene."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v06",
+          "french": "premier plan",
+          "english": "foreground",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v06.mp3",
+          "exampleFrench": "Une silhouette occupe le premier plan.",
+          "exampleEnglish": "A silhouette fills the foreground."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v07",
+          "french": "arrière-plan",
+          "english": "background",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v07.mp3",
+          "exampleFrench": "L'arrière-plan reste flou.",
+          "exampleEnglish": "The background remains blurred."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v08",
+          "french": "personnage",
+          "english": "character",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v08.mp3",
+          "exampleFrench": "Le personnage principal semble hésiter.",
+          "exampleEnglish": "The main character seems to hesitate."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v09",
+          "french": "décor",
+          "english": "setting",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v09.mp3",
+          "exampleFrench": "Le décor évoque une ville industrielle.",
+          "exampleEnglish": "The setting evokes an industrial city."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v10",
+          "french": "mouvement",
+          "english": "movement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v10.mp3",
+          "exampleFrench": "Le mouvement du pinceau est visible.",
+          "exampleEnglish": "The brush movement is visible."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v11",
+          "french": "texture",
+          "english": "texture",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v11.mp3",
+          "exampleFrench": "La texture donne une impression de relief.",
+          "exampleEnglish": "The texture gives an impression of relief."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v12",
+          "french": "forme",
+          "english": "shape",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v12.mp3",
+          "exampleFrench": "Les formes géométriques dominent.",
+          "exampleEnglish": "Geometric shapes dominate."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v13",
+          "french": "élégant",
+          "english": "elegant",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v13.mp3",
+          "exampleFrench": "Un trait élégant traverse le dessin.",
+          "exampleEnglish": "An elegant line crosses the drawing."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v14",
+          "french": "sombre",
+          "english": "dark",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v14.mp3",
+          "exampleFrench": "Le ton sombre prépare le dénouement.",
+          "exampleEnglish": "The dark tone prepares the ending."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v15",
+          "french": "vivant",
+          "english": "lively",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v15.mp3",
+          "exampleFrench": "Le portrait paraît étonnamment vivant.",
+          "exampleEnglish": "The portrait seems surprisingly lively."
+        },
+        {
+          "id": "b2-u6-l2-vocab-v16",
+          "french": "décrire",
+          "english": "to describe",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l2-vocab-v16.mp3",
+          "exampleFrench": "Décrivez la scène en deux phrases.",
+          "exampleEnglish": "Describe the scene in two sentences."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u6-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build a precise visual description.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u6-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Décrire une œuvre avec précision.",
+              "english": "Describe a work precisely.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u6-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Que voyez-vous d'abord dans un tableau ?",
+              "english": "What do you notice first in a painting?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u6-l2-block-03",
+              "kind": "Explanation",
+              "title": "Position",
+              "french": "Une silhouette au premier plan.",
+              "english": "Use au premier plan and à l'arrière-plan to locate elements.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l2-block-03.mp3"
+            },
+            {
+              "id": "b2-u6-l2-block-04",
+              "kind": "Explanation",
+              "title": "Adjective nuance",
+              "french": "Un ton sombre et une lumière vive.",
+              "english": "Place and choose adjectives to create a precise impression.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l2-block-04.mp3"
+            },
+            {
+              "id": "b2-u6-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Au premier plan, une silhouette sombre contraste avec la lumière du fond.",
+              "english": "In the foreground, a dark silhouette contrasts with the light background.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u6-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Les couleurs vives du premier plan attirent le regard.",
+              "english": "The bright colours in the foreground draw the eye.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l2-block-06.mp3"
+            },
+            {
+              "id": "b2-u6-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La composition équilibrée donne une impression de calme.",
+              "english": "The balanced composition gives an impression of calm.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l2-block-07.mp3"
+            },
+            {
+              "id": "b2-u6-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez un tableau en cinq phrases.",
+              "english": "Describe a painting in five sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u6-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u6-l2-ex-mc-01",
+                "b2-u6-l2-ex-mc-02",
+                "b2-u6-l2-ex-fb-01",
+                "b2-u6-l2-ex-wo-01",
+                "b2-u6-l2-ex-tr-01",
+                "b2-u6-l2-ex-dict-01",
+                "b2-u6-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u6-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : composition, couleurs et détails.",
+              "english": "Today: composition, colour and detail.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u6-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « composition ».",
+          "french": "Au premier plan, une silhouette sombre contraste avec la lumière du fond.",
+          "options": [
+            "composition",
+            "colour",
+            "frame",
+            "signature"
+          ],
+          "answer": "composition",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Composition means how the work is arranged.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Les couleurs vives du premier plan attirent le regard.",
+          "options": [
+            "Les couleurs vives du premier plan attirent le regard.",
+            "Les couleurs sombres dominent l'arrière-plan.",
+            "Le cadre cache une partie du tableau.",
+            "La lumière vient de la droite."
+          ],
+          "answer": "Les couleurs vives du premier plan attirent le regard.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear couleurs vives, premier plan and regard.",
+          "audioFile": "media/audio/b2-u6-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u6-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct preposition.",
+          "french": "Une silhouette se trouve ___ premier plan.",
+          "options": [
+            "au",
+            "à la",
+            "aux",
+            "en"
+          ],
+          "answer": "au",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Premier plan is masculine, so use au.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The light comes from the left'.",
+          "french": null,
+          "options": null,
+          "answer": "La lumière vient de la gauche",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "lumière",
+            "vient",
+            "de",
+            "la",
+            "gauche"
+          ],
+          "explanation": "De la gauche gives the direction.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le contraste crée une impression de tension.",
+          "options": null,
+          "answer": "The contrast creates an impression of tension.",
+          "acceptableAnswers": [
+            "The contrast creates an impression of tension",
+            "The contrast creates a feeling of tension"
+          ],
+          "tokens": null,
+          "explanation": "Une impression can be an impression or a feeling.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Un détail change le sens de la scène.",
+          "acceptableAnswers": [
+            "Un détail change le sens de la scène"
+          ],
+          "tokens": null,
+          "explanation": "A detail changes the meaning of the scene.",
+          "audioFile": "media/audio/b2-u6-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u6-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Describe a painting in five sentences, using foreground, background and colour. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Au premier plan, une silhouette sombre contraste avec la lumière du fond.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use position and colour vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I located elements.",
+            "I used colour words.",
+            "I gave an impression.",
+            "I checked adjective agreement."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u6-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Au premier plan, une silhouette sombre contraste avec la lumière du fond.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u6-l2-block-05"
+        },
+        {
+          "id": "b2-u6-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez un tableau en cinq phrases.",
+          "englishGuidance": "Describe a painting in five sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l3",
+      "unitId": "b2-u6",
+      "title": "Interpretation",
+      "topic": "Meaning and symbol",
+      "summary": "Interpret symbols and discuss what a work suggests.",
+      "objectives": [
+        "Identify symbols.",
+        "Discuss ambiguity.",
+        "Support an interpretation."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u6-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u6-l3-grammar-01",
+          "title": "Superlatives",
+          "explanation": "Use le/la/les plus and le/la/les moins to rank interpretations.",
+          "examples": [
+            "C'est l'élément le plus troublant.",
+            "La lecture la moins convaincante."
+          ]
+        },
+        {
+          "id": "b2-u6-l3-grammar-02",
+          "title": "Subjective verbs",
+          "explanation": "Use suggérer, évoquer and révéler to present an interpretation.",
+          "examples": [
+            "Le décor suggère une menace.",
+            "La scène révèle un conflit."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u6-l3-vocab-v01",
+          "french": "interprétation",
+          "english": "interpretation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v01.mp3",
+          "exampleFrench": "L'interprétation dépend du contexte.",
+          "exampleEnglish": "The interpretation depends on context."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v02",
+          "french": "sens",
+          "english": "meaning",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v02.mp3",
+          "exampleFrench": "Le sens de la scène reste ouvert.",
+          "exampleEnglish": "The meaning of the scene remains open."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v03",
+          "french": "symbole",
+          "english": "symbol",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v03.mp3",
+          "exampleFrench": "La fenêtre devient un symbole d'espoir.",
+          "exampleEnglish": "The window becomes a symbol of hope."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v04",
+          "french": "métaphore",
+          "english": "metaphor",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v04.mp3",
+          "exampleFrench": "La métaphore de la tempête revient.",
+          "exampleEnglish": "The storm metaphor returns."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v05",
+          "french": "allusion",
+          "english": "allusion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v05.mp3",
+          "exampleFrench": "Le texte contient une allusion politique.",
+          "exampleEnglish": "The text contains a political allusion."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v06",
+          "french": "ironie",
+          "english": "irony",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v06.mp3",
+          "exampleFrench": "L'ironie du narrateur est discrète.",
+          "exampleEnglish": "The narrator's irony is discreet."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v07",
+          "french": "ambiguïté",
+          "english": "ambiguity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v07.mp3",
+          "exampleFrench": "L'ambiguïté enrichit le récit.",
+          "exampleEnglish": "The ambiguity enriches the narrative."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v08",
+          "french": "lecture",
+          "english": "reading",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v08.mp3",
+          "exampleFrench": "Une seconde lecture révèle d'autres détails.",
+          "exampleEnglish": "A second reading reveals other details."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v09",
+          "french": "contexte",
+          "english": "context",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v09.mp3",
+          "exampleFrench": "Replacez l'œuvre dans son contexte.",
+          "exampleEnglish": "Place the work in its context."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v10",
+          "french": "intention",
+          "english": "intention",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v10.mp3",
+          "exampleFrench": "L'intention de l'artiste reste discutée.",
+          "exampleEnglish": "The artist's intention remains debated."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v11",
+          "french": "message",
+          "english": "message",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v11.mp3",
+          "exampleFrench": "Le message social est explicite.",
+          "exampleEnglish": "The social message is explicit."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v12",
+          "french": "provocateur",
+          "english": "provocative",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v12.mp3",
+          "exampleFrench": "Le choix du titre est provocateur.",
+          "exampleEnglish": "The choice of title is provocative."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v13",
+          "french": "subtil",
+          "english": "subtle",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v13.mp3",
+          "exampleFrench": "Le glissement est subtil.",
+          "exampleEnglish": "The shift is subtle."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v14",
+          "french": "suggérer",
+          "english": "to suggest",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v14.mp3",
+          "exampleFrench": "Le décor suggère une menace.",
+          "exampleEnglish": "The setting suggests a threat."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v15",
+          "french": "évoquer",
+          "english": "to evoke",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v15.mp3",
+          "exampleFrench": "Ces images évoquent l'enfance.",
+          "exampleEnglish": "These images evoke childhood."
+        },
+        {
+          "id": "b2-u6-l3-vocab-v16",
+          "french": "révéler",
+          "english": "to reveal",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l3-vocab-v16.mp3",
+          "exampleFrench": "La dernière scène révèle le conflit.",
+          "exampleEnglish": "The final scene reveals the conflict."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u6-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Move from description to interpretation.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u6-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Interpréter une œuvre et justifier son point de vue.",
+              "english": "Interpret a work and justify your view.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u6-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Une œuvre doit-elle avoir un seul sens ?",
+              "english": "Should a work have only one meaning?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u6-l3-block-03",
+              "kind": "Explanation",
+              "title": "Superlatives",
+              "french": "C'est l'élément le plus troublant.",
+              "english": "Use le/la/les plus and le/la/les moins to rank interpretations.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l3-block-03.mp3"
+            },
+            {
+              "id": "b2-u6-l3-block-04",
+              "kind": "Explanation",
+              "title": "Subjective verbs",
+              "french": "Le décor suggère une menace.",
+              "english": "Use suggérer, évoquer and révéler to present an interpretation.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l3-block-04.mp3"
+            },
+            {
+              "id": "b2-u6-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La fenêtre ouverte suggère un désir d'évasion.",
+              "english": "The open window suggests a desire to escape.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u6-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le narrateur ironise sur les intentions de son personnage.",
+              "english": "The narrator is ironic about his character's intentions.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l3-block-06.mp3"
+            },
+            {
+              "id": "b2-u6-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Cette ambiguïté rend le récit plus riche.",
+              "english": "This ambiguity makes the narrative richer.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l3-block-07.mp3"
+            },
+            {
+              "id": "b2-u6-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Proposez une interprétation d'un symbole.",
+              "english": "Propose an interpretation of one symbol.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u6-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u6-l3-ex-mc-01",
+                "b2-u6-l3-ex-mc-02",
+                "b2-u6-l3-ex-fb-01",
+                "b2-u6-l3-ex-wo-01",
+                "b2-u6-l3-ex-tr-01",
+                "b2-u6-l3-ex-dict-01",
+                "b2-u6-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u6-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : symboles, ambiguïté et interprétation.",
+              "english": "Today: symbols, ambiguity and interpretation.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u6-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « symbole ».",
+          "french": "La fenêtre ouverte suggère un désir d'évasion.",
+          "options": [
+            "symbol",
+            "scene",
+            "style",
+            "title"
+          ],
+          "answer": "symbol",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un symbole represents an idea.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le narrateur ironise sur les intentions de son personnage.",
+          "options": [
+            "Le narrateur ironise sur les intentions de son personnage.",
+            "Le personnage ignore les intentions du narrateur.",
+            "La critique refuse toute ironie.",
+            "Le récit supprime les symboles."
+          ],
+          "answer": "Le narrateur ironise sur les intentions de son personnage.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear narrateur, ironise and intentions.",
+          "audioFile": "media/audio/b2-u6-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u6-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct superlative.",
+          "french": "C'est l'élément ___ troublant du tableau.",
+          "options": [
+            "le plus",
+            "la plus",
+            "les plus",
+            "moins"
+          ],
+          "answer": "le plus",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Élément is masculine singular, so le plus.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The window becomes a symbol of hope'.",
+          "french": null,
+          "options": null,
+          "answer": "La fenêtre devient un symbole d'espoir",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "fenêtre",
+            "devient",
+            "un",
+            "symbole",
+            "d'espoir"
+          ],
+          "explanation": "Devenir takes a direct complement.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "L'ambiguïté enrichit le récit.",
+          "options": null,
+          "answer": "The ambiguity enriches the narrative.",
+          "acceptableAnswers": [
+            "The ambiguity enriches the narrative",
+            "Ambiguity enriches the story"
+          ],
+          "tokens": null,
+          "explanation": "Enrichir means to enrich.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Une seconde lecture révèle d'autres détails.",
+          "acceptableAnswers": [
+            "Une seconde lecture révèle d'autres détails"
+          ],
+          "tokens": null,
+          "explanation": "A second reading reveals other details.",
+          "audioFile": "media/audio/b2-u6-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u6-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a paragraph interpreting one symbol in a work you know. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La fenêtre ouverte suggère un désir d'évasion.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use interpretation vocabulary and justify with details.",
+          "audioFile": null,
+          "checklist": [
+            "I named the symbol.",
+            "I gave two possible meanings.",
+            "I supported my view.",
+            "I used nuanced language."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u6-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La fenêtre ouverte suggère un désir d'évasion.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u6-l3-block-05"
+        },
+        {
+          "id": "b2-u6-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Proposez une interprétation d'un symbole.",
+          "englishGuidance": "Propose an interpretation of one symbol.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l4",
+      "unitId": "b2-u6",
+      "title": "The critique",
+      "topic": "Evaluating a work",
+      "summary": "Praise, criticise and qualify a judgement.",
+      "objectives": [
+        "Balance praise and criticism.",
+        "Use concession connectors.",
+        "Write a short critical judgement."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u6-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u6-l4-grammar-01",
+          "title": "Concession",
+          "explanation": "Use certes, toutefois and en revanche to balance a judgement.",
+          "examples": [
+            "Certes, le début est lent ; toutefois, le final convainc."
+          ]
+        },
+        {
+          "id": "b2-u6-l4-grammar-02",
+          "title": "Evaluative verbs",
+          "explanation": "Use souligner and reprocher to attribute praise or criticism.",
+          "examples": [
+            "La critique souligne la qualité du portrait.",
+            "On peut reprocher au film sa longueur."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u6-l4-vocab-v01",
+          "french": "critique",
+          "english": "critic",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v01.mp3",
+          "exampleFrench": "La critique souligne la force du portrait.",
+          "exampleEnglish": "The critic highlights the strength of the portrait."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v02",
+          "french": "reproche",
+          "english": "criticism",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v02.mp3",
+          "exampleFrench": "Le principal reproche concerne le rythme.",
+          "exampleEnglish": "The main criticism concerns the pace."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v03",
+          "french": "qualité",
+          "english": "quality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v03.mp3",
+          "exampleFrench": "La qualité de l'écriture est remarquable.",
+          "exampleEnglish": "The quality of the writing is remarkable."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v04",
+          "french": "faiblesse",
+          "english": "weakness",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v04.mp3",
+          "exampleFrench": "La faiblesse du final surprend.",
+          "exampleEnglish": "The weakness of the ending surprises."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v05",
+          "french": "cohérent",
+          "english": "coherent",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v05.mp3",
+          "exampleFrench": "Le propos reste cohérent.",
+          "exampleEnglish": "The argument remains coherent."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v06",
+          "french": "convaincant",
+          "english": "convincing",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v06.mp3",
+          "exampleFrench": "L'ensemble est convaincant.",
+          "exampleEnglish": "The whole is convincing."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v07",
+          "french": "nuancé",
+          "english": "nuanced",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v07.mp3",
+          "exampleFrench": "Le jugement est nuancé.",
+          "exampleEnglish": "The judgment is nuanced."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v08",
+          "french": "excessif",
+          "english": "excessive",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v08.mp3",
+          "exampleFrench": "Le recours au symbole paraît excessif.",
+          "exampleEnglish": "The use of symbolism seems excessive."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v09",
+          "french": "maîtrisé",
+          "english": "controlled",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v09.mp3",
+          "exampleFrench": "La mise en scène est maîtrisée.",
+          "exampleEnglish": "The staging is controlled."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v10",
+          "french": "inégal",
+          "english": "uneven",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v10.mp3",
+          "exampleFrench": "Le recueil est inégal.",
+          "exampleEnglish": "The collection is uneven."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v11",
+          "french": "toutefois",
+          "english": "however",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v11.mp3",
+          "exampleFrench": "Toutefois, le dernier chapitre convainc.",
+          "exampleEnglish": "However, the last chapter convinces."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v12",
+          "french": "en revanche",
+          "english": "on the other hand",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v12.mp3",
+          "exampleFrench": "En revanche, le décor est superbe.",
+          "exampleEnglish": "On the other hand, the setting is superb."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v13",
+          "french": "certes",
+          "english": "admittedly",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v13.mp3",
+          "exampleFrench": "Certes, le début est lent.",
+          "exampleEnglish": "Admittedly, the beginning is slow."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v14",
+          "french": "néanmoins",
+          "english": "nevertheless",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v14.mp3",
+          "exampleFrench": "Néanmoins, l'ensemble séduit.",
+          "exampleEnglish": "Nevertheless, the whole charms."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v15",
+          "french": "souligner",
+          "english": "to highlight",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v15.mp3",
+          "exampleFrench": "La critique souligne la modernité du style.",
+          "exampleEnglish": "The review highlights the modernity of the style."
+        },
+        {
+          "id": "b2-u6-l4-vocab-v16",
+          "french": "reprocher",
+          "english": "to criticise",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l4-vocab-v16.mp3",
+          "exampleFrench": "On peut reprocher au film sa longueur.",
+          "exampleEnglish": "One can criticise the film for its length."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u6-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build a balanced critical judgement.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u6-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Formuler un jugement critique nuancé.",
+              "english": "Form a nuanced critical judgement.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u6-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Peut-on aimer une œuvre imparfaite ?",
+              "english": "Can you like an imperfect work?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u6-l4-block-03",
+              "kind": "Explanation",
+              "title": "Concession",
+              "french": "Certes, le début est lent ; toutefois, le final convainc.",
+              "english": "Use certes, toutefois and en revanche to balance a judgement.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l4-block-03.mp3"
+            },
+            {
+              "id": "b2-u6-l4-block-04",
+              "kind": "Explanation",
+              "title": "Evaluative verbs",
+              "french": "La critique souligne la qualité du portrait.",
+              "english": "Use souligner and reprocher to attribute praise or criticism.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l4-block-04.mp3"
+            },
+            {
+              "id": "b2-u6-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Certes, le rythme est inégal, mais la mise en scène reste maîtrisée.",
+              "english": "Admittedly, the pace is uneven, but the staging remains controlled.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u6-l4-block-06",
+              "kind": "Dialogue",
+              "title": "After the screening",
+              "french": "— Alors, ce film ?\n— Certes, la photographie est superbe, mais le scénario m'a déçu.\n— En revanche, la dernière scène est très forte.\n— C'est vrai ; dans l'ensemble, le film reste convaincant.",
+              "english": "— So, what about the film?\n— Admittedly, the cinematography is superb, but the script disappointed me.\n— On the other hand, the last scene is very strong.\n— True; overall, the film remains convincing.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l4-block-06.mp3"
+            },
+            {
+              "id": "b2-u6-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La critique reproche au roman son final trop rapide.",
+              "english": "The review criticises the novel for its too-rapid ending.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l4-block-07.mp3"
+            },
+            {
+              "id": "b2-u6-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le jugement est nuancé et convaincant.",
+              "english": "The judgement is nuanced and convincing.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l4-block-08.mp3"
+            },
+            {
+              "id": "b2-u6-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Donnez votre avis sur une œuvre en équilibrant qualité et faiblesse.",
+              "english": "Give your view of a work, balancing strength and weakness.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u6-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u6-l4-ex-mc-01",
+                "b2-u6-l4-ex-mc-02",
+                "b2-u6-l4-ex-fb-01",
+                "b2-u6-l4-ex-wo-01",
+                "b2-u6-l4-ex-tr-01",
+                "b2-u6-l4-ex-dict-01",
+                "b2-u6-l4-ex-dialogue-01",
+                "b2-u6-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u6-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : louer, critiquer et nuancer.",
+              "english": "Today: praising, criticising and qualifying.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u6-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « reproche ».",
+          "french": "Certes, le rythme est inégal, mais la mise en scène reste maîtrisée.",
+          "options": [
+            "criticism",
+            "praise",
+            "review",
+            "quality"
+          ],
+          "answer": "criticism",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un reproche is a criticism.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La critique reproche au roman son final trop rapide.",
+          "options": [
+            "La critique reproche au roman son final trop rapide.",
+            "La critique loue le roman pour son final.",
+            "Le roman n'a reçu aucune critique.",
+            "Le final du roman est absent."
+          ],
+          "answer": "La critique reproche au roman son final trop rapide.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear critique, reproche and final trop rapide.",
+          "audioFile": "media/audio/b2-u6-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u6-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct concessive connector.",
+          "french": "___ , le début est lent ; néanmoins, l'ensemble séduit.",
+          "options": [
+            "Certes",
+            "Donc",
+            "Parce que",
+            "Ainsi"
+          ],
+          "answer": "Certes",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Certes introduces an admitted weakness before a contrast.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The staging is controlled'.",
+          "french": null,
+          "options": null,
+          "answer": "La mise en scène est maîtrisée",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "mise",
+            "en",
+            "scène",
+            "est",
+            "maîtrisée"
+          ],
+          "explanation": "Mise en scène is feminine, so maîtrisée agrees.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le jugement est nuancé.",
+          "options": null,
+          "answer": "The judgement is nuanced.",
+          "acceptableAnswers": [
+            "The judgement is nuanced",
+            "The judgment is nuanced"
+          ],
+          "tokens": null,
+          "explanation": "Nuancé means nuanced.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La qualité de l'écriture est remarquable.",
+          "acceptableAnswers": [
+            "La qualité de l'écriture est remarquable"
+          ],
+          "tokens": null,
+          "explanation": "The quality of the writing is remarkable.",
+          "audioFile": "media/audio/b2-u6-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u6-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the phrase that concedes a point before disagreeing.",
+          "french": "___, la photographie est superbe, mais le scénario m'a déçu.",
+          "options": [
+            "Certes",
+            "Donc",
+            "Parce que",
+            "Enfin"
+          ],
+          "answer": "Certes",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In this critical conversation register, certes concedes a strength before the disagreement.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 120-word critique of a film or novel, balancing one strength and one weakness. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Certes, le rythme est inégal, mais la mise en scène reste maîtrisée.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use evaluative verbs and concession.",
+          "audioFile": null,
+          "checklist": [
+            "I named a strength.",
+            "I named a weakness.",
+            "I used a concession connector.",
+            "I gave a final judgement."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u6-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Certes, le rythme est inégal, mais la mise en scène reste maîtrisée.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u6-l4-block-05"
+        },
+        {
+          "id": "b2-u6-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Donnez votre avis sur une œuvre en équilibrant qualité et faiblesse.",
+          "englishGuidance": "Give your view of a work, balancing strength and weakness.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u6-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "certes / certes",
+          "french": "Certes, le début est lent.",
+          "englishGuidance": "Stress the first syllable lightly and keep the final consonant clear.",
+          "checklist": [
+            "I stressed certes.",
+            "I paused after it.",
+            "I contrasted with toutefois."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u6-l4-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Balanced judgement",
+          "french": "Certes, le rythme est inégal, mais la mise en scène reste maîtrisée.",
+          "englishGuidance": "Pause after certes and stress the contrast with mais.",
+          "checklist": [
+            "I paused after certes.",
+            "I stressed mais.",
+            "I kept a steady rhythm."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l5",
+      "unitId": "b2-u6",
+      "title": "The review",
+      "topic": "Writing a review",
+      "summary": "Structure a review with a hook, thesis and evidence.",
+      "objectives": [
+        "Write a clear opening.",
+        "Support a thesis with examples.",
+        "End with a qualified judgement."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u6-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u6-l5-grammar-01",
+          "title": "Review structure",
+          "explanation": "Organise a review with a hook, a thesis, evidence and a conclusion.",
+          "examples": [
+            "Dès l'ouverture, la thèse est claire.",
+            "La conclusion ouvre une question."
+          ]
+        },
+        {
+          "id": "b2-u6-l5-grammar-02",
+          "title": "Precision",
+          "explanation": "Use references and quotations to make the review credible.",
+          "examples": [
+            "Une citation appuie l'analyse.",
+            "Les références sont précises."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u6-l5-vocab-v01",
+          "french": "recension",
+          "english": "review article",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v01.mp3",
+          "exampleFrench": "La recension paraît dimanche.",
+          "exampleEnglish": "The review article appears on Sunday."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v02",
+          "french": "accroche",
+          "english": "opening hook",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v02.mp3",
+          "exampleFrench": "L'accroche présente une question vive.",
+          "exampleEnglish": "The opening hook presents a live question."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v03",
+          "french": "thèse",
+          "english": "thesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v03.mp3",
+          "exampleFrench": "La thèse est annoncée dès le début.",
+          "exampleEnglish": "The thesis is announced from the start."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v04",
+          "french": "argument",
+          "english": "argument",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v04.mp3",
+          "exampleFrench": "Chaque argument s'appuie sur un exemple.",
+          "exampleEnglish": "Each argument relies on an example."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v05",
+          "french": "exemple",
+          "english": "example",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v05.mp3",
+          "exampleFrench": "L'exemple du portrait est convaincant.",
+          "exampleEnglish": "The portrait example is convincing."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v06",
+          "french": "citation",
+          "english": "quotation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v06.mp3",
+          "exampleFrench": "Une citation appuie l'analyse.",
+          "exampleEnglish": "A quotation supports the analysis."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v07",
+          "french": "transition",
+          "english": "transition",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v07.mp3",
+          "exampleFrench": "La transition relie les deux parties.",
+          "exampleEnglish": "The transition links the two parts."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v08",
+          "french": "conclusion",
+          "english": "conclusion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v08.mp3",
+          "exampleFrench": "La conclusion ouvre une question.",
+          "exampleEnglish": "The conclusion opens a question."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v09",
+          "french": "ton",
+          "english": "tone",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v09.mp3",
+          "exampleFrench": "Le ton reste mesuré.",
+          "exampleEnglish": "The tone remains measured."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v10",
+          "french": "lectorat",
+          "english": "readership",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v10.mp3",
+          "exampleFrench": "Le lectorat visé est cultivé.",
+          "exampleEnglish": "The intended readership is cultured."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v11",
+          "french": "publication",
+          "english": "publication",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v11.mp3",
+          "exampleFrench": "La publication est hebdomadaire.",
+          "exampleEnglish": "The publication is weekly."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v12",
+          "french": "signature",
+          "english": "byline",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v12.mp3",
+          "exampleFrench": "La signature apparaît en fin d'article.",
+          "exampleEnglish": "The byline appears at the end of the article."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v13",
+          "french": "angle",
+          "english": "angle",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v13.mp3",
+          "exampleFrench": "L'angle féministe renouvelle le débat.",
+          "exampleEnglish": "The feminist angle renews the debate."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v14",
+          "french": "référence",
+          "english": "reference",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v14.mp3",
+          "exampleFrench": "Les références sont précises.",
+          "exampleEnglish": "The references are precise."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v15",
+          "french": "synthèse",
+          "english": "synthesis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v15.mp3",
+          "exampleFrench": "La synthèse évite la simple description.",
+          "exampleEnglish": "The synthesis avoids simple description."
+        },
+        {
+          "id": "b2-u6-l5-vocab-v16",
+          "french": "appréciation",
+          "english": "assessment",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l5-vocab-v16.mp3",
+          "exampleFrench": "L'appréciation finale reste prudente.",
+          "exampleEnglish": "The final assessment remains cautious."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u6-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Plan and write a review with a clear argument.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u6-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Rédiger une critique structurée.",
+              "english": "Write a structured review.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u6-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce qui rend une critique utile ?",
+              "english": "What makes a review useful?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u6-l5-block-03",
+              "kind": "Explanation",
+              "title": "Review structure",
+              "french": "Dès l'ouverture, la thèse est claire.",
+              "english": "Organise a review with a hook, a thesis, evidence and a conclusion.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l5-block-03.mp3"
+            },
+            {
+              "id": "b2-u6-l5-block-04",
+              "kind": "Explanation",
+              "title": "Precision",
+              "french": "Une citation appuie l'analyse.",
+              "english": "Use references and quotations to make the review credible.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l5-block-04.mp3"
+            },
+            {
+              "id": "b2-u6-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Dès l'accroche, la critique annonce un angle original.",
+              "english": "From the opening hook, the review announces an original angle.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u6-l5-block-06",
+              "kind": "Reading",
+              "title": "Culture supplement: a review",
+              "french": "Dès les premières salles, l'exposition surprend par son parti pris : elle refuse la chronologie et organise les œuvres autour de quatre émotions. Ce choix déroute, mais il donne à l'ensemble une cohérence inattendue. La section consacrée à la mémoire collective est la plus forte ; les portraits y dialoguent avec des documents d'archives, et le visiteur comprend que la mémoire n'est jamais neutre. On peut toutefois regretter la place excessive accordée aux cartels, qui interrompent le parcours. La scénographie reste néanmoins maîtrisée, et la dernière salle, plus silencieuse, laisse au public le temps de conclure. Une exposition exigeante, parfois didactique, mais dont l'angle tient jusqu'au bout.\n\nLa critique souligne aussi la qualité des œuvres prêtées : plusieurs pièces n'avaient pas été montrées ensemble depuis vingt ans. En revanche, le catalogue déçoit par ses reproductions trop petites. Ce défaut ne suffit pas à affaiblir la thèse de l'exposition, mais il rappelle qu'un projet ambitieux doit soigner ses outils. Le public visé n'est pas seulement le spécialiste : les notices, malgré leur longueur, restent accessibles. En sortant, on retient surtout une question : que faisons-nous de ce que nous héritons ?",
+              "english": "A two-part review of an exhibition.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l5-block-06.mp3"
+            },
+            {
+              "id": "b2-u6-l5-block-07",
+              "kind": "Reading",
+              "title": "Culture supplement: the review's angle",
+              "french": "L'angle de la recension est clair : l'exposition transforme la mémoire en expérience sensible. La journaliste ne se contente pas de décrire les salles ; elle montre comment le parcours construit une thèse. Son argument principal s'appuie sur la dernière salle, où le silence prolonge les portraits. Certes, l'article consacre trop de place au catalogue, mais cette réserve n'annule pas son appréciation positive. La conclusion reste prudente : l'exposition ne résout pas la question de la mémoire, elle la rend visible.",
+              "english": "A second review excerpt focused on the review's angle.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l5-block-07.mp3"
+            },
+            {
+              "id": "b2-u6-l5-block-08",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La recension paraît dans le supplément culturel du dimanche.",
+              "english": "The review article appears in the Sunday culture supplement.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l5-block-08.mp3"
+            },
+            {
+              "id": "b2-u6-l5-block-09",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La synthèse évite la simple description de l'intrigue.",
+              "english": "The synthesis avoids a simple plot description.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l5-block-09.mp3"
+            },
+            {
+              "id": "b2-u6-l5-block-10",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Rédigez le plan d'une critique culturelle.",
+              "english": "Draft the plan of a cultural review.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l5-block-10.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u6-l5-block-11",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u6-l5-ex-mc-01",
+                "b2-u6-l5-ex-mc-02",
+                "b2-u6-l5-ex-fb-01",
+                "b2-u6-l5-ex-wo-01",
+                "b2-u6-l5-ex-tr-01",
+                "b2-u6-l5-ex-dict-01",
+                "b2-u6-l5-ex-read-01",
+                "b2-u6-l5-ex-read-02",
+                "b2-u6-l5-ex-read-03",
+                "b2-u6-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u6-l5-block-12",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : accroche, thèse, preuves et conclusion.",
+              "english": "Today: hook, thesis, evidence and conclusion.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u6-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « accroche ».",
+          "french": "Dès l'accroche, la critique annonce un angle original.",
+          "options": [
+            "opening hook",
+            "conclusion",
+            "byline",
+            "quotation"
+          ],
+          "answer": "opening hook",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une accroche catches the reader at the start.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La recension paraît dans le supplément culturel du dimanche.",
+          "options": [
+            "La recension paraît dans le supplément culturel du dimanche.",
+            "La recension est publiée le lundi dans le journal local.",
+            "La critique refuse les références précises.",
+            "Le supplément culturel ferme dimanche."
+          ],
+          "answer": "La recension paraît dans le supplément culturel du dimanche.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear recension, supplément culturel and dimanche.",
+          "audioFile": "media/audio/b2-u6-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u6-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct review term.",
+          "french": "La ___ ouvre une question à la fin de l'article.",
+          "options": [
+            "conclusion",
+            "accroche",
+            "signature",
+            "citation"
+          ],
+          "answer": "conclusion",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The conclusion closes and can open a question.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The references are precise'.",
+          "french": null,
+          "options": null,
+          "answer": "Les références sont précises",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Les",
+            "références",
+            "sont",
+            "précises"
+          ],
+          "explanation": "Références is feminine plural, so précises agrees.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La synthèse évite la simple description.",
+          "options": null,
+          "answer": "The synthesis avoids simple description.",
+          "acceptableAnswers": [
+            "The synthesis avoids simple description",
+            "The summary avoids mere description"
+          ],
+          "tokens": null,
+          "explanation": "Synthèse means synthesis or summary.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Une citation appuie l'analyse.",
+          "acceptableAnswers": [
+            "Une citation appuie l'analyse"
+          ],
+          "tokens": null,
+          "explanation": "A quotation supports the analysis.",
+          "audioFile": "media/audio/b2-u6-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u6-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What is the exhibition's main organising principle?",
+          "french": "Dès les premières salles, l'exposition surprend par son parti pris : elle refuse la chronologie et organise les œuvres autour de quatre émotions. Ce choix déroute, mais il donne à l'ensemble une cohérence inattendue. La section consacrée à la mémoire collective est la plus forte ; les portraits y dialoguent avec des documents d'archives, et le visiteur comprend que la mémoire n'est jamais neutre. On peut toutefois regretter la place excessive accordée aux cartels, qui interrompent le parcours. La scénographie reste néanmoins maîtrisée, et la dernière salle, plus silencieuse, laisse au public le temps de conclure. Une exposition exigeante, parfois didactique, mais dont l'angle tient jusqu'au bout.\n\nLa critique souligne aussi la qualité des œuvres prêtées : plusieurs pièces n'avaient pas été montrées ensemble depuis vingt ans. En revanche, le catalogue déçoit par ses reproductions trop petites. Ce défaut ne suffit pas à affaiblir la thèse de l'exposition, mais il rappelle qu'un projet ambitieux doit soigner ses outils. Le public visé n'est pas seulement le spécialiste : les notices, malgré leur longueur, restent accessibles. En sortant, on retient surtout une question : que faisons-nous de ce que nous héritons ?",
+          "options": [
+            "Four emotions",
+            "Chronology",
+            "Four artists",
+            "A single colour"
+          ],
+          "answer": "Four emotions",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The review says the works are organised around four emotions.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What does the review criticise?",
+          "french": "Dès les premières salles, l'exposition surprend par son parti pris : elle refuse la chronologie et organise les œuvres autour de quatre émotions. Ce choix déroute, mais il donne à l'ensemble une cohérence inattendue. La section consacrée à la mémoire collective est la plus forte ; les portraits y dialoguent avec des documents d'archives, et le visiteur comprend que la mémoire n'est jamais neutre. On peut toutefois regretter la place excessive accordée aux cartels, qui interrompent le parcours. La scénographie reste néanmoins maîtrisée, et la dernière salle, plus silencieuse, laisse au public le temps de conclure. Une exposition exigeante, parfois didactique, mais dont l'angle tient jusqu'au bout.\n\nLa critique souligne aussi la qualité des œuvres prêtées : plusieurs pièces n'avaient pas été montrées ensemble depuis vingt ans. En revanche, le catalogue déçoit par ses reproductions trop petites. Ce défaut ne suffit pas à affaiblir la thèse de l'exposition, mais il rappelle qu'un projet ambitieux doit soigner ses outils. Le public visé n'est pas seulement le spécialiste : les notices, malgré leur longueur, restent accessibles. En sortant, on retient surtout une question : que faisons-nous de ce que nous héritons ?",
+          "options": [
+            "The excessive space given to labels",
+            "The lack of works",
+            "The silence of the last room",
+            "The quality of the portraits"
+          ],
+          "answer": "The excessive space given to labels",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The review regrets la place excessive accordée aux cartels.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l5-ex-read-03",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What question does the visitor leave with?",
+          "french": "Dès les premières salles, l'exposition surprend par son parti pris : elle refuse la chronologie et organise les œuvres autour de quatre émotions. Ce choix déroute, mais il donne à l'ensemble une cohérence inattendue. La section consacrée à la mémoire collective est la plus forte ; les portraits y dialoguent avec des documents d'archives, et le visiteur comprend que la mémoire n'est jamais neutre. On peut toutefois regretter la place excessive accordée aux cartels, qui interrompent le parcours. La scénographie reste néanmoins maîtrisée, et la dernière salle, plus silencieuse, laisse au public le temps de conclure. Une exposition exigeante, parfois didactique, mais dont l'angle tient jusqu'au bout.\n\nLa critique souligne aussi la qualité des œuvres prêtées : plusieurs pièces n'avaient pas été montrées ensemble depuis vingt ans. En revanche, le catalogue déçoit par ses reproductions trop petites. Ce défaut ne suffit pas à affaiblir la thèse de l'exposition, mais il rappelle qu'un projet ambitieux doit soigner ses outils. Le public visé n'est pas seulement le spécialiste : les notices, malgré leur longueur, restent accessibles. En sortant, on retient surtout une question : que faisons-nous de ce que nous héritons ?",
+          "options": [
+            "What do we do with what we inherit?",
+            "Who paid for the exhibition?",
+            "Why is the catalogue small?",
+            "Where is the next exhibition?"
+          ],
+          "answer": "What do we do with what we inherit?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The final line asks que faisons-nous de ce que nous héritons.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 250-word review of an exhibition, film or book with a hook, thesis and two examples. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Dès l'accroche, la critique annonce un angle original.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Follow review structure and support your thesis.",
+          "audioFile": null,
+          "checklist": [
+            "I opened with a hook.",
+            "I stated a thesis.",
+            "I used two examples.",
+            "I ended with a qualified judgement."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u6-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Dès l'accroche, la critique annonce un angle original.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u6-l5-block-05"
+        },
+        {
+          "id": "b2-u6-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Rédigez le plan d'une critique culturelle.",
+          "englishGuidance": "Draft the plan of a cultural review.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l6",
+      "unitId": "b2-u6",
+      "title": "Review",
+      "topic": "Consolidation",
+      "summary": "Consolidate description, interpretation and critical judgement.",
+      "objectives": [
+        "Review key art vocabulary.",
+        "Combine description and interpretation.",
+        "Write a final critical paragraph."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u6-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u6-l6-grammar-01",
+          "title": "Comparison review",
+          "explanation": "Use comparatives and superlatives to compare works and interpretations.",
+          "examples": [
+            "Cette salle est plus intime que la précédente.",
+            "C'est l'œuvre la plus audacieuse."
+          ]
+        },
+        {
+          "id": "b2-u6-l6-grammar-02",
+          "title": "Cohesion",
+          "explanation": "Link description, interpretation and judgement with connectors.",
+          "examples": [
+            "D'abord, ensuite, toutefois, finalement."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u6-l6-vocab-v01",
+          "french": "bilan",
+          "english": "assessment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v01.mp3",
+          "exampleFrench": "Le bilan de l'exposition est positif.",
+          "exampleEnglish": "The assessment of the exhibition is positive."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v02",
+          "french": "parcours",
+          "english": "journey",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v02.mp3",
+          "exampleFrench": "Le parcours du visiteur est bien pensé.",
+          "exampleEnglish": "The visitor's journey is well designed."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v03",
+          "french": "sélection",
+          "english": "selection",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v03.mp3",
+          "exampleFrench": "La sélection privilégie les jeunes artistes.",
+          "exampleEnglish": "The selection favours young artists."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v04",
+          "french": "cohérence",
+          "english": "coherence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v04.mp3",
+          "exampleFrench": "La cohérence de l'ensemble frappe.",
+          "exampleEnglish": "The coherence of the whole strikes you."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v05",
+          "french": "contraste",
+          "english": "contrast",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v05.mp3",
+          "exampleFrench": "Le contraste entre les salles est voulu.",
+          "exampleEnglish": "The contrast between the rooms is intentional."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v06",
+          "french": "résonance",
+          "english": "resonance",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v06.mp3",
+          "exampleFrench": "La résonance actuelle est évidente.",
+          "exampleEnglish": "The contemporary resonance is obvious."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v07",
+          "french": "héritage",
+          "english": "heritage",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v07.mp3",
+          "exampleFrench": "L'héritage classique est assumé.",
+          "exampleEnglish": "The classical heritage is embraced."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v08",
+          "french": "rupture",
+          "english": "break",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v08.mp3",
+          "exampleFrench": "La rupture avec la tradition est nette.",
+          "exampleEnglish": "The break with tradition is clear."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v09",
+          "french": "réception",
+          "english": "reception",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v09.mp3",
+          "exampleFrench": "La réception du public est chaleureuse.",
+          "exampleEnglish": "The public reception is warm."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v10",
+          "french": "débat",
+          "english": "debate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v10.mp3",
+          "exampleFrench": "Le débat critique reste ouvert.",
+          "exampleEnglish": "The critical debate remains open."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v11",
+          "french": "regard",
+          "english": "gaze",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v11.mp3",
+          "exampleFrench": "Le regard du personnage nous interroge.",
+          "exampleEnglish": "The character's gaze questions us."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v12",
+          "french": "mémoire",
+          "english": "memory",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v12.mp3",
+          "exampleFrench": "La mémoire collective traverse l'œuvre.",
+          "exampleEnglish": "Collective memory runs through the work."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v13",
+          "french": "engagement",
+          "english": "commitment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v13.mp3",
+          "exampleFrench": "L'engagement de l'artiste est visible.",
+          "exampleEnglish": "The artist's commitment is visible."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v14",
+          "french": "originalité",
+          "english": "originality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v14.mp3",
+          "exampleFrench": "L'originalité du dispositif séduit.",
+          "exampleEnglish": "The originality of the installation charms."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v15",
+          "french": "recul",
+          "english": "perspective",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v15.mp3",
+          "exampleFrench": "Avec du recul, le film gagne en force.",
+          "exampleEnglish": "With perspective, the film gains strength."
+        },
+        {
+          "id": "b2-u6-l6-vocab-v16",
+          "french": "transmettre",
+          "english": "to pass on",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u6-l6-vocab-v16.mp3",
+          "exampleFrench": "L'œuvre cherche à transmettre une mémoire.",
+          "exampleEnglish": "The work seeks to pass on a memory."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u6-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate the unit's critical language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u6-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Réviser le lexique et les stratégies de critique.",
+              "english": "Review vocabulary and critical strategies.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u6-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle œuvre vous a le plus marqué ?",
+              "english": "Which work has marked you most?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u6-l6-block-03",
+              "kind": "Explanation",
+              "title": "Comparison review",
+              "french": "Cette salle est plus intime que la précédente.",
+              "english": "Use comparatives and superlatives to compare works and interpretations.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l6-block-03.mp3"
+            },
+            {
+              "id": "b2-u6-l6-block-04",
+              "kind": "Explanation",
+              "title": "Cohesion",
+              "french": "D'abord, ensuite, toutefois, finalement.",
+              "english": "Link description, interpretation and judgement with connectors.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l6-block-04.mp3"
+            },
+            {
+              "id": "b2-u6-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "L'exposition est plus cohérente que je ne l'imaginais.",
+              "english": "The exhibition is more coherent than I imagined.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u6-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Avec du recul, le film gagne en force.",
+              "english": "With perspective, the film gains strength.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l6-block-06.mp3"
+            },
+            {
+              "id": "b2-u6-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "L'originalité du dispositif séduit malgré quelques longueurs.",
+              "english": "The originality of the installation charms despite some longueurs.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l6-block-07.mp3"
+            },
+            {
+              "id": "b2-u6-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Résumez votre parcours de visiteur en un paragraphe.",
+              "english": "Summarise your visit in one paragraph.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u6-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u6-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u6-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u6-l6-ex-mc-01",
+                "b2-u6-l6-ex-mc-02",
+                "b2-u6-l6-ex-fb-01",
+                "b2-u6-l6-ex-wo-01",
+                "b2-u6-l6-ex-tr-01",
+                "b2-u6-l6-ex-dict-01",
+                "b2-u6-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u6-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : révision et synthèse critique.",
+              "english": "Today: review and critical synthesis.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u6-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « bilan ».",
+          "french": "L'exposition est plus cohérente que je ne l'imaginais.",
+          "options": [
+            "assessment",
+            "memory",
+            "break",
+            "gaze"
+          ],
+          "answer": "assessment",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un bilan is an assessment or review.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Avec du recul, le film gagne en force.",
+          "options": [
+            "Avec du recul, le film gagne en force.",
+            "Avec du recul, le film perd tout intérêt.",
+            "Le film refuse tout recul critique.",
+            "La critique ne prend aucun recul."
+          ],
+          "answer": "Avec du recul, le film gagne en force.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear recul, film and gagne en force.",
+          "audioFile": "media/audio/b2-u6-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u6-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct comparative.",
+          "french": "Cette salle est ___ intime que la précédente.",
+          "options": [
+            "plus",
+            "le plus",
+            "aussi que",
+            "moins de"
+          ],
+          "answer": "plus",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Plus... que forms the comparative.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The originality of the installation charms'.",
+          "french": null,
+          "options": null,
+          "answer": "L'originalité du dispositif séduit",
+          "acceptableAnswers": null,
+          "tokens": [
+            "L'originalité",
+            "du",
+            "dispositif",
+            "séduit"
+          ],
+          "explanation": "Séduire means to charm.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La mémoire collective traverse l'œuvre.",
+          "options": null,
+          "answer": "Collective memory runs through the work.",
+          "acceptableAnswers": [
+            "Collective memory runs through the work",
+            "Collective memory runs through the artwork"
+          ],
+          "tokens": null,
+          "explanation": "Traverser means to run through.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u6-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "L'engagement de l'artiste est visible.",
+          "acceptableAnswers": [
+            "L'engagement de l'artiste est visible"
+          ],
+          "tokens": null,
+          "explanation": "The artist's commitment is visible.",
+          "audioFile": "media/audio/b2-u6-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u6-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a final 150-word paragraph comparing two works and giving a qualified judgement. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "L'exposition est plus cohérente que je ne l'imaginais.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Combine comparison, interpretation and judgement.",
+          "audioFile": null,
+          "checklist": [
+            "I compared two works.",
+            "I used a superlative.",
+            "I balanced praise and criticism.",
+            "I checked connectors."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u6-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "L'exposition est plus cohérente que je ne l'imaginais.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u6-l6-block-05"
+        },
+        {
+          "id": "b2-u6-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Résumez votre parcours de visiteur en un paragraphe.",
+          "englishGuidance": "Summarise your visit in one paragraph.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "b2-u6-can-01",
+      "level": "B2",
+      "mode": "Reception",
+      "skills": [
+        "Recognition",
+        "Meaning"
+      ],
+      "text": "Understand a review that evaluates a cultural work.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u6-can-02",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe the composition and effect of a visual work.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u6-can-03",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Interpret symbols and support an interpretation.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u6-can-04",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Balance praise and criticism in a critical judgement.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u6-can-05",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a structured review with a thesis and evidence.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u6-can-06",
+      "level": "B2",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Compare two works and recommend one to a reader.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "b2-u6-edge-01",
+      "fromId": "b2-u6-l1",
+      "toId": "b2-u6-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u6-edge-02",
+      "fromId": "b2-u6-l2",
+      "toId": "b2-u6-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u6-edge-03",
+      "fromId": "b2-u6-l3",
+      "toId": "b2-u6-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u6-edge-04",
+      "fromId": "b2-u6-l4",
+      "toId": "b2-u6-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u6-edge-05",
+      "fromId": "b2-u6-l5",
+      "toId": "b2-u6-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u6-edge-06",
+      "fromId": "b2-u6-l6",
+      "toId": "b2-u6-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u6-edge-07",
+      "fromId": "b2-u6-in-01-check-01",
+      "toId": "b2-u6-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u6-edge-08",
+      "fromId": "b2-u6-in-02-check-01",
+      "toId": "b2-u6-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u6-edge-09",
+      "fromId": "b2-u6-in-03-check-01",
+      "toId": "b2-u6-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u6-edge-10",
+      "fromId": "b2-u6-in-04-check-01",
+      "toId": "b2-u6-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u6-edge-11",
+      "fromId": "b2-u6-in-05-check-01",
+      "toId": "b2-u6-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u6-edge-12",
+      "fromId": "b2-u6-in-06-check-01",
+      "toId": "b2-u6-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u6-edge-13",
+      "fromId": "b2-u6-task-01",
+      "toId": "b2-u6-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u6-edge-14",
+      "fromId": "b2-u6-l2-ex-fb-01",
+      "toId": "b2-u6-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "b2-u6-edge-15",
+      "fromId": "b2-u6-l2-ex-writ-01",
+      "toId": "b2-u6-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u6-edge-16",
+      "fromId": "b2-u6-l4-ex-writ-01",
+      "toId": "b2-u6-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u6-edge-17",
+      "fromId": "b2-u6-l5-ex-writ-01",
+      "toId": "b2-u6-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u6-edge-18",
+      "fromId": "b2-u6-l6-ex-writ-01",
+      "toId": "b2-u6-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "b2-u6-in-01",
+      "lessonId": "b2-u6-l1",
+      "title": "Museum notice",
+      "mode": "Reading",
+      "french": "Le musée ouvre du mardi au dimanche, de dix heures à dix-huit heures. L'exposition de sculptures est gratuite pour les moins de vingt-cinq ans.",
+      "english": "A short museum notice with opening days and a free entry condition.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u6-l1-vocab-v01",
+        "b2-u6-l1-vocab-v02",
+        "b2-u6-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u6-l1-grammar-01",
+        "b2-u6-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u6-can-01"
+      ],
+      "checks": [
+        {
+          "id": "b2-u6-in-01-check-01",
+          "prompt": "When is the museum closed?",
+          "options": [
+            "Monday",
+            "Sunday",
+            "Tuesday",
+            "Saturday"
+          ],
+          "answer": "Monday",
+          "explanation": "The notice says du mardi au dimanche.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u6-in-01-check-02",
+          "prompt": "Who enters free?",
+          "options": [
+            "Under 25",
+            "Everyone",
+            "Students only",
+            "Members"
+          ],
+          "answer": "Under 25",
+          "explanation": "The notice says moins de vingt-cinq ans.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key idea to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 independent"
+    },
+    {
+      "id": "b2-u6-in-02",
+      "lessonId": "b2-u6-l2",
+      "title": "Gallery label",
+      "mode": "Reading",
+      "french": "Ce portrait de 1889 montre une femme assise près d'une fenêtre. La lumière vient de la gauche et éclaire son visage. Le fond sombre met en valeur sa robe claire.",
+      "english": "A gallery label describing a portrait.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u6-l2-vocab-v01",
+        "b2-u6-l2-vocab-v02",
+        "b2-u6-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u6-l2-grammar-01",
+        "b2-u6-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u6-can-02"
+      ],
+      "checks": [
+        {
+          "id": "b2-u6-in-02-check-01",
+          "prompt": "Where does the light come from?",
+          "options": [
+            "The left",
+            "The right",
+            "Above",
+            "Behind"
+          ],
+          "answer": "The left",
+          "explanation": "The label says la lumière vient de la gauche.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u6-in-02-check-02",
+          "prompt": "What does the dark background do?",
+          "options": [
+            "Highlights the light dress",
+            "Hides the window",
+            "Covers the face",
+            "Changes the frame"
+          ],
+          "answer": "Highlights the light dress",
+          "explanation": "The label says the dark background met en valeur the light dress.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key idea to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 independent"
+    },
+    {
+      "id": "b2-u6-in-03",
+      "lessonId": "b2-u6-l3",
+      "title": "Exhibition text",
+      "mode": "Reading",
+      "french": "L'artiste laisse volontairement plusieurs lectures de son installation. La porte fermée peut évoquer l'exil, mais aussi la protection. Le titre ne tranche pas : il invite le visiteur à construire son propre sens.",
+      "english": "An exhibition text about multiple interpretations.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u6-l3-vocab-v01",
+        "b2-u6-l3-vocab-v02",
+        "b2-u6-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u6-l3-grammar-01",
+        "b2-u6-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u6-can-03"
+      ],
+      "checks": [
+        {
+          "id": "b2-u6-in-03-check-01",
+          "prompt": "What does the closed door suggest?",
+          "options": [
+            "Exile or protection",
+            "Only exile",
+            "Only protection",
+            "Nothing at all"
+          ],
+          "answer": "Exile or protection",
+          "explanation": "The text gives two possible readings.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u6-in-03-check-02",
+          "prompt": "What does the title do?",
+          "options": [
+            "Leaves meaning open",
+            "Explains everything",
+            "Criticises the artist",
+            "Names the visitor"
+          ],
+          "answer": "Leaves meaning open",
+          "explanation": "The title ne tranche pas and invites the visitor to interpret.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key idea to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 independent"
+    },
+    {
+      "id": "b2-u6-in-04",
+      "lessonId": "b2-u6-l4",
+      "title": "Review excerpt",
+      "mode": "Reading",
+      "french": "Ce roman séduit par son écriture précise et son personnage central. On peut toutefois reprocher à l'auteur un dernier chapitre trop rapide. Malgré cette réserve, l'ensemble reste convaincant.",
+      "english": "A short review excerpt with praise and one criticism.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u6-l4-vocab-v01",
+        "b2-u6-l4-vocab-v02",
+        "b2-u6-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u6-l4-grammar-01",
+        "b2-u6-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u6-can-04"
+      ],
+      "checks": [
+        {
+          "id": "b2-u6-in-04-check-01",
+          "prompt": "What is the main criticism?",
+          "options": [
+            "The last chapter is too fast",
+            "The writing is imprecise",
+            "The character is absent",
+            "The book is too long"
+          ],
+          "answer": "The last chapter is too fast",
+          "explanation": "The excerpt says un dernier chapitre trop rapide.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u6-in-04-check-02",
+          "prompt": "What is the final judgement?",
+          "options": [
+            "The whole is convincing",
+            "The book fails",
+            "The style is weak",
+            "The character is confusing"
+          ],
+          "answer": "The whole is convincing",
+          "explanation": "The excerpt says l'ensemble reste convaincant.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key idea to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 independent"
+    },
+    {
+      "id": "b2-u6-in-05",
+      "lessonId": "b2-u6-l5",
+      "title": "Review submission guidelines",
+      "mode": "Reading",
+      "french": "Les critiques doivent comporter une accroche, une thèse claire et deux exemples précis. Les citations doivent être référencées. Les textes de plus de trois cents mots ne seront pas publiés.",
+      "english": "Short guidelines for submitting a review.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u6-l5-vocab-v01",
+        "b2-u6-l5-vocab-v02",
+        "b2-u6-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u6-l5-grammar-01",
+        "b2-u6-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u6-can-05"
+      ],
+      "checks": [
+        {
+          "id": "b2-u6-in-05-check-01",
+          "prompt": "What must every review include?",
+          "options": [
+            "A hook, a thesis and two examples",
+            "Three quotations",
+            "A biography",
+            "A catalogue"
+          ],
+          "answer": "A hook, a thesis and two examples",
+          "explanation": "The guidelines list these three elements.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u6-in-05-check-02",
+          "prompt": "What happens to texts over 300 words?",
+          "options": [
+            "They are not published",
+            "They are shortened",
+            "They are illustrated",
+            "They are translated"
+          ],
+          "answer": "They are not published",
+          "explanation": "The guidelines say they will not be published.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key idea to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 independent"
+    },
+    {
+      "id": "b2-u6-in-06",
+      "lessonId": "b2-u6-l6",
+      "title": "Visitor survey",
+      "mode": "Reading",
+      "french": "Selon notre enquête, 68 % des visiteurs jugent l'exposition plus claire que la précédente. Ils apprécient surtout la dernière salle, mais regrettent le manque de places assises.",
+      "english": "A short visitor survey with figures.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u6-l6-vocab-v01",
+        "b2-u6-l6-vocab-v02",
+        "b2-u6-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u6-l6-grammar-01",
+        "b2-u6-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u6-can-06"
+      ],
+      "checks": [
+        {
+          "id": "b2-u6-in-06-check-01",
+          "prompt": "What percentage found it clearer?",
+          "options": [
+            "68%",
+            "86%",
+            "60%",
+            "18%"
+          ],
+          "answer": "68%",
+          "explanation": "The survey says 68 %.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u6-in-06-check-02",
+          "prompt": "What do visitors regret?",
+          "options": [
+            "The lack of seating",
+            "The length of the labels",
+            "The price",
+            "The opening hours"
+          ],
+          "answer": "The lack of seating",
+          "explanation": "They regret le manque de places assises.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key idea to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 independent"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "b2-u6-task-01",
+      "lessonId": "b2-u6-l6",
+      "title": "Critical review",
+      "scenarioEnglish": "You are reviewing an exhibition for a culture magazine.",
+      "inputIds": [
+        "b2-u6-in-05"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez une critique de 250 à 300 mots : accroche, thèse, deux exemples et jugement nuancé.",
+      "modelText": "Dès l'entrée, l'exposition impose un parcours inattendu. Sa thèse — la mémoire n'est jamais neutre — se déploie dans quatre salles. La section des portraits est la plus convaincante, car les archives y dialoguent avec les œuvres. On peut toutefois reprocher aux cartels leur longueur. Néanmoins, la dernière salle donne au visiteur le temps de conclure. Une exposition exigeante, dont l'angle tient jusqu'au bout.",
+      "rubric": [
+        {
+          "id": "b2-u6-task-01-rub-01",
+          "text": "The review opens with a hook and states a thesis.",
+          "guidance": "Check the first two sentences."
+        },
+        {
+          "id": "b2-u6-task-01-rub-02",
+          "text": "Two precise examples support the thesis.",
+          "guidance": "Look for named rooms or works."
+        },
+        {
+          "id": "b2-u6-task-01-rub-03",
+          "text": "The judgement balances strength and weakness.",
+          "guidance": "Look for concession and contrast."
+        },
+        {
+          "id": "b2-u6-task-01-rub-04",
+          "text": "The conclusion is qualified, not absolute.",
+          "guidance": "Check the final sentence."
+        }
+      ],
+      "canDoIds": [
+        "b2-u6-can-06"
+      ],
+      "reflectionPrompt": "Which part of your review was hardest to support with evidence?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "b2-u6-spiral-01",
+      "fromLessonId": "b2-u6-l1",
+      "toLessonId": "b1-u5-l5",
+      "itemIds": [
+        "b1-u5-l5-ex-read-01"
+      ],
+      "note": "Reuse review vocabulary while discussing a cultural work."
+    },
+    {
+      "id": "b2-u6-spiral-02",
+      "fromLessonId": "b2-u6-l6",
+      "toLessonId": "b1-u3-l3",
+      "itemIds": [
+        "b1-u3-l3-ex-mc-01"
+      ],
+      "note": "Reuse comparison language from education options."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "b2-u6-cumcheck-01",
+    "title": "Arts and culture cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "b2-u6-l1-ex-mc-01",
+      "b2-u6-l1-ex-mc-02",
+      "b2-u6-l1-ex-fb-01",
+      "b2-u6-l1-ex-wo-01",
+      "b2-u6-l1-ex-tr-01",
+      "b2-u6-l1-ex-dict-01",
+      "b2-u6-l2-ex-mc-01",
+      "b2-u6-l2-ex-mc-02",
+      "b2-u6-l2-ex-fb-01",
+      "b2-u6-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "b2-u6-can-01",
+      "b2-u6-can-02",
+      "b2-u6-can-03",
+      "b2-u6-can-04",
+      "b2-u6-can-05",
+      "b2-u6-can-06"
+    ]
+  }
+}

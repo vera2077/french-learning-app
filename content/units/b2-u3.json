@@ -1,0 +1,3724 @@
+{
+  "id": "b2-u3",
+  "title": "Economy and work",
+  "description": "Analyse economic trends, negotiate working conditions and write an analytical report.",
+  "canDo": [
+    "Understand a spoken report on economic trends and identify the main direction.",
+    "Identify causes and consequences in a written economic report.",
+    "Transform active decisions into precise passive reports.",
+    "Present a demand, concession and condition in a negotiation.",
+    "Summarise two negotiation positions without taking sides.",
+    "Write a structured analytical report with a finding and a recommendation."
+  ],
+  "lessons": [
+    {
+      "id": "b2-u3-l1",
+      "unitId": "b2-u3",
+      "title": "Economic trends",
+      "topic": "Reading the economy",
+      "summary": "Describe the main indicators and their direction.",
+      "objectives": [
+        "Name key economic indicators.",
+        "Describe rises, falls and stability.",
+        "Use passive forms to report decisions."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u3-l1-grammar-01",
+          "title": "Reporting trends",
+          "explanation": "Use monter, baisser, rester stable and percentages.",
+          "examples": [
+            "La croissance monte de 0,3 %.",
+            "Le chômage reste stable."
+          ]
+        },
+        {
+          "id": "b2-u3-l1-grammar-02",
+          "title": "Passive introduction",
+          "explanation": "The passive reports an action without naming the agent: être + past participle.",
+          "examples": [
+            "La mesure a été adoptée.",
+            "Les postes seront supprimés."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u3-l1-vocab-v01",
+          "french": "croissance",
+          "english": "growth",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v01.mp3",
+          "exampleFrench": "La croissance reste faible cette année.",
+          "exampleEnglish": "Growth remains weak this year."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v02",
+          "french": "inflation",
+          "english": "inflation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v02.mp3",
+          "exampleFrench": "L'inflation atteint quatre pour cent.",
+          "exampleEnglish": "Inflation reaches four percent."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v03",
+          "french": "chômage",
+          "english": "unemployment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v03.mp3",
+          "exampleFrench": "Le chômage baisse dans les services.",
+          "exampleEnglish": "Unemployment is falling in services."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v04",
+          "french": "emploi",
+          "english": "employment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v04.mp3",
+          "exampleFrench": "L'emploi industriel recule.",
+          "exampleEnglish": "Industrial employment is declining."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v05",
+          "french": "salaire",
+          "english": "salary",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v05.mp3",
+          "exampleFrench": "Le salaire médian augmente peu.",
+          "exampleEnglish": "The median salary rises little."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v06",
+          "french": "pouvoir d'achat",
+          "english": "purchasing power",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v06.mp3",
+          "exampleFrench": "Le pouvoir d'achat stagne.",
+          "exampleEnglish": "Purchasing power is stagnating."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v07",
+          "french": "produit intérieur brut",
+          "english": "gross domestic product",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v07.mp3",
+          "exampleFrench": "Le produit intérieur brut progresse de 0,3 %.",
+          "exampleEnglish": "Gross domestic product grows by 0.3%."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v08",
+          "french": "récession",
+          "english": "recession",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v08.mp3",
+          "exampleFrench": "La récession menace plusieurs secteurs.",
+          "exampleEnglish": "Recession threatens several sectors."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v09",
+          "french": "marché",
+          "english": "market",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v09.mp3",
+          "exampleFrench": "Le marché du travail se transforme.",
+          "exampleEnglish": "The labour market is changing."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v10",
+          "french": "investissement",
+          "english": "investment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v10.mp3",
+          "exampleFrench": "L'investissement diminue depuis deux trimestres.",
+          "exampleEnglish": "Investment has fallen for two quarters."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v11",
+          "french": "productivité",
+          "english": "productivity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v11.mp3",
+          "exampleFrench": "La productivité dépend aussi de la formation.",
+          "exampleEnglish": "Productivity also depends on training."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v12",
+          "french": "dette",
+          "english": "debt",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v12.mp3",
+          "exampleFrench": "La dette publique inquiète les économistes.",
+          "exampleEnglish": "Public debt worries economists."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v13",
+          "french": "déficit",
+          "english": "deficit",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v13.mp3",
+          "exampleFrench": "Le déficit commercial se creuse.",
+          "exampleEnglish": "The trade deficit is widening."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v14",
+          "french": "exportation",
+          "english": "export",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v14.mp3",
+          "exampleFrench": "Les exportations soutiennent l'activité.",
+          "exampleEnglish": "Exports support activity."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v15",
+          "french": "importation",
+          "english": "import",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v15.mp3",
+          "exampleFrench": "Les importations de services augmentent.",
+          "exampleEnglish": "Service imports are rising."
+        },
+        {
+          "id": "b2-u3-l1-vocab-v16",
+          "french": "conjoncture",
+          "english": "economic situation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l1-vocab-v16.mp3",
+          "exampleFrench": "La conjoncture reste incertaine.",
+          "exampleEnglish": "The economic situation remains uncertain."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u3-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Lire un indicateur et décrire sa tendance.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u3-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Observer les indicateurs économiques.",
+              "english": "Observe the economic indicators.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u3-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quels indicateurs suivent les économistes ?",
+              "english": "Which indicators do economists follow ?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u3-l1-block-03",
+              "kind": "Explanation",
+              "title": "Reporting trends",
+              "french": "La croissance monte de 0,3 %.",
+              "english": "Use monter, baisser, rester stable and percentages.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l1-block-03.mp3"
+            },
+            {
+              "id": "b2-u3-l1-block-04",
+              "kind": "Explanation",
+              "title": "Passive introduction",
+              "french": "La mesure a été adoptée.",
+              "english": "The passive reports an action without naming the agent: être + past participle.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l1-block-04.mp3"
+            },
+            {
+              "id": "b2-u3-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La croissance ralentit, mais l'emploi résiste.",
+              "english": "Growth is slowing, but employment is holding up.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u3-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le chômage baisse dans les services.",
+              "english": "Unemployment is falling in services.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l1-block-06.mp3"
+            },
+            {
+              "id": "b2-u3-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le journaliste compare deux indicateurs.",
+              "english": "The journalist compares two indicators.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l1-block-07.mp3"
+            },
+            {
+              "id": "b2-u3-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Résumez la tendance en une phrase.",
+              "english": "Summarise the trend in one sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u3-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u3-l1-ex-mc-01",
+                "b2-u3-l1-ex-mc-02",
+                "b2-u3-l1-ex-fb-01",
+                "b2-u3-l1-ex-wo-01",
+                "b2-u3-l1-ex-tr-01",
+                "b2-u3-l1-ex-dict-01",
+                "b2-u3-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u3-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : croissance, inflation et emploi.",
+              "english": "Today: growth, inflation and employment.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u3-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « croissance ».",
+          "french": "La croissance ralentit, mais l'emploi résiste.",
+          "options": [
+            "growth",
+            "decline",
+            "debt",
+            "trade"
+          ],
+          "answer": "growth",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "La croissance is economic growth.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le chômage baisse dans les services.",
+          "options": [
+            "Le chômage baisse dans les services.",
+            "L'inflation atteint quatre pour cent.",
+            "La dette publique diminue.",
+            "Les exportations reculent."
+          ],
+          "answer": "Le chômage baisse dans les services.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear chômage and baisse.",
+          "audioFile": "media/audio/b2-u3-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u3-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the passive sentence.",
+          "french": "La mesure ___ adoptée.",
+          "options": [
+            "a été",
+            "est été",
+            "a être",
+            "était été"
+          ],
+          "answer": "a été",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Passive passé composé: a été + participle.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to report a fall.",
+          "french": null,
+          "options": null,
+          "answer": "Le chômage a baissé de deux points",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "chômage",
+            "a",
+            "baissé",
+            "de",
+            "deux",
+            "points"
+          ],
+          "explanation": "Passé composé with baisser.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this sentence into English.",
+          "french": "L'inflation ralentit mais les prix restent élevés.",
+          "options": null,
+          "answer": "Inflation is slowing but prices remain high.",
+          "acceptableAnswers": [
+            "Inflation is slowing but prices remain high"
+          ],
+          "tokens": null,
+          "explanation": "Ralentir means to slow.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le pouvoir d'achat stagne depuis un an.",
+          "acceptableAnswers": [
+            "Le pouvoir d'achat stagne depuis un an"
+          ],
+          "tokens": null,
+          "explanation": "Purchasing power has stagnated for a year.",
+          "audioFile": "media/audio/b2-u3-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u3-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences describing two economic indicators and their trend. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La croissance ralentit, mais l'emploi résiste.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use croissance, chômage, monter, baisser.",
+          "audioFile": null,
+          "checklist": [
+            "I named two indicators.",
+            "I used a trend verb.",
+            "I included a figure.",
+            "I checked the passive form."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u3-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La croissance ralentit, mais l'emploi résiste.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u3-l1-block-05"
+        },
+        {
+          "id": "b2-u3-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Résumez la tendance en une phrase.",
+          "englishGuidance": "Summarise the trend in one sentence.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u3-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "croissance / croissants",
+          "french": "la croissance / les croissants",
+          "englishGuidance": "Say the two phrases, keeping the final consonant clear.",
+          "checklist": [
+            "Did I distinguish the sounds?",
+            "Did I keep the rhythm?",
+            "Did I say both phrases clearly?"
+          ],
+          "guidance": "Listen for the difference between the singular and plural endings.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u3-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Trend sentence rhythm",
+          "french": "La croissance ralentit, mais l'emploi résiste.",
+          "englishGuidance": "Stress croissance and emploi, then pause at mais.",
+          "checklist": [
+            "Did I stress the key nouns?",
+            "Did I pause at mais?",
+            "Did I keep a steady rhythm?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l2",
+      "unitId": "b2-u3",
+      "title": "The passive",
+      "topic": "Reporting actions",
+      "summary": "Transform active decisions into passive reports.",
+      "objectives": [
+        "Form the passive with être and a past participle.",
+        "Name or omit the agent.",
+        "Report decisions precisely."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u3-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u3-l2-grammar-01",
+          "title": "Passive formation",
+          "explanation": "Conjugate être in the required tense, then add the past participle.",
+          "examples": [
+            "Les postes seront supprimés.",
+            "La réforme a été annoncée."
+          ]
+        },
+        {
+          "id": "b2-u3-l2-grammar-02",
+          "title": "Agent and omission",
+          "explanation": "Use par + agent when it matters; omit it when the action is the focus.",
+          "examples": [
+            "La décision a été prise par la direction.",
+            "Le rapport sera publié demain."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u3-l2-vocab-v01",
+          "french": "être publié",
+          "english": "to be published",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v01.mp3",
+          "exampleFrench": "Le rapport sera publié demain.",
+          "exampleEnglish": "The report will be published tomorrow."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v02",
+          "french": "être adopté",
+          "english": "to be adopted",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v02.mp3",
+          "exampleFrench": "La mesure a été adoptée.",
+          "exampleEnglish": "The measure was adopted."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v03",
+          "french": "être supprimé",
+          "english": "to be removed",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v03.mp3",
+          "exampleFrench": "Deux postes seront supprimés.",
+          "exampleEnglish": "Two positions will be removed."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v04",
+          "french": "agent",
+          "english": "agent",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v04.mp3",
+          "exampleFrench": "L'agent de l'action peut être précisé.",
+          "exampleEnglish": "The agent of the action can be stated."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v05",
+          "french": "transformation",
+          "english": "transformation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v05.mp3",
+          "exampleFrench": "La transformation des métiers inquiète.",
+          "exampleEnglish": "The transformation of jobs worries people."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v06",
+          "french": "embauche",
+          "english": "hiring",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v06.mp3",
+          "exampleFrench": "L'embauche ralentit dans la région.",
+          "exampleEnglish": "Hiring is slowing in the region."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v07",
+          "french": "licenciement",
+          "english": "redundancy",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v07.mp3",
+          "exampleFrench": "Le licenciement collectif a été annoncé.",
+          "exampleEnglish": "The collective redundancy was announced."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v08",
+          "french": "mesure",
+          "english": "measure",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v08.mp3",
+          "exampleFrench": "Cette mesure est contestée.",
+          "exampleEnglish": "This measure is contested."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v09",
+          "french": "réforme",
+          "english": "reform",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v09.mp3",
+          "exampleFrench": "La réforme sera évaluée en juin.",
+          "exampleEnglish": "The reform will be assessed in June."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v10",
+          "french": "politique",
+          "english": "policy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v10.mp3",
+          "exampleFrench": "La politique industrielle change de cap.",
+          "exampleEnglish": "Industrial policy is changing direction."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v11",
+          "french": "entreprise",
+          "english": "company",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v11.mp3",
+          "exampleFrench": "L'entreprise a été rachetée.",
+          "exampleEnglish": "The company was bought out."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v12",
+          "french": "secteur",
+          "english": "sector",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v12.mp3",
+          "exampleFrench": "Le secteur est soutenu par l'État.",
+          "exampleEnglish": "The sector is supported by the state."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v13",
+          "french": "branche",
+          "english": "branch",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v13.mp3",
+          "exampleFrench": "Cette branche recrute des techniciens.",
+          "exampleEnglish": "This branch is recruiting technicians."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v14",
+          "french": "activité",
+          "english": "activity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v14.mp3",
+          "exampleFrench": "L'activité a été relancée par la commande publique.",
+          "exampleEnglish": "Activity was revived by public procurement."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v15",
+          "french": "résultat",
+          "english": "result",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v15.mp3",
+          "exampleFrench": "Les résultats seront présentés au comité.",
+          "exampleEnglish": "The results will be presented to the committee."
+        },
+        {
+          "id": "b2-u3-l2-vocab-v16",
+          "french": "décision",
+          "english": "decision",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l2-vocab-v16.mp3",
+          "exampleFrench": "La décision a été prise par la direction.",
+          "exampleEnglish": "The decision was taken by management."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u3-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Transformer une décision en phrase passive.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u3-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Comprendre la voix passive.",
+              "english": "Understand the passive voice.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u3-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qui prend la décision ?",
+              "english": "Who makes the decision ?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u3-l2-block-03",
+              "kind": "Explanation",
+              "title": "Passive formation",
+              "french": "Les postes seront supprimés.",
+              "english": "Conjugate être in the required tense, then add the past participle.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l2-block-03.mp3"
+            },
+            {
+              "id": "b2-u3-l2-block-04",
+              "kind": "Explanation",
+              "title": "Agent and omission",
+              "french": "La décision a été prise par la direction.",
+              "english": "Use par + agent when it matters; omit it when the action is the focus.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l2-block-04.mp3"
+            },
+            {
+              "id": "b2-u3-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Deux postes seront supprimés et trois créés.",
+              "english": "Two positions will be removed and three created.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u3-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La mesure a été adoptée par le conseil.",
+              "english": "The measure was adopted by the council.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l2-block-06.mp3"
+            },
+            {
+              "id": "b2-u3-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Une journaliste explique la réforme.",
+              "english": "A journalist explains the reform.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l2-block-07.mp3"
+            },
+            {
+              "id": "b2-u3-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Transformez la phrase active au passif.",
+              "english": "Turn the active sentence into the passive.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u3-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u3-l2-ex-mc-01",
+                "b2-u3-l2-ex-mc-02",
+                "b2-u3-l2-ex-fb-01",
+                "b2-u3-l2-ex-wo-01",
+                "b2-u3-l2-ex-tr-01",
+                "b2-u3-l2-ex-dict-01",
+                "b2-u3-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u3-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : la voix passive et l'agent.",
+              "english": "Today: the passive voice and the agent.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u3-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « licenciement ».",
+          "french": "Deux postes seront supprimés et trois créés.",
+          "options": [
+            "redundancy",
+            "hiring",
+            "salary",
+            "strike"
+          ],
+          "answer": "redundancy",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un licenciement is a redundancy.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La mesure a été adoptée par le conseil.",
+          "options": [
+            "La mesure a été adoptée par le conseil.",
+            "Les postes seront supprimés demain.",
+            "La réforme sera évaluée en juin.",
+            "L'entreprise a été rachetée."
+          ],
+          "answer": "La mesure a été adoptée par le conseil.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear mesure, adoptée, conseil.",
+          "audioFile": "media/audio/b2-u3-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u3-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the passive sentence.",
+          "french": "Les résultats ___ présentés au comité.",
+          "options": [
+            "seront",
+            "seront été",
+            "ont être",
+            "serait"
+          ],
+          "answer": "seront",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Future passive: seront + participle.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to form a passive sentence.",
+          "french": null,
+          "options": null,
+          "answer": "La réforme a été annoncée par le ministère",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "réforme",
+            "a",
+            "été",
+            "annoncée",
+            "par",
+            "le",
+            "ministère"
+          ],
+          "explanation": "Passive with agent introduced by par.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this sentence into English.",
+          "french": "Deux postes seront supprimés l'année prochaine.",
+          "options": null,
+          "answer": "Two positions will be removed next year.",
+          "acceptableAnswers": [
+            "Two positions will be removed next year",
+            "Two jobs will be cut next year"
+          ],
+          "tokens": null,
+          "explanation": "Supprimer means to remove or cut.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La décision a été prise par la direction.",
+          "acceptableAnswers": [
+            "La décision a été prise par la direction"
+          ],
+          "tokens": null,
+          "explanation": "The decision was taken by management.",
+          "audioFile": "media/audio/b2-u3-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u3-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four passive sentences reporting decisions in a company. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Deux postes seront supprimés et trois créés.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use seront, a été, ont été.",
+          "audioFile": null,
+          "checklist": [
+            "I used être + participle.",
+            "I varied the tenses.",
+            "I included one agent with par.",
+            "I checked agreement."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u3-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Deux postes seront supprimés et trois créés.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u3-l2-block-05"
+        },
+        {
+          "id": "b2-u3-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Transformez la phrase active au passif.",
+          "englishGuidance": "Turn the active sentence into the passive.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l3",
+      "unitId": "b2-u3",
+      "title": "Work and pay",
+      "topic": "Pay and conditions",
+      "summary": "Discuss pay, contracts and working conditions with cause and consequence.",
+      "objectives": [
+        "Use pay and contract vocabulary.",
+        "Link causes and consequences.",
+        "Compare working conditions fairly."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u3-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u3-l3-grammar-01",
+          "title": "Cause and consequence",
+          "explanation": "Use parce que, en raison de, donc, c'est pourquoi and entraîner.",
+          "examples": [
+            "Les salaires stagnent en raison de l'inflation.",
+            "La précarité entraîne une baisse de la confiance."
+          ]
+        },
+        {
+          "id": "b2-u3-l3-grammar-02",
+          "title": "Quantifying change",
+          "explanation": "Use une hausse de, une baisse de, une augmentation de and percentages.",
+          "examples": [
+            "Une hausse de 2 % a été proposée.",
+            "L'effectif a diminué de dix personnes."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u3-l3-vocab-v01",
+          "french": "rémunération",
+          "english": "pay",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v01.mp3",
+          "exampleFrench": "La rémunération varie selon l'expérience.",
+          "exampleEnglish": "Pay varies with experience."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v02",
+          "french": "contrat",
+          "english": "contract",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v02.mp3",
+          "exampleFrench": "Le contrat est renouvelé pour un an.",
+          "exampleEnglish": "The contract is renewed for a year."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v03",
+          "french": "temps partiel",
+          "english": "part-time work",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v03.mp3",
+          "exampleFrench": "Le temps partiel reste majoritairement féminin.",
+          "exampleEnglish": "Part-time work remains mostly female."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v04",
+          "french": "heures supplémentaires",
+          "english": "overtime",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v04.mp3",
+          "exampleFrench": "Les heures supplémentaires ne sont pas toutes payées.",
+          "exampleEnglish": "Not all overtime is paid."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v05",
+          "french": "grève",
+          "english": "strike",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v05.mp3",
+          "exampleFrench": "La grève a perturbé les transports.",
+          "exampleEnglish": "The strike disrupted transport."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v06",
+          "french": "syndicat",
+          "english": "union",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v06.mp3",
+          "exampleFrench": "Le syndicat demande une revalorisation.",
+          "exampleEnglish": "The union is asking for an increase."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v07",
+          "french": "négociation",
+          "english": "negotiation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v07.mp3",
+          "exampleFrench": "La négociation reprend lundi.",
+          "exampleEnglish": "Negotiation resumes on Monday."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v08",
+          "french": "augmentation",
+          "english": "increase",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v08.mp3",
+          "exampleFrench": "Une augmentation de 2 % est proposée.",
+          "exampleEnglish": "A 2% increase is proposed."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v09",
+          "french": "prime",
+          "english": "bonus",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v09.mp3",
+          "exampleFrench": "La prime dépend des résultats.",
+          "exampleEnglish": "The bonus depends on results."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v10",
+          "french": "cotisation",
+          "english": "contribution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v10.mp3",
+          "exampleFrench": "Les cotisations financent la protection sociale.",
+          "exampleEnglish": "Contributions fund social protection."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v11",
+          "french": "retraite",
+          "english": "retirement",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v11.mp3",
+          "exampleFrench": "L'âge de la retraite fait débat.",
+          "exampleEnglish": "The retirement age is debated."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v12",
+          "french": "précarité",
+          "english": "precariousness",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v12.mp3",
+          "exampleFrench": "La précarité touche les jeunes diplômés.",
+          "exampleEnglish": "Precariousness affects young graduates."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v13",
+          "french": "égalité",
+          "english": "equality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v13.mp3",
+          "exampleFrench": "L'égalité salariale progresse lentement.",
+          "exampleEnglish": "Pay equality is progressing slowly."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v14",
+          "french": "condition de travail",
+          "english": "working condition",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v14.mp3",
+          "exampleFrench": "Les conditions de travail se dégradent.",
+          "exampleEnglish": "Working conditions are deteriorating."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v15",
+          "french": "effectif",
+          "english": "workforce",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v15.mp3",
+          "exampleFrench": "L'effectif a diminué de dix personnes.",
+          "exampleEnglish": "The workforce fell by ten people."
+        },
+        {
+          "id": "b2-u3-l3-vocab-v16",
+          "french": "compétence",
+          "english": "skill",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l3-vocab-v16.mp3",
+          "exampleFrench": "La compétence technique est recherchée.",
+          "exampleEnglish": "Technical skill is in demand."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u3-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Relier une cause à une conséquence.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u3-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Comprendre les enjeux salariaux.",
+              "english": "Understand pay issues.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u3-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelles sont les conditions de travail ?",
+              "english": "What are the working conditions ?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u3-l3-block-03",
+              "kind": "Explanation",
+              "title": "Cause and consequence",
+              "french": "Les salaires stagnent en raison de l'inflation.",
+              "english": "Use parce que, en raison de, donc, c'est pourquoi and entraîner.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l3-block-03.mp3"
+            },
+            {
+              "id": "b2-u3-l3-block-04",
+              "kind": "Explanation",
+              "title": "Quantifying change",
+              "french": "Une hausse de 2 % a été proposée.",
+              "english": "Use une hausse de, une baisse de, une augmentation de and percentages.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l3-block-04.mp3"
+            },
+            {
+              "id": "b2-u3-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Les salaires augmentent moins vite que les prix.",
+              "english": "Wages are rising more slowly than prices.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u3-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La précarité progresse chez les jeunes.",
+              "english": "Precariousness is growing among young people.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l3-block-06.mp3"
+            },
+            {
+              "id": "b2-u3-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Deux salariés comparent leurs contrats.",
+              "english": "Two employees compare their contracts.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l3-block-07.mp3"
+            },
+            {
+              "id": "b2-u3-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez une conséquence possible.",
+              "english": "Explain one possible consequence.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u3-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u3-l3-ex-mc-01",
+                "b2-u3-l3-ex-mc-02",
+                "b2-u3-l3-ex-fb-01",
+                "b2-u3-l3-ex-wo-01",
+                "b2-u3-l3-ex-tr-01",
+                "b2-u3-l3-ex-dict-01",
+                "b2-u3-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u3-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : salaires, contrats et conséquences.",
+              "english": "Today: pay, contracts and consequences.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u3-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « rémunération ».",
+          "french": "Les salaires augmentent moins vite que les prix.",
+          "options": [
+            "pay",
+            "contract",
+            "strike",
+            "training"
+          ],
+          "answer": "pay",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "La rémunération is pay or remuneration.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La précarité progresse chez les jeunes.",
+          "options": [
+            "Les salaires augmentent moins vite que les prix.",
+            "La précarité recule chez les jeunes.",
+            "Les heures supplémentaires sont toutes payées.",
+            "L'effectif a augmenté de dix personnes.",
+            "La précarité progresse chez les jeunes."
+          ],
+          "answer": "La précarité progresse chez les jeunes.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear salaires, augmentent, prix.",
+          "audioFile": "media/audio/b2-u3-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u3-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the cause link.",
+          "french": "Les salaires stagnent ___ l'inflation.",
+          "options": [
+            "en raison de",
+            "donc",
+            "c'est pourquoi",
+            "parce que"
+          ],
+          "answer": "en raison de",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "En raison de introduces a noun phrase cause.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to express a consequence.",
+          "french": null,
+          "options": null,
+          "answer": "La précarité entraîne une baisse de la confiance",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "précarité",
+            "entraîne",
+            "une",
+            "baisse",
+            "de",
+            "la",
+            "confiance"
+          ],
+          "explanation": "Entraîner links cause and consequence.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this sentence into English.",
+          "french": "Une hausse de 2 % a été proposée par la direction.",
+          "options": null,
+          "answer": "A 2% increase was proposed by management.",
+          "acceptableAnswers": [
+            "A 2% increase was proposed by management",
+            "Management proposed a 2% increase"
+          ],
+          "tokens": null,
+          "explanation": "Hausse de means increase of.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Les conditions de travail se dégradent depuis un an.",
+          "acceptableAnswers": [
+            "Les conditions de travail se dégradent depuis un an"
+          ],
+          "tokens": null,
+          "explanation": "Working conditions have been deteriorating for a year.",
+          "audioFile": "media/audio/b2-u3-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u3-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short paragraph explaining one cause and two consequences of low pay. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Les salaires augmentent moins vite que les prix.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use en raison de, donc, entraîner.",
+          "audioFile": null,
+          "checklist": [
+            "I named a cause.",
+            "I gave two consequences.",
+            "I used a connector.",
+            "I checked figures."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u3-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Les salaires augmentent moins vite que les prix.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u3-l3-block-05"
+        },
+        {
+          "id": "b2-u3-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez une conséquence possible.",
+          "englishGuidance": "Explain one possible consequence.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l4",
+      "unitId": "b2-u3",
+      "title": "Negotiation",
+      "topic": "Finding an agreement",
+      "summary": "Present demands, concede carefully and reach a compromise.",
+      "objectives": [
+        "State a demand firmly and politely.",
+        "Make and evaluate a concession.",
+        "Summarise a compromise."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u3-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u3-l4-grammar-01",
+          "title": "Conditional negotiation",
+          "explanation": "Use the conditional to soften demands and proposals.",
+          "examples": [
+            "Nous souhaiterions une hausse de 2 %.",
+            "La direction pourrait accepter un délai."
+          ]
+        },
+        {
+          "id": "b2-u3-l4-grammar-02",
+          "title": "Concession and contrast",
+          "explanation": "Use certes, cependant, en revanche and à condition que.",
+          "examples": [
+            "Certes, le délai est court ; cependant, une solution existe.",
+            "Nous acceptons, à condition que la prime soit versée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u3-l4-vocab-v01",
+          "french": "revendication",
+          "english": "demand",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v01.mp3",
+          "exampleFrench": "La revendication principale porte sur les salaires.",
+          "exampleEnglish": "The main demand concerns pay."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v02",
+          "french": "concession",
+          "english": "concession",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v02.mp3",
+          "exampleFrench": "La direction accepte une concession limitée.",
+          "exampleEnglish": "Management accepts a limited concession."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v03",
+          "french": "compromis",
+          "english": "compromise",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v03.mp3",
+          "exampleFrench": "Un compromis reste possible.",
+          "exampleEnglish": "A compromise is still possible."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v04",
+          "french": "accord",
+          "english": "agreement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v04.mp3",
+          "exampleFrench": "L'accord doit être signé vendredi.",
+          "exampleEnglish": "The agreement must be signed on Friday."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v05",
+          "french": "désaccord",
+          "english": "disagreement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v05.mp3",
+          "exampleFrench": "Le désaccord porte sur la méthode.",
+          "exampleEnglish": "The disagreement concerns the method."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v06",
+          "french": "exigence",
+          "english": "requirement",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v06.mp3",
+          "exampleFrench": "Cette exigence paraît excessive.",
+          "exampleEnglish": "This requirement seems excessive."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v07",
+          "french": "contre-proposition",
+          "english": "counter-proposal",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v07.mp3",
+          "exampleFrench": "La contre-proposition sera étudiée.",
+          "exampleEnglish": "The counter-proposal will be considered."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v08",
+          "french": "délai",
+          "english": "deadline",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v08.mp3",
+          "exampleFrench": "Le délai est trop court.",
+          "exampleEnglish": "The deadline is too short."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v09",
+          "french": "réunion",
+          "english": "meeting",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v09.mp3",
+          "exampleFrench": "La réunion dure depuis deux heures.",
+          "exampleEnglish": "The meeting has lasted two hours."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v10",
+          "french": "représentant",
+          "english": "representative",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v10.mp3",
+          "exampleFrench": "Le représentant des salariés intervient.",
+          "exampleEnglish": "The employee representative speaks."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v11",
+          "french": "direction",
+          "english": "management",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v11.mp3",
+          "exampleFrench": "La direction défend sa position.",
+          "exampleEnglish": "Management defends its position."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v12",
+          "french": "salarié",
+          "english": "employee",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v12.mp3",
+          "exampleFrench": "Chaque salarié reçoit une information.",
+          "exampleEnglish": "Each employee receives information."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v13",
+          "french": "patronat",
+          "english": "employers",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v13.mp3",
+          "exampleFrench": "Le patronat refuse la hausse.",
+          "exampleEnglish": "Employers refuse the increase."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v14",
+          "french": "blocage",
+          "english": "deadlock",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v14.mp3",
+          "exampleFrench": "Le blocage persiste après minuit.",
+          "exampleEnglish": "The deadlock persists after midnight."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v15",
+          "french": "issue",
+          "english": "outcome",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v15.mp3",
+          "exampleFrench": "Aucune issue n'est encore visible.",
+          "exampleEnglish": "No outcome is yet visible."
+        },
+        {
+          "id": "b2-u3-l4-vocab-v16",
+          "french": "priorité",
+          "english": "priority",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l4-vocab-v16.mp3",
+          "exampleFrench": "La priorité reste le maintien de l'emploi.",
+          "exampleEnglish": "The priority remains keeping jobs."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u3-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Formuler une concession conditionnelle.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u3-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Négocier un accord.",
+              "english": "Negotiate an agreement.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u3-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle est votre revendication principale ?",
+              "english": "What is your main demand ?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u3-l4-block-03",
+              "kind": "Explanation",
+              "title": "Conditional negotiation",
+              "french": "Nous souhaiterions une hausse de 2 %.",
+              "english": "Use the conditional to soften demands and proposals.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l4-block-03.mp3"
+            },
+            {
+              "id": "b2-u3-l4-block-04",
+              "kind": "Explanation",
+              "title": "Concession and contrast",
+              "french": "Certes, le délai est court ; cependant, une solution existe.",
+              "english": "Use certes, cependant, en revanche and à condition que.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l4-block-04.mp3"
+            },
+            {
+              "id": "b2-u3-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La direction propose un compromis sur deux ans.",
+              "english": "Management proposes a compromise over two years.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u3-l4-block-06",
+              "kind": "Dialogue",
+              "title": "At the negotiating table",
+              "french": "— Nous comprenons votre demande, mais la marge est étroite.\n— Nous pourrions accepter un étalement sur deux ans.\n— Dans ce cas, nous demandons une garantie sur l'emploi.\n— Nous pouvons inscrire cette garantie dans l'accord.",
+              "english": "— We understand your demand, but the margin is narrow.\n— We could accept a two-year phase-in.\n— In that case, we ask for a guarantee on jobs.\n— We can write that guarantee into the agreement.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l4-block-06.mp3"
+            },
+            {
+              "id": "b2-u3-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le syndicat accepte une concession limitée.",
+              "english": "The union accepts a limited concession.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l4-block-07.mp3"
+            },
+            {
+              "id": "b2-u3-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Deux représentants discutent d'une prime.",
+              "english": "Two representatives discuss a bonus.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l4-block-08.mp3"
+            },
+            {
+              "id": "b2-u3-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Résumez les positions de chaque partie.",
+              "english": "Summarise each side's position.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u3-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u3-l4-ex-mc-01",
+                "b2-u3-l4-ex-mc-02",
+                "b2-u3-l4-ex-fb-01",
+                "b2-u3-l4-ex-wo-01",
+                "b2-u3-l4-ex-tr-01",
+                "b2-u3-l4-ex-dict-01",
+                "b2-u3-l4-ex-dialogue-01",
+                "b2-u3-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u3-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : revendications, concessions et compromis.",
+              "english": "Today: demands, concessions and compromise.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u3-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « revendication ».",
+          "french": "La direction propose un compromis sur deux ans.",
+          "options": [
+            "demand",
+            "agreement",
+            "deadline",
+            "report"
+          ],
+          "answer": "demand",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une revendication is a demand.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le syndicat accepte une concession limitée.",
+          "options": [
+            "La direction propose un compromis sur deux ans.",
+            "Le syndicat refuse toute négociation.",
+            "La prime sera supprimée demain.",
+            "Les salariés acceptent sans condition.",
+            "Le syndicat accepte une concession limitée."
+          ],
+          "answer": "Le syndicat accepte une concession limitée.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear direction, compromis, deux ans.",
+          "audioFile": "media/audio/b2-u3-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u3-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the conditional proposal.",
+          "french": "Nous ___ une hausse de 2 %.",
+          "options": [
+            "souhaiterions",
+            "souhaitons été",
+            "avons souhaité",
+            "souhaiter"
+          ],
+          "answer": "souhaiterions",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Conditional softens a demand.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to make a conditional concession.",
+          "french": null,
+          "options": null,
+          "answer": "Nous acceptons à condition que la prime soit versée",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Nous",
+            "acceptons",
+            "à",
+            "condition",
+            "que",
+            "la",
+            "prime",
+            "soit",
+            "versée"
+          ],
+          "explanation": "À condition que triggers the subjunctive.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this sentence into English.",
+          "french": "La direction pourrait accepter un délai plus long.",
+          "options": null,
+          "answer": "Management could accept a longer deadline.",
+          "acceptableAnswers": [
+            "Management could accept a longer deadline"
+          ],
+          "tokens": null,
+          "explanation": "Pourrait is the conditional of pouvoir.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Un compromis reste possible si les deux parties négocient.",
+          "acceptableAnswers": [
+            "Un compromis reste possible si les deux parties négocient"
+          ],
+          "tokens": null,
+          "explanation": "A compromise is still possible if both parties negotiate.",
+          "audioFile": "media/audio/b2-u3-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u3-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the concession.",
+          "french": "Nous ___ accepter un étalement sur deux ans.",
+          "options": [
+            "pourrions",
+            "pouvons été",
+            "avons pu",
+            "pourrons été"
+          ],
+          "answer": "pourrions",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In this formal negotiation context, the conditional pourrions sounds measured and polite.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short negotiation message with one demand, one concession and one condition. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La direction propose un compromis sur deux ans.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the conditional and à condition que.",
+          "audioFile": null,
+          "checklist": [
+            "I stated a demand.",
+            "I offered a concession.",
+            "I set a condition.",
+            "I remained polite."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u3-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La direction propose un compromis sur deux ans.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u3-l4-block-05"
+        },
+        {
+          "id": "b2-u3-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Résumez les positions de chaque partie.",
+          "englishGuidance": "Summarise each side's position.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l5",
+      "unitId": "b2-u3",
+      "title": "The report",
+      "topic": "Writing an analytical report",
+      "summary": "Structure a report with data, causes and recommendations.",
+      "objectives": [
+        "Select relevant data.",
+        "Distinguish cause from correlation.",
+        "Write a recommendation."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u3-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u3-l5-grammar-01",
+          "title": "Report structure",
+          "explanation": "Use constat, analyse, causes, conséquences and recommandation.",
+          "examples": [
+            "Le constat est clair : l'écart se creuse.",
+            "La recommandation vise la formation."
+          ]
+        },
+        {
+          "id": "b2-u3-l5-grammar-02",
+          "title": "Cause and correlation",
+          "explanation": "Use être lié à for correlation and entraîner for a claimed cause.",
+          "examples": [
+            "La baisse est liée à la conjoncture.",
+            "La hausse des coûts entraîne une baisse de marge."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u3-l5-vocab-v01",
+          "french": "rapport",
+          "english": "report",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v01.mp3",
+          "exampleFrench": "Le rapport sera remis au ministère.",
+          "exampleEnglish": "The report will be submitted to the ministry."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v02",
+          "french": "analyse",
+          "english": "analysis",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v02.mp3",
+          "exampleFrench": "L'analyse distingue trois causes.",
+          "exampleEnglish": "The analysis distinguishes three causes."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v03",
+          "french": "donnée",
+          "english": "data",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v03.mp3",
+          "exampleFrench": "Les données couvrent dix ans.",
+          "exampleEnglish": "The data cover ten years."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v04",
+          "french": "indicateur",
+          "english": "indicator",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v04.mp3",
+          "exampleFrench": "Cet indicateur mesure la qualité de l'emploi.",
+          "exampleEnglish": "This indicator measures job quality."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v05",
+          "french": "tendance",
+          "english": "trend",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v05.mp3",
+          "exampleFrench": "La tendance s'inverse depuis 2024.",
+          "exampleEnglish": "The trend has reversed since 2024."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v06",
+          "french": "cause",
+          "english": "cause",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v06.mp3",
+          "exampleFrench": "La cause principale est structurelle.",
+          "exampleEnglish": "The main cause is structural."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v07",
+          "french": "conséquence",
+          "english": "consequence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v07.mp3",
+          "exampleFrench": "La conséquence immédiate est une baisse.",
+          "exampleEnglish": "The immediate consequence is a fall."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v08",
+          "french": "hausse",
+          "english": "rise",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v08.mp3",
+          "exampleFrench": "La hausse des prix ralentit.",
+          "exampleEnglish": "The rise in prices is slowing."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v09",
+          "french": "baisse",
+          "english": "fall",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v09.mp3",
+          "exampleFrench": "La baisse touche surtout l'industrie.",
+          "exampleEnglish": "The fall mainly affects industry."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v10",
+          "french": "stabilité",
+          "english": "stability",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v10.mp3",
+          "exampleFrench": "La stabilité masque des écarts régionaux.",
+          "exampleEnglish": "Stability hides regional differences."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v11",
+          "french": "source",
+          "english": "source",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v11.mp3",
+          "exampleFrench": "La source doit être citée.",
+          "exampleEnglish": "The source must be cited."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v12",
+          "french": "méthode",
+          "english": "method",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v12.mp3",
+          "exampleFrench": "La méthode combine enquête et données publiques.",
+          "exampleEnglish": "The method combines a survey and public data."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v13",
+          "french": "constat",
+          "english": "finding",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v13.mp3",
+          "exampleFrench": "Le constat est confirmé par deux études.",
+          "exampleEnglish": "The finding is confirmed by two studies."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v14",
+          "french": "recommandation",
+          "english": "recommendation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v14.mp3",
+          "exampleFrench": "La recommandation vise la formation.",
+          "exampleEnglish": "The recommendation targets training."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v15",
+          "french": "perspective",
+          "english": "outlook",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v15.mp3",
+          "exampleFrench": "La perspective reste prudente.",
+          "exampleEnglish": "The outlook remains cautious."
+        },
+        {
+          "id": "b2-u3-l5-vocab-v16",
+          "french": "écart",
+          "english": "gap",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l5-vocab-v16.mp3",
+          "exampleFrench": "L'écart entre les régions se creuse.",
+          "exampleEnglish": "The gap between regions is widening."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u3-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Distinguer corrélation et cause.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u3-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Rédiger un rapport analytique.",
+              "english": "Write an analytical report.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u3-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle est la tendance principale ?",
+              "english": "What is the main trend ?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u3-l5-block-03",
+              "kind": "Explanation",
+              "title": "Report structure",
+              "french": "Le constat est clair : l'écart se creuse.",
+              "english": "Use constat, analyse, causes, conséquences and recommandation.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l5-block-03.mp3"
+            },
+            {
+              "id": "b2-u3-l5-block-04",
+              "kind": "Explanation",
+              "title": "Cause and correlation",
+              "french": "La baisse est liée à la conjoncture.",
+              "english": "Use être lié à for correlation and entraîner for a claimed cause.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l5-block-04.mp3"
+            },
+            {
+              "id": "b2-u3-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "L'écart entre les régions se creuse depuis 2020.",
+              "english": "The gap between regions has widened since 2020.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u3-l5-block-06",
+              "kind": "Reading",
+              "title": "Regional employment report",
+              "french": "Le rapport régional constate un écart croissant entre les métropoles et les zones rurales. Entre 2020 et 2025, l'emploi qualifié a progressé de 8 % dans les grandes villes, contre 1 % ailleurs. Les auteurs ne concluent pas à une cause unique : la faiblesse des transports, le coût du logement et la fermeture de services publics se renforcent mutuellement. La baisse de l'emploi industriel est liée à la conjoncture, mais elle aggrave les écarts territoriaux. La recommandation principale est d'investir dans la formation et les transports locaux. Une seconde recommandation porte sur l'installation de services publics dans les communes rurales.",
+              "english": "A regional report on employment gaps.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l5-block-06.mp3"
+            },
+            {
+              "id": "b2-u3-l5-block-07",
+              "kind": "Reading",
+              "title": "What the report recommends",
+              "french": "Les auteurs proposent deux priorités : former les habitants des zones rurales et améliorer les liaisons quotidiennes. Ils rappellent que la croissance seule ne réduira pas les écarts. Le rapport sera discuté au conseil régional en juin.",
+              "english": "The report's recommendations.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l5-block-07.mp3"
+            },
+            {
+              "id": "b2-u3-l5-block-08",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La baisse est liée à la conjoncture, non à la seule productivité.",
+              "english": "The fall is linked to the economic situation, not productivity alone.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l5-block-08.mp3"
+            },
+            {
+              "id": "b2-u3-l5-block-09",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Une analyste présente ses conclusions.",
+              "english": "An analyst presents her findings.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l5-block-09.mp3"
+            },
+            {
+              "id": "b2-u3-l5-block-10",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Recommandez une mesure et justifiez-la.",
+              "english": "Recommend one measure and justify it.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l5-block-10.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u3-l5-block-11",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u3-l5-ex-mc-01",
+                "b2-u3-l5-ex-mc-02",
+                "b2-u3-l5-ex-fb-01",
+                "b2-u3-l5-ex-wo-01",
+                "b2-u3-l5-ex-tr-01",
+                "b2-u3-l5-ex-dict-01",
+                "b2-u3-l5-ex-read-01",
+                "b2-u3-l5-ex-read-02",
+                "b2-u3-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u3-l5-block-12",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : constat, analyse et recommandation.",
+              "english": "Today: finding, analysis and recommendation.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u3-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « constat ».",
+          "french": "L'écart entre les régions se creuse depuis 2020.",
+          "options": [
+            "finding",
+            "forecast",
+            "source",
+            "method"
+          ],
+          "answer": "finding",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un constat is an observation or finding.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La baisse est liée à la conjoncture, non à la seule productivité.",
+          "options": [
+            "L'écart entre les régions se creuse depuis 2020.",
+            "La productivité explique toute la baisse.",
+            "Les données couvrent six mois.",
+            "La recommandation vise à supprimer la formation.",
+            "La baisse est liée à la conjoncture, non à la seule productivité."
+          ],
+          "answer": "La baisse est liée à la conjoncture, non à la seule productivité.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear écart, régions, creuse, 2020.",
+          "audioFile": "media/audio/b2-u3-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u3-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the correlation phrase.",
+          "french": "La baisse est ___ à la conjoncture.",
+          "options": [
+            "liée",
+            "entraînée",
+            "donc",
+            "source"
+          ],
+          "answer": "liée",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Être lié à expresses correlation.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to state a cause.",
+          "french": null,
+          "options": null,
+          "answer": "La hausse des coûts entraîne une baisse de marge",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "hausse",
+            "des",
+            "coûts",
+            "entraîne",
+            "une",
+            "baisse",
+            "de",
+            "marge"
+          ],
+          "explanation": "Entraîner expresses a claimed causal link.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this sentence into English.",
+          "french": "Les données suggèrent une corrélation, pas une cause certaine.",
+          "options": null,
+          "answer": "The data suggest a correlation, not a certain cause.",
+          "acceptableAnswers": [
+            "The data suggest a correlation, not a certain cause"
+          ],
+          "tokens": null,
+          "explanation": "Suggérer means to suggest.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La recommandation vise la formation des jeunes salariés.",
+          "acceptableAnswers": [
+            "La recommandation vise la formation des jeunes salariés"
+          ],
+          "tokens": null,
+          "explanation": "The recommendation targets training for young employees.",
+          "audioFile": "media/audio/b2-u3-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u3-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What is the main finding?",
+          "french": "Le rapport régional constate un écart croissant entre les métropoles et les zones rurales. Entre 2020 et 2025, l'emploi qualifié a progressé de 8 % dans les grandes villes, contre 1 % ailleurs. Les auteurs ne concluent pas à une cause unique : la faiblesse des transports, le coût du logement et la fermeture de services publics se renforcent mutuellement. La baisse de l'emploi industriel est liée à la conjoncture, mais elle aggrave les écarts territoriaux. La recommandation principale est d'investir dans la formation et les transports locaux. Une seconde recommandation porte sur l'installation de services publics dans les communes rurales.",
+          "options": [
+            "Regional employment gaps are widening",
+            "Industrial jobs are disappearing everywhere",
+            "Training has failed",
+            "Transport costs have fallen"
+          ],
+          "answer": "Regional employment gaps are widening",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The report constate un écart croissant.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "How do the authors treat the industrial decline?",
+          "french": "Le rapport régional constate un écart croissant entre les métropoles et les zones rurales. Entre 2020 et 2025, l'emploi qualifié a progressé de 8 % dans les grandes villes, contre 1 % ailleurs. Les auteurs ne concluent pas à une cause unique : la faiblesse des transports, le coût du logement et la fermeture de services publics se renforcent mutuellement. La baisse de l'emploi industriel est liée à la conjoncture, mais elle aggrave les écarts territoriaux. La recommandation principale est d'investir dans la formation et les transports locaux. Une seconde recommandation porte sur l'installation de services publics dans les communes rurales.",
+          "options": [
+            "As linked to the economic situation and aggravating gaps",
+            "As the only cause of inequality",
+            "As irrelevant",
+            "As proof that training works"
+          ],
+          "answer": "As linked to the economic situation and aggravating gaps",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The report links it to the conjuncture and territorial gaps.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 120-word analytical report with a finding, one cause, one consequence and a recommendation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "L'écart entre les régions se creuse depuis 2020.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use constat, lié à, entraîner, recommandation.",
+          "audioFile": null,
+          "checklist": [
+            "I stated a finding.",
+            "I separated cause and correlation.",
+            "I gave a consequence.",
+            "I made a recommendation."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u3-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "L'écart entre les régions se creuse depuis 2020.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u3-l5-block-05"
+        },
+        {
+          "id": "b2-u3-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Recommandez une mesure et justifiez-la.",
+          "englishGuidance": "Recommend one measure and justify it.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l6",
+      "unitId": "b2-u3",
+      "title": "Review",
+      "topic": "Consolidation",
+      "summary": "Review economic vocabulary, passive forms, negotiation and report writing.",
+      "objectives": [
+        "Reuse key economic terms.",
+        "Choose the right passive tense.",
+        "Summarise a negotiation and a report."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b2-u3-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b2-u3-l6-grammar-01",
+          "title": "Passive review",
+          "explanation": "Match the tense of être to the intended time.",
+          "examples": [
+            "La mesure sera adoptée.",
+            "La mesure a été adoptée."
+          ]
+        },
+        {
+          "id": "b2-u3-l6-grammar-02",
+          "title": "Argument review",
+          "explanation": "Combine concession, cause and recommendation.",
+          "examples": [
+            "Certes, la croissance ralentit ; cependant, l'emploi résiste.",
+            "La formation est donc la priorité."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u3-l6-vocab-v01",
+          "french": "bilan",
+          "english": "assessment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v01.mp3",
+          "exampleFrench": "Le bilan sera présenté au conseil.",
+          "exampleEnglish": "The assessment will be presented to the board."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v02",
+          "french": "synthèse",
+          "english": "summary",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v02.mp3",
+          "exampleFrench": "La synthèse reprend quatre points.",
+          "exampleEnglish": "The summary covers four points."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v03",
+          "french": "enjeu",
+          "english": "stake",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v03.mp3",
+          "exampleFrench": "L'enjeu dépasse la seule rémunération.",
+          "exampleEnglish": "The stake goes beyond pay alone."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v04",
+          "french": "levier",
+          "english": "lever",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v04.mp3",
+          "exampleFrench": "La formation est un levier essentiel.",
+          "exampleEnglish": "Training is an essential lever."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v05",
+          "french": "impact",
+          "english": "impact",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v05.mp3",
+          "exampleFrench": "L'impact social doit être mesuré.",
+          "exampleEnglish": "The social impact must be measured."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v06",
+          "french": "durable",
+          "english": "sustainable",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v06.mp3",
+          "exampleFrench": "Une croissance durable exige des investissements.",
+          "exampleEnglish": "Sustainable growth requires investment."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v07",
+          "french": "compétitivité",
+          "english": "competitiveness",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v07.mp3",
+          "exampleFrench": "La compétitivité ne dépend pas que des coûts.",
+          "exampleEnglish": "Competitiveness does not depend only on costs."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v08",
+          "french": "innovation",
+          "english": "innovation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v08.mp3",
+          "exampleFrench": "L'innovation soutient la productivité.",
+          "exampleEnglish": "Innovation supports productivity."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v09",
+          "french": "formation",
+          "english": "training",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v09.mp3",
+          "exampleFrench": "La formation aide les salariés à évoluer.",
+          "exampleEnglish": "Training helps employees progress."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v10",
+          "french": "mobilité",
+          "english": "mobility",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v10.mp3",
+          "exampleFrench": "La mobilité professionnelle reste limitée.",
+          "exampleEnglish": "Occupational mobility remains limited."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v11",
+          "french": "cohésion",
+          "english": "cohesion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v11.mp3",
+          "exampleFrench": "La cohésion sociale est menacée.",
+          "exampleEnglish": "Social cohesion is threatened."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v12",
+          "french": "inégalité",
+          "english": "inequality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v12.mp3",
+          "exampleFrench": "Les inégalités se creusent.",
+          "exampleEnglish": "Inequalities are widening."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v13",
+          "french": "redistribution",
+          "english": "redistribution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v13.mp3",
+          "exampleFrench": "La redistribution atténue l'effet des salaires.",
+          "exampleEnglish": "Redistribution softens the effect of wages."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v14",
+          "french": "dialogue social",
+          "english": "social dialogue",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v14.mp3",
+          "exampleFrench": "Le dialogue social reprend.",
+          "exampleEnglish": "Social dialogue is resuming."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v15",
+          "french": "évaluation",
+          "english": "evaluation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v15.mp3",
+          "exampleFrench": "L'évaluation aura lieu dans un an.",
+          "exampleEnglish": "The evaluation will take place in a year."
+        },
+        {
+          "id": "b2-u3-l6-vocab-v16",
+          "french": "prospective",
+          "english": "foresight",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u3-l6-vocab-v16.mp3",
+          "exampleFrench": "La prospective éclaire les décisions.",
+          "exampleEnglish": "Foresight informs decisions."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u3-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Relier les idées de l'unité.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u3-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Réviser l'unité.",
+              "english": "Review the unit.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u3-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel indicateur avez-vous retenu ?",
+              "english": "Which indicator did you remember ?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u3-l6-block-03",
+              "kind": "Explanation",
+              "title": "Passive review",
+              "french": "La mesure sera adoptée.",
+              "english": "Match the tense of être to the intended time.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l6-block-03.mp3"
+            },
+            {
+              "id": "b2-u3-l6-block-04",
+              "kind": "Explanation",
+              "title": "Argument review",
+              "french": "Certes, la croissance ralentit ; cependant, l'emploi résiste.",
+              "english": "Combine concession, cause and recommendation.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l6-block-04.mp3"
+            },
+            {
+              "id": "b2-u3-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La synthèse relie croissance, emploi et formation.",
+              "english": "The summary links growth, employment and training.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b2-u3-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le bilan reste prudent malgré la baisse du chômage.",
+              "english": "The assessment remains cautious despite falling unemployment.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l6-block-06.mp3"
+            },
+            {
+              "id": "b2-u3-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Deux collègues révisent un rapport.",
+              "english": "Two colleagues review a report.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l6-block-07.mp3"
+            },
+            {
+              "id": "b2-u3-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Résumez l'unité en trois phrases.",
+              "english": "Summarise the unit in three sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u3-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u3-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u3-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u3-l6-ex-mc-01",
+                "b2-u3-l6-ex-mc-02",
+                "b2-u3-l6-ex-fb-01",
+                "b2-u3-l6-ex-wo-01",
+                "b2-u3-l6-ex-tr-01",
+                "b2-u3-l6-ex-dict-01",
+                "b2-u3-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b2-u3-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : révision et synthèse.",
+              "english": "Today: review and synthesis.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u3-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « bilan ».",
+          "french": "La synthèse relie croissance, emploi et formation.",
+          "options": [
+            "assessment",
+            "demand",
+            "deadline",
+            "trend"
+          ],
+          "answer": "assessment",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un bilan is an assessment or review.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le bilan reste prudent malgré la baisse du chômage.",
+          "options": [
+            "Le bilan reste prudent malgré la baisse du chômage.",
+            "La croissance a disparu depuis dix ans.",
+            "Tous les salariés ont accepté l'accord.",
+            "Le rapport recommande de supprimer la formation."
+          ],
+          "answer": "Le bilan reste prudent malgré la baisse du chômage.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear bilan, prudent, baisse, chômage.",
+          "audioFile": "media/audio/b2-u3-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u3-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the passive review sentence.",
+          "french": "La mesure ___ adoptée l'an dernier.",
+          "options": [
+            "a été",
+            "sera été",
+            "est être",
+            "avait été"
+          ],
+          "answer": "a été",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Past passive uses a été.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to summarise the unit.",
+          "french": null,
+          "options": null,
+          "answer": "La formation est un levier essentiel pour réduire les inégalités",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "formation",
+            "est",
+            "un",
+            "levier",
+            "essentiel",
+            "pour",
+            "réduire",
+            "les",
+            "inégalités"
+          ],
+          "explanation": "Levier is a lever or key driver.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this sentence into English.",
+          "french": "Le bilan reste prudent malgré la baisse du chômage.",
+          "options": null,
+          "answer": "The assessment remains cautious despite falling unemployment.",
+          "acceptableAnswers": [
+            "The assessment remains cautious despite falling unemployment"
+          ],
+          "tokens": null,
+          "explanation": "Malgré means despite.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u3-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La cohésion sociale dépend aussi du dialogue social.",
+          "acceptableAnswers": [
+            "La cohésion sociale dépend aussi du dialogue social"
+          ],
+          "tokens": null,
+          "explanation": "Social cohesion also depends on social dialogue.",
+          "audioFile": "media/audio/b2-u3-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u3-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 120-word review of the unit: one trend, one cause, one consequence and one recommendation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La synthèse relie croissance, emploi et formation.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Reuse the unit vocabulary and structures.",
+          "audioFile": null,
+          "checklist": [
+            "I used three unit terms.",
+            "I included a passive form.",
+            "I linked cause and consequence.",
+            "I made a recommendation."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u3-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La synthèse relie croissance, emploi et formation.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u3-l6-block-05"
+        },
+        {
+          "id": "b2-u3-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Résumez l'unité en trois phrases.",
+          "englishGuidance": "Summarise the unit in three sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "b2-u3-can-01",
+      "level": "B2",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Understand a spoken report on economic trends and identify the main direction.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u3-can-02",
+      "level": "B2",
+      "mode": "Reception",
+      "skills": [
+        "Recognition",
+        "Meaning"
+      ],
+      "text": "Identify causes and consequences in a written economic report.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u3-can-03",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Grammar",
+        "Production"
+      ],
+      "text": "Transform active decisions into precise passive reports.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u3-can-04",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Present a demand, concession and condition in a negotiation.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u3-can-05",
+      "level": "B2",
+      "mode": "Mediation",
+      "skills": [
+        "Meaning",
+        "Production"
+      ],
+      "text": "Summarise two negotiation positions without taking sides.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b2-u3-can-06",
+      "level": "B2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a structured analytical report with a finding and a recommendation.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "b2-u3-edge-01",
+      "fromId": "b2-u3-l1",
+      "toId": "b2-u3-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u3-edge-02",
+      "fromId": "b2-u3-l2",
+      "toId": "b2-u3-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u3-edge-03",
+      "fromId": "b2-u3-l3",
+      "toId": "b2-u3-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u3-edge-04",
+      "fromId": "b2-u3-l4",
+      "toId": "b2-u3-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u3-edge-05",
+      "fromId": "b2-u3-l5",
+      "toId": "b2-u3-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u3-edge-06",
+      "fromId": "b2-u3-l6",
+      "toId": "b2-u3-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b2-u3-edge-07",
+      "fromId": "b2-u3-in-01-check-01",
+      "toId": "b2-u3-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u3-edge-08",
+      "fromId": "b2-u3-in-02-check-01",
+      "toId": "b2-u3-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u3-edge-09",
+      "fromId": "b2-u3-in-03-check-01",
+      "toId": "b2-u3-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u3-edge-10",
+      "fromId": "b2-u3-in-04-check-01",
+      "toId": "b2-u3-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u3-edge-11",
+      "fromId": "b2-u3-in-05-check-01",
+      "toId": "b2-u3-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u3-edge-12",
+      "fromId": "b2-u3-in-06-check-01",
+      "toId": "b2-u3-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u3-edge-13",
+      "fromId": "b2-u3-task-01",
+      "toId": "b2-u3-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u3-edge-14",
+      "fromId": "b2-u3-l2-ex-fb-01",
+      "toId": "b2-u3-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "b2-u3-edge-15",
+      "fromId": "b2-u3-l2-ex-writ-01",
+      "toId": "b2-u3-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u3-edge-16",
+      "fromId": "b2-u3-l4-ex-writ-01",
+      "toId": "b2-u3-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u3-edge-17",
+      "fromId": "b2-u3-l5-ex-writ-01",
+      "toId": "b2-u3-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b2-u3-edge-18",
+      "fromId": "b2-u3-l6-ex-writ-01",
+      "toId": "b2-u3-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "b2-u3-in-01",
+      "lessonId": "b2-u3-l1",
+      "title": "Trends notice",
+      "mode": "Reading",
+      "french": "La croissance progresse de 0,3 % au premier trimestre. L'inflation ralentit à 3,1 %, tandis que le chômage reste stable à 7,2 %. Les exportations augmentent, mais l'investissement recule.",
+      "english": "A short economic trends notice.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u3-l1-vocab-v01",
+        "b2-u3-l1-vocab-v02",
+        "b2-u3-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u3-l1-grammar-01",
+        "b2-u3-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u3-can-01"
+      ],
+      "checks": [
+        {
+          "id": "b2-u3-in-01-check-01",
+          "prompt": "What is happening to inflation?",
+          "options": [
+            "It is slowing",
+            "It is rising sharply",
+            "It is stable",
+            "It has disappeared"
+          ],
+          "answer": "It is slowing",
+          "explanation": "The notice says inflation ralentit.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u3-in-01-check-02",
+          "prompt": "Which indicator is stable?",
+          "options": [
+            "Growth",
+            "Inflation",
+            "Unemployment",
+            "Exports"
+          ],
+          "answer": "Unemployment",
+          "explanation": "Le chômage reste stable.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the notice to a colleague in two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    },
+    {
+      "id": "b2-u3-in-02",
+      "lessonId": "b2-u3-l2",
+      "title": "Reform notice",
+      "mode": "Reading",
+      "french": "La réforme sera présentée en juin. Les entreprises de plus de cinquante salariés seront concernées. Une consultation sera organisée par le ministère. Les résultats seront publiés à l'automne.",
+      "english": "A notice about an industrial reform.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u3-l2-vocab-v01",
+        "b2-u3-l2-vocab-v02",
+        "b2-u3-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u3-l2-grammar-01",
+        "b2-u3-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u3-can-02"
+      ],
+      "checks": [
+        {
+          "id": "b2-u3-in-02-check-01",
+          "prompt": "When will the reform be presented?",
+          "options": [
+            "In June",
+            "In autumn",
+            "Tomorrow",
+            "In January"
+          ],
+          "answer": "In June",
+          "explanation": "The notice says en juin.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u3-in-02-check-02",
+          "prompt": "Who will organise the consultation?",
+          "options": [
+            "The ministry",
+            "The companies",
+            "The unions",
+            "The employees"
+          ],
+          "answer": "The ministry",
+          "explanation": "Par le ministère identifies the agent.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise who will be affected and when.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    },
+    {
+      "id": "b2-u3-in-03",
+      "lessonId": "b2-u3-l3",
+      "title": "Pay survey",
+      "mode": "Reading",
+      "french": "Une enquête montre que la rémunération médiane a augmenté de 1,8 % en un an, tandis que les prix ont progressé de 3,4 %. Les salariés à temps partiel sont les plus touchés. Le syndicat demande une prime exceptionnelle.",
+      "english": "A short pay survey.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u3-l3-vocab-v01",
+        "b2-u3-l3-vocab-v02",
+        "b2-u3-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u3-l3-grammar-01",
+        "b2-u3-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u3-can-03"
+      ],
+      "checks": [
+        {
+          "id": "b2-u3-in-03-check-01",
+          "prompt": "What happened to real pay?",
+          "options": [
+            "It fell",
+            "It rose sharply",
+            "It stayed equal",
+            "It doubled"
+          ],
+          "answer": "It fell",
+          "explanation": "Prices rose faster than pay.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u3-in-03-check-02",
+          "prompt": "Who is most affected?",
+          "options": [
+            "Part-time employees",
+            "Managers",
+            "Retired people",
+            "Students"
+          ],
+          "answer": "Part-time employees",
+          "explanation": "The survey names salariés à temps partiel.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the main finding to a colleague.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    },
+    {
+      "id": "b2-u3-in-04",
+      "lessonId": "b2-u3-l4",
+      "title": "Negotiation brief",
+      "mode": "Listening",
+      "french": "La direction propose une hausse de 1,5 % et une prime unique. Le syndicat demande 2,5 % et refuse de réduire les effectifs. Une nouvelle réunion est prévue jeudi.",
+      "english": "A short negotiation brief.",
+      "audioFile": "media/audio/b2-u3-in-04.mp3",
+      "vocabularyIds": [
+        "b2-u3-l4-vocab-v01",
+        "b2-u3-l4-vocab-v02",
+        "b2-u3-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u3-l4-grammar-01",
+        "b2-u3-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u3-can-04"
+      ],
+      "checks": [
+        {
+          "id": "b2-u3-in-04-check-01",
+          "prompt": "What does management offer?",
+          "options": [
+            "1.5% and a one-off bonus",
+            "2.5% and extra leave",
+            "No increase",
+            "A longer deadline"
+          ],
+          "answer": "1.5% and a one-off bonus",
+          "explanation": "The brief says 1,5 % et une prime unique.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u3-in-04-check-02",
+          "prompt": "When is the next meeting?",
+          "options": [
+            "Thursday",
+            "Monday",
+            "Friday",
+            "In two weeks"
+          ],
+          "answer": "Thursday",
+          "explanation": "Une nouvelle réunion est prévue jeudi.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain both positions without taking sides.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    },
+    {
+      "id": "b2-u3-in-05",
+      "lessonId": "b2-u3-l5",
+      "title": "Regional employment report",
+      "mode": "Reading",
+      "french": "Le rapport régional constate un écart croissant entre les métropoles et les zones rurales.",
+      "english": "A regional report on employment gaps.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u3-l5-vocab-v01",
+        "b2-u3-l5-vocab-v02",
+        "b2-u3-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u3-l5-grammar-01",
+        "b2-u3-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u3-can-05"
+      ],
+      "checks": [
+        {
+          "id": "b2-u3-in-05-check-01",
+          "prompt": "What is the main finding?",
+          "options": [
+            "Regional gaps are widening",
+            "Industrial jobs are disappearing",
+            "Training has failed",
+            "Transport costs have fallen"
+          ],
+          "answer": "Regional gaps are widening",
+          "explanation": "The report constate un écart croissant.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the main finding to a colleague.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    },
+    {
+      "id": "b2-u3-in-06",
+      "lessonId": "b2-u3-l6",
+      "title": "Unit summary",
+      "mode": "Reading",
+      "french": "Cette unité a présenté les principaux indicateurs économiques, la voix passive et les logiques de négociation. Elle a montré que la croissance ne suffit pas à réduire les inégalités. La formation, les transports et le dialogue social apparaissent comme des leviers complémentaires.",
+      "english": "A short unit summary.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b2-u3-l6-vocab-v01",
+        "b2-u3-l6-vocab-v02",
+        "b2-u3-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "b2-u3-l6-grammar-01",
+        "b2-u3-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "b2-u3-can-06"
+      ],
+      "checks": [
+        {
+          "id": "b2-u3-in-06-check-01",
+          "prompt": "What does growth alone fail to do?",
+          "options": [
+            "Reduce inequalities",
+            "Raise prices",
+            "Create reports",
+            "Replace training"
+          ],
+          "answer": "Reduce inequalities",
+          "explanation": "The summary says growth does not suffice.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b2-u3-in-06-check-02",
+          "prompt": "Which lever is NOT named?",
+          "options": [
+            "Advertising",
+            "Training",
+            "Transport",
+            "Social dialogue"
+          ],
+          "answer": "Advertising",
+          "explanation": "The summary names formation, transports and dialogue social.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the unit's main message to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B2 extended"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "b2-u3-task-01",
+      "lessonId": "b2-u3-l6",
+      "title": "Analytical report on work and pay",
+      "scenarioEnglish": "You work for a regional employment observatory. Write an analytical report on pay and working conditions.",
+      "inputIds": [
+        "b2-u3-in-01",
+        "b2-u3-in-03"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez un rapport analytique de 250 à 300 mots : constat, cause, conséquence et recommandation.",
+      "modelText": "Le constat est clair : les salaires progressent moins vite que les prix. Cette baisse du pouvoir d'achat est liée à l'inflation, mais elle est aggravée par la précarité des contrats à temps partiel. La conséquence est une perte de confiance des salariés et une hausse des départs. Je recommande donc de renforcer la formation et de garantir un volume minimal d'heures.",
+      "rubric": [
+        {
+          "id": "b2-u3-task-01-rub-01",
+          "text": "The report states a clear finding.",
+          "guidance": "Look for a constat supported by a figure."
+        },
+        {
+          "id": "b2-u3-task-01-rub-02",
+          "text": "Cause and consequence are distinguished.",
+          "guidance": "Check for lié à and entraîne."
+        },
+        {
+          "id": "b2-u3-task-01-rub-03",
+          "text": "The recommendation follows from the analysis.",
+          "guidance": "Check that the proposal answers the stated problem."
+        },
+        {
+          "id": "b2-u3-task-01-rub-04",
+          "text": "The register is formal and precise.",
+          "guidance": "Check passive forms and connectors."
+        }
+      ],
+      "canDoIds": [
+        "b2-u3-can-06"
+      ],
+      "reflectionPrompt": "Which link was hardest to justify: cause, correlation or consequence?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "b2-u3-spiral-01",
+      "fromLessonId": "b2-u3-l1",
+      "toLessonId": "b1-u5-l1",
+      "itemIds": [
+        "b1-u5-l1-ex-mc-01"
+      ],
+      "note": "Recycle media and opinion vocabulary when discussing economic narratives."
+    },
+    {
+      "id": "b2-u3-spiral-02",
+      "fromLessonId": "b2-u3-l6",
+      "toLessonId": "b1-u6-l4",
+      "itemIds": [
+        "b1-u6-l4-ex-mc-01"
+      ],
+      "note": "Recycle complaint language when reporting a workplace problem."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "b2-u3-cumcheck-01",
+    "title": "Economy and work cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "b2-u3-l1-ex-mc-01",
+      "b2-u3-l1-ex-mc-02",
+      "b2-u3-l1-ex-fb-01",
+      "b2-u3-l1-ex-wo-01",
+      "b2-u3-l1-ex-tr-01",
+      "b2-u3-l1-ex-dict-01",
+      "b2-u3-l2-ex-mc-01",
+      "b2-u3-l2-ex-mc-02",
+      "b2-u3-l2-ex-fb-01",
+      "b2-u3-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "b2-u3-can-01",
+      "b2-u3-can-02",
+      "b2-u3-can-03",
+      "b2-u3-can-04",
+      "b2-u3-can-05",
+      "b2-u3-can-06"
+    ]
+  }
+}

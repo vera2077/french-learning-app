@@ -1,0 +1,289 @@
+<UserControl x:Class="FrenchLearningApp.Views.ProgressView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             d:DesignHeight="650" d:DesignWidth="900"
+             Background="{DynamicResource PageBackgroundBrush}">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/FrenchLearningApp;component/Themes/FrenchTheme.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <Style x:Key="MasteryCardStyle" TargetType="Border" BasedOn="{StaticResource CardStyle}">
+                <Setter Property="Padding" Value="14"/>
+                <Setter Property="Margin" Value="0,0,0,10"/>
+            </Style>
+            <Style x:Key="ResetItemButtonStyle" TargetType="Button" BasedOn="{StaticResource GhostButtonStyle}">
+                <Setter Property="Padding" Value="8,4"/>
+            </Style>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <Grid Margin="{DynamicResource PageMargin}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <ContentControl Content="{Binding}" ContentTemplate="{StaticResource PageHeaderTemplate}"/>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <StackPanel MaxWidth="1040">
+
+                <TextBlock Text="A record of what you have practised — not a target to meet."
+                           Style="{StaticResource CaptionTextStyle}" Margin="0,0,0,6"/>
+                <TextBlock Text="Status is based on retained local evidence, not CEFR certification."
+                           Style="{StaticResource CaptionTextStyle}" Margin="0,0,0,10"/>
+                <Button x:Name="OpenDiagnosticsButton" Content="View local can-do evidence"
+                        Command="{Binding OpenDiagnosticsCommand}" Style="{StaticResource GhostButtonStyle}"
+                        Padding="10,6" HorizontalAlignment="Left" Margin="0,0,0,14"
+                        AutomationProperties.Name="Open mastery diagnostics"/>
+
+                <WrapPanel Margin="0,0,0,24">
+                    <Border Style="{StaticResource CardStyle}" Width="158" MinHeight="112" Margin="0,0,12,12">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Summary.LessonsCompleted}" Style="{StaticResource StatValueTextStyle}"/>
+                            <TextBlock Text="Lessons completed" Style="{StaticResource StatLabelTextStyle}" Margin="0,6,0,0"/>
+                        </StackPanel>
+                    </Border>
+                    <Border Style="{StaticResource CardStyle}" Width="158" MinHeight="112" Margin="0,0,12,12">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Summary.LessonsInProgress}" Style="{StaticResource StatValueTextStyle}"/>
+                            <TextBlock Text="Lessons in progress" Style="{StaticResource StatLabelTextStyle}" Margin="0,6,0,0"/>
+                        </StackPanel>
+                    </Border>
+                    <Border Style="{StaticResource CardStyle}" Width="158" MinHeight="112" Margin="0,0,12,12">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Summary.ItemsTracked}" Style="{StaticResource StatValueTextStyle}"/>
+                            <TextBlock Text="Items tracked" Style="{StaticResource StatLabelTextStyle}" Margin="0,6,0,0"/>
+                        </StackPanel>
+                    </Border>
+                    <Border Style="{StaticResource CardStyle}" Width="158" MinHeight="112" Margin="0,0,12,12">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Summary.ItemsDue}" Style="{StaticResource StatValueTextStyle}"/>
+                            <TextBlock Text="Ready for review" Style="{StaticResource StatLabelTextStyle}" Margin="0,6,0,0"/>
+                        </StackPanel>
+                    </Border>
+                    <Border Style="{StaticResource CardStyle}" Width="158" MinHeight="112" Margin="0,0,12,12">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Summary.SavedVocabulary}" Style="{StaticResource StatValueTextStyle}"/>
+                            <TextBlock Text="Saved words" Style="{StaticResource StatLabelTextStyle}" Margin="0,6,0,0"/>
+                        </StackPanel>
+                    </Border>
+                    <Border Style="{StaticResource CardStyle}" Width="158" MinHeight="112" Margin="0,0,12,12">
+                        <StackPanel>
+                            <TextBlock Text="{Binding Summary.AverageConfidence, StringFormat='{}{0:0.0}'}"
+                                       Style="{StaticResource StatValueTextStyle}"/>
+                            <TextBlock Text="Average confidence" Style="{StaticResource StatLabelTextStyle}" Margin="0,6,0,0"/>
+                        </StackPanel>
+                    </Border>
+                </WrapPanel>
+
+                <TextBlock Text="Skill mastery" Style="{StaticResource SectionTextStyle}" Margin="0,0,0,6"/>
+                <TextBlock Text="What each number describes. Mature means a skill has been recalled reliably more than once."
+                           Style="{StaticResource CaptionTextStyle}" Margin="0,0,0,10"/>
+                <ItemsControl x:Name="SkillMasteryList" ItemsSource="{Binding SkillMastery}" Margin="0,0,0,24">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Style="{StaticResource MasteryCardStyle}">
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Skill}" Style="{StaticResource SectionTextStyle}"
+                                               FontSize="{DynamicResource BodyFontSize}"/>
+                                    <TextBlock Text="{Binding Definition}" Style="{StaticResource CaptionTextStyle}"
+                                               Margin="0,4,0,8"/>
+                                    <TextBlock Style="{StaticResource CaptionTextStyle}">
+                                        <Run Text="Tracked "/>
+                                        <Run Text="{Binding Tracked, Mode=OneWay}"/>
+                                        <Run Text="   Mature "/>
+                                        <Run Text="{Binding Mature, Mode=OneWay}"/>
+                                        <Run Text="   Due "/>
+                                        <Run Text="{Binding Due, Mode=OneWay}"/>
+                                        <Run Text="   Average confidence "/>
+                                        <Run Text="{Binding AverageConfidence, Mode=OneWay, StringFormat='{}{0:0.0}'}"/>
+                                    </TextBlock>
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <Grid Margin="0,0,0,10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Items needing attention" Style="{StaticResource SectionTextStyle}"
+                               VerticalAlignment="Center"/>
+                    <StackPanel Grid.Column="1" Orientation="Horizontal">
+                        <Button x:Name="ReviewWeakestButton" Content="Review these items"
+                                Command="{Binding ReviewWeakestCommand}"
+                                Style="{StaticResource SecondaryButtonStyle}" Padding="12,7"
+                                Margin="0,0,8,0" AutomationProperties.Name="Review the weakest items"/>
+                        <Button x:Name="ExportProgressButton" Content="Export progress (CSV)"
+                                Command="{Binding ExportProgressCommand}"
+                                Style="{StaticResource GhostButtonStyle}" Padding="10,6"
+                                AutomationProperties.Name="Export progress to CSV"/>
+                    </StackPanel>
+                </Grid>
+                <ListBox x:Name="WeakestItemsList" ItemsSource="{Binding WeakestItems}"
+                         Style="{StaticResource ListBoxStyle}"
+                         ItemContainerStyle="{StaticResource ListBoxItemStyle}"
+                         MaxHeight="300" Margin="0,0,0,24">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Border Style="{StaticResource MasteryCardStyle}">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Grid.Column="0" Margin="0,0,12,0">
+                                        <TextBlock Text="{Binding Prompt}" Style="{StaticResource BodyTextStyle}"/>
+                                        <WrapPanel Margin="0,6,0,0">
+                                            <ContentControl Content="{Binding Level}"
+                                                            Template="{StaticResource LevelBadgeTemplate}"
+                                                            FontSize="{DynamicResource MicroFontSize}" Margin="0,0,8,0"/>
+                                            <TextBlock Text="{Binding LessonTitle}" Style="{StaticResource CaptionTextStyle}"/>
+                                            <TextBlock Style="{StaticResource CaptionTextStyle}" Margin="10,0,0,0">
+                                                <Run Text="Confidence "/>
+                                                <Run Text="{Binding Confidence, Mode=OneWay}"/>
+                                                <Run Text="   Due "/>
+                                                <Run Text="{Binding DueAt, Mode=OneWay, StringFormat='{}{0:dd MMM yyyy}'}"/>
+                                            </TextBlock>
+                                        </WrapPanel>
+                                    </StackPanel>
+                                    <Button Grid.Column="1" Content="Reset item" VerticalAlignment="Center"
+                                            Style="{StaticResource ResetItemButtonStyle}"
+                                            Command="{Binding DataContext.ResetItemCommand, RelativeSource={RelativeSource AncestorType=ListBox}}"
+                                            CommandParameter="{Binding}"
+                                            AutomationProperties.Name="Reset this item to fresh practice"/>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+
+                <TextBlock Text="Mastery by level" Style="{StaticResource SectionTextStyle}" Margin="0,0,0,10"/>
+                <ItemsControl x:Name="LevelMasteryList" ItemsSource="{Binding LevelMastery}" Margin="0,0,0,24">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Style="{StaticResource MasteryCardStyle}">
+                                <StackPanel Orientation="Horizontal">
+                                    <ContentControl Content="{Binding Level}" Template="{StaticResource LevelBadgeTemplate}"
+                                                    FontSize="{DynamicResource MicroFontSize}" Margin="0,0,12,0" VerticalAlignment="Center"/>
+                                    <TextBlock Style="{StaticResource CaptionTextStyle}" VerticalAlignment="Center">
+                                        <Run Text="Tracked "/>
+                                        <Run Text="{Binding Tracked, Mode=OneWay}"/>
+                                        <Run Text="   Mature "/>
+                                        <Run Text="{Binding Mature, Mode=OneWay}"/>
+                                        <Run Text="   Due "/>
+                                        <Run Text="{Binding Due, Mode=OneWay}"/>
+                                        <Run Text="   Average confidence "/>
+                                        <Run Text="{Binding AverageConfidence, Mode=OneWay, StringFormat='{}{0:0.0}'}"/>
+                                    </TextBlock>
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <TextBlock Text="By CEFR level" Style="{StaticResource SectionTextStyle}" Margin="0,0,0,10"/>
+                <ItemsControl x:Name="LevelProgressList" ItemsSource="{Binding LevelProgress}" Margin="0,0,0,24">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Style="{StaticResource CardStyle}" Padding="16" Margin="0,0,0,10">
+                                <Grid>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="Auto"/>
+                                    </Grid.RowDefinitions>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+                                    <ContentControl Grid.Row="0" Grid.Column="0" Content="{Binding Level}"
+                                                    Template="{StaticResource LevelBadgeTemplate}"
+                                                    FontSize="{DynamicResource MicroFontSize}" Margin="0,0,12,0"/>
+                                    <TextBlock Grid.Row="0" Grid.Column="1" Style="{StaticResource CaptionTextStyle}">
+                                        <Run Text="Lessons completed: "/>
+                                        <Run Text="{Binding LessonsCompleted, Mode=OneWay}"/>
+                                        <Run Text=" of "/>
+                                        <Run Text="{Binding LessonsTotal, Mode=OneWay}"/>
+                                    </TextBlock>
+                                    <ProgressBar Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" Margin="0,12,0,0"
+                                                 Value="{Binding CompletionRatio, Mode=OneWay}"
+                                                 Style="{StaticResource SubtleProgressStyle}"/>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <TextBlock Text="Recent activity" Style="{StaticResource SectionTextStyle}" Margin="0,0,0,10"/>
+                <ContentControl Content="Your activity will appear here after your first lesson, practice, or review."
+                                ContentTemplate="{StaticResource EmptyStateTemplate}"
+                                MaxWidth="560" HorizontalAlignment="Left" Margin="0,0,0,12">
+                    <ContentControl.Style>
+                        <Style TargetType="ContentControl">
+                            <Setter Property="Visibility" Value="Collapsed"/>
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding RecentEvents.Count}" Value="0">
+                                    <Setter Property="Visibility" Value="Visible"/>
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </ContentControl.Style>
+                </ContentControl>
+                <ListBox x:Name="RecentEventsList" ItemsSource="{Binding RecentEvents}"
+                         Style="{StaticResource ListBoxStyle}"
+                         ItemContainerStyle="{StaticResource ListBoxItemStyle}" MaxHeight="240">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+                                <StackPanel Grid.Column="0">
+                                    <TextBlock Text="{Binding LessonTitle}" Style="{StaticResource SectionTextStyle}"
+                                               FontSize="{DynamicResource BodyFontSize}"/>
+                                    <TextBlock Text="{Binding Detail}" Style="{StaticResource BodyTextStyle}"
+                                               Margin="0,3,0,0"/>
+                                    <WrapPanel Margin="0,5,0,0">
+                                        <ContentControl Content="{Binding Type}" Template="{StaticResource ChipTemplate}"
+                                                        FontSize="{DynamicResource MicroFontSize}" Margin="0,0,8,0"/>
+                                        <TextBlock Text="{Binding WhenText}" Style="{StaticResource CaptionTextStyle}"
+                                                   VerticalAlignment="Center"/>
+                                    </WrapPanel>
+                                </StackPanel>
+                                <Button x:Name="OpenEventLessonButton" Grid.Column="1" Content="Open lesson"
+                                        VerticalAlignment="Center" Margin="14,0,0,0"
+                                        Command="{Binding DataContext.OpenEventLessonCommand, RelativeSource={RelativeSource AncestorType=ListBox}}"
+                                        CommandParameter="{Binding}"
+                                        AutomationProperties.Name="Open lesson for this activity">
+                                    <Button.Style>
+                                        <Style TargetType="Button" BasedOn="{StaticResource SecondaryButtonStyle}">
+                                            <Setter Property="Padding" Value="10,6"/>
+                                            <Setter Property="Visibility" Value="Visible"/>
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding LessonId}" Value="">
+                                                    <Setter Property="Visibility" Value="Collapsed"/>
+                                                </DataTrigger>
+                                                <DataTrigger Binding="{Binding LessonId}" Value="{x:Null}">
+                                                    <Setter Property="Visibility" Value="Collapsed"/>
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </Button.Style>
+                                </Button>
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

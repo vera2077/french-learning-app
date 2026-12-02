@@ -1,0 +1,398 @@
+{
+  "id": "template-unit",
+  "title": "STRUCTURAL TEMPLATE - do not copy text or IDs",
+  "description": "Fill every field with fresh original content. This file shows the exact top-level keys and one worked lesson shape. The lesson text, vocabulary and exercises are a structural example copied from a2-u2 and must not be shipped.",
+  "canDo": [
+    "Write one learner-facing can-do statement for lesson 1.",
+    "Write one learner-facing can-do statement for lesson 2.",
+    "Write one learner-facing can-do statement for lesson 3.",
+    "Write one learner-facing can-do statement for lesson 4.",
+    "Write one learner-facing can-do statement for lesson 5.",
+    "Write one learner-facing can-do statement for lesson 6."
+  ],
+  "lessons": [
+    {
+      "id": "template-unit-l1",
+      "unitId": "a2-u2",
+      "title": "Opening hours and simple requests",
+      "topic": "Hours and polite enquiries",
+      "summary": "Practical A2 language for opening hours and simple requests.",
+      "objectives": [
+        "Ask when a service opens.",
+        "Understand a short hours notice.",
+        "Make a polite request."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "template-unit-l1-grammar-01",
+          "title": "Asking about hours",
+          "explanation": "Start with bonjour, then ask à quelle heure... ? You can answer with à plus the hour: à neuf heures. Use de ... à ... to give a range: de neuf heures à dix-sept heures.",
+          "examples": [
+            "À quelle heure ouvre la poste ?",
+            "Le bureau ouvre à huit heures.",
+            "Ouvert de 9 h à 17 h."
+          ]
+        },
+        {
+          "id": "template-unit-l1-grammar-02",
+          "title": "Polite short requests",
+          "explanation": "Add s'il vous plaît to a request to keep it polite. A short question with vous is the safest choice in a public service.",
+          "examples": [
+            "Bonjour, un renseignement, s'il vous plaît.",
+            "Vous êtes ouvert le samedi ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "template-unit-l1-vocab-ouvrir",
+          "french": "ouvrir",
+          "english": "to open",
+          "gender": null,
+          "ipa": "/u.vʁiʁ/",
+          "audioFile": "media/audio/template-unit-l1-vocab-ouvrir.mp3",
+          "exampleFrench": "Le bureau ouvre à neuf heures.",
+          "exampleEnglish": "The office opens at nine."
+        },
+        {
+          "id": "template-unit-l1-vocab-fermer",
+          "french": "fermer",
+          "english": "to close",
+          "gender": null,
+          "ipa": "/fɛʁ.me/",
+          "audioFile": "media/audio/template-unit-l1-vocab-fermer.mp3",
+          "exampleFrench": "Le magasin ferme à dix-huit heures.",
+          "exampleEnglish": "The shop closes at six."
+        },
+        {
+          "id": "template-unit-l1-vocab-horaire",
+          "french": "l'horaire",
+          "english": "the timetable; opening hours",
+          "gender": "masculine",
+          "ipa": "/lɔ.ʁɛʁ/",
+          "audioFile": "media/audio/template-unit-l1-vocab-horaire.mp3",
+          "exampleFrench": "Voici l'horaire du bureau.",
+          "exampleEnglish": "Here is the office timetable."
+        },
+        {
+          "id": "template-unit-l1-vocab-matin",
+          "french": "le matin",
+          "english": "the morning",
+          "gender": "masculine",
+          "ipa": "/lə ma.tɛ̃/",
+          "audioFile": "media/audio/template-unit-l1-vocab-matin.mp3",
+          "exampleFrench": "Le matin, je fais mes courses.",
+          "exampleEnglish": "In the morning, I do my shopping."
+        },
+        {
+          "id": "template-unit-l1-vocab-midi",
+          "french": "midi",
+          "english": "noon",
+          "gender": null,
+          "ipa": "/mi.di/",
+          "audioFile": "media/audio/template-unit-l1-vocab-midi.mp3",
+          "exampleFrench": "Le bureau ferme à midi.",
+          "exampleEnglish": "The office closes at noon."
+        },
+        {
+          "id": "template-unit-l1-vocab-soir",
+          "french": "le soir",
+          "english": "the evening",
+          "gender": "masculine",
+          "ipa": "/lə swaʁ/",
+          "audioFile": "media/audio/template-unit-l1-vocab-soir.mp3",
+          "exampleFrench": "Le soir, le service est fermé.",
+          "exampleEnglish": "In the evening, the service is closed."
+        },
+        {
+          "id": "template-unit-l1-vocab-sil-vous-plait",
+          "french": "s'il vous plaît",
+          "english": "please",
+          "gender": null,
+          "ipa": "/sil vu plɛ/",
+          "audioFile": "media/audio/template-unit-l1-vocab-sil-vous-plait.mp3",
+          "exampleFrench": "Un renseignement, s'il vous plaît.",
+          "exampleEnglish": "Some information, please."
+        }
+      ],
+      "sections": [
+        {
+          "id": "template-unit-l1-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "template-unit-l1-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "In this lesson you will ask about opening hours and make a polite request.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "template-unit-l1-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a service you visit in your town.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "template-unit-l1-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "template-unit-l1-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "To ask about opening hours, greet first, then ask a short question. Use ouvrir for open and fermer for close.",
+              "french": "Le bureau ouvre à huit heures et ferme à dix-sept heures.",
+              "ipa": "/lə by.ʁo uvʁ a ɥit œʁ e fɛʁm a dis.sɛt œʁ/",
+              "audioFile": "media/audio/template-unit-l1-block-03.mp3"
+            },
+            {
+              "id": "template-unit-l1-block-04",
+              "title": "Model notices",
+              "kind": "Example",
+              "english": "A notice can give the same information in one clear line. The day and the hours are the key details.",
+              "french": "Ouvert du lundi au vendredi, de 9 h à 17 h. Fermé le samedi.",
+              "ipa": "/u.vɛr dy lœ̃.di o vɑ̃dʁe.di, də nœf a dis.sɛt/ /fɛʁ.me lə sa.medi/",
+              "audioFile": "media/audio/template-unit-l1-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "template-unit-l1-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Notice a real-life text, then try it yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "template-unit-l1-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen to the notice and note when the office opens and closes.",
+              "french": "Le bureau ouvre à huit heures et demie. Il ferme à midi le samedi.",
+              "ipa": "/lə by.ʁo uvʁ a ɥit œʁ e di.mi/ /il fɛʁm a mi.di lə sa.medi/",
+              "audioFile": "media/audio/template-unit-l1-block-05.mp3"
+            },
+            {
+              "id": "template-unit-l1-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Now ask about a service near you and repeat the hours you hear.",
+              "french": "Bonjour, à quelle heure ouvre la poste ?",
+              "ipa": "/bɔ̃.ʒuʁ, a kɛl œʁ uvʁ la pɔst/",
+              "audioFile": "media/audio/template-unit-l1-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "template-unit-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "template-unit-l1-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can ask and understand a simple time.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "template-unit-l1-ex-mc-01",
+                "template-unit-l1-ex-fb-01",
+                "template-unit-l1-ex-wo-01",
+                "template-unit-l1-ex-dict-01",
+                "template-unit-l1-ex-read-01"
+              ]
+            },
+            {
+              "id": "template-unit-l1-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now ask for hours and understand a short notice.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "template-unit-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line gives the closing time?",
+          "french": null,
+          "options": [
+            "Le bureau ferme à dix-sept heures.",
+            "Le bureau ouvre à huit heures.",
+            "Le bureau est le samedi.",
+            "La poste est loin."
+          ],
+          "answer": "Le bureau ferme à dix-sept heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Ferme gives the closing time.",
+          "audioFile": null
+        },
+        {
+          "id": "template-unit-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: Le bureau … à huit heures.",
+          "french": "Le bureau ouvre à huit heures.",
+          "options": null,
+          "answer": "ouvre",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Ouvrir in the present with il/elle takes ouvre.",
+          "audioFile": null
+        },
+        {
+          "id": "template-unit-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to ask about hours.",
+          "french": null,
+          "options": null,
+          "answer": "À quelle heure ouvre la poste ?",
+          "acceptableAnswers": null,
+          "tokens": [
+            "À",
+            "quelle",
+            "heure",
+            "ouvre",
+            "la",
+            "poste",
+            "?"
+          ],
+          "explanation": "Question phrase before the verb and subject.",
+          "audioFile": null
+        },
+        {
+          "id": "template-unit-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate: 'Open Monday to Friday, 9 am to 5 pm.'",
+          "french": "Ouvert du lundi au vendredi, de 9 h à 17 h.",
+          "options": null,
+          "answer": "Open Monday to Friday, 9 am to 5 pm.",
+          "acceptableAnswers": [
+            "Open from Monday to Friday, from 9 am to 5 pm."
+          ],
+          "tokens": null,
+          "explanation": "Du...au gives the days; de...à gives the hours.",
+          "audioFile": null
+        },
+        {
+          "id": "template-unit-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le bureau ouvre à huit heures et demie.",
+          "acceptableAnswers": [
+            "Le bureau ouvre à huit heures et demie",
+            "Le bureau ouvre à huit heures et demie !"
+          ],
+          "tokens": null,
+          "explanation": "The notice gives an opening time.",
+          "audioFile": "media/audio/template-unit-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "template-unit-l1-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the notice. Is the office open on Saturday?",
+          "french": "Ouvert du lundi au vendredi, de 9 h à 17 h. Fermé le samedi.",
+          "options": [
+            "Yes, all day",
+            "Yes, in the morning",
+            "No, it is closed",
+            "Only in the evening"
+          ],
+          "answer": "No, it is closed",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Fermé le samedi states the closure.",
+          "audioFile": null
+        },
+        {
+          "id": "template-unit-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write two polite lines asking about hours. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, à quelle heure ouvre la poste ? Un renseignement, s'il vous plaît.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your lines with this model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I start with bonjour?",
+            "Did I ask a time question?",
+            "Did I add s'il vous plaît?"
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "template-unit-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model notice",
+          "french": "Ouvert du lundi au vendredi, de 9 h à 17 h. Fermé le samedi.",
+          "englishGuidance": "Play the model audio and repeat the notice, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "template-unit-l1-block-04"
+        },
+        {
+          "id": "template-unit-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Make a simple request",
+          "french": "Bonjour, à quelle heure ouvre la poste ?",
+          "englishGuidance": "Say a similar request using your own details.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish politely?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [],
+  "canDoEdges": [],
+  "inputLibrary": [],
+  "taskPacks": [],
+  "spiralLinks": [],
+  "cumulativeCheck": null
+}

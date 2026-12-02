@@ -1,0 +1,16 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!--
+        Single merge point for the route views. Views merge this locally so they
+        render even before the shell is wired; App.xaml should also merge it for
+        the navigation shell. Colour tokens live in DesignTokens.xaml (and
+        optionally DarkTokens.xaml) and are intentionally NOT merged here, so an
+        application-level theme override is never shadowed by a view.
+    -->
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="/FrenchLearningApp;component/Themes/SharedStyles.xaml"/>
+        <ResourceDictionary Source="/FrenchLearningApp;component/Controls/Glyphs.xaml"/>
+    </ResourceDictionary.MergedDictionaries>
+
+</ResourceDictionary>

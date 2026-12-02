@@ -1,0 +1,3692 @@
+{
+  "id": "a2-u3",
+  "title": "Shopping, money and clothes",
+  "description": "Buy clothes, compare prices and handle a simple return.",
+  "canDo": [
+    "Understand a simple conversation about clothes, sizes and prices.",
+    "Understand a short returns notice or size guide.",
+    "Describe and compare clothes in speaking.",
+    "Ask politely for an exchange or refund.",
+    "Write a short shopping message with a price and payment method.",
+    "Explain a returns policy or size guide to another person."
+  ],
+  "lessons": [
+    {
+      "id": "a2-u3-l1",
+      "unitId": "a2-u3",
+      "title": "Clothes",
+      "topic": "Buying clothes",
+      "summary": "Name everyday clothes and ask to see an item.",
+      "objectives": [
+        "Name common clothes.",
+        "Ask for an item politely.",
+        "Say what you are wearing."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u3-l1-grammar-01",
+          "title": "Comparatives",
+          "explanation": "Use plus, moins or aussi before an adjective: plus cher, moins grand, aussi joli. Irregular: bon -> meilleur.",
+          "examples": [
+            "Cette veste est plus chère.",
+            "Ce pull est moins grand.",
+            "Cette robe est aussi jolie."
+          ]
+        },
+        {
+          "id": "a2-u3-l1-grammar-02",
+          "title": "Demonstrative adjectives",
+          "explanation": "Use ce before a masculine noun, cet before a masculine vowel sound, cette before a feminine noun and ces before a plural noun.",
+          "examples": [
+            "ce pantalon",
+            "cet imperméable",
+            "cette chemise",
+            "ces chaussures"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u3-l1-vocab-v01",
+          "french": "chemise",
+          "english": "shirt",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v01.mp3",
+          "exampleFrench": "Je porte une chemise blanche.",
+          "exampleEnglish": "I wear a white shirt."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v02",
+          "french": "pantalon",
+          "english": "trousers",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v02.mp3",
+          "exampleFrench": "Ce pantalon est trop long.",
+          "exampleEnglish": "These trousers are too long."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v03",
+          "french": "robe",
+          "english": "dress",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v03.mp3",
+          "exampleFrench": "La robe est en solde.",
+          "exampleEnglish": "The dress is on sale."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v04",
+          "french": "jupe",
+          "english": "skirt",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v04.mp3",
+          "exampleFrench": "Elle essaie une jupe grise.",
+          "exampleEnglish": "She tries on a grey skirt."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v05",
+          "french": "veste",
+          "english": "jacket",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v05.mp3",
+          "exampleFrench": "Cette veste est chaude.",
+          "exampleEnglish": "This jacket is warm."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v06",
+          "french": "manteau",
+          "english": "coat",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v06.mp3",
+          "exampleFrench": "Mon manteau est noir.",
+          "exampleEnglish": "My coat is black."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v07",
+          "french": "pull",
+          "english": "sweater",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v07.mp3",
+          "exampleFrench": "Le pull coûte vingt euros.",
+          "exampleEnglish": "The sweater costs twenty euros."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v08",
+          "french": "chaussures",
+          "english": "shoes",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v08.mp3",
+          "exampleFrench": "Ces chaussures sont confortables.",
+          "exampleEnglish": "These shoes are comfortable."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v09",
+          "french": "chaussettes",
+          "english": "socks",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v09.mp3",
+          "exampleFrench": "J'achète deux paires de chaussettes.",
+          "exampleEnglish": "I buy two pairs of socks."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v10",
+          "french": "chapeau",
+          "english": "hat",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v10.mp3",
+          "exampleFrench": "Ce chapeau est trop grand.",
+          "exampleEnglish": "This hat is too big."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v11",
+          "french": "écharpe",
+          "english": "scarf",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v11.mp3",
+          "exampleFrench": "Une écharpe rouge pour l'hiver.",
+          "exampleEnglish": "A red scarf for winter."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v12",
+          "french": "ceinture",
+          "english": "belt",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v12.mp3",
+          "exampleFrench": "La ceinture est en cuir.",
+          "exampleEnglish": "The belt is leather."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v13",
+          "french": "sac",
+          "english": "bag",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v13.mp3",
+          "exampleFrench": "Ce sac est pratique.",
+          "exampleEnglish": "This bag is practical."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v14",
+          "french": "lunettes",
+          "english": "glasses",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v14.mp3",
+          "exampleFrench": "Mes lunettes sont neuves.",
+          "exampleEnglish": "My glasses are new."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v15",
+          "french": "montre",
+          "english": "watch",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v15.mp3",
+          "exampleFrench": "La montre est très jolie.",
+          "exampleEnglish": "The watch is very pretty."
+        },
+        {
+          "id": "a2-u3-l1-vocab-v16",
+          "french": "bijou",
+          "english": "piece of jewellery",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l1-vocab-v16.mp3",
+          "exampleFrench": "Ce bijou est cher.",
+          "exampleEnglish": "This piece of jewellery is expensive."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u3-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet clothes vocabulary and comparatives.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u3-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : nommer les vêtements.",
+              "english": "Today: name clothes.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u3-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce que vous portez aujourd'hui ?",
+              "english": "What are you wearing today?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u3-l1-block-03",
+              "kind": "Explanation",
+              "title": "Comparatives",
+              "french": "Cette veste est plus chère.",
+              "english": "Use plus, moins or aussi before an adjective: plus cher, moins grand, aussi joli. Irregular: bon -> meilleur.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l1-block-03.mp3"
+            },
+            {
+              "id": "a2-u3-l1-block-04",
+              "kind": "Explanation",
+              "title": "Demonstrative adjectives",
+              "french": "ce pantalon",
+              "english": "Use ce before a masculine noun, cet before a masculine vowel sound, cette before a feminine noun and ces before a plural noun.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l1-block-04.mp3"
+            },
+            {
+              "id": "a2-u3-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je porte une chemise blanche et un pantalon noir.",
+              "english": "I am wearing a white shirt and black trousers.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u3-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La cliente essaie une robe rouge et des chaussures noires.",
+              "english": "The customer tries on a red dress and black shoes.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l1-block-06.mp3"
+            },
+            {
+              "id": "a2-u3-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je voudrais essayer cette veste, s'il vous plaît.",
+              "english": "I would like to try on this jacket, please.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l1-block-07.mp3"
+            },
+            {
+              "id": "a2-u3-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez trois vêtements dans la vitrine.",
+              "english": "Describe three clothes in the shop window.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u3-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u3-l1-ex-mc-01",
+                "a2-u3-l1-ex-mc-02",
+                "a2-u3-l1-ex-fb-01",
+                "a2-u3-l1-ex-wo-01",
+                "a2-u3-l1-ex-tr-01",
+                "a2-u3-l1-ex-dict-01",
+                "a2-u3-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u3-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : chemise, pantalon, robe et chaussures.",
+              "english": "Today: shirt, trousers, dress and shoes.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u3-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « chemise ».",
+          "french": "chemise",
+          "options": [
+            "chemise",
+            "jupe",
+            "chapeau",
+            "sac"
+          ],
+          "answer": "chemise",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une chemise is a shirt.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La cliente essaie une robe rouge.",
+          "options": [
+            "La cliente essaie une robe rouge.",
+            "La cliente achète un sac bleu.",
+            "Le vendeur range des chaussures.",
+            "La vitrine est fermée."
+          ],
+          "answer": "La cliente essaie une robe rouge.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear robe, rouge and essaie.",
+          "audioFile": "media/audio/a2-u3-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u3-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with ce, cet, cette or ces.",
+          "french": "Je voudrais essayer ___ veste.",
+          "options": [
+            "ce",
+            "cet",
+            "cette",
+            "ces"
+          ],
+          "answer": "cette",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Veste is feminine, so use cette.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I would like this shirt'.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais cette chemise",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "cette",
+            "chemise"
+          ],
+          "explanation": "Keep the sentence in the order shown.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Cette robe est trop chère.",
+          "options": null,
+          "answer": "This dress is too expensive.",
+          "acceptableAnswers": [
+            "This dress is too expensive",
+            "This dress is very expensive"
+          ],
+          "tokens": null,
+          "explanation": "Chère means expensive here.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je porte une chemise blanche.",
+          "acceptableAnswers": [
+            "Je porte une chemise blanche"
+          ],
+          "tokens": null,
+          "explanation": "I am wearing a white shirt.",
+          "audioFile": "media/audio/a2-u3-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u3-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences about clothes you wear. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je porte une chemise blanche et un pantalon noir.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use porter and colour adjectives.",
+          "audioFile": null,
+          "checklist": [
+            "I named three clothes.",
+            "I used a colour.",
+            "I checked masculine and feminine."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u3-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je porte une chemise blanche et un pantalon noir.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u3-l1-block-05"
+        },
+        {
+          "id": "a2-u3-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez trois vêtements dans la vitrine.",
+          "englishGuidance": "Describe three clothes in the shop window.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u3-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "ce and cette",
+          "french": "ce pull / cette robe",
+          "englishGuidance": "Say the masculine and feminine forms clearly.",
+          "checklist": [
+            "I pronounced ce clearly.",
+            "I pronounced cette clearly.",
+            "I kept the same rhythm."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u3-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Price and size",
+          "french": "Cette veste est trop petite.",
+          "englishGuidance": "Stress cette and petite.",
+          "checklist": [
+            "I stressed cette.",
+            "I stressed petite.",
+            "I finished the sentence."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u3-l2",
+      "unitId": "a2-u3",
+      "title": "Sizes and colours",
+      "topic": "Finding the right size and colour",
+      "summary": "Ask for a size and choose a colour.",
+      "objectives": [
+        "Ask for a size.",
+        "Name colours.",
+        "Say an item is too small or too large."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u3-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u3-l2-grammar-01",
+          "title": "Size and fit",
+          "explanation": "Use trop before an adjective to say too: trop petit, trop serré. Use plus before an adjective to compare: plus grand.",
+          "examples": [
+            "Cette taille est trop petite.",
+            "Ce modèle est plus grand.",
+            "Le pantalon est trop serré."
+          ]
+        },
+        {
+          "id": "a2-u3-l2-grammar-02",
+          "title": "Colour agreement",
+          "explanation": "Colour adjectives agree with the noun: un pull bleu, une robe bleue, des chaussures noires.",
+          "examples": [
+            "un pull bleu",
+            "une robe bleue",
+            "des chaussures noires"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u3-l2-vocab-v01",
+          "french": "taille",
+          "english": "size (clothing)",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v01.mp3",
+          "exampleFrench": "Quelle taille faites-vous ?",
+          "exampleEnglish": "What size are you?"
+        },
+        {
+          "id": "a2-u3-l2-vocab-v02",
+          "french": "pointure",
+          "english": "shoe size",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v02.mp3",
+          "exampleFrench": "Je fais du trente-huit.",
+          "exampleEnglish": "I take size thirty-eight."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v03",
+          "french": "couleur",
+          "english": "colour",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v03.mp3",
+          "exampleFrench": "Quelle couleur préférez-vous ?",
+          "exampleEnglish": "Which colour do you prefer?"
+        },
+        {
+          "id": "a2-u3-l2-vocab-v04",
+          "french": "petit",
+          "english": "small",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v04.mp3",
+          "exampleFrench": "Cette taille est trop petite.",
+          "exampleEnglish": "This size is too small."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v05",
+          "french": "grand",
+          "english": "big",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v05.mp3",
+          "exampleFrench": "Ce modèle est plus grand.",
+          "exampleEnglish": "This model is bigger."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v06",
+          "french": "moyen",
+          "english": "medium",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v06.mp3",
+          "exampleFrench": "Je cherche une taille moyenne.",
+          "exampleEnglish": "I am looking for a medium size."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v07",
+          "french": "serré",
+          "english": "tight",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v07.mp3",
+          "exampleFrench": "Le pantalon est trop serré.",
+          "exampleEnglish": "The trousers are too tight."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v08",
+          "french": "large",
+          "english": "loose",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v08.mp3",
+          "exampleFrench": "Cette chemise est trop large.",
+          "exampleEnglish": "This shirt is too loose."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v09",
+          "french": "rouge",
+          "english": "red",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v09.mp3",
+          "exampleFrench": "La robe rouge est en vitrine.",
+          "exampleEnglish": "The red dress is in the window."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v10",
+          "french": "bleu",
+          "english": "blue",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v10.mp3",
+          "exampleFrench": "Je préfère le pull bleu.",
+          "exampleEnglish": "I prefer the blue sweater."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v11",
+          "french": "noir",
+          "english": "black",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v11.mp3",
+          "exampleFrench": "Le manteau noir est élégant.",
+          "exampleEnglish": "The black coat is elegant."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v12",
+          "french": "blanc",
+          "english": "white",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v12.mp3",
+          "exampleFrench": "Une chemise blanche, s'il vous plaît.",
+          "exampleEnglish": "A white shirt, please."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v13",
+          "french": "vert",
+          "english": "green",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v13.mp3",
+          "exampleFrench": "Cette veste verte est jolie.",
+          "exampleEnglish": "This green jacket is pretty."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v14",
+          "french": "jaune",
+          "english": "yellow",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v14.mp3",
+          "exampleFrench": "Le sac jaune est original.",
+          "exampleEnglish": "The yellow bag is original."
+        },
+        {
+          "id": "a2-u3-l2-vocab-v15",
+          "french": "clair",
+          "english": "light",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v15.mp3",
+          "exampleFrench": "Avez-vous un bleu plus clair ?",
+          "exampleEnglish": "Do you have a lighter blue?"
+        },
+        {
+          "id": "a2-u3-l2-vocab-v16",
+          "french": "foncé",
+          "english": "dark",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l2-vocab-v16.mp3",
+          "exampleFrench": "Je voudrais un gris foncé.",
+          "exampleEnglish": "I would like a dark grey."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u3-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Ask about size, fit and colour.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u3-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : demander une taille et une couleur.",
+              "english": "Today: ask for a size and colour.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u3-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle couleur aimez-vous ?",
+              "english": "Which colour do you like?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u3-l2-block-03",
+              "kind": "Explanation",
+              "title": "Size and fit",
+              "french": "Cette taille est trop petite.",
+              "english": "Use trop before an adjective to say too: trop petit, trop serré. Use plus before an adjective to compare: plus grand.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l2-block-03.mp3"
+            },
+            {
+              "id": "a2-u3-l2-block-04",
+              "kind": "Explanation",
+              "title": "Colour agreement",
+              "french": "un pull bleu",
+              "english": "Colour adjectives agree with the noun: un pull bleu, une robe bleue, des chaussures noires.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l2-block-04.mp3"
+            },
+            {
+              "id": "a2-u3-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Avez-vous cette chemise en bleu, s'il vous plaît ?",
+              "english": "Do you have this shirt in blue, please?",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u3-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je cherche une jupe noire en taille moyenne.",
+              "english": "I am looking for a black skirt in a medium size.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l2-block-06.mp3"
+            },
+            {
+              "id": "a2-u3-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Cette taille est trop petite. Avez-vous la taille au-dessus ?",
+              "english": "This size is too small. Do you have the size above?",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l2-block-07.mp3"
+            },
+            {
+              "id": "a2-u3-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Demandez trois tailles ou couleurs différentes.",
+              "english": "Ask for three different sizes or colours.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u3-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u3-l2-ex-mc-01",
+                "a2-u3-l2-ex-mc-02",
+                "a2-u3-l2-ex-fb-01",
+                "a2-u3-l2-ex-wo-01",
+                "a2-u3-l2-ex-tr-01",
+                "a2-u3-l2-ex-dict-01",
+                "a2-u3-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u3-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : taille, pointure et couleurs.",
+              "english": "Today: clothing size, shoe size and colours.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u3-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « taille ».",
+          "french": "taille",
+          "options": [
+            "taille",
+            "prix",
+            "couleur",
+            "sac"
+          ],
+          "answer": "taille",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "La taille is the clothing size.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je cherche une jupe noire.",
+          "options": [
+            "Je cherche une jupe noire.",
+            "J'achète un pull rouge.",
+            "Le manteau est bleu.",
+            "La chemise est blanche."
+          ],
+          "answer": "Je cherche une jupe noire.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear jupe and noire.",
+          "audioFile": "media/audio/a2-u3-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u3-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of bleu.",
+          "french": "J'aime cette robe ___.",
+          "options": [
+            "bleu",
+            "bleue",
+            "bleus",
+            "bleues"
+          ],
+          "answer": "bleue",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Robe is feminine, so bleue.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'This size is too small'.",
+          "french": null,
+          "options": null,
+          "answer": "Cette taille est trop petite",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Cette",
+            "taille",
+            "est",
+            "trop",
+            "petite"
+          ],
+          "explanation": "Keep the sentence in the order shown.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Avez-vous ce pull en vert ?",
+          "options": null,
+          "answer": "Do you have this sweater in green?",
+          "acceptableAnswers": [
+            "Do you have this sweater in green",
+            "Do you have this jumper in green"
+          ],
+          "tokens": null,
+          "explanation": "En vert means in green.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Cette taille est trop petite.",
+          "acceptableAnswers": [
+            "Cette taille est trop petite"
+          ],
+          "tokens": null,
+          "explanation": "This size is too small.",
+          "audioFile": "media/audio/a2-u3-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u3-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short request for a size and colour. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Avez-vous cette chemise en bleu, s'il vous plaît ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use avez-vous and s'il vous plaît.",
+          "audioFile": null,
+          "checklist": [
+            "I asked for a size.",
+            "I named a colour.",
+            "I was polite."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u3-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Avez-vous cette chemise en bleu, s'il vous plaît ?",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u3-l2-block-05"
+        },
+        {
+          "id": "a2-u3-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Demandez trois tailles ou couleurs différentes.",
+          "englishGuidance": "Ask for three different sizes or colours.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u3-l3",
+      "unitId": "a2-u3",
+      "title": "Comparing",
+      "topic": "Comparing prices and quality",
+      "summary": "Compare two items and choose one.",
+      "objectives": [
+        "Compare prices.",
+        "Compare quality.",
+        "Say which item you prefer."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u3-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u3-l3-grammar-01",
+          "title": "Comparisons",
+          "explanation": "Use plus ... que, moins ... que and aussi ... que. bon becomes meilleur; mauvais becomes pire.",
+          "examples": [
+            "Cette veste est plus chère que l'autre.",
+            "Ce pull est moins cher.",
+            "Cette robe est aussi jolie."
+          ]
+        },
+        {
+          "id": "a2-u3-l3-grammar-02",
+          "title": "Preferring",
+          "explanation": "Use préférer + noun: je préfère ce modèle. Use meilleur for better quality.",
+          "examples": [
+            "Je préfère le modèle noir.",
+            "Ce modèle est meilleur.",
+            "La qualité est meilleure."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u3-l3-vocab-v01",
+          "french": "plus",
+          "english": "more",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v01.mp3",
+          "exampleFrench": "Cette veste est plus chère.",
+          "exampleEnglish": "This jacket is more expensive."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v02",
+          "french": "moins",
+          "english": "less",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v02.mp3",
+          "exampleFrench": "Ce pull est moins cher.",
+          "exampleEnglish": "This sweater is less expensive."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v03",
+          "french": "aussi",
+          "english": "as",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v03.mp3",
+          "exampleFrench": "Cette robe est aussi jolie.",
+          "exampleEnglish": "This dress is as pretty."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v04",
+          "french": "meilleur",
+          "english": "better",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v04.mp3",
+          "exampleFrench": "Ce modèle est meilleur.",
+          "exampleEnglish": "This model is better."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v05",
+          "french": "pire",
+          "english": "worse",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v05.mp3",
+          "exampleFrench": "La qualité est pire ici.",
+          "exampleEnglish": "The quality is worse here."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v06",
+          "french": "cher",
+          "english": "expensive",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v06.mp3",
+          "exampleFrench": "Ce manteau est trop cher.",
+          "exampleEnglish": "This coat is too expensive."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v07",
+          "french": "bon marché",
+          "english": "cheap",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v07.mp3",
+          "exampleFrench": "Ces chaussures sont bon marché.",
+          "exampleEnglish": "These shoes are cheap."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v08",
+          "french": "qualité",
+          "english": "quality",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v08.mp3",
+          "exampleFrench": "La qualité est importante.",
+          "exampleEnglish": "Quality matters."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v09",
+          "french": "prix",
+          "english": "price",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v09.mp3",
+          "exampleFrench": "Le prix est raisonnable.",
+          "exampleEnglish": "The price is reasonable."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v10",
+          "french": "solde",
+          "english": "sale",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v10.mp3",
+          "exampleFrench": "La jupe est en solde.",
+          "exampleEnglish": "The skirt is on sale."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v11",
+          "french": "promotion",
+          "english": "special offer",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v11.mp3",
+          "exampleFrench": "Il y a une promotion aujourd'hui.",
+          "exampleEnglish": "There is a special offer today."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v12",
+          "french": "essayer",
+          "english": "to try on",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v12.mp3",
+          "exampleFrench": "Puis-je essayer cette robe ?",
+          "exampleEnglish": "May I try on this dress?"
+        },
+        {
+          "id": "a2-u3-l3-vocab-v13",
+          "french": "choisir",
+          "english": "to choose",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v13.mp3",
+          "exampleFrench": "Je dois choisir une couleur.",
+          "exampleEnglish": "I have to choose a colour."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v14",
+          "french": "préférer",
+          "english": "to prefer",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v14.mp3",
+          "exampleFrench": "Je préfère le modèle noir.",
+          "exampleEnglish": "I prefer the black model."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v15",
+          "french": "autant",
+          "english": "as much",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v15.mp3",
+          "exampleFrench": "Je n'aime pas autant ce sac.",
+          "exampleEnglish": "I do not like this bag as much."
+        },
+        {
+          "id": "a2-u3-l3-vocab-v16",
+          "french": "comparer",
+          "english": "to compare",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l3-vocab-v16.mp3",
+          "exampleFrench": "Comparez les deux prix.",
+          "exampleEnglish": "Compare the two prices."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u3-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Compare items and justify a choice.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u3-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : comparer deux articles.",
+              "english": "Today: compare two items.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u3-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce qui est important pour vous : le prix ou la qualité ?",
+              "english": "What matters to you: price or quality?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u3-l3-block-03",
+              "kind": "Explanation",
+              "title": "Comparisons",
+              "french": "Cette veste est plus chère que l'autre.",
+              "english": "Use plus ... que, moins ... que and aussi ... que. bon becomes meilleur; mauvais becomes pire.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l3-block-03.mp3"
+            },
+            {
+              "id": "a2-u3-l3-block-04",
+              "kind": "Explanation",
+              "title": "Preferring",
+              "french": "Je préfère le modèle noir.",
+              "english": "Use préférer + noun: je préfère ce modèle. Use meilleur for better quality.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l3-block-04.mp3"
+            },
+            {
+              "id": "a2-u3-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Ce manteau est plus cher, mais la qualité est meilleure.",
+              "english": "This coat is more expensive, but the quality is better.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u3-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le pull bleu est moins cher que le pull gris.",
+              "english": "The blue sweater is cheaper than the grey sweater.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l3-block-06.mp3"
+            },
+            {
+              "id": "a2-u3-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je préfère cette veste : elle est aussi jolie et moins chère.",
+              "english": "I prefer this jacket: it is as pretty and less expensive.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l3-block-07.mp3"
+            },
+            {
+              "id": "a2-u3-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Comparez deux articles et expliquez votre choix.",
+              "english": "Compare two items and explain your choice.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u3-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u3-l3-ex-mc-01",
+                "a2-u3-l3-ex-mc-02",
+                "a2-u3-l3-ex-fb-01",
+                "a2-u3-l3-ex-wo-01",
+                "a2-u3-l3-ex-tr-01",
+                "a2-u3-l3-ex-dict-01",
+                "a2-u3-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u3-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : plus, moins, aussi et meilleur.",
+              "english": "Today: more, less, as and better.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u3-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « cher ».",
+          "french": "cher",
+          "options": [
+            "cher",
+            "bon marché",
+            "gratuit",
+            "petit"
+          ],
+          "answer": "cher",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Cher means expensive.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le pull bleu est moins cher que le pull gris.",
+          "options": [
+            "Le pull bleu est moins cher que le pull gris.",
+            "Le pull bleu est plus cher.",
+            "Le pull gris est gratuit.",
+            "Les deux pulls sont identiques."
+          ],
+          "answer": "Le pull bleu est moins cher que le pull gris.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear moins cher.",
+          "audioFile": "media/audio/a2-u3-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u3-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the comparison with the correct word.",
+          "french": "Cette veste est ___ chère que l'autre.",
+          "options": [
+            "plus",
+            "meilleur",
+            "aussi",
+            "pire"
+          ],
+          "answer": "plus",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Plus ... que compares two things.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I prefer this model'.",
+          "french": null,
+          "options": null,
+          "answer": "Je préfère ce modèle",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "préfère",
+            "ce",
+            "modèle"
+          ],
+          "explanation": "Keep the sentence in the order shown.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Ce manteau est moins cher, mais la qualité est pire.",
+          "options": null,
+          "answer": "This coat is cheaper, but the quality is worse.",
+          "acceptableAnswers": [
+            "This coat is cheaper but the quality is worse",
+            "This coat is less expensive but the quality is worse"
+          ],
+          "tokens": null,
+          "explanation": "Pire means worse.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je préfère cette veste.",
+          "acceptableAnswers": [
+            "Je préfère cette veste"
+          ],
+          "tokens": null,
+          "explanation": "I prefer this jacket.",
+          "audioFile": "media/audio/a2-u3-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u3-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three comparisons between two items. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Ce manteau est plus cher, mais la qualité est meilleure.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use plus ... que and préférer.",
+          "audioFile": null,
+          "checklist": [
+            "I used plus or moins.",
+            "I mentioned price or quality.",
+            "I said which I prefer."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u3-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Ce manteau est plus cher, mais la qualité est meilleure.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u3-l3-block-05"
+        },
+        {
+          "id": "a2-u3-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Comparez deux articles et expliquez votre choix.",
+          "englishGuidance": "Compare two items and explain your choice.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u3-l4",
+      "unitId": "a2-u3",
+      "title": "Returns and exchanges",
+      "topic": "Returning an item",
+      "summary": "Ask for an exchange or refund with a receipt.",
+      "objectives": [
+        "Explain a problem with an item.",
+        "Ask for an exchange.",
+        "Understand a returns policy."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u3-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u3-l4-grammar-01",
+          "title": "Polite requests",
+          "explanation": "Use je voudrais + infinitive for a polite request: je voudrais échanger, je voudrais rendre. Use puis-je ... ? to ask permission.",
+          "examples": [
+            "Je voudrais échanger ce pull.",
+            "Puis-je rendre cet article ?",
+            "Je voudrais un remboursement."
+          ]
+        },
+        {
+          "id": "a2-u3-l4-grammar-02",
+          "title": "Explaining a fault",
+          "explanation": "Use il y a un défaut sur ... to name a fault. Use cassé, trop petit or ne fonctionne pas.",
+          "examples": [
+            "Il y a un défaut sur la fermeture.",
+            "La fermeture est cassée.",
+            "Ce modèle ne me va pas."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u3-l4-vocab-v01",
+          "french": "retour",
+          "english": "return",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v01.mp3",
+          "exampleFrench": "Le retour est possible sous trente jours.",
+          "exampleEnglish": "Returns are possible within thirty days."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v02",
+          "french": "échange",
+          "english": "exchange",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v02.mp3",
+          "exampleFrench": "Je voudrais un échange.",
+          "exampleEnglish": "I would like an exchange."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v03",
+          "french": "remboursement",
+          "english": "refund",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v03.mp3",
+          "exampleFrench": "Le remboursement prend cinq jours.",
+          "exampleEnglish": "The refund takes five days."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v04",
+          "french": "ticket",
+          "english": "receipt",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v04.mp3",
+          "exampleFrench": "Gardez votre ticket.",
+          "exampleEnglish": "Keep your receipt."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v05",
+          "french": "garantie",
+          "english": "guarantee",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v05.mp3",
+          "exampleFrench": "La garantie dure un an.",
+          "exampleEnglish": "The guarantee lasts one year."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v06",
+          "french": "défaut",
+          "english": "fault",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v06.mp3",
+          "exampleFrench": "Il y a un défaut sur la fermeture.",
+          "exampleEnglish": "There is a fault on the zip."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v07",
+          "french": "rendre",
+          "english": "to return (an item)",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v07.mp3",
+          "exampleFrench": "Je voudrais rendre ce pull.",
+          "exampleEnglish": "I would like to return this sweater."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v08",
+          "french": "échanger",
+          "english": "to exchange",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v08.mp3",
+          "exampleFrench": "Puis-je échanger cette taille ?",
+          "exampleEnglish": "May I exchange this size?"
+        },
+        {
+          "id": "a2-u3-l4-vocab-v09",
+          "french": "rembourser",
+          "english": "to refund",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v09.mp3",
+          "exampleFrench": "La boutique peut rembourser l'achat.",
+          "exampleEnglish": "The shop can refund the purchase."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v10",
+          "french": "garder",
+          "english": "to keep",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v10.mp3",
+          "exampleFrench": "Je garde la chemise.",
+          "exampleEnglish": "I am keeping the shirt."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v11",
+          "french": "prévenir",
+          "english": "to inform",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v11.mp3",
+          "exampleFrench": "Prévenez-nous par téléphone.",
+          "exampleEnglish": "Let us know by phone."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v12",
+          "french": "délai",
+          "english": "time limit",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v12.mp3",
+          "exampleFrench": "Le délai est de quinze jours.",
+          "exampleEnglish": "The time limit is fifteen days."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v13",
+          "french": "client",
+          "english": "customer",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v13.mp3",
+          "exampleFrench": "Le client présente son ticket.",
+          "exampleEnglish": "The customer shows his receipt."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v14",
+          "french": "cliente",
+          "english": "customer (female)",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v14.mp3",
+          "exampleFrench": "La cliente demande un remboursement.",
+          "exampleEnglish": "The customer asks for a refund."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v15",
+          "french": "politique de retour",
+          "english": "returns policy",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v15.mp3",
+          "exampleFrench": "La politique de retour est affichée.",
+          "exampleEnglish": "The returns policy is displayed."
+        },
+        {
+          "id": "a2-u3-l4-vocab-v16",
+          "french": "fermeture",
+          "english": "zip / closing",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l4-vocab-v16.mp3",
+          "exampleFrench": "La fermeture est cassée.",
+          "exampleEnglish": "The zip is broken."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u3-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Handle a return politely.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u3-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : rendre ou échanger un article.",
+              "english": "Today: return or exchange an item.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u3-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Avez-vous déjà retourné un vêtement ?",
+              "english": "Have you ever returned a garment?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u3-l4-block-03",
+              "kind": "Explanation",
+              "title": "Polite requests",
+              "french": "Je voudrais échanger ce pull.",
+              "english": "Use je voudrais + infinitive for a polite request: je voudrais échanger, je voudrais rendre. Use puis-je ... ? to ask permission.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l4-block-03.mp3"
+            },
+            {
+              "id": "a2-u3-l4-block-04",
+              "kind": "Explanation",
+              "title": "Explaining a fault",
+              "french": "Il y a un défaut sur la fermeture.",
+              "english": "Use il y a un défaut sur ... to name a fault. Use cassé, trop petit or ne fonctionne pas.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l4-block-04.mp3"
+            },
+            {
+              "id": "a2-u3-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Bonjour, je voudrais échanger ce pull. Il est trop petit.",
+              "english": "Hello, I would like to exchange this sweater. It is too small.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u3-l4-block-06",
+              "kind": "Dialogue",
+              "title": "At the returns desk",
+              "french": "Cliente : Bonjour, je voudrais échanger ce pull. Il est trop petit.\nVendeur : Avez-vous le ticket ?\nCliente : Oui, voici. Puis-je l'échanger contre une taille au-dessus ?\nVendeur : Bien sûr. La cabine est au fond.",
+              "english": "A customer asks to exchange a sweater at the returns desk.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l4-block-06.mp3"
+            },
+            {
+              "id": "a2-u3-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La cliente présente son ticket et demande un remboursement.",
+              "english": "The customer shows her receipt and asks for a refund.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l4-block-07.mp3"
+            },
+            {
+              "id": "a2-u3-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Il y a un défaut sur la fermeture. Puis-je avoir un échange ?",
+              "english": "There is a fault on the zip. May I have an exchange?",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l4-block-08.mp3"
+            },
+            {
+              "id": "a2-u3-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez un problème et demandez un échange.",
+              "english": "Explain a problem and ask for an exchange.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u3-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u3-l4-ex-mc-01",
+                "a2-u3-l4-ex-mc-02",
+                "a2-u3-l4-ex-fb-01",
+                "a2-u3-l4-ex-wo-01",
+                "a2-u3-l4-ex-tr-01",
+                "a2-u3-l4-ex-dict-01",
+                "a2-u3-l4-ex-dialogue-01",
+                "a2-u3-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u3-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : retour, échange et remboursement.",
+              "english": "Today: return, exchange and refund.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u3-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « remboursement ».",
+          "french": "remboursement",
+          "options": [
+            "remboursement",
+            "réduction",
+            "livraison",
+            "pointure"
+          ],
+          "answer": "remboursement",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un remboursement is a refund.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La cliente présente son ticket.",
+          "options": [
+            "La cliente présente son ticket.",
+            "La cliente cache son ticket.",
+            "La cliente paie en espèces.",
+            "La cliente essaie une robe."
+          ],
+          "answer": "La cliente présente son ticket.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear ticket and cliente.",
+          "audioFile": "media/audio/a2-u3-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u3-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the polite request with the correct form.",
+          "french": "Je voudrais ___ ce pull.",
+          "options": [
+            "échanger",
+            "échange",
+            "échangé",
+            "échangeons"
+          ],
+          "answer": "échanger",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je voudrais is followed by the infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'There is a fault on the zip'.",
+          "french": null,
+          "options": null,
+          "answer": "Il y a un défaut sur la fermeture",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Il",
+            "y",
+            "a",
+            "un",
+            "défaut",
+            "sur",
+            "la",
+            "fermeture"
+          ],
+          "explanation": "Keep the sentence in the order shown.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Puis-je rendre cet article ?",
+          "options": null,
+          "answer": "May I return this item?",
+          "acceptableAnswers": [
+            "May I return this item",
+            "Can I return this item"
+          ],
+          "tokens": null,
+          "explanation": "Puis-je asks permission politely.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais échanger ce pull.",
+          "acceptableAnswers": [
+            "Je voudrais échanger ce pull"
+          ],
+          "tokens": null,
+          "explanation": "I would like to exchange this sweater.",
+          "audioFile": "media/audio/a2-u3-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u3-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the polite request at the returns desk.",
+          "french": "___ échanger ce pull, s'il vous plaît.",
+          "options": [
+            "Je voudrais",
+            "Je suis",
+            "Où est",
+            "Combien"
+          ],
+          "answer": "Je voudrais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je voudrais is the polite form in this returns-desk context.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short return request. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je voudrais échanger ce pull. Il est trop petit.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use je voudrais and a fault phrase.",
+          "audioFile": null,
+          "checklist": [
+            "I explained the problem.",
+            "I asked for an exchange or refund.",
+            "I mentioned the receipt."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u3-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Bonjour, je voudrais échanger ce pull. Il est trop petit.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u3-l4-block-05"
+        },
+        {
+          "id": "a2-u3-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez un problème et demandez un échange.",
+          "englishGuidance": "Explain a problem and ask for an exchange.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u3-l5",
+      "unitId": "a2-u3",
+      "title": "A shopping trip",
+      "topic": "A morning at the shopping centre",
+      "summary": "Follow a shopping trip and pay at the checkout.",
+      "objectives": [
+        "Name places in a shop.",
+        "Ask how much something costs.",
+        "Choose a payment method."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u3-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u3-l5-grammar-01",
+          "title": "Asking prices",
+          "explanation": "Use combien coûte ... ? for one item and combien coûtent ... ? for several. Answer with the price.",
+          "examples": [
+            "Combien coûte cette chemise ?",
+            "Combien coûtent ces chaussures ?",
+            "Elle coûte vingt euros."
+          ]
+        },
+        {
+          "id": "a2-u3-l5-grammar-02",
+          "title": "Paying",
+          "explanation": "Use payer par carte or payer en espèces. Use la caisse for the checkout.",
+          "examples": [
+            "Je paie par carte.",
+            "Vous pouvez payer en espèces.",
+            "La caisse est au fond."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u3-l5-vocab-v01",
+          "french": "centre commercial",
+          "english": "shopping centre",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v01.mp3",
+          "exampleFrench": "Le centre commercial ouvre à dix heures.",
+          "exampleEnglish": "The shopping centre opens at ten."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v02",
+          "french": "boutique",
+          "english": "shop",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v02.mp3",
+          "exampleFrench": "Cette boutique vend des vêtements.",
+          "exampleEnglish": "This shop sells clothes."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v03",
+          "french": "rayon",
+          "english": "department",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v03.mp3",
+          "exampleFrench": "Le rayon chaussures est au premier étage.",
+          "exampleEnglish": "The shoe department is on the first floor."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v04",
+          "french": "caisse",
+          "english": "checkout",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v04.mp3",
+          "exampleFrench": "La caisse est au fond du magasin.",
+          "exampleEnglish": "The checkout is at the back of the shop."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v05",
+          "french": "carte",
+          "english": "card",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v05.mp3",
+          "exampleFrench": "Je paie par carte.",
+          "exampleEnglish": "I pay by card."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v06",
+          "french": "espèces",
+          "english": "cash",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v06.mp3",
+          "exampleFrench": "Vous pouvez payer en espèces.",
+          "exampleEnglish": "You can pay in cash."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v07",
+          "french": "réduction",
+          "english": "discount",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v07.mp3",
+          "exampleFrench": "Il y a une réduction de vingt pour cent.",
+          "exampleEnglish": "There is a twenty percent discount."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v08",
+          "french": "achat",
+          "english": "purchase",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v08.mp3",
+          "exampleFrench": "Gardez la preuve d'achat.",
+          "exampleEnglish": "Keep the proof of purchase."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v09",
+          "french": "vendeur",
+          "english": "sales assistant",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v09.mp3",
+          "exampleFrench": "Le vendeur est très patient.",
+          "exampleEnglish": "The sales assistant is very patient."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v10",
+          "french": "cliente",
+          "english": "customer",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v10.mp3",
+          "exampleFrench": "Une cliente attend à la caisse.",
+          "exampleEnglish": "A customer is waiting at the checkout."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v11",
+          "french": "file",
+          "english": "queue",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v11.mp3",
+          "exampleFrench": "La file est longue le samedi.",
+          "exampleEnglish": "The queue is long on Saturdays."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v12",
+          "french": "ouverture",
+          "english": "opening",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v12.mp3",
+          "exampleFrench": "Les heures d'ouverture sont affichées.",
+          "exampleEnglish": "Opening hours are displayed."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v13",
+          "french": "essai",
+          "english": "fitting",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v13.mp3",
+          "exampleFrench": "La cabine d'essai est libre.",
+          "exampleEnglish": "The fitting room is free."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v14",
+          "french": "cabine",
+          "english": "fitting room",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v14.mp3",
+          "exampleFrench": "La cabine est au fond.",
+          "exampleEnglish": "The fitting room is at the back."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v15",
+          "french": "livraison",
+          "english": "delivery",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v15.mp3",
+          "exampleFrench": "La livraison coûte cinq euros.",
+          "exampleEnglish": "Delivery costs five euros."
+        },
+        {
+          "id": "a2-u3-l5-vocab-v16",
+          "french": "vitrine",
+          "english": "shop window",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l5-vocab-v16.mp3",
+          "exampleFrench": "La vitrine présente les soldes.",
+          "exampleEnglish": "The window shows the sale."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u3-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Shop and pay in a centre commercial.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u3-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : faire des achats et payer.",
+              "english": "Today: shop and pay.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u3-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Vous préférez payer par carte ou en espèces ?",
+              "english": "Do you prefer to pay by card or cash?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u3-l5-block-03",
+              "kind": "Explanation",
+              "title": "Asking prices",
+              "french": "Combien coûte cette chemise ?",
+              "english": "Use combien coûte ... ? for one item and combien coûtent ... ? for several. Answer with the price.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l5-block-03.mp3"
+            },
+            {
+              "id": "a2-u3-l5-block-04",
+              "kind": "Explanation",
+              "title": "Paying",
+              "french": "Je paie par carte.",
+              "english": "Use payer par carte or payer en espèces. Use la caisse for the checkout.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l5-block-04.mp3"
+            },
+            {
+              "id": "a2-u3-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Combien coûte cette jupe ? Je paie par carte.",
+              "english": "How much is this skirt? I am paying by card.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u3-l5-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le magasin ouvre à dix heures et la caisse ferme à dix-neuf heures.",
+              "english": "The shop opens at ten and the checkout closes at seven.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l5-block-06.mp3"
+            },
+            {
+              "id": "a2-u3-l5-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je cherche le rayon chaussures. La caisse est au fond.",
+              "english": "I am looking for the shoe department. The checkout is at the back.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l5-block-07.mp3"
+            },
+            {
+              "id": "a2-u3-l5-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez votre parcours dans un centre commercial.",
+              "english": "Describe your route through a shopping centre.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l5-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u3-l5-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u3-l5-ex-mc-01",
+                "a2-u3-l5-ex-mc-02",
+                "a2-u3-l5-ex-fb-01",
+                "a2-u3-l5-ex-wo-01",
+                "a2-u3-l5-ex-tr-01",
+                "a2-u3-l5-ex-dict-01",
+                "a2-u3-l5-ex-read-01",
+                "a2-u3-l5-ex-read-02",
+                "a2-u3-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u3-l5-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : rayon, caisse, carte et espèces.",
+              "english": "Today: department, checkout, card and cash.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u3-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « caisse ».",
+          "french": "caisse",
+          "options": [
+            "caisse",
+            "cabine",
+            "vitrine",
+            "livraison"
+          ],
+          "answer": "caisse",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "La caisse is the checkout.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le magasin ouvre à dix heures.",
+          "options": [
+            "Le magasin ouvre à dix heures.",
+            "Le magasin ferme à dix heures.",
+            "La caisse est gratuite.",
+            "Le rayon est fermé."
+          ],
+          "answer": "Le magasin ouvre à dix heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear magasin and ouvre.",
+          "audioFile": "media/audio/a2-u3-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u3-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the price question.",
+          "french": "Combien ___ cette jupe ?",
+          "options": [
+            "coûte",
+            "coûtent",
+            "coûter",
+            "coûté"
+          ],
+          "answer": "coûte",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Jupe is singular, so coûte.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I pay by card'.",
+          "french": null,
+          "options": null,
+          "answer": "Je paie par carte",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "paie",
+            "par",
+            "carte"
+          ],
+          "explanation": "Keep the sentence in the order shown.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La caisse est au fond du magasin.",
+          "options": null,
+          "answer": "The checkout is at the back of the shop.",
+          "acceptableAnswers": [
+            "The checkout is at the back of the shop",
+            "The till is at the back of the shop"
+          ],
+          "tokens": null,
+          "explanation": "Au fond means at the back.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je cherche le rayon chaussures.",
+          "acceptableAnswers": [
+            "Je cherche le rayon chaussures"
+          ],
+          "tokens": null,
+          "explanation": "I am looking for the shoe department.",
+          "audioFile": "media/audio/a2-u3-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u3-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Where is the shoe department?",
+          "french": "Centre commercial : ouverture de 10 h à 20 h. Rayon chaussures au premier étage. Caisse centrale au rez-de-chaussée. Paiement par carte ou en espèces. Livraison possible pour les meubles.",
+          "options": [
+            "First floor",
+            "Ground floor",
+            "Outside",
+            "At the checkout"
+          ],
+          "answer": "First floor",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Au premier étage means on the first floor.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What can you use at the checkout?",
+          "french": "Centre commercial : ouverture de 10 h à 20 h. Rayon chaussures au premier étage. Caisse centrale au rez-de-chaussée. Paiement par carte ou en espèces. Livraison possible pour les meubles.",
+          "options": [
+            "Card or cash",
+            "Only cash",
+            "Only card",
+            "Neither"
+          ],
+          "answer": "Card or cash",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The notice says carte ou espèces.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short shopping message with a price and payment method. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Combien coûte cette jupe ? Je paie par carte.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use combien coûte and payer.",
+          "audioFile": null,
+          "checklist": [
+            "I named an item.",
+            "I asked or gave a price.",
+            "I chose a payment method."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u3-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Combien coûte cette jupe ? Je paie par carte.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u3-l5-block-05"
+        },
+        {
+          "id": "a2-u3-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez votre parcours dans un centre commercial.",
+          "englishGuidance": "Describe your route through a shopping centre.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u3-l6",
+      "unitId": "a2-u3",
+      "title": "Review",
+      "topic": "Shopping review",
+      "summary": "Review clothes, comparisons, returns and shopping language.",
+      "objectives": [
+        "Review clothes and colours.",
+        "Compare and choose.",
+        "Handle a simple return."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u3-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u3-l6-grammar-01",
+          "title": "Reviewing comparatives",
+          "explanation": "Use plus, moins, aussi and meilleur. Remember the agreement of colour adjectives.",
+          "examples": [
+            "Cette robe est moins chère.",
+            "Ces chaussures sont plus grandes.",
+            "Ce modèle est meilleur."
+          ]
+        },
+        {
+          "id": "a2-u3-l6-grammar-02",
+          "title": "Reviewing requests",
+          "explanation": "Use je voudrais + infinitive and puis-je ... ? for polite requests in a shop.",
+          "examples": [
+            "Je voudrais essayer cette veste.",
+            "Puis-je échanger ce pull ?",
+            "Je voudrais un remboursement."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u3-l6-vocab-v01",
+          "french": "vêtement",
+          "english": "garment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v01.mp3",
+          "exampleFrench": "Ce vêtement est facile à porter.",
+          "exampleEnglish": "This garment is easy to wear."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v02",
+          "french": "mode",
+          "english": "fashion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v02.mp3",
+          "exampleFrench": "La mode change chaque saison.",
+          "exampleEnglish": "Fashion changes every season."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v03",
+          "french": "style",
+          "english": "style",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v03.mp3",
+          "exampleFrench": "Ce style vous va bien.",
+          "exampleEnglish": "This style suits you."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v04",
+          "french": "tendance",
+          "english": "trend",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v04.mp3",
+          "exampleFrench": "La tendance est aux couleurs claires.",
+          "exampleEnglish": "The trend is light colours."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v05",
+          "french": "allure",
+          "english": "look",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v05.mp3",
+          "exampleFrench": "Cette veste donne de l'allure.",
+          "exampleEnglish": "This jacket gives a smart look."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v06",
+          "french": "conseil",
+          "english": "advice",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v06.mp3",
+          "exampleFrench": "Merci pour le conseil.",
+          "exampleEnglish": "Thank you for the advice."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v07",
+          "french": "budget",
+          "english": "budget",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v07.mp3",
+          "exampleFrench": "Mon budget est limité.",
+          "exampleEnglish": "My budget is limited."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v08",
+          "french": "dépense",
+          "english": "expense",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v08.mp3",
+          "exampleFrench": "Cette dépense est raisonnable.",
+          "exampleEnglish": "This expense is reasonable."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v09",
+          "french": "économie",
+          "english": "saving",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v09.mp3",
+          "exampleFrench": "J'ai fait une économie.",
+          "exampleEnglish": "I made a saving."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v10",
+          "french": "choix",
+          "english": "choice",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v10.mp3",
+          "exampleFrench": "Le choix est difficile.",
+          "exampleEnglish": "The choice is difficult."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v11",
+          "french": "habitude",
+          "english": "habit",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v11.mp3",
+          "exampleFrench": "J'achète rarement en solde.",
+          "exampleEnglish": "I rarely buy in the sale."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v12",
+          "french": "besoin",
+          "english": "need",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v12.mp3",
+          "exampleFrench": "J'ai besoin d'un manteau.",
+          "exampleEnglish": "I need a coat."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v13",
+          "french": "envie",
+          "english": "wish",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v13.mp3",
+          "exampleFrench": "J'ai envie de cette robe.",
+          "exampleEnglish": "I want this dress."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v14",
+          "french": "plaisir",
+          "english": "pleasure",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v14.mp3",
+          "exampleFrench": "C'est un plaisir de faire les boutiques.",
+          "exampleEnglish": "Shopping is a pleasure."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v15",
+          "french": "valeur",
+          "english": "value",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v15.mp3",
+          "exampleFrench": "Ce sac a une bonne valeur.",
+          "exampleEnglish": "This bag is good value."
+        },
+        {
+          "id": "a2-u3-l6-vocab-v16",
+          "french": "occasion",
+          "english": "bargain",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u3-l6-vocab-v16.mp3",
+          "exampleFrench": "C'est une bonne occasion.",
+          "exampleEnglish": "It is a good bargain."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u3-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate shopping language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u3-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Aujourd'hui : réviser le vocabulaire des achats.",
+              "english": "Today: review shopping language.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u3-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel est votre vêtement préféré ?",
+              "english": "What is your favourite garment?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u3-l6-block-03",
+              "kind": "Explanation",
+              "title": "Reviewing comparatives",
+              "french": "Cette robe est moins chère.",
+              "english": "Use plus, moins, aussi and meilleur. Remember the agreement of colour adjectives.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l6-block-03.mp3"
+            },
+            {
+              "id": "a2-u3-l6-block-04",
+              "kind": "Explanation",
+              "title": "Reviewing requests",
+              "french": "Je voudrais essayer cette veste.",
+              "english": "Use je voudrais + infinitive and puis-je ... ? for polite requests in a shop.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l6-block-04.mp3"
+            },
+            {
+              "id": "a2-u3-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "J'aime cette veste : elle est plus chère, mais meilleure.",
+              "english": "I like this jacket: it is more expensive, but better.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u3-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La cliente choisit une robe bleue et demande un remboursement.",
+              "english": "The customer chooses a blue dress and asks for a refund.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l6-block-06.mp3"
+            },
+            {
+              "id": "a2-u3-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je voudrais échanger ce pull contre une taille plus grande.",
+              "english": "I would like to exchange this sweater for a larger size.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l6-block-07.mp3"
+            },
+            {
+              "id": "a2-u3-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Racontez un achat récent et votre choix.",
+              "english": "Describe a recent purchase and your choice.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u3-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u3-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u3-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u3-l6-ex-mc-01",
+                "a2-u3-l6-ex-mc-02",
+                "a2-u3-l6-ex-fb-01",
+                "a2-u3-l6-ex-wo-01",
+                "a2-u3-l6-ex-tr-01",
+                "a2-u3-l6-ex-dict-01",
+                "a2-u3-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u3-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : révision des achats et des retours.",
+              "english": "Today: review of shopping and returns.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u3-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « vêtement ».",
+          "french": "vêtement",
+          "options": [
+            "vêtement",
+            "remboursement",
+            "caisse",
+            "pointure"
+          ],
+          "answer": "vêtement",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un vêtement is a garment.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La cliente choisit une robe bleue.",
+          "options": [
+            "La cliente choisit une robe bleue.",
+            "La cliente choisit un pantalon noir.",
+            "La cliente paie en espèces.",
+            "La cliente rend un article."
+          ],
+          "answer": "La cliente choisit une robe bleue.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear robe and bleue.",
+          "audioFile": "media/audio/a2-u3-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u3-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the comparative.",
+          "french": "Cette veste est ___ chère que l'autre.",
+          "options": [
+            "plus",
+            "meilleur",
+            "aussi",
+            "pire"
+          ],
+          "answer": "plus",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Plus ... que compares two things.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I would like to exchange this sweater'.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais échanger ce pull",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "échanger",
+            "ce",
+            "pull"
+          ],
+          "explanation": "Keep the sentence in the order shown.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La qualité est meilleure, mais le prix est plus élevé.",
+          "options": null,
+          "answer": "The quality is better, but the price is higher.",
+          "acceptableAnswers": [
+            "The quality is better but the price is higher",
+            "The quality is better, but the price is more expensive"
+          ],
+          "tokens": null,
+          "explanation": "Meilleure agrees with qualité.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u3-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais échanger ce pull.",
+          "acceptableAnswers": [
+            "Je voudrais échanger ce pull"
+          ],
+          "tokens": null,
+          "explanation": "I would like to exchange this sweater.",
+          "audioFile": "media/audio/a2-u3-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u3-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short shopping review. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'aime cette veste : elle est plus chère, mais meilleure.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use comparatives and shopping vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I mentioned an item.",
+            "I compared two things.",
+            "I gave an opinion."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u3-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "J'aime cette veste : elle est plus chère, mais meilleure.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u3-l6-block-05"
+        },
+        {
+          "id": "a2-u3-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Racontez un achat récent et votre choix.",
+          "englishGuidance": "Describe a recent purchase and your choice.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "a2-u3-can-01",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Understand a simple conversation about clothes, sizes and prices.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u3-can-02",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Understand a short returns notice or size guide.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u3-can-03",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe and compare clothes in speaking.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u3-can-04",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Ask politely for an exchange or refund.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u3-can-05",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a short shopping message with a price and payment method.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u3-can-06",
+      "level": "A2",
+      "mode": "Mediation",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Explain a returns policy or size guide to another person.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "a2-u3-edge-01",
+      "fromId": "a2-u3-l1",
+      "toId": "a2-u3-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u3-edge-02",
+      "fromId": "a2-u3-l2",
+      "toId": "a2-u3-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u3-edge-03",
+      "fromId": "a2-u3-l3",
+      "toId": "a2-u3-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u3-edge-04",
+      "fromId": "a2-u3-l4",
+      "toId": "a2-u3-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u3-edge-05",
+      "fromId": "a2-u3-l5",
+      "toId": "a2-u3-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u3-edge-06",
+      "fromId": "a2-u3-l6",
+      "toId": "a2-u3-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u3-edge-07",
+      "fromId": "a2-u3-in-01-check-01",
+      "toId": "a2-u3-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u3-edge-08",
+      "fromId": "a2-u3-in-02-check-01",
+      "toId": "a2-u3-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u3-edge-09",
+      "fromId": "a2-u3-in-03-check-01",
+      "toId": "a2-u3-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u3-edge-10",
+      "fromId": "a2-u3-in-04-check-01",
+      "toId": "a2-u3-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u3-edge-11",
+      "fromId": "a2-u3-in-05-check-01",
+      "toId": "a2-u3-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u3-edge-12",
+      "fromId": "a2-u3-in-06-check-01",
+      "toId": "a2-u3-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u3-edge-13",
+      "fromId": "a2-u3-task-01",
+      "toId": "a2-u3-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u3-edge-14",
+      "fromId": "a2-u3-l2-ex-fb-01",
+      "toId": "a2-u3-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "a2-u3-edge-15",
+      "fromId": "a2-u3-l2-ex-writ-01",
+      "toId": "a2-u3-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u3-edge-16",
+      "fromId": "a2-u3-l4-ex-writ-01",
+      "toId": "a2-u3-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u3-edge-17",
+      "fromId": "a2-u3-l5-ex-writ-01",
+      "toId": "a2-u3-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u3-edge-18",
+      "fromId": "a2-u3-l6-ex-writ-01",
+      "toId": "a2-u3-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "a2-u3-in-01",
+      "lessonId": "a2-u3-l1",
+      "title": "Shop window note",
+      "mode": "Reading",
+      "french": "Soldes : chemises à quinze euros, robes à trente euros. Essayage en cabine. Paiement par carte ou en espèces.",
+      "english": "A shop window note about sale prices and payment.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u3-l1-vocab-v01",
+        "a2-u3-l1-vocab-v02",
+        "a2-u3-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u3-l1-grammar-01",
+        "a2-u3-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u3-can-01"
+      ],
+      "checks": [
+        {
+          "id": "a2-u3-in-01-check-01",
+          "prompt": "How much is a shirt?",
+          "options": [
+            "15 euros",
+            "30 euros",
+            "50 euros",
+            "5 euros"
+          ],
+          "answer": "15 euros",
+          "explanation": "The notice says chemises à quinze euros.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u3-in-01-check-02",
+          "prompt": "Where do you try clothes on?",
+          "options": [
+            "In the fitting room",
+            "At the checkout",
+            "Outside",
+            "At the café"
+          ],
+          "answer": "In the fitting room",
+          "explanation": "Essayage en cabine means try-on in the fitting room.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Tell a friend the price of a shirt and where to try it on.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u3-in-02",
+      "lessonId": "a2-u3-l2",
+      "title": "Size guide",
+      "mode": "Reading",
+      "french": "Tailles : S, M, L. Couleurs disponibles : noir, bleu, vert. Pour les chaussures, demandez votre pointure. Essayage en cabine.",
+      "english": "A simple size and colour guide.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u3-l2-vocab-v01",
+        "a2-u3-l2-vocab-v02",
+        "a2-u3-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u3-l2-grammar-01",
+        "a2-u3-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u3-can-02"
+      ],
+      "checks": [
+        {
+          "id": "a2-u3-in-02-check-01",
+          "prompt": "Which sizes are listed?",
+          "options": [
+            "S, M, L",
+            "XS only",
+            "38, 40, 42",
+            "One size"
+          ],
+          "answer": "S, M, L",
+          "explanation": "The guide lists S, M and L.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u3-in-02-check-02",
+          "prompt": "What should you ask for shoes?",
+          "options": [
+            "Your pointure",
+            "Your taille",
+            "Your couleur",
+            "Your prix"
+          ],
+          "answer": "Your pointure",
+          "explanation": "Pointure is the shoe size.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Explain the size guide to another shopper.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u3-in-03",
+      "lessonId": "a2-u3-l3",
+      "title": "Two jackets",
+      "mode": "Reading",
+      "french": "Veste A : 60 euros, coton, coupe droite. Veste B : 45 euros, coton mélangé, coupe ajustée. La veste A est plus chère, mais sa qualité est meilleure.",
+      "english": "A short comparison of two jackets.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u3-l3-vocab-v01",
+        "a2-u3-l3-vocab-v02",
+        "a2-u3-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u3-l3-grammar-01",
+        "a2-u3-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u3-can-03"
+      ],
+      "checks": [
+        {
+          "id": "a2-u3-in-03-check-01",
+          "prompt": "Which jacket is cheaper?",
+          "options": [
+            "Jacket B",
+            "Jacket A",
+            "Both",
+            "Neither"
+          ],
+          "answer": "Jacket B",
+          "explanation": "Jacket B costs 45 euros.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u3-in-03-check-02",
+          "prompt": "Which jacket has better quality?",
+          "options": [
+            "Jacket A",
+            "Jacket B",
+            "Both",
+            "Neither"
+          ],
+          "answer": "Jacket A",
+          "explanation": "The text says sa qualité est meilleure for A.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Tell a friend which jacket you recommend and why.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u3-in-04",
+      "lessonId": "a2-u3-l4",
+      "title": "Returns policy",
+      "mode": "Reading",
+      "french": "Retours sous trente jours avec le ticket. Les articles portés ne sont pas repris. Échange ou remboursement au choix. Les soldes peuvent être échangés, mais pas remboursés.",
+      "english": "A shop returns policy.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u3-l4-vocab-v01",
+        "a2-u3-l4-vocab-v02",
+        "a2-u3-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u3-l4-grammar-01",
+        "a2-u3-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u3-can-04"
+      ],
+      "checks": [
+        {
+          "id": "a2-u3-in-04-check-01",
+          "prompt": "How long do you have to return an item?",
+          "options": [
+            "30 days",
+            "7 days",
+            "1 year",
+            "No limit"
+          ],
+          "answer": "30 days",
+          "explanation": "The policy says sous trente jours.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u3-in-04-check-02",
+          "prompt": "What must you bring?",
+          "options": [
+            "The receipt",
+            "A friend",
+            "A credit card",
+            "The shop window"
+          ],
+          "answer": "The receipt",
+          "explanation": "Avec le ticket means with the receipt.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Explain the returns policy to a friend who bought a sale item.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u3-in-05",
+      "lessonId": "a2-u3-l5",
+      "title": "Shopping-centre notice",
+      "mode": "Reading",
+      "french": "Centre commercial : ouverture de 10 h à 20 h. Rayon chaussures au premier étage. Caisse centrale au rez-de-chaussée. Paiement par carte ou en espèces. Livraison possible pour les meubles.",
+      "english": "A shopping-centre directory notice.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u3-l5-vocab-v01",
+        "a2-u3-l5-vocab-v02",
+        "a2-u3-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u3-l5-grammar-01",
+        "a2-u3-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u3-can-05"
+      ],
+      "checks": [
+        {
+          "id": "a2-u3-in-05-check-01",
+          "prompt": "When does the centre open?",
+          "options": [
+            "10 h",
+            "8 h",
+            "12 h",
+            "20 h"
+          ],
+          "answer": "10 h",
+          "explanation": "Ouverture de 10 h.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u3-in-05-check-02",
+          "prompt": "Where is the checkout?",
+          "options": [
+            "Ground floor",
+            "First floor",
+            "Outside",
+            "On the roof"
+          ],
+          "answer": "Ground floor",
+          "explanation": "Caisse centrale au rez-de-chaussée.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Guide a visitor to the shoe department and the checkout.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u3-in-06",
+      "lessonId": "a2-u3-l6",
+      "title": "Customer review",
+      "mode": "Reading",
+      "french": "J'ai acheté une chemise en solde. La qualité est bonne, mais la taille est trop petite. Je l'ai échangée contre une taille plus grande. Le vendeur était patient et l'échange a pris cinq minutes.",
+      "english": "A short customer review about a shirt exchange.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u3-l6-vocab-v01",
+        "a2-u3-l6-vocab-v02",
+        "a2-u3-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u3-l6-grammar-01",
+        "a2-u3-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u3-can-06"
+      ],
+      "checks": [
+        {
+          "id": "a2-u3-in-06-check-01",
+          "prompt": "What was the problem with the shirt?",
+          "options": [
+            "The size was too small",
+            "The colour was wrong",
+            "It was too expensive",
+            "It was missing"
+          ],
+          "answer": "The size was too small",
+          "explanation": "La taille est trop petite.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a2-u3-in-06-check-02",
+          "prompt": "What did the customer do?",
+          "options": [
+            "Exchanged it",
+            "Returned it for cash",
+            "Kept it",
+            "Sold it"
+          ],
+          "answer": "Exchanged it",
+          "explanation": "Je l'ai échangée contre une taille plus grande.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Summarise the customer's experience for a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "a2-u3-task-01",
+      "lessonId": "a2-u3-l6",
+      "title": "Return message and shopping dialogue",
+      "scenarioEnglish": "You bought a sweater that is too small. You want to exchange it, then describe your shopping trip to a friend.",
+      "inputIds": [
+        "a2-u3-in-04",
+        "a2-u3-in-06"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez un message pour demander un échange, puis un court dialogue d'achat. Utilisez je voudrais, une taille et un moyen de paiement.",
+      "modelText": "Bonjour, je voudrais échanger ce pull contre une taille plus grande. J'ai le ticket. Au magasin : Je voudrais essayer cette chemise bleue. Combien coûte-t-elle ? Je paie par carte.",
+      "rubric": [
+        {
+          "id": "a2-u3-task-01-rub-01",
+          "text": "The exchange request is polite and clear.",
+          "guidance": "Look for je voudrais and the size problem."
+        },
+        {
+          "id": "a2-u3-task-01-rub-02",
+          "text": "The dialogue includes a price or payment method.",
+          "guidance": "Check combien coûte and carte/espèces."
+        },
+        {
+          "id": "a2-u3-task-01-rub-03",
+          "text": "The message mentions the receipt or the fault.",
+          "guidance": "Check ticket or a fault phrase."
+        },
+        {
+          "id": "a2-u3-task-01-rub-04",
+          "text": "Clothes vocabulary and articles are checked.",
+          "guidance": "Read aloud and check taille, couleur and agreement."
+        }
+      ],
+      "canDoIds": [
+        "a2-u3-can-06"
+      ],
+      "reflectionPrompt": "Which sentence was hardest to make polite, and why?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "a2-u3-spiral-01",
+      "fromLessonId": "a2-u3-l1",
+      "toLessonId": "a1-u4-l1",
+      "itemIds": [
+        "a1-u4-l1-ex-mc-01"
+      ],
+      "note": "Recycle café politeness in a shop request."
+    },
+    {
+      "id": "a2-u3-spiral-02",
+      "fromLessonId": "a2-u3-l6",
+      "toLessonId": "a1-u3-l3",
+      "itemIds": [
+        "a1-u3-l3-ex-mc-01"
+      ],
+      "note": "Recycle home objects while describing a shopping trip."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "a2-u3-cumcheck-01",
+    "title": "Shopping cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "a2-u3-l1-ex-mc-01",
+      "a2-u3-l1-ex-mc-02",
+      "a2-u3-l1-ex-fb-01",
+      "a2-u3-l1-ex-wo-01",
+      "a2-u3-l1-ex-tr-01",
+      "a2-u3-l1-ex-dict-01",
+      "a2-u3-l2-ex-mc-01",
+      "a2-u3-l2-ex-mc-02",
+      "a2-u3-l2-ex-fb-01",
+      "a2-u3-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "a2-u3-can-01",
+      "a2-u3-can-02",
+      "a2-u3-can-03",
+      "a2-u3-can-04",
+      "a2-u3-can-05",
+      "a2-u3-can-06"
+    ]
+  }
+}

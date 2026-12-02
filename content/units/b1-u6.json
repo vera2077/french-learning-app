@@ -1,0 +1,3806 @@
+{
+  "id": "b1-u6",
+  "title": "Travel, problems and solutions",
+  "description": "Handle travel plans, disruptions, complaints and alternative itineraries with confidence.",
+  "canDo": [
+    "Understand a travel timetable and identify departure, arrival and connection details.",
+    "Describe a travel problem and what happened.",
+    "Propose a practical solution using si + present + future.",
+    "Make a polite formal complaint and request a refund.",
+    "Write an adapted itinerary with clear stages.",
+    "Explain a travel problem and solution to another traveller."
+  ],
+  "lessons": [
+    {
+      "id": "b1-u6-l1",
+      "unitId": "b1-u6",
+      "title": "Travel plans",
+      "topic": "Planning a trip",
+      "summary": "Talk about a trip, tickets, times and connections.",
+      "objectives": [
+        "Name travel documents and places.",
+        "Ask about departure and arrival times.",
+        "Describe a simple itinerary."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u6-l1-grammar-01",
+          "title": "Future plans",
+          "explanation": "Use the futur proche: aller + infinitive for plans close to the present.",
+          "examples": [
+            "Je vais partir vendredi.",
+            "Nous allons réserver un billet."
+          ]
+        },
+        {
+          "id": "b1-u6-l1-grammar-02",
+          "title": "Time markers",
+          "explanation": "Use à, vers and avant for times and deadlines.",
+          "examples": [
+            "Le train part à huit heures.",
+            "Nous arriverons vers midi."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u6-l1-vocab-v01",
+          "french": "voyage",
+          "english": "trip",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v01.mp3",
+          "exampleFrench": "Je prépare un voyage en Bretagne.",
+          "exampleEnglish": "I am preparing a trip to Brittany."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v02",
+          "french": "billet",
+          "english": "ticket",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v02.mp3",
+          "exampleFrench": "J'ai réservé un billet aller-retour.",
+          "exampleEnglish": "I booked a return ticket."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v03",
+          "french": "aller-retour",
+          "english": "return trip",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v03.mp3",
+          "exampleFrench": "Un aller-retour pour Nantes, s'il vous plaît.",
+          "exampleEnglish": "A return ticket to Nantes, please."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v04",
+          "french": "départ",
+          "english": "departure",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v04.mp3",
+          "exampleFrench": "Le départ est à sept heures.",
+          "exampleEnglish": "The departure is at seven."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v05",
+          "french": "arrivée",
+          "english": "arrival",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v05.mp3",
+          "exampleFrench": "L'arrivée est prévue à midi.",
+          "exampleEnglish": "Arrival is expected at noon."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v06",
+          "french": "gare",
+          "english": "station",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v06.mp3",
+          "exampleFrench": "La gare est à dix minutes à pied.",
+          "exampleEnglish": "The station is ten minutes on foot."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v07",
+          "french": "aéroport",
+          "english": "airport",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v07.mp3",
+          "exampleFrench": "L'aéroport est loin du centre.",
+          "exampleEnglish": "The airport is far from the centre."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v08",
+          "french": "valise",
+          "english": "suitcase",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v08.mp3",
+          "exampleFrench": "Ma valise est trop lourde.",
+          "exampleEnglish": "My suitcase is too heavy."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v09",
+          "french": "réservation",
+          "english": "booking",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v09.mp3",
+          "exampleFrench": "J'ai une réservation au nom de Martin.",
+          "exampleEnglish": "I have a booking under the name Martin."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v10",
+          "french": "horaire",
+          "english": "timetable",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v10.mp3",
+          "exampleFrench": "L'horaire change le week-end.",
+          "exampleEnglish": "The timetable changes at the weekend."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v11",
+          "french": "correspondance",
+          "english": "connection",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v11.mp3",
+          "exampleFrench": "J'ai une correspondance à Lyon.",
+          "exampleEnglish": "I have a connection in Lyon."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v12",
+          "french": "quai",
+          "english": "platform",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v12.mp3",
+          "exampleFrench": "Le train part du quai numéro trois.",
+          "exampleEnglish": "The train leaves from platform three."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v13",
+          "french": "retard",
+          "english": "delay",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v13.mp3",
+          "exampleFrench": "Le train a vingt minutes de retard.",
+          "exampleEnglish": "The train is twenty minutes late."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v14",
+          "french": "annulation",
+          "english": "cancellation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v14.mp3",
+          "exampleFrench": "L'annulation est annoncée sur l'écran.",
+          "exampleEnglish": "The cancellation is announced on the screen."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v15",
+          "french": "itinéraire",
+          "english": "itinerary",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v15.mp3",
+          "exampleFrench": "Voici mon itinéraire pour la semaine.",
+          "exampleEnglish": "Here is my itinerary for the week."
+        },
+        {
+          "id": "b1-u6-l1-vocab-v16",
+          "french": "partir",
+          "english": "to leave",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l1-vocab-v16.mp3",
+          "exampleFrench": "Nous partons vendredi matin.",
+          "exampleEnglish": "We leave on Friday morning."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u6-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Plan a trip and read a timetable.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u6-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Parler d'un voyage et d'un billet.",
+              "english": "Talk about a trip and a ticket.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u6-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Où partez-vous cet été ?",
+              "english": "Where are you going this summer?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u6-l1-block-03",
+              "kind": "Explanation",
+              "title": "Future plans",
+              "french": "Je vais partir vendredi.",
+              "english": "Use the futur proche: aller + infinitive for plans close to the present.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l1-block-03.mp3"
+            },
+            {
+              "id": "b1-u6-l1-block-04",
+              "kind": "Explanation",
+              "title": "Time markers",
+              "french": "Le train part à huit heures.",
+              "english": "Use à, vers and avant for times and deadlines.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l1-block-04.mp3"
+            },
+            {
+              "id": "b1-u6-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je vais prendre le train à sept heures et j'aurai une correspondance à Lyon.",
+              "english": "I am going to take the train at seven and I will have a connection in Lyon.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u6-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le train pour Nantes part du quai trois à huit heures.",
+              "english": "The train to Nantes leaves from platform three at eight.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l1-block-06.mp3"
+            },
+            {
+              "id": "b1-u6-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Regardez l'horaire et dites quand part le train.",
+              "english": "Look at the timetable and say when the train leaves.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l1-block-07.mp3"
+            },
+            {
+              "id": "b1-u6-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez votre itinéraire de demain en trois phrases.",
+              "english": "Explain your itinerary for tomorrow in three sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u6-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u6-l1-ex-mc-01",
+                "b1-u6-l1-ex-mc-02",
+                "b1-u6-l1-ex-fb-01",
+                "b1-u6-l1-ex-wo-01",
+                "b1-u6-l1-ex-tr-01",
+                "b1-u6-l1-ex-dict-01",
+                "b1-u6-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u6-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : billets, horaires et correspondances.",
+              "english": "Today: tickets, times and connections.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u6-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « billet ».",
+          "french": "Je vais prendre le train à sept heures et j'aurai une correspondance à Lyon.",
+          "options": [
+            "ticket",
+            "suitcase",
+            "platform",
+            "delay"
+          ],
+          "answer": "ticket",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un billet is a ticket.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le train pour Nantes part du quai trois à huit heures.",
+          "options": [
+            "Le train pour Nantes part du quai trois à huit heures.",
+            "Le bus pour Nantes part du quai trois à neuf heures.",
+            "Le train pour Lyon part du quai deux à huit heures.",
+            "Le train pour Nantes arrive au quai trois à midi."
+          ],
+          "answer": "Le train pour Nantes part du quai trois à huit heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear Nantes, quai trois and huit heures.",
+          "audioFile": "media/audio/b1-u6-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u6-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of aller.",
+          "french": "Je ___ réserver un billet.",
+          "options": [
+            "vais",
+            "va",
+            "allez",
+            "allons"
+          ],
+          "answer": "vais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je vais + infinitive expresses a near-future plan.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I am going to take the train'.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais prendre le train",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "vais",
+            "prendre",
+            "le",
+            "train"
+          ],
+          "explanation": "Aller + infinitive, then the object.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le départ est à sept heures.",
+          "options": null,
+          "answer": "The departure is at seven.",
+          "acceptableAnswers": [
+            "The departure is at seven",
+            "Departure is at seven"
+          ],
+          "tokens": null,
+          "explanation": "Le départ means the departure.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais prendre le train à sept heures.",
+          "acceptableAnswers": [
+            "Je vais prendre le train à sept heures"
+          ],
+          "tokens": null,
+          "explanation": "I am going to take the train at seven.",
+          "audioFile": "media/audio/b1-u6-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u6-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short travel plan: destination, transport, times and one connection. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais prendre le train à sept heures et j'aurai une correspondance à Lyon.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the futur proche and time markers.",
+          "audioFile": null,
+          "checklist": [
+            "I named a destination.",
+            "I gave a departure time.",
+            "I mentioned a connection.",
+            "I checked aller + infinitive."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u6-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je vais prendre le train à sept heures et j'aurai une correspondance à Lyon.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u6-l1-block-05"
+        },
+        {
+          "id": "b1-u6-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez votre itinéraire de demain en trois phrases.",
+          "englishGuidance": "Explain your itinerary for tomorrow in three sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u6-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "billet or valise?",
+          "french": "billet / valise",
+          "englishGuidance": "Listen for the final consonant and the vowel.",
+          "checklist": [
+            "I heard billet.",
+            "I heard valise.",
+            "I repeated both clearly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u6-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Timetable rhythm",
+          "french": "Le train part à huit heures du quai trois.",
+          "englishGuidance": "Stress the time and the platform.",
+          "checklist": [
+            "I stressed the time.",
+            "I stressed the platform.",
+            "I kept a steady rhythm."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u6-l2",
+      "unitId": "b1-u6",
+      "title": "When things go wrong",
+      "topic": "Travel problems",
+      "summary": "Describe delays, cancellations, lost tickets and missed connections.",
+      "objectives": [
+        "Name common travel problems.",
+        "Use the passé composé to say what happened.",
+        "Ask for help at a counter."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u6-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u6-l2-grammar-01",
+          "title": "Passé composé",
+          "explanation": "Use avoir or être + past participle for a completed past event.",
+          "examples": [
+            "J'ai manqué le train.",
+            "Nous sommes arrivés en retard."
+          ]
+        },
+        {
+          "id": "b1-u6-l2-grammar-02",
+          "title": "Negation in the past",
+          "explanation": "Place ne ... pas around the auxiliary.",
+          "examples": [
+            "Je n'ai pas trouvé le quai.",
+            "Nous ne sommes pas partis."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u6-l2-vocab-v01",
+          "french": "panne",
+          "english": "breakdown",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v01.mp3",
+          "exampleFrench": "Le bus a une panne près du pont.",
+          "exampleEnglish": "The bus has broken down near the bridge."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v02",
+          "french": "grève",
+          "english": "strike",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v02.mp3",
+          "exampleFrench": "La grève perturbe les trains.",
+          "exampleEnglish": "The strike disrupts the trains."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v03",
+          "french": "bouchon",
+          "english": "traffic jam",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v03.mp3",
+          "exampleFrench": "Nous sommes dans un bouchon.",
+          "exampleEnglish": "We are in a traffic jam."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v04",
+          "french": "route barrée",
+          "english": "closed road",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v04.mp3",
+          "exampleFrench": "La route barrée nous oblige à faire un détour.",
+          "exampleEnglish": "The closed road forces us to take a detour."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v05",
+          "french": "détour",
+          "english": "detour",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v05.mp3",
+          "exampleFrench": "Le détour prend trente minutes.",
+          "exampleEnglish": "The detour takes thirty minutes."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v06",
+          "french": "perdu",
+          "english": "lost",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v06.mp3",
+          "exampleFrench": "Je suis perdu près de la mairie.",
+          "exampleEnglish": "I am lost near the town hall."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v07",
+          "french": "oublier",
+          "english": "to forget",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v07.mp3",
+          "exampleFrench": "J'ai oublié mon billet à la maison.",
+          "exampleEnglish": "I left my ticket at home."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v08",
+          "french": "manquer",
+          "english": "to miss",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v08.mp3",
+          "exampleFrench": "Nous avons manqué le dernier train.",
+          "exampleEnglish": "We missed the last train."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v09",
+          "french": "attendre",
+          "english": "to wait",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v09.mp3",
+          "exampleFrench": "Il faut attendre le prochain bus.",
+          "exampleEnglish": "We have to wait for the next bus."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v10",
+          "french": "prévenir",
+          "english": "to inform",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v10.mp3",
+          "exampleFrench": "Je dois prévenir l'hôtel.",
+          "exampleEnglish": "I must inform the hotel."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v11",
+          "french": "problème",
+          "english": "problem",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v11.mp3",
+          "exampleFrench": "Le problème vient de la réservation.",
+          "exampleEnglish": "The problem comes from the booking."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v12",
+          "french": "solution",
+          "english": "solution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v12.mp3",
+          "exampleFrench": "Nous cherchons une solution simple.",
+          "exampleEnglish": "We are looking for a simple solution."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v13",
+          "french": "remboursement",
+          "english": "refund",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v13.mp3",
+          "exampleFrench": "Je demande un remboursement.",
+          "exampleEnglish": "I am asking for a refund."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v14",
+          "french": "changer",
+          "english": "to change",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v14.mp3",
+          "exampleFrench": "Pouvons-nous changer la date ?",
+          "exampleEnglish": "Can we change the date?"
+        },
+        {
+          "id": "b1-u6-l2-vocab-v15",
+          "french": "heureusement",
+          "english": "fortunately",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v15.mp3",
+          "exampleFrench": "Heureusement, il reste une place.",
+          "exampleEnglish": "Fortunately, there is one seat left."
+        },
+        {
+          "id": "b1-u6-l2-vocab-v16",
+          "french": "malheureusement",
+          "english": "unfortunately",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l2-vocab-v16.mp3",
+          "exampleFrench": "Malheureusement, le guichet est fermé.",
+          "exampleEnglish": "Unfortunately, the ticket office is closed."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u6-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Report a travel problem clearly.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u6-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Raconter un problème de voyage.",
+              "english": "Describe a travel problem.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u6-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Avez-vous déjà manqué un train ?",
+              "english": "Have you ever missed a train?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u6-l2-block-03",
+              "kind": "Explanation",
+              "title": "Passé composé",
+              "french": "J'ai manqué le train.",
+              "english": "Use avoir or être + past participle for a completed past event.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l2-block-03.mp3"
+            },
+            {
+              "id": "b1-u6-l2-block-04",
+              "kind": "Explanation",
+              "title": "Negation in the past",
+              "french": "Je n'ai pas trouvé le quai.",
+              "english": "Place ne ... pas around the auxiliary.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l2-block-04.mp3"
+            },
+            {
+              "id": "b1-u6-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "J'ai manqué le train parce que le bus est arrivé en retard.",
+              "english": "I missed the train because the bus arrived late.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u6-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le train est annulé et le prochain départ est à midi.",
+              "english": "The train is cancelled and the next departure is at noon.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l2-block-06.mp3"
+            },
+            {
+              "id": "b1-u6-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Dites ce qui s'est passé et ce que vous avez fait.",
+              "english": "Say what happened and what you did.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l2-block-07.mp3"
+            },
+            {
+              "id": "b1-u6-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Racontez un problème de voyage en quatre phrases.",
+              "english": "Describe a travel problem in four sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u6-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u6-l2-ex-mc-01",
+                "b1-u6-l2-ex-mc-02",
+                "b1-u6-l2-ex-fb-01",
+                "b1-u6-l2-ex-wo-01",
+                "b1-u6-l2-ex-tr-01",
+                "b1-u6-l2-ex-dict-01",
+                "b1-u6-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u6-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : pannes, retards et solutions.",
+              "english": "Today: breakdowns, delays and solutions.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u6-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « retard ».",
+          "french": "J'ai manqué le train parce que le bus est arrivé en retard.",
+          "options": [
+            "delay",
+            "refund",
+            "platform",
+            "strike"
+          ],
+          "answer": "delay",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un retard is a delay.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le train est annulé et le prochain départ est à midi.",
+          "options": [
+            "Le train est annulé et le prochain départ est à midi.",
+            "Le train est en retard et le prochain départ est à midi.",
+            "Le bus est annulé et le prochain départ est à deux heures.",
+            "Le train est annulé et le prochain départ est à minuit."
+          ],
+          "answer": "Le train est annulé et le prochain départ est à midi.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear annulé and midi.",
+          "audioFile": "media/audio/b1-u6-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u6-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct auxiliary.",
+          "french": "Nous ___ arrivés en retard.",
+          "options": [
+            "sommes",
+            "avons",
+            "êtes",
+            "sont"
+          ],
+          "answer": "sommes",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Arriver uses être, and nous needs sommes.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I missed the train'.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai manqué le train",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "manqué",
+            "le",
+            "train"
+          ],
+          "explanation": "Avoir + past participle, then the object.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le train a vingt minutes de retard.",
+          "options": null,
+          "answer": "The train is twenty minutes late.",
+          "acceptableAnswers": [
+            "The train is twenty minutes late",
+            "The train is 20 minutes late"
+          ],
+          "tokens": null,
+          "explanation": "Avoir ... de retard expresses lateness.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai manqué le train à cause de la grève.",
+          "acceptableAnswers": [
+            "J'ai manqué le train à cause de la grève"
+          ],
+          "tokens": null,
+          "explanation": "I missed the train because of the strike.",
+          "audioFile": "media/audio/b1-u6-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u6-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a message to a friend explaining a travel problem and what you did. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai manqué le train parce que le bus est arrivé en retard.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use past tense and problem vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I described the problem.",
+            "I used the passé composé.",
+            "I said what I did next.",
+            "I checked the auxiliary."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u6-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "J'ai manqué le train parce que le bus est arrivé en retard.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u6-l2-block-05"
+        },
+        {
+          "id": "b1-u6-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Racontez un problème de voyage en quatre phrases.",
+          "englishGuidance": "Describe a travel problem in four sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u6-l2-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "gare or grève?",
+          "french": "gare / grève",
+          "englishGuidance": "Listen for the open vowel in gare and the closed vowel in grève.",
+          "checklist": [
+            "I heard gare.",
+            "I heard grève.",
+            "I repeated both clearly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u6-l3",
+      "unitId": "b1-u6",
+      "title": "Finding solutions",
+      "topic": "Solving travel problems",
+      "summary": "Suggest alternatives and negotiate a practical solution.",
+      "objectives": [
+        "Use si + present + future to propose solutions.",
+        "Compare transport alternatives.",
+        "Negotiate a change politely."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u6-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u6-l3-grammar-01",
+          "title": "Si + present + future",
+          "explanation": "Use si + present for a real condition and the future for the result.",
+          "examples": [
+            "Si nous partons maintenant, nous arriverons à temps.",
+            "Si le train est annulé, nous prendrons le bus."
+          ]
+        },
+        {
+          "id": "b1-u6-l3-grammar-02",
+          "title": "Proposing alternatives",
+          "explanation": "Use pouvoir, proposer and remplacer to suggest another option.",
+          "examples": [
+            "Nous pouvons remplacer le train par un bus.",
+            "Je propose de partir plus tôt."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u6-l3-vocab-v01",
+          "french": "solution",
+          "english": "solution",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v01.mp3",
+          "exampleFrench": "Une solution existe si nous partons tôt.",
+          "exampleEnglish": "A solution exists if we leave early."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v02",
+          "french": "proposer",
+          "english": "to suggest",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v02.mp3",
+          "exampleFrench": "Je propose de prendre le bus.",
+          "exampleEnglish": "I suggest taking the bus."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v03",
+          "french": "remplacer",
+          "english": "to replace",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v03.mp3",
+          "exampleFrench": "Nous pouvons remplacer le train par un bus.",
+          "exampleEnglish": "We can replace the train with a bus."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v04",
+          "french": "si",
+          "english": "if",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v04.mp3",
+          "exampleFrench": "Si nous partons maintenant, nous arriverons à temps.",
+          "exampleEnglish": "If we leave now, we will arrive on time."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v05",
+          "french": "à temps",
+          "english": "on time",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v05.mp3",
+          "exampleFrench": "Le bus arrive à temps.",
+          "exampleEnglish": "The bus arrives on time."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v06",
+          "french": "en avance",
+          "english": "early",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v06.mp3",
+          "exampleFrench": "Nous sommes en avance.",
+          "exampleEnglish": "We are early."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v07",
+          "french": "en retard",
+          "english": "late",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v07.mp3",
+          "exampleFrench": "Le train est en retard.",
+          "exampleEnglish": "The train is late."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v08",
+          "french": "dépannage",
+          "english": "breakdown service",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v08.mp3",
+          "exampleFrench": "Le service de dépannage arrive.",
+          "exampleEnglish": "The breakdown service is coming."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v09",
+          "french": "guichet",
+          "english": "ticket counter",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v09.mp3",
+          "exampleFrench": "Le guichet ouvre à huit heures.",
+          "exampleEnglish": "The counter opens at eight."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v10",
+          "french": "agent",
+          "english": "agent",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v10.mp3",
+          "exampleFrench": "L'agent nous aide à trouver une solution.",
+          "exampleEnglish": "The agent helps us find a solution."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v11",
+          "french": "alternative",
+          "english": "alternative",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v11.mp3",
+          "exampleFrench": "La meilleure alternative est le covoiturage.",
+          "exampleEnglish": "The best alternative is carpooling."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v12",
+          "french": "covoiturage",
+          "english": "carpooling",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v12.mp3",
+          "exampleFrench": "Le covoiturage coûte moins cher.",
+          "exampleEnglish": "Carpooling costs less."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v13",
+          "french": "taxi",
+          "english": "taxi",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v13.mp3",
+          "exampleFrench": "Un taxi peut nous emmener à la gare.",
+          "exampleEnglish": "A taxi can take us to the station."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v14",
+          "french": "navette",
+          "english": "shuttle",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v14.mp3",
+          "exampleFrench": "La navette part toutes les heures.",
+          "exampleEnglish": "The shuttle leaves every hour."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v15",
+          "french": "décider",
+          "english": "to decide",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v15.mp3",
+          "exampleFrench": "Nous devons décider rapidement.",
+          "exampleEnglish": "We must decide quickly."
+        },
+        {
+          "id": "b1-u6-l3-vocab-v16",
+          "french": "attendre",
+          "english": "to wait",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l3-vocab-v16.mp3",
+          "exampleFrench": "Si nous attendons, nous serons en retard.",
+          "exampleEnglish": "If we wait, we will be late."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u6-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Propose and choose a practical alternative.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u6-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Proposer une solution à un problème de voyage.",
+              "english": "Suggest a solution to a travel problem.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u6-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Que faites-vous si votre train est annulé ?",
+              "english": "What do you do if your train is cancelled?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u6-l3-block-03",
+              "kind": "Explanation",
+              "title": "Si + present + future",
+              "french": "Si nous partons maintenant, nous arriverons à temps.",
+              "english": "Use si + present for a real condition and the future for the result.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l3-block-03.mp3"
+            },
+            {
+              "id": "b1-u6-l3-block-04",
+              "kind": "Explanation",
+              "title": "Proposing alternatives",
+              "french": "Nous pouvons remplacer le train par un bus.",
+              "english": "Use pouvoir, proposer and remplacer to suggest another option.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l3-block-04.mp3"
+            },
+            {
+              "id": "b1-u6-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Si le train est annulé, nous pouvons prendre la navette et nous arriverons à temps.",
+              "english": "If the train is cancelled, we can take the shuttle and we will arrive on time.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u6-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Si vous prenez le bus, vous arriverez avant midi.",
+              "english": "If you take the bus, you will arrive before noon.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l3-block-06.mp3"
+            },
+            {
+              "id": "b1-u6-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Proposez deux solutions à un voyageur bloqué.",
+              "english": "Suggest two solutions to a stranded traveller.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l3-block-07.mp3"
+            },
+            {
+              "id": "b1-u6-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez votre solution préférée avec si et le futur.",
+              "english": "Explain your preferred solution with si and the future.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u6-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u6-l3-ex-mc-01",
+                "b1-u6-l3-ex-mc-02",
+                "b1-u6-l3-ex-fb-01",
+                "b1-u6-l3-ex-wo-01",
+                "b1-u6-l3-ex-tr-01",
+                "b1-u6-l3-ex-dict-01",
+                "b1-u6-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u6-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : conditions, alternatives et négociation.",
+              "english": "Today: conditions, alternatives and negotiation.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u6-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « alternative ».",
+          "french": "Si le train est annulé, nous pouvons prendre la navette et nous arriverons à temps.",
+          "options": [
+            "alternative",
+            "delay",
+            "ticket",
+            "strike"
+          ],
+          "answer": "alternative",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une alternative is an alternative.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Si vous prenez le bus, vous arriverez avant midi.",
+          "options": [
+            "Si vous prenez le bus, vous arriverez avant midi.",
+            "Si vous prenez le train, vous arriverez avant midi.",
+            "Si vous prenez le bus, vous arriverez après midi.",
+            "Si vous prenez le taxi, vous arriverez avant huit heures."
+          ],
+          "answer": "Si vous prenez le bus, vous arriverez avant midi.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear bus, arriverez and avant midi.",
+          "audioFile": "media/audio/b1-u6-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u6-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the conditional sentence with the future.",
+          "french": "Si nous partons tôt, nous ___ à temps.",
+          "options": [
+            "arriverons",
+            "arrivons",
+            "arriver",
+            "arriveraient"
+          ],
+          "answer": "arriverons",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Si + present takes the future in the result clause.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'We can take the shuttle'.",
+          "french": null,
+          "options": null,
+          "answer": "Nous pouvons prendre la navette",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Nous",
+            "pouvons",
+            "prendre",
+            "la",
+            "navette"
+          ],
+          "explanation": "Pouvoir + infinitive, then the object.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je propose de prendre le bus.",
+          "options": null,
+          "answer": "I suggest taking the bus.",
+          "acceptableAnswers": [
+            "I suggest taking the bus",
+            "I propose taking the bus"
+          ],
+          "tokens": null,
+          "explanation": "Proposer de + infinitive means to suggest doing something.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Si le train est annulé, nous prendrons le bus.",
+          "acceptableAnswers": [
+            "Si le train est annulé, nous prendrons le bus"
+          ],
+          "tokens": null,
+          "explanation": "If the train is cancelled, we will take the bus.",
+          "audioFile": "media/audio/b1-u6-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u6-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short message proposing two solutions to a cancelled train. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Si le train est annulé, nous pouvons prendre la navette et nous arriverons à temps.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use conditional sentences and transport vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I stated the problem.",
+            "I used si + present.",
+            "I gave a future result.",
+            "I chose one solution."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u6-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Si le train est annulé, nous pouvons prendre la navette et nous arriverons à temps.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u6-l3-block-05"
+        },
+        {
+          "id": "b1-u6-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez votre solution préférée avec si et le futur.",
+          "englishGuidance": "Explain your preferred solution with si and the future.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u6-l3-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Conditional rhythm",
+          "french": "Si le train est annulé, nous prendrons le bus.",
+          "englishGuidance": "Pause briefly after the si clause.",
+          "checklist": [
+            "I paused after the condition.",
+            "I stressed the future verb.",
+            "I kept a steady rhythm."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u6-l4",
+      "unitId": "b1-u6",
+      "title": "Making a complaint",
+      "topic": "Formal complaint",
+      "summary": "Write and say a polite but firm complaint about a travel service.",
+      "objectives": [
+        "Use formal complaint formulas.",
+        "Explain the problem and the harm.",
+        "Ask for a refund or compensation politely."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u6-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u6-l4-grammar-01",
+          "title": "Formal complaint",
+          "explanation": "Use suite à, je vous écris and je demande to structure a complaint.",
+          "examples": [
+            "Suite à votre courriel, je vous écris.",
+            "Je demande un remboursement."
+          ]
+        },
+        {
+          "id": "b1-u6-l4-grammar-02",
+          "title": "Polite firmness",
+          "explanation": "Use the conditional and limited demands to stay firm but courteous.",
+          "examples": [
+            "Je souhaiterais obtenir un remboursement.",
+            "Je ne demande pas de compensation excessive."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u6-l4-vocab-v01",
+          "french": "réclamation",
+          "english": "complaint",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v01.mp3",
+          "exampleFrench": "J'écris une réclamation à la compagnie.",
+          "exampleEnglish": "I am writing a complaint to the company."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v02",
+          "french": "rembourser",
+          "english": "to refund",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v02.mp3",
+          "exampleFrench": "La compagnie doit nous rembourser.",
+          "exampleEnglish": "The company must refund us."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v03",
+          "french": "indemnisation",
+          "english": "compensation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v03.mp3",
+          "exampleFrench": "Je demande une indemnisation.",
+          "exampleEnglish": "I am asking for compensation."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v04",
+          "french": "justificatif",
+          "english": "receipt",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v04.mp3",
+          "exampleFrench": "Veuillez joindre un justificatif.",
+          "exampleEnglish": "Please attach a receipt."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v05",
+          "french": "client",
+          "english": "customer",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v05.mp3",
+          "exampleFrench": "Le client attend une réponse.",
+          "exampleEnglish": "The customer is waiting for an answer."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v06",
+          "french": "service client",
+          "english": "customer service",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v06.mp3",
+          "exampleFrench": "Le service client répond lentement.",
+          "exampleEnglish": "Customer service replies slowly."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v07",
+          "french": "satisfait",
+          "english": "satisfied",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v07.mp3",
+          "exampleFrench": "Je ne suis pas satisfait du service.",
+          "exampleEnglish": "I am not satisfied with the service."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v08",
+          "french": "inacceptable",
+          "english": "unacceptable",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v08.mp3",
+          "exampleFrench": "Ce retard est inacceptable.",
+          "exampleEnglish": "This delay is unacceptable."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v09",
+          "french": "préjudice",
+          "english": "harm",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v09.mp3",
+          "exampleFrench": "Le préjudice est important.",
+          "exampleEnglish": "The harm is significant."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v10",
+          "french": "courrier",
+          "english": "letter",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v10.mp3",
+          "exampleFrench": "J'ai envoyé un courrier recommandé.",
+          "exampleEnglish": "I sent a registered letter."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v11",
+          "french": "accuser réception",
+          "english": "to acknowledge receipt",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v11.mp3",
+          "exampleFrench": "Veuillez accuser réception de ma demande.",
+          "exampleEnglish": "Please acknowledge receipt of my request."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v12",
+          "french": "suite à",
+          "english": "following",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v12.mp3",
+          "exampleFrench": "Suite à votre courriel, je vous écris.",
+          "exampleEnglish": "Following your email, I am writing to you."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v13",
+          "french": "dans l'attente",
+          "english": "awaiting",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v13.mp3",
+          "exampleFrench": "Dans l'attente de votre réponse, je vous remercie.",
+          "exampleEnglish": "Awaiting your reply, thank you."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v14",
+          "french": "cordialement",
+          "english": "kind regards",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v14.mp3",
+          "exampleFrench": "Cordialement, Madame Dupont.",
+          "exampleEnglish": "Kind regards, Mrs Dupont."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v15",
+          "french": "obtenir",
+          "english": "to obtain",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v15.mp3",
+          "exampleFrench": "J'espère obtenir un remboursement.",
+          "exampleEnglish": "I hope to obtain a refund."
+        },
+        {
+          "id": "b1-u6-l4-vocab-v16",
+          "french": "exiger",
+          "english": "to demand",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l4-vocab-v16.mp3",
+          "exampleFrench": "Je n'exige pas de compensation excessive.",
+          "exampleEnglish": "I am not demanding excessive compensation."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u6-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Make a complaint that is clear, polite and actionable.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u6-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Faire une réclamation polie et précise.",
+              "english": "Make a polite and precise complaint.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u6-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Avez-vous déjà écrit une réclamation ?",
+              "english": "Have you ever written a complaint?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u6-l4-block-03",
+              "kind": "Explanation",
+              "title": "Formal complaint",
+              "french": "Suite à votre courriel, je vous écris.",
+              "english": "Use suite à, je vous écris and je demande to structure a complaint.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l4-block-03.mp3"
+            },
+            {
+              "id": "b1-u6-l4-block-04",
+              "kind": "Explanation",
+              "title": "Polite firmness",
+              "french": "Je souhaiterais obtenir un remboursement.",
+              "english": "Use the conditional and limited demands to stay firm but courteous.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l4-block-04.mp3"
+            },
+            {
+              "id": "b1-u6-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Suite à l'annulation de mon train, je vous écris pour demander un remboursement.",
+              "english": "Following the cancellation of my train, I am writing to ask for a refund.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u6-l4-block-06",
+              "kind": "Dialogue",
+              "title": "At the customer service desk",
+              "french": "Bonjour, je voudrais déposer une réclamation. — Bien sûr. Quel est le problème ? — Mon train a été annulé et je n'ai pas été prévenu. — Je comprends. Avez-vous votre billet ? — Oui, le voici. Je souhaiterais un remboursement.",
+              "english": "A customer service exchange about a cancelled train.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l4-block-06.mp3"
+            },
+            {
+              "id": "b1-u6-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le service client accuse réception de votre réclamation.",
+              "english": "Customer service acknowledges receipt of your complaint.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l4-block-07.mp3"
+            },
+            {
+              "id": "b1-u6-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Transformez le problème en réclamation polie.",
+              "english": "Turn the problem into a polite complaint.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l4-block-08.mp3"
+            },
+            {
+              "id": "b1-u6-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez une réclamation de quatre phrases.",
+              "english": "Write a four-sentence complaint.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u6-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u6-l4-ex-mc-01",
+                "b1-u6-l4-ex-mc-02",
+                "b1-u6-l4-ex-fb-01",
+                "b1-u6-l4-ex-wo-01",
+                "b1-u6-l4-ex-tr-01",
+                "b1-u6-l4-ex-dict-01",
+                "b1-u6-l4-ex-dialogue-01",
+                "b1-u6-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u6-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : réclamations, remboursements et courriers.",
+              "english": "Today: complaints, refunds and letters.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u6-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « réclamation ».",
+          "french": "Suite à l'annulation de mon train, je vous écris pour demander un remboursement.",
+          "options": [
+            "complaint",
+            "refund",
+            "receipt",
+            "delay"
+          ],
+          "answer": "complaint",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une réclamation is a complaint.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le service client accuse réception de votre réclamation.",
+          "options": [
+            "Le service client accuse réception de votre réclamation.",
+            "Le service client refuse votre réclamation.",
+            "Le service client annule votre réservation.",
+            "Le service client rembourse votre billet."
+          ],
+          "answer": "Le service client accuse réception de votre réclamation.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear accuse réception and réclamation.",
+          "audioFile": "media/audio/b1-u6-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u6-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the formal complaint phrase.",
+          "french": "Suite à votre courriel, je vous ___ pour demander un remboursement.",
+          "options": [
+            "écris",
+            "écrit",
+            "écrivez",
+            "écrivons"
+          ],
+          "answer": "écris",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je vous écris is the standard formal opening.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to ask for a refund politely.",
+          "french": null,
+          "options": null,
+          "answer": "Je souhaiterais obtenir un remboursement",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "souhaiterais",
+            "obtenir",
+            "un",
+            "remboursement"
+          ],
+          "explanation": "The conditional softens the request.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je ne suis pas satisfait du service.",
+          "options": null,
+          "answer": "I am not satisfied with the service.",
+          "acceptableAnswers": [
+            "I am not satisfied with the service",
+            "I'm not satisfied with the service"
+          ],
+          "tokens": null,
+          "explanation": "Être satisfait de means to be satisfied with.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vous écris pour demander un remboursement.",
+          "acceptableAnswers": [
+            "Je vous écris pour demander un remboursement"
+          ],
+          "tokens": null,
+          "explanation": "I am writing to ask for a refund.",
+          "audioFile": "media/audio/b1-u6-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u6-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the polite request for a refund.",
+          "french": "Je ___ obtenir un remboursement.",
+          "options": [
+            "souhaiterais",
+            "souhaite",
+            "veux",
+            "exige"
+          ],
+          "answer": "souhaiterais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In this formal complaint context, the conditional souhaiterais is polite and firm.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a formal complaint about a cancelled trip: state the problem, the harm and your request. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Suite à l'annulation de mon train, je vous écris pour demander un remboursement.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the formal complaint structure and the conditional.",
+          "audioFile": null,
+          "checklist": [
+            "I used a formal opening.",
+            "I stated the problem.",
+            "I explained the harm.",
+            "I made a polite request."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u6-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Suite à l'annulation de mon train, je vous écris pour demander un remboursement.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u6-l4-block-05"
+        },
+        {
+          "id": "b1-u6-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez une réclamation de quatre phrases.",
+          "englishGuidance": "Write a four-sentence complaint.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u6-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "satisfait or satisfaite?",
+          "french": "satisfait / satisfaite",
+          "englishGuidance": "Listen for the final consonant.",
+          "checklist": [
+            "I heard satisfait.",
+            "I heard satisfaite.",
+            "I used the correct form for the speaker."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u6-l5",
+      "unitId": "b1-u6",
+      "title": "A new itinerary",
+      "topic": "Adapting a trip",
+      "summary": "Rebuild a travel plan after a disruption and present it clearly.",
+      "objectives": [
+        "Sequence the stages of a trip.",
+        "Use y and en to avoid repetition.",
+        "Present an adapted itinerary."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u6-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u6-l5-grammar-01",
+          "title": "Y and en",
+          "explanation": "Use y for a place introduced by à and en for a quantity or de phrase.",
+          "examples": [
+            "Nous y allons demain.",
+            "J'en ai deux."
+          ]
+        },
+        {
+          "id": "b1-u6-l5-grammar-02",
+          "title": "Sequencing a plan",
+          "explanation": "Use d'abord, ensuite, puis and enfin to order stages.",
+          "examples": [
+            "D'abord, nous prenons le bus.",
+            "Ensuite, nous visitons le musée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u6-l5-vocab-v01",
+          "french": "programme",
+          "english": "schedule",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v01.mp3",
+          "exampleFrench": "Le programme change demain.",
+          "exampleEnglish": "The schedule changes tomorrow."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v02",
+          "french": "étape",
+          "english": "stage",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v02.mp3",
+          "exampleFrench": "La première étape est la gare.",
+          "exampleEnglish": "The first stage is the station."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v03",
+          "french": "visite",
+          "english": "visit",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v03.mp3",
+          "exampleFrench": "La visite commence à dix heures.",
+          "exampleEnglish": "The visit starts at ten."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v04",
+          "french": "hébergement",
+          "english": "accommodation",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v04.mp3",
+          "exampleFrench": "L'hébergement est près de la mer.",
+          "exampleEnglish": "The accommodation is near the sea."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v05",
+          "french": "auberge",
+          "english": "hostel",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v05.mp3",
+          "exampleFrench": "Nous dormons dans une auberge.",
+          "exampleEnglish": "We are staying in a hostel."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v06",
+          "french": "hôtel",
+          "english": "hotel",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v06.mp3",
+          "exampleFrench": "L'hôtel est complet.",
+          "exampleEnglish": "The hotel is full."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v07",
+          "french": "petit-déjeuner",
+          "english": "breakfast",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v07.mp3",
+          "exampleFrench": "Le petit-déjeuner est inclus.",
+          "exampleEnglish": "Breakfast is included."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v08",
+          "french": "départ",
+          "english": "departure",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v08.mp3",
+          "exampleFrench": "Le départ est prévu à huit heures.",
+          "exampleEnglish": "Departure is planned for eight."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v09",
+          "french": "retour",
+          "english": "return",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v09.mp3",
+          "exampleFrench": "Le retour est dimanche soir.",
+          "exampleEnglish": "The return is Sunday evening."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v10",
+          "french": "libre",
+          "english": "free",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v10.mp3",
+          "exampleFrench": "L'après-midi est libre.",
+          "exampleEnglish": "The afternoon is free."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v11",
+          "french": "prévoir",
+          "english": "to plan",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v11.mp3",
+          "exampleFrench": "Je prévois deux heures pour le musée.",
+          "exampleEnglish": "I plan two hours for the museum."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v12",
+          "french": "adapter",
+          "english": "to adapt",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v12.mp3",
+          "exampleFrench": "Nous devons adapter l'itinéraire.",
+          "exampleEnglish": "We must adapt the itinerary."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v13",
+          "french": "supprimer",
+          "english": "to cancel",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v13.mp3",
+          "exampleFrench": "Il faut supprimer cette étape.",
+          "exampleEnglish": "We need to cancel this stage."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v14",
+          "french": "ajouter",
+          "english": "to add",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v14.mp3",
+          "exampleFrench": "Pouvons-nous ajouter une visite ?",
+          "exampleEnglish": "Can we add a visit?"
+        },
+        {
+          "id": "b1-u6-l5-vocab-v15",
+          "french": "réserver",
+          "english": "to book",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v15.mp3",
+          "exampleFrench": "Je réserve une table pour ce soir.",
+          "exampleEnglish": "I am booking a table for tonight."
+        },
+        {
+          "id": "b1-u6-l5-vocab-v16",
+          "french": "conseiller",
+          "english": "to recommend",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l5-vocab-v16.mp3",
+          "exampleFrench": "Je vous conseille de partir tôt.",
+          "exampleEnglish": "I recommend leaving early."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u6-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Adapt and present a practical itinerary.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u6-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Présenter un itinéraire adapté.",
+              "english": "Present an adapted itinerary.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u6-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Que faites-vous en premier pendant un voyage ?",
+              "english": "What do you do first during a trip?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u6-l5-block-03",
+              "kind": "Explanation",
+              "title": "Y and en",
+              "french": "Nous y allons demain.",
+              "english": "Use y for a place introduced by à and en for a quantity or de phrase.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l5-block-03.mp3"
+            },
+            {
+              "id": "b1-u6-l5-block-04",
+              "kind": "Explanation",
+              "title": "Sequencing a plan",
+              "french": "D'abord, nous prenons le bus.",
+              "english": "Use d'abord, ensuite, puis and enfin to order stages.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l5-block-04.mp3"
+            },
+            {
+              "id": "b1-u6-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "D'abord, nous prenons la navette, ensuite nous visitons le musée et enfin nous dînons près de l'hôtel.",
+              "english": "First we take the shuttle, then we visit the museum and finally we dine near the hotel.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u6-l5-block-06",
+              "kind": "Reading",
+              "title": "A new plan for the day",
+              "french": "Le train de sept heures est annulé. Nous commençons donc la journée par le marché, qui ouvre à huit heures. Ensuite, nous prenons la navette pour le musée. La visite dure deux heures et l'entrée est gratuite le mardi. Après le déjeuner, l'après-midi est libre : certains préfèrent la plage, d'autres restent au café. Enfin, nous dînons près de l'hôtel à dix-neuf heures. Le retour est prévu le lendemain matin, mais nous pouvons changer la réservation si nécessaire.",
+              "english": "A short text describing an adapted day after a cancelled train.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l5-block-06.mp3"
+            },
+            {
+              "id": "b1-u6-l5-block-07",
+              "kind": "Reading",
+              "title": "Practical advice",
+              "french": "Pour profiter de la journée, il faut partir tôt et vérifier les horaires. La navette passe toutes les trente minutes. Si vous achetez un billet combiné, vous pouvez visiter le musée et l'exposition pour douze euros. Les bagages peuvent rester à la consigne de la gare. En cas de problème, adressez-vous au guichet ou appelez le service client.",
+              "english": "A short practical advice text about the day.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l5-block-07.mp3"
+            },
+            {
+              "id": "b1-u6-l5-block-08",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "L'après-midi est libre, puis nous avons une visite à dix-sept heures.",
+              "english": "The afternoon is free, then we have a visit at five.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l5-block-08.mp3"
+            },
+            {
+              "id": "b1-u6-l5-block-09",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Réorganisez le programme avec d'abord, ensuite et enfin.",
+              "english": "Reorganise the schedule with first, then and finally.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l5-block-09.mp3"
+            },
+            {
+              "id": "b1-u6-l5-block-10",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez votre nouvel itinéraire en cinq phrases.",
+              "english": "Present your new itinerary in five sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l5-block-10.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u6-l5-block-11",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u6-l5-ex-mc-01",
+                "b1-u6-l5-ex-mc-02",
+                "b1-u6-l5-ex-fb-01",
+                "b1-u6-l5-ex-wo-01",
+                "b1-u6-l5-ex-tr-01",
+                "b1-u6-l5-ex-dict-01",
+                "b1-u6-l5-ex-read-01",
+                "b1-u6-l5-ex-read-02",
+                "b1-u6-l5-ex-read-03",
+                "b1-u6-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u6-l5-block-12",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : étapes, visites et itinéraire adapté.",
+              "english": "Today: stages, visits and an adapted itinerary.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u6-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « étape ».",
+          "french": "D'abord, nous prenons la navette, ensuite nous visitons le musée et enfin nous dînons près de l'hôtel.",
+          "options": [
+            "stage",
+            "hotel",
+            "breakfast",
+            "return"
+          ],
+          "answer": "stage",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une étape is a stage of a journey.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "L'après-midi est libre, puis nous avons une visite à dix-sept heures.",
+          "options": [
+            "L'après-midi est libre, puis nous avons une visite à dix-sept heures.",
+            "Le matin est libre, puis nous avons une visite à dix-sept heures.",
+            "L'après-midi est libre, puis nous avons une visite à sept heures.",
+            "L'après-midi est occupé, puis nous avons un dîner à dix-sept heures."
+          ],
+          "answer": "L'après-midi est libre, puis nous avons une visite à dix-sept heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear après-midi, libre and dix-sept heures.",
+          "audioFile": "media/audio/b1-u6-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u6-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with y or en.",
+          "french": "Le musée ? Nous ___ allons demain.",
+          "options": [
+            "y",
+            "en",
+            "le",
+            "lui"
+          ],
+          "answer": "y",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Y replaces à + place: au musée becomes y.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'First we take the shuttle'.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord nous prenons la navette",
+          "acceptableAnswers": null,
+          "tokens": [
+            "D'abord",
+            "nous",
+            "prenons",
+            "la",
+            "navette"
+          ],
+          "explanation": "D'abord introduces the first stage.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "L'après-midi est libre.",
+          "options": null,
+          "answer": "The afternoon is free.",
+          "acceptableAnswers": [
+            "The afternoon is free",
+            "The afternoon is free of plans"
+          ],
+          "tokens": null,
+          "explanation": "Libre means free.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Ensuite, nous visitons le musée.",
+          "acceptableAnswers": [
+            "Ensuite, nous visitons le musée"
+          ],
+          "tokens": null,
+          "explanation": "Then we visit the museum.",
+          "audioFile": "media/audio/b1-u6-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u6-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Why does the day start at the market?",
+          "french": "Le train de sept heures est annulé. Nous commençons donc la journée par le marché, qui ouvre à huit heures. Ensuite, nous prenons la navette pour le musée. La visite dure deux heures et l'entrée est gratuite le mardi. Après le déjeuner, l'après-midi est libre : certains préfèrent la plage, d'autres restent au café. Enfin, nous dînons près de l'hôtel à dix-neuf heures. Le retour est prévu le lendemain matin, mais nous pouvons changer la réservation si nécessaire.",
+          "options": [
+            "The train was cancelled",
+            "The museum is closed",
+            "The hotel is far",
+            "The market is free"
+          ],
+          "answer": "The train was cancelled",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The train is cancelled, so the plan starts at the market.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What can travellers do in the afternoon?",
+          "french": "Le train de sept heures est annulé. Nous commençons donc la journée par le marché, qui ouvre à huit heures. Ensuite, nous prenons la navette pour le musée. La visite dure deux heures et l'entrée est gratuite le mardi. Après le déjeuner, l'après-midi est libre : certains préfèrent la plage, d'autres restent au café. Enfin, nous dînons près de l'hôtel à dix-neuf heures. Le retour est prévu le lendemain matin, mais nous pouvons changer la réservation si nécessaire.",
+          "options": [
+            "Choose the beach or a café",
+            "Take the cancelled train",
+            "Visit the museum twice",
+            "Return home"
+          ],
+          "answer": "Choose the beach or a café",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The afternoon is free, with beach or café options.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l5-ex-read-03",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "How often does the shuttle run?",
+          "french": "Le train de sept heures est annulé. Nous commençons donc la journée par le marché, qui ouvre à huit heures. Ensuite, nous prenons la navette pour le musée. La visite dure deux heures et l'entrée est gratuite le mardi. Après le déjeuner, l'après-midi est libre : certains préfèrent la plage, d'autres restent au café. Enfin, nous dînons près de l'hôtel à dix-neuf heures. Le retour est prévu le lendemain matin, mais nous pouvons changer la réservation si nécessaire.",
+          "options": [
+            "Every thirty minutes",
+            "Every hour",
+            "Every two hours",
+            "Once a day"
+          ],
+          "answer": "Every thirty minutes",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The second text says toutes les trente minutes.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write an adapted one-day itinerary after a cancelled train. Include four stages and one alternative. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord, nous prenons la navette, ensuite nous visitons le musée et enfin nous dînons près de l'hôtel.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use sequencing and itinerary vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I ordered four stages.",
+            "I used sequencing words.",
+            "I included an alternative.",
+            "I checked y or en."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u6-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "D'abord, nous prenons la navette, ensuite nous visitons le musée et enfin nous dînons près de l'hôtel.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u6-l5-block-05"
+        },
+        {
+          "id": "b1-u6-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez votre nouvel itinéraire en cinq phrases.",
+          "englishGuidance": "Present your new itinerary in five sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u6-l5-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Sequencing a day",
+          "french": "D'abord le marché, ensuite le musée, puis le déjeuner et enfin le dîner.",
+          "englishGuidance": "Keep a steady rhythm and stress each stage.",
+          "checklist": [
+            "I stressed each stage.",
+            "I paused between stages.",
+            "I kept a steady rhythm."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u6-l6",
+      "unitId": "b1-u6",
+      "title": "Review",
+      "topic": "Travel review",
+      "summary": "Consolidate travel vocabulary, past narration, solutions and complaints.",
+      "objectives": [
+        "Review travel and problem vocabulary.",
+        "Switch between past narration and future solutions.",
+        "Write a balanced trip review."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u6-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u6-l6-grammar-01",
+          "title": "Past and future",
+          "explanation": "Choose the passé composé for what happened and the futur proche for what will happen.",
+          "examples": [
+            "Le train est arrivé en retard, mais nous allons partir tôt demain.",
+            "J'ai perdu mon billet, donc je vais en acheter un autre."
+          ]
+        },
+        {
+          "id": "b1-u6-l6-grammar-02",
+          "title": "Cause and contrast",
+          "explanation": "Use à cause de, grâce à and malgré to link events.",
+          "examples": [
+            "Le retard est à cause de la grève.",
+            "Malgré la pluie, nous sommes sortis."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u6-l6-vocab-v01",
+          "french": "bilan",
+          "english": "review",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v01.mp3",
+          "exampleFrench": "Faisons le bilan du voyage.",
+          "exampleEnglish": "Let's review the trip."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v02",
+          "french": "souvenir",
+          "english": "memory",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v02.mp3",
+          "exampleFrench": "Je garde un bon souvenir de ce séjour.",
+          "exampleEnglish": "I keep a good memory of this stay."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v03",
+          "french": "décevant",
+          "english": "disappointing",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v03.mp3",
+          "exampleFrench": "La visite était décevante.",
+          "exampleEnglish": "The visit was disappointing."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v04",
+          "french": "agréable",
+          "english": "pleasant",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v04.mp3",
+          "exampleFrench": "Le séjour était agréable.",
+          "exampleEnglish": "The stay was pleasant."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v05",
+          "french": "malgré",
+          "english": "despite",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v05.mp3",
+          "exampleFrench": "Malgré la pluie, nous sommes sortis.",
+          "exampleEnglish": "Despite the rain, we went out."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v06",
+          "french": "grâce à",
+          "english": "thanks to",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v06.mp3",
+          "exampleFrench": "Grâce à l'agent, nous avons trouvé une solution.",
+          "exampleEnglish": "Thanks to the agent, we found a solution."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v07",
+          "french": "à cause de",
+          "english": "because of",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v07.mp3",
+          "exampleFrench": "Le retard est à cause de la grève.",
+          "exampleEnglish": "The delay is because of the strike."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v08",
+          "french": "finalement",
+          "english": "finally",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v08.mp3",
+          "exampleFrench": "Finalement, nous sommes arrivés à temps.",
+          "exampleEnglish": "Finally, we arrived on time."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v09",
+          "french": "conseil",
+          "english": "advice",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v09.mp3",
+          "exampleFrench": "Un conseil : réservez à l'avance.",
+          "exampleEnglish": "One piece of advice: book in advance."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v10",
+          "french": "prochaine fois",
+          "english": "next time",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v10.mp3",
+          "exampleFrench": "La prochaine fois, je vérifierai l'horaire.",
+          "exampleEnglish": "Next time, I will check the timetable."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v11",
+          "french": "éviter",
+          "english": "to avoid",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v11.mp3",
+          "exampleFrench": "Pour éviter les problèmes, partez tôt.",
+          "exampleEnglish": "To avoid problems, leave early."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v12",
+          "french": "vérifier",
+          "english": "to check",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v12.mp3",
+          "exampleFrench": "Vérifiez le quai avant de monter.",
+          "exampleEnglish": "Check the platform before boarding."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v13",
+          "french": "prévenir",
+          "english": "to inform",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v13.mp3",
+          "exampleFrench": "Prévenez l'hôtel si vous êtes en retard.",
+          "exampleEnglish": "Inform the hotel if you are late."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v14",
+          "french": "s'organiser",
+          "english": "to organise oneself",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v14.mp3",
+          "exampleFrench": "Il faut s'organiser avant le départ.",
+          "exampleEnglish": "We need to organise ourselves before departure."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v15",
+          "french": "profiter",
+          "english": "to enjoy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v15.mp3",
+          "exampleFrench": "Profitez du voyage malgré les imprévus.",
+          "exampleEnglish": "Enjoy the trip despite the unexpected."
+        },
+        {
+          "id": "b1-u6-l6-vocab-v16",
+          "french": "recommencer",
+          "english": "to start again",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u6-l6-vocab-v16.mp3",
+          "exampleFrench": "Je ne veux pas recommencer cette expérience.",
+          "exampleEnglish": "I do not want to repeat this experience."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u6-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate the unit and evaluate a trip.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u6-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Faire le bilan d'un voyage.",
+              "english": "Review a trip.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u6-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel est votre meilleur souvenir de voyage ?",
+              "english": "What is your best travel memory?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u6-l6-block-03",
+              "kind": "Explanation",
+              "title": "Past and future",
+              "french": "Le train est arrivé en retard, mais nous allons partir tôt demain.",
+              "english": "Choose the passé composé for what happened and the futur proche for what will happen.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l6-block-03.mp3"
+            },
+            {
+              "id": "b1-u6-l6-block-04",
+              "kind": "Explanation",
+              "title": "Cause and contrast",
+              "french": "Le retard est à cause de la grève.",
+              "english": "Use à cause de, grâce à and malgré to link events.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l6-block-04.mp3"
+            },
+            {
+              "id": "b1-u6-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Malgré le retard, nous avons passé un bon séjour grâce à l'aide de l'agent.",
+              "english": "Despite the delay, we had a good stay thanks to the agent's help.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u6-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Finalement, le voyage était agréable malgré les problèmes.",
+              "english": "Finally, the trip was pleasant despite the problems.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l6-block-06.mp3"
+            },
+            {
+              "id": "b1-u6-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Faites le bilan : un problème, une solution, un bon souvenir.",
+              "english": "Review the trip: one problem, one solution, one good memory.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l6-block-07.mp3"
+            },
+            {
+              "id": "b1-u6-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez un bilan de voyage en cinq phrases.",
+              "english": "Write a five-sentence trip review.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u6-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u6-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u6-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u6-l6-ex-mc-01",
+                "b1-u6-l6-ex-mc-02",
+                "b1-u6-l6-ex-fb-01",
+                "b1-u6-l6-ex-wo-01",
+                "b1-u6-l6-ex-tr-01",
+                "b1-u6-l6-ex-dict-01",
+                "b1-u6-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u6-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : bilan, solutions et souvenirs.",
+              "english": "Today: review, solutions and memories.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u6-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « bilan ».",
+          "french": "Malgré le retard, nous avons passé un bon séjour grâce à l'aide de l'agent.",
+          "options": [
+            "review",
+            "ticket",
+            "delay",
+            "platform"
+          ],
+          "answer": "review",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un bilan is a review or assessment.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Finalement, le voyage était agréable malgré les problèmes.",
+          "options": [
+            "Finalement, le voyage était agréable malgré les problèmes.",
+            "Finalement, le voyage était décevant malgré les problèmes.",
+            "Heureusement, le voyage était gratuit malgré les problèmes.",
+            "Malheureusement, le voyage était annulé malgré les problèmes."
+          ],
+          "answer": "Finalement, le voyage était agréable malgré les problèmes.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear finalement, agréable and malgré.",
+          "audioFile": "media/audio/b1-u6-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u6-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct cause phrase.",
+          "french": "Le retard est ___ la grève.",
+          "options": [
+            "à cause de",
+            "grâce à",
+            "malgré",
+            "pendant"
+          ],
+          "answer": "à cause de",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "À cause de introduces a negative cause.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'Despite the delay, we enjoyed the trip'.",
+          "french": null,
+          "options": null,
+          "answer": "Malgré le retard nous avons profité du voyage",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Malgré",
+            "le",
+            "retard",
+            "nous",
+            "avons",
+            "profité",
+            "du",
+            "voyage"
+          ],
+          "explanation": "Malgré + noun introduces a contrast.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Grâce à l'agent, nous avons trouvé une solution.",
+          "options": null,
+          "answer": "Thanks to the agent, we found a solution.",
+          "acceptableAnswers": [
+            "Thanks to the agent, we found a solution",
+            "Thanks to the agent we found a solution"
+          ],
+          "tokens": null,
+          "explanation": "Grâce à introduces a positive cause.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u6-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Malgré la pluie, nous sommes sortis.",
+          "acceptableAnswers": [
+            "Malgré la pluie, nous sommes sortis"
+          ],
+          "tokens": null,
+          "explanation": "Despite the rain, we went out.",
+          "audioFile": "media/audio/b1-u6-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u6-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a balanced trip review: one problem, one solution, one good memory and a recommendation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Malgré le retard, nous avons passé un bon séjour grâce à l'aide de l'agent.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use past narration, cause phrases and review vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I described a problem.",
+            "I explained a solution.",
+            "I included a good memory.",
+            "I gave a recommendation."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u6-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Malgré le retard, nous avons passé un bon séjour grâce à l'aide de l'agent.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u6-l6-block-05"
+        },
+        {
+          "id": "b1-u6-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez un bilan de voyage en cinq phrases.",
+          "englishGuidance": "Write a five-sentence trip review.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u6-l6-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "agréable or décevant?",
+          "french": "agréable / décevant",
+          "englishGuidance": "Listen for the positive and negative intonation.",
+          "checklist": [
+            "I heard agréable.",
+            "I heard décevant.",
+            "I used the right intonation."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "b1-u6-can-01",
+      "level": "B1",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Understand a travel timetable and identify departure, arrival and connection details.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u6-can-02",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe a travel problem and what happened.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u6-can-03",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Propose a practical solution using si + present + future.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u6-can-04",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Make a polite formal complaint and request a refund.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u6-can-05",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write an adapted itinerary with clear stages.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u6-can-06",
+      "level": "B1",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a travel problem and solution to another traveller.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "b1-u6-edge-01",
+      "fromId": "b1-u6-l1",
+      "toId": "b1-u6-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u6-edge-02",
+      "fromId": "b1-u6-l2",
+      "toId": "b1-u6-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u6-edge-03",
+      "fromId": "b1-u6-l3",
+      "toId": "b1-u6-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u6-edge-04",
+      "fromId": "b1-u6-l4",
+      "toId": "b1-u6-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u6-edge-05",
+      "fromId": "b1-u6-l5",
+      "toId": "b1-u6-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u6-edge-06",
+      "fromId": "b1-u6-l6",
+      "toId": "b1-u6-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u6-edge-07",
+      "fromId": "b1-u6-in-01-check-01",
+      "toId": "b1-u6-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u6-edge-08",
+      "fromId": "b1-u6-in-02-check-01",
+      "toId": "b1-u6-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u6-edge-09",
+      "fromId": "b1-u6-in-03-check-01",
+      "toId": "b1-u6-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u6-edge-10",
+      "fromId": "b1-u6-in-04-check-01",
+      "toId": "b1-u6-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u6-edge-11",
+      "fromId": "b1-u6-in-05-check-01",
+      "toId": "b1-u6-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u6-edge-12",
+      "fromId": "b1-u6-in-06-check-01",
+      "toId": "b1-u6-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u6-edge-13",
+      "fromId": "b1-u6-task-01",
+      "toId": "b1-u6-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u6-edge-14",
+      "fromId": "b1-u6-l2-ex-fb-01",
+      "toId": "b1-u6-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "b1-u6-edge-15",
+      "fromId": "b1-u6-l2-ex-writ-01",
+      "toId": "b1-u6-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u6-edge-16",
+      "fromId": "b1-u6-l4-ex-writ-01",
+      "toId": "b1-u6-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u6-edge-17",
+      "fromId": "b1-u6-l5-ex-writ-01",
+      "toId": "b1-u6-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u6-edge-18",
+      "fromId": "b1-u6-l6-ex-writ-01",
+      "toId": "b1-u6-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "b1-u6-in-01",
+      "lessonId": "b1-u6-l1",
+      "title": "Timetable notice",
+      "mode": "Reading",
+      "french": "Départ de Paris à 7 h 10, arrivée à Nantes à 9 h 25. Correspondance pour La Rochelle à 9 h 40, quai 4. Billet obligatoire.",
+      "english": "A short timetable notice.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u6-l1-vocab-v01",
+        "b1-u6-l1-vocab-v02",
+        "b1-u6-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u6-l1-grammar-01",
+        "b1-u6-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u6-can-01"
+      ],
+      "checks": [
+        {
+          "id": "b1-u6-in-01-check-01",
+          "prompt": "What time does the train leave Paris?",
+          "options": [
+            "7 h 10",
+            "9 h 25",
+            "9 h 40",
+            "10 h 10"
+          ],
+          "answer": "7 h 10",
+          "explanation": "The notice gives départ de Paris à 7 h 10.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u6-in-01-check-02",
+          "prompt": "Where is the connection?",
+          "options": [
+            "Paris",
+            "Nantes",
+            "La Rochelle",
+            "Quai 7"
+          ],
+          "answer": "Nantes",
+          "explanation": "The connection for La Rochelle is at Nantes.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the timetable to a friend who is travelling to La Rochelle.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u6-in-02",
+      "lessonId": "b1-u6-l2",
+      "title": "Station announcement",
+      "mode": "Listening",
+      "french": "Le train de 8 h 10 pour Lyon est annulé. Les voyageurs peuvent prendre le train de 9 h 40, quai 2.",
+      "english": "A station announcement.",
+      "audioFile": "media/audio/b1-u6-in-02.mp3",
+      "vocabularyIds": [
+        "b1-u6-l2-vocab-v01",
+        "b1-u6-l2-vocab-v02",
+        "b1-u6-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u6-l2-grammar-01",
+        "b1-u6-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u6-can-02"
+      ],
+      "checks": [
+        {
+          "id": "b1-u6-in-02-check-01",
+          "prompt": "Which train is cancelled?",
+          "options": [
+            "The 8 h 10 train to Lyon",
+            "The 9 h 40 train to Lyon",
+            "The 8 h 10 train to Nantes",
+            "The 9 h 40 train to Paris"
+          ],
+          "answer": "The 8 h 10 train to Lyon",
+          "explanation": "The announcement says the 8 h 10 train to Lyon is cancelled.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u6-in-02-check-02",
+          "prompt": "What should travellers do?",
+          "options": [
+            "Take the 9 h 40 train",
+            "Wait until tomorrow",
+            "Go to the airport",
+            "Buy a new ticket"
+          ],
+          "answer": "Take the 9 h 40 train",
+          "explanation": "Passengers can take the 9 h 40 train.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the announcement to another traveller.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u6-in-03",
+      "lessonId": "b1-u6-l3",
+      "title": "Travel update",
+      "mode": "Reading",
+      "french": "En raison d'un incident technique, le train de 14 h est supprimé. Une navette part à 14 h 30 devant la gare. Les billets restent valables.",
+      "english": "A travel update notice.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u6-l3-vocab-v01",
+        "b1-u6-l3-vocab-v02",
+        "b1-u6-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u6-l3-grammar-01",
+        "b1-u6-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u6-can-03"
+      ],
+      "checks": [
+        {
+          "id": "b1-u6-in-03-check-01",
+          "prompt": "Why is the train cancelled?",
+          "options": [
+            "A technical incident",
+            "A strike",
+            "Bad weather",
+            "A lost ticket"
+          ],
+          "answer": "A technical incident",
+          "explanation": "The notice says en raison d'un incident technique.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u6-in-03-check-02",
+          "prompt": "When does the shuttle leave?",
+          "options": [
+            "14 h",
+            "14 h 30",
+            "15 h",
+            "16 h"
+          ],
+          "answer": "14 h 30",
+          "explanation": "The shuttle leaves at 14 h 30.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the update and recommend a solution.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u6-in-04",
+      "lessonId": "b1-u6-l4",
+      "title": "Complaint acknowledgement",
+      "mode": "Reading",
+      "french": "Nous accusons réception de votre réclamation. Une réponse vous sera envoyée sous cinq jours ouvrés. Veuillez conserver votre billet et votre justificatif d'achat.",
+      "english": "A complaint acknowledgement email.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u6-l4-vocab-v01",
+        "b1-u6-l4-vocab-v02",
+        "b1-u6-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u6-l4-grammar-01",
+        "b1-u6-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u6-can-04"
+      ],
+      "checks": [
+        {
+          "id": "b1-u6-in-04-check-01",
+          "prompt": "When will the customer receive a reply?",
+          "options": [
+            "Within five working days",
+            "Within two hours",
+            "The same day",
+            "After one month"
+          ],
+          "answer": "Within five working days",
+          "explanation": "The email says sous cinq jours ouvrés.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u6-in-04-check-02",
+          "prompt": "What should the customer keep?",
+          "options": [
+            "The ticket and receipt",
+            "Only the suitcase",
+            "A new booking",
+            "The timetable"
+          ],
+          "answer": "The ticket and receipt",
+          "explanation": "It asks to keep the ticket and proof of purchase.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the acknowledgement to a friend and say what to do next.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u6-in-05",
+      "lessonId": "b1-u6-l5",
+      "title": "Updated day plan",
+      "mode": "Reading",
+      "french": "9 h : marché. 11 h : navette pour le musée. 13 h : déjeuner. 14 h : temps libre. 19 h : dîner près de l'hôtel.",
+      "english": "An updated day plan.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u6-l5-vocab-v01",
+        "b1-u6-l5-vocab-v02",
+        "b1-u6-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u6-l5-grammar-01",
+        "b1-u6-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u6-can-05"
+      ],
+      "checks": [
+        {
+          "id": "b1-u6-in-05-check-01",
+          "prompt": "What happens at 11 h?",
+          "options": [
+            "The shuttle to the museum",
+            "Lunch",
+            "Dinner",
+            "The market"
+          ],
+          "answer": "The shuttle to the museum",
+          "explanation": "The plan says 11 h : navette pour le musée.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u6-in-05-check-02",
+          "prompt": "When is dinner?",
+          "options": [
+            "19 h",
+            "13 h",
+            "14 h",
+            "9 h"
+          ],
+          "answer": "19 h",
+          "explanation": "Dinner is at 19 h.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Present the updated plan to another traveller.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    },
+    {
+      "id": "b1-u6-in-06",
+      "lessonId": "b1-u6-l6",
+      "title": "Trip review",
+      "mode": "Reading",
+      "french": "Séjour à Nantes : le train a été annulé, mais la navette était rapide. L'hôtel était simple et calme. Nous avons visité le musée grâce aux conseils de l'agent. Malgré la pluie, nous gardons un bon souvenir.",
+      "english": "A short trip review.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u6-l6-vocab-v01",
+        "b1-u6-l6-vocab-v02",
+        "b1-u6-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u6-l6-grammar-01",
+        "b1-u6-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u6-can-06"
+      ],
+      "checks": [
+        {
+          "id": "b1-u6-in-06-check-01",
+          "prompt": "What went wrong?",
+          "options": [
+            "The train was cancelled",
+            "The hotel was noisy",
+            "The museum was closed",
+            "The shuttle was slow"
+          ],
+          "answer": "The train was cancelled",
+          "explanation": "The review says the train was cancelled.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u6-in-06-check-02",
+          "prompt": "What helped the travellers?",
+          "options": [
+            "The agent's advice",
+            "A new train",
+            "The weather",
+            "A free hotel"
+          ],
+          "answer": "The agent's advice",
+          "explanation": "They visited the museum thanks to the agent's advice.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise the review and recommend the trip to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1 intermediate"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "b1-u6-task-01",
+      "lessonId": "b1-u6-l6",
+      "title": "Complaint and alternative itinerary",
+      "scenarioEnglish": "Your train has been cancelled during a weekend trip. You need to complain to the company and propose a new plan for the day.",
+      "inputIds": [
+        "b1-u6-in-04",
+        "b1-u6-in-05"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez une réclamation polie à la compagnie, puis un nouvel itinéraire pour la journée. Expliquez le problème, demandez un remboursement et proposez deux solutions.",
+      "modelText": "Madame, Monsieur, suite à l'annulation de mon train de 8 h 10, je vous écris pour demander un remboursement. Le retard a perturbé ma journée. Je souhaiterais obtenir une réponse rapide. Nouvel itinéraire : d'abord le marché à 9 h, ensuite la navette pour le musée à 11 h, puis le déjeuner à 13 h et enfin le dîner près de l'hôtel à 19 h.",
+      "rubric": [
+        {
+          "id": "b1-u6-task-01-rub-01",
+          "text": "The complaint states the problem clearly.",
+          "guidance": "Look for the cancellation and its effect."
+        },
+        {
+          "id": "b1-u6-task-01-rub-02",
+          "text": "The request is polite and specific.",
+          "guidance": "Check the conditional and the refund request."
+        },
+        {
+          "id": "b1-u6-task-01-rub-03",
+          "text": "The itinerary has at least three ordered stages.",
+          "guidance": "Check sequencing words and times."
+        },
+        {
+          "id": "b1-u6-task-01-rub-04",
+          "text": "The tone remains courteous throughout.",
+          "guidance": "Check formal openings and closing."
+        }
+      ],
+      "canDoIds": [
+        "b1-u6-can-06"
+      ],
+      "reflectionPrompt": "Which part was harder: complaining or rebuilding the itinerary?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "b1-u6-spiral-01",
+      "fromLessonId": "b1-u6-l1",
+      "toLessonId": "a2-u6-l1",
+      "itemIds": [
+        "a2-u6-l1-ex-mc-01"
+      ],
+      "note": "Recycle past leisure vocabulary while planning a trip."
+    },
+    {
+      "id": "b1-u6-spiral-02",
+      "fromLessonId": "b1-u6-l4",
+      "toLessonId": "b1-u2-l4",
+      "itemIds": [
+        "b1-u2-l4-ex-mc-01"
+      ],
+      "note": "Recycle complaint language from the housing unit."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "b1-u6-cumcheck-01",
+    "title": "Travel problems cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "b1-u6-l1-ex-mc-01",
+      "b1-u6-l1-ex-mc-02",
+      "b1-u6-l1-ex-fb-01",
+      "b1-u6-l1-ex-wo-01",
+      "b1-u6-l1-ex-tr-01",
+      "b1-u6-l1-ex-dict-01",
+      "b1-u6-l2-ex-mc-01",
+      "b1-u6-l2-ex-mc-02",
+      "b1-u6-l2-ex-fb-01",
+      "b1-u6-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "b1-u6-can-01",
+      "b1-u6-can-02",
+      "b1-u6-can-03",
+      "b1-u6-can-04",
+      "b1-u6-can-05",
+      "b1-u6-can-06"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+.slim/deepwork/
+bin/
+obj/
+.vs/
+release/
+*.user
+__pycache__/
+*.pyc

@@ -1,0 +1,2454 @@
+{
+  "id": "b2-u1",
+  "title": "Cities and mobility",
+  "description": "Discuss traffic, public transport, pedestrians, pollution and access needs, then propose balanced solutions for a city centre.",
+  "canDo": [
+    "Understand the main points and attitudes in a natural news-style discussion about city traffic.",
+    "Compare formal and informal register when talking about urban policy.",
+    "Express hypotheses, contrasts and concessions with si, tandis que and bien que.",
+    "Write a balanced opinion paragraph with a self-check.",
+    "Shadow a short exchange and self-assess clarity, rhythm and linked speech.",
+    "Recognise and use vocabulary for transport, pollution, access needs and possible solutions.",
+    "Weigh likely and unlikely consequences of city measures with si clauses and the conditional.",
+    "Present decisions in the passive and report what a source said in a formal public statement.",
+    "Identify stance, connectors and nominalisation in a short news article.",
+    "Write a balanced essay with a thesis, a counterargument, concession, refutation and a conclusion.",
+    "Take part in a formal debate, report both sides and write a balanced 150-word response."
+  ],
+  "lessons": [
+    {
+      "id": "b2-u1-l1",
+      "unitId": "b2-u1",
+      "title": "Should city centres be car-free?",
+      "topic": "Urban traffic, public transport and balanced argument",
+      "summary": "Follow a news-style debate about closing a city centre to cars, learn to make hypotheses and concessions, and write a balanced opinion of your own.",
+      "grammar": [
+        {
+          "id": "b2-u1-l1-grammar-01",
+          "title": "Hypotheses, conditions, contrasts and concessions",
+          "explanation": "For a real condition, use si plus the present tense: si nous limitons la circulation, l'air sera plus propre. For an imaginary present, use si plus the imparfait and the conditional: si la rue était piétonnière, les livraisons deviendraient plus difficiles. To contrast two facts, tandis que or alors que means while or whereas. To concede a point, bien que is followed by the subjunctive: bien que les bus soient pleins, certains préfèrent leur voiture. These tools let you weigh two sides without dismissing either.",
+          "examples": [
+            "Si la rue était piétonnière, les livraisons deviendraient plus difficiles.",
+            "Tandis que les piétons gagnent de l'espace, les commerçants perdent des clients.",
+            "Bien que la pollution diminue, il faut prévoir des exceptions.",
+            "Si nous améliorons le réseau de bus, moins de gens prendront leur voiture."
+          ]
+        },
+        {
+          "id": "b2-u1-l1-grammar-02",
+          "title": "Passive voice and formal written register",
+          "explanation": "In conversation, French often uses on: on ferme la rue aux voitures. In a report or a formal opinion, the passive sounds more detached: la rue est fermée aux voitures par la municipalité. Form the passive with être in the right tense plus a past participle that agrees with the subject. Formal writing also favours connectors such as en outre, toutefois and il convient de, while speech prefers short, direct phrases. Recognising both registers helps you follow a news report and choose your own tone.",
+          "examples": [
+            "La rue est fermée aux voitures par la municipalité.",
+            "Des mesures sont proposées pour réduire la pollution.",
+            "En outre, le bruit est réduit dans les rues piétonnières.",
+            "Informel : on ferme la rue. Formel : la rue est fermée."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u1-l1-vocab-circulation",
+          "french": "la circulation",
+          "english": "road traffic; traffic flow",
+          "gender": "feminine",
+          "ipa": "/la siʁ.ky.la.sjɔ̃/",
+          "audioFile": "media/audio/b2-u1-l1-vocab-circulation.mp3",
+          "exampleFrench": "La circulation est dense en centre-ville.",
+          "exampleEnglish": "Traffic is heavy in the city centre."
+        },
+        {
+          "id": "b2-u1-l1-vocab-pieton",
+          "french": "le piéton",
+          "english": "the pedestrian",
+          "gender": "masculine",
+          "ipa": "/lə pje.tɔ̃/",
+          "audioFile": "media/audio/b2-u1-l1-vocab-pieton.mp3",
+          "exampleFrench": "Les piétons ont besoin de plus d'espace.",
+          "exampleEnglish": "Pedestrians need more space."
+        },
+        {
+          "id": "b2-u1-l1-vocab-transports-publics",
+          "french": "les transports publics",
+          "english": "public transport",
+          "gender": "masculine plural",
+          "ipa": "/le tʁɑ̃.spɔʁ py.blik/",
+          "audioFile": "media/audio/b2-u1-l1-vocab-transports-publics.mp3",
+          "exampleFrench": "Les transports publics sont gratuits le dimanche.",
+          "exampleEnglish": "Public transport is free on Sundays."
+        },
+        {
+          "id": "b2-u1-l1-vocab-pollution",
+          "french": "la pollution",
+          "english": "pollution",
+          "gender": "feminine",
+          "ipa": "/la pɔ.ly.sjɔ̃/",
+          "audioFile": "media/audio/b2-u1-l1-vocab-pollution.mp3",
+          "exampleFrench": "La pollution diminue près du parc.",
+          "exampleEnglish": "Pollution decreases near the park."
+        },
+        {
+          "id": "b2-u1-l1-vocab-accessibilite",
+          "french": "l'accessibilité",
+          "english": "accessibility",
+          "gender": "feminine",
+          "ipa": "/lak.sɛ.si.bi.li.te/",
+          "audioFile": "media/audio/b2-u1-l1-vocab-accessibilite.mp3",
+          "exampleFrench": "L'accessibilité est essentielle pour les personnes à mobilité réduite.",
+          "exampleEnglish": "Accessibility is essential for people with reduced mobility."
+        },
+        {
+          "id": "b2-u1-l1-vocab-livraison",
+          "french": "la livraison",
+          "english": "the delivery",
+          "gender": "feminine",
+          "ipa": "/la li.vʁɛ.zɔ̃/",
+          "audioFile": "media/audio/b2-u1-l1-vocab-livraison.mp3",
+          "exampleFrench": "Les livraisons ont lieu tôt le matin.",
+          "exampleEnglish": "Deliveries take place early in the morning."
+        },
+        {
+          "id": "b2-u1-l1-vocab-municipalite",
+          "french": "la municipalité",
+          "english": "the town council; the municipality",
+          "gender": "feminine",
+          "ipa": "/la my.ni.si.pa.li.te/",
+          "audioFile": "media/audio/b2-u1-l1-vocab-municipalite.mp3",
+          "exampleFrench": "La municipalité propose un nouveau plan.",
+          "exampleEnglish": "The council is proposing a new plan."
+        },
+        {
+          "id": "b2-u1-l1-vocab-compromis",
+          "french": "un compromis",
+          "english": "a compromise",
+          "gender": "masculine",
+          "ipa": "/œ̃ kɔ̃.pʁɔ.mi/",
+          "audioFile": "media/audio/b2-u1-l1-vocab-compromis.mp3",
+          "exampleFrench": "Un compromis est possible entre les deux positions.",
+          "exampleEnglish": "A compromise is possible between the two positions."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u1-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen to the news extract. Which change is being considered?",
+          "french": "La municipalité propose une expérience de six mois.",
+          "options": [
+            "Closing the centre to cars for six months",
+            "Making buses free all year",
+            "Building a new ring road",
+            "Banning deliveries at night"
+          ],
+          "answer": "Closing the centre to cars for six months",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The audio says une expérience de six mois about fermer aux voitures. Listen again for the duration.",
+          "audioFile": "media/audio/b2-u1-l1-ex-mc-01.mp3"
+        },
+        {
+          "id": "b2-u1-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Read and listen. Which sentence expresses a concession?",
+          "french": "Bien que la pollution diminue, il faut prévoir des exceptions.",
+          "options": [
+            "Bien que la pollution diminue, il faut prévoir des exceptions.",
+            "La pollution diminue chaque année.",
+            "Si la rue était fermée, l'air serait plus propre.",
+            "La rue est fermée aux voitures."
+          ],
+          "answer": "Bien que la pollution diminue, il faut prévoir des exceptions.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Bien que introduces a concession and is followed by the subjunctive diminue. The si sentence is a hypothesis, and the last one is a passive statement.",
+          "audioFile": "media/audio/b2-u1-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b2-u1-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the hypothetical: 'Si la rue … piétonnière, les livraisons deviendraient plus difficiles.'",
+          "french": "Si la rue était piétonnière, les livraisons deviendraient plus difficiles.",
+          "options": null,
+          "answer": "était",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "An imaginary present uses si plus the imparfait; the main clause takes the conditional deviendraient.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l1-ex-fb-02",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the formal passive: 'Des mesures … proposées par la municipalité.'",
+          "french": "Des mesures sont proposées par la municipalité.",
+          "options": null,
+          "answer": "sont",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passive uses être plus a past participle; the plural subject mesures takes sont, and proposées agrees with it.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to state a hypothetical result.",
+          "french": null,
+          "options": null,
+          "answer": "Si la rue était piétonnière, l'air serait plus propre",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Si",
+            "la",
+            "rue",
+            "était",
+            "piétonnière,",
+            "l'air",
+            "serait",
+            "plus",
+            "propre"
+          ],
+          "explanation": "The si clause comes first, followed by the conditional result in the main clause.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l1-ex-wo-02",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to write a formal passive sentence.",
+          "french": null,
+          "options": null,
+          "answer": "La rue est fermée aux voitures",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "rue",
+            "est",
+            "fermée",
+            "aux",
+            "voitures"
+          ],
+          "explanation": "Subject, être, past participle agreeing with the subject, then the agent phrase.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Production",
+          "prompt": "Write in French: 'Although pollution is falling, access for residents must remain possible.'",
+          "french": null,
+          "options": null,
+          "answer": "Bien que la pollution diminue, l'accès des habitants doit rester possible.",
+          "acceptableAnswers": [
+            "Bien que la pollution diminue, l'accès des habitants doit rester possible",
+            "Bien que la pollution diminue, l'accès aux habitants doit rester possible."
+          ],
+          "tokens": null,
+          "explanation": "Use bien que with the subjunctive diminue, then a formal phrase for access: l'accès des habitants doit rester possible.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l1-ex-tr-02",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: 'Tandis que les piétons gagnent de l'espace, les commerçants craignent une baisse de clientèle.'",
+          "french": "Tandis que les piétons gagnent de l'espace, les commerçants craignent une baisse de clientèle.",
+          "options": null,
+          "answer": "While pedestrians gain space, shopkeepers fear a drop in customers.",
+          "acceptableAnswers": [
+            "While pedestrians gain more space, shopkeepers fear losing customers.",
+            "Whereas pedestrians gain space, shopkeepers fear a decline in customers."
+          ],
+          "tokens": null,
+          "explanation": "Tandis que marks the contrast; une baisse de clientèle is a drop in customers. The audio lets you check the rhythm of the contrast.",
+          "audioFile": "media/audio/b2-u1-l1-ex-tr-02.mp3"
+        },
+        {
+          "id": "b2-u1-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Bien que la pollution diminue, il faut prévoir des exceptions.",
+          "acceptableAnswers": [
+            "Bien que la pollution diminue, il faut prévoir des exceptions",
+            "Bien que la pollution diminue, il faut prévoir des exceptions..."
+          ],
+          "tokens": null,
+          "explanation": "The audio makes a concession and a caution; trailing punctuation is ignored.",
+          "audioFile": "media/audio/b2-u1-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u1-l1-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the opinion piece. Which concern is raised by the opponents?",
+          "french": "Dans plusieurs villes, le centre est réservé aux piétons. Les partisans avancent que l'air devient plus propre. Toutefois, les opposants craignent une baisse de clientèle. Un compromis consisterait à maintenir quelques accès.",
+          "options": [
+            "Pollution always falls",
+            "Shopkeepers may lose customers",
+            "Buses are free",
+            "Nobody supports the measure"
+          ],
+          "answer": "Shopkeepers may lose customers",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Les opposants craignent une baisse de clientèle: shopkeepers fear a decline in customers.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write about 80 words giving a balanced view of a car-free centre. Use one concession and one passive form. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le centre est réservé aux piétons dans plusieurs villes. Bien que la pollution diminue, les commerçants craignent une baisse de clientèle. Toutefois, un compromis pourrait être trouvé : des accès limités sont prévus le matin.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Check your own balance of arguments and register against the model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I present both sides?",
+            "Did I use bien que + subjunctive?",
+            "Did I include a passive form?",
+            "Did I avoid an absolute claim?"
+          ]
+        },
+        {
+          "id": "b2-u1-l1-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn with a balanced reply.",
+          "french": "— La mesure est-elle populaire ?\n— Les avis sont partagés. ___\n— Et vous ?",
+          "options": null,
+          "answer": "Les piétons sont favorables, tandis que les commerçants craignent une baisse de clientèle.",
+          "acceptableAnswers": [
+            "Les piétons sont favorables, alors que les commerçants craignent une baisse de clientèle.",
+            "Les commerçants craignent une baisse de clientèle, tandis que les piétons sont favorables."
+          ],
+          "tokens": null,
+          "explanation": "Register/context: a professional discussion of a policy; the reply weighs two positions with a contrast.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u1-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the debate question",
+          "french": "Le centre-ville doit-il être fermé aux voitures ? La municipalité propose une expérience de six mois, mais les commerçants restent inquiets.",
+          "englishGuidance": "Repeat the news-style question and reply with a neutral, professional tone.",
+          "checklist": [
+            "Did I keep a neutral tone?",
+            "Did I stress doit-il?",
+            "Did I say six mois clearly?"
+          ],
+          "guidance": "Uses the existing lecture block audio.",
+          "modelItemId": "b2-u1-l1-block-01"
+        },
+        {
+          "id": "b2-u1-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "State a balanced view aloud",
+          "french": "Bien que la pollution diminue, les commerçants craignent une baisse de clientèle.",
+          "englishGuidance": "Say one concession and one concern without dismissing either side.",
+          "checklist": [
+            "Did I use bien que with the subjunctive?",
+            "Did I present the other side fairly?",
+            "Did I avoid an absolute claim?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u1-l1-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "-ée or -er?",
+          "french": "fermée / fermer",
+          "englishGuidance": "Both endings sound /e/. fermée is the passive participle; fermer is the infinitive. Context decides.",
+          "checklist": [
+            "Did I keep the two sounds the same?",
+            "Did I recognise the passive form?",
+            "Did I recognise the infinitive?"
+          ],
+          "guidance": "Text-only contrast.",
+          "modelItemId": null
+        },
+        {
+          "id": "b2-u1-l1-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Rise, then fall",
+          "french": "Si la rue était piétonnière, les livraisons deviendraient plus difficiles.",
+          "englishGuidance": "Let the voice rise through the si clause and settle on difficiles in the main clause.",
+          "checklist": [
+            "Did I rise through the si clause?",
+            "Did I pause before les livraisons?",
+            "Did I fall on difficiles?"
+          ],
+          "guidance": "Repeat slowly.",
+          "modelItemId": null
+        }
+      ],
+      "objectives": [
+        "Understand the main points and attitudes in a natural news-style discussion about city traffic.",
+        "Compare formal and informal register when talking about urban policy.",
+        "Express hypotheses, contrasts and concessions with si, tandis que and bien que."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [],
+      "sections": [
+        {
+          "id": "b2-u1-l1-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Notice the topic and activate what you already know.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u1-l1-block-01",
+              "kind": "Explanation",
+              "english": "Listen before reading. This short news item asks whether a city centre should close to cars. Play it twice with the transcript hidden: the first time for the question being debated, the second time for the two opposing positions. Only then read the transcript to check what you heard.",
+              "french": "Le centre-ville doit-il être fermé aux voitures ? La municipalité propose une expérience de six mois, mais les commerçants restent inquiets.",
+              "ipa": "/lə sɑ̃tʁ.vil dwa.t‿il ɛtʁ fɛʁ.me o vwa.tyʁ/ /la my.ni.si.pa.li.te pʁɔ.poz yn ɛk.spe.ʁjɑ̃s də si mwa, mɛ le kɔ.mɛʁ.sɑ̃ ʁɛst ɛ̃.kje/",
+              "audioFile": "media/audio/b2-u1-l1-block-01.mp3"
+            },
+            {
+              "id": "b2-u1-l1-block-02",
+              "kind": "Explanation",
+              "english": "To discuss policy carefully, combine conditions and concessions. Si plus the present describes a real result; si plus the imparfait with the conditional imagines one. Tandis que sets two facts side by side, and bien que introduces a concession followed by the subjunctive. Notice how these phrases let you accept part of an opposing view before making your own point.",
+              "french": "Si la rue était piétonnière, les livraisons deviendraient plus difficiles. Tandis que les piétons gagnent de l'espace, les commerçants perdent des clients. Bien que les bus soient pleins, beaucoup de gens prennent leur voiture.",
+              "ipa": "/si la ʁy etɛ pje.tɔ.njɛʁ, le li.vʁɛ.zɔ̃ də.vjɛ̃dʁɛ ply dif.i.sil/ /tɑ̃.dis kə le pje.tɔ̃ ɡaɲ də lɛs.pas, le kɔ.mɛʁ.sɑ̃ pɛʁd de kli.jɑ̃/ /bjɛ̃ kə le by swã plɛ̃, bo.ku də ʒɑ̃ pʁɛn lœʁ vwa.tyʁ/",
+              "audioFile": "media/audio/b2-u1-l1-block-02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l1-section-02",
+          "kind": "Presentation",
+          "title": "Model language",
+          "objective": "See the key language in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l1-block-03",
+              "kind": "Example",
+              "english": "The same idea in two registers. On ferme is conversational and suits a chat in the street. La rue est fermée is the passive form you would expect in a council report or a news article. Neither is better in every context; the skill is choosing the one that fits.",
+              "french": "Informel : on ferme la rue aux voitures. Formel : la rue est fermée aux voitures par la municipalité.",
+              "ipa": "/ɛ̃.fɔʁ.mɛl : ɔ̃ fɛʁm la ʁy o vwa.tyʁ/ /fɔʁ.mɛl : la ʁy ɛ fɛʁ.me o vwa.tyʁ paʁ la my.ni.si.pa.li.te/",
+              "audioFile": "media/audio/b2-u1-l1-block-03.mp3"
+            },
+            {
+              "id": "b2-u1-l1-block-04",
+              "kind": "Example",
+              "english": "Longer reading practice: this is a short opinion piece from a local paper. Read it once for the main claim. Read it again and underline the hypotheses and concessions, then circle the formal connectors that organise the argument. Read the final sentence aloud with the audio.",
+              "french": "Dans plusieurs villes, le centre est réservé aux piétons et aux transports publics. Les partisans de cette mesure avancent que l'air devient plus propre et que les rues sont plus calmes. Toutefois, les opposants font valoir que les personnes à mobilité réduite ont parfois besoin d'un accès proche. Bien que la pollution diminue, il faut donc prévoir des exceptions et un réseau de bus fiable.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l1-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l1-section-03",
+          "kind": "Communication",
+          "title": "In conversation",
+          "objective": "Follow a model exchange and notice how it works.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l1-block-05",
+              "kind": "Dialogue",
+              "english": "A news interview. Shadow each turn: listen, repeat with the same rhythm, then check your own list. Did I link the words smoothly? Did my voice settle at the end of a statement? Are the two positions clear? This is self-assessment, with no recording or score.",
+              "french": "— La mesure est-elle populaire ? — Les avis sont partagés. Les piétons sont favorables, tandis que les commerçants craignent une baisse de clientèle. — Et vous ? — Je pense qu'un compromis est possible.",
+              "ipa": "— /la mə.zyʁ ɛ.t‿ɛl pɔ.py.lɛʁ/ — /le.z‿a.vi sɔ̃ paʁ.ta.ʒe/ /le pje.tɔ̃ sɔ̃ fa.vɔ.ʁabl, tɑ̃.dis kə le kɔ.mɛʁ.sɑ̃ kʁɛɲ yn bɛs də kli.jɑ̃tɛl/ — /e vu/ — /ʒə pɑ̃s kœ̃ kɔ̃.pʁɔ.mi ɛ pɔ.sibl/",
+              "audioFile": "media/audio/b2-u1-l1-block-05.mp3"
+            },
+            {
+              "id": "b2-u1-l1-block-06",
+              "kind": "Dialogue",
+              "english": "Two residents with different views. Listen once for the objection and once for the reply. Then summarise each position in one sentence of your own, starting with Le premier dit que... and La deuxième répond que...",
+              "french": "— Si on fermait la rue, je ne pourrais plus garer ma voiture près du bureau. — Certes, mais le bus arrive toutes les cinq minutes et l'air serait meilleur. — C'est vrai, à condition que le service soit fiable.",
+              "ipa": "— /si ɔ̃ fɛʁ.mɛ la ʁy, ʒə nə puʁ.ɛ ply ɡa.ʁe ma vwa.tyʁ pʁɛ dy by.ʁo/ — /sɛʁt, mɛ lə by a.ʁiv tut le sɛ̃k mi.nyt e lɛʁ sə.ʁɛ mɛ.jœʁ/ — /sɛ vʁɛ, a kɔ̃.di.sjɔ̃ kə lə sɛʁ.vis swa.fjabl/",
+              "audioFile": "media/audio/b2-u1-l1-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Try it yourself",
+          "objective": "Use the language in a short guided task.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "b2-u1-l1-block-07",
+              "kind": "PracticePrompt",
+              "english": "Balanced writing with a self-check. Write about eighty words: state the issue, give one argument for and one against, then propose a compromise. Use si, bien que and one passive form. Check your own work: did I present both sides fairly, include a formal connector, and avoid dismissing the other view? No automated scoring is involved.",
+              "french": "Le centre-ville … Bien que … Tandis que … Une solution serait de …",
+              "ipa": "/lə sɑ̃tʁ.vil/ /bjɛ̃ kə/ /tɑ̃.dis kə/ /yn sɔ.ly.sjɔ̃ sə.ʁɛ də/",
+              "audioFile": "media/audio/b2-u1-l1-block-07.mp3"
+            },
+            {
+              "id": "b2-u1-l1-block-08",
+              "kind": "PracticePrompt",
+              "english": "Connected speech and review. In natural French, aux voitures is said as one group and est fermée links across the word boundary. Listen for liaison and enchaînement, then replay blocks 1 to 4 and summarise the debate in three sentences: the proposal, the objection, and a compromise. IPA is a rough aid, not a pronunciation score.",
+              "french": "La rue est fermée aux voitures. Les bus sont pleins. Un compromis est possible.",
+              "ipa": "/la ʁy ɛt fɛʁ.me o vwa.tyʁ/ /le by sɔ̃ plɛ̃/ /œ̃ kɔ̃.pʁɔ.mi ɛt pɔ.sibl/",
+              "audioFile": "media/audio/b2-u1-l1-block-08.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l2",
+      "unitId": "b2-u1",
+      "title": "Hypotheses and consequences",
+      "topic": "Weighing likely outcomes of city measures",
+      "summary": "Use si with the present or the imparfait and conditional to discuss the likely and unlikely effects of transport measures on a city.",
+      "objectives": [
+        "Distinguish a real condition from a hypothetical one with si and the conditional.",
+        "Describe likely and unlikely consequences of a city measure.",
+        "Read a short forecast and identify the speaker's degree of certainty."
+      ],
+      "estimatedMinutes": 21,
+      "prerequisiteLessonIds": [
+        "b2-u1-l1"
+      ],
+      "grammar": [
+        {
+          "id": "b2-u1-l2-grammar-01",
+          "title": "Real and hypothetical si clauses",
+          "explanation": "A si clause with the present describes a real, repeatable result: si nous réduisons la circulation, l'air s'améliore. For an imaginary present, put the si clause in the imparfait and the result in the conditionnel: si la ville fermait le centre, les livraisons deviendraient compliquées. The conditional expresses what would happen, not what has already happened.",
+          "examples": [
+            "Si le bus est gratuit, davantage de gens l'utilisent.",
+            "Si le bus était gratuit, davantage de gens l'utiliseraient.",
+            "Si nous limitions la circulation, la pollution diminuerait."
+          ]
+        },
+        {
+          "id": "b2-u1-l2-grammar-02",
+          "title": "Signalling likelihood and impact",
+          "explanation": "To say how certain an outcome is, use il est probable que, il est vraisemblable que or selon toute vraisemblance for likely results, and il est peu probable que or risquer de for weaker ones. Entraîner, provoquer and avoir un impact sur name the consequence itself. After il est probable que the verb stays in the indicative, so the certainty is explicit rather than hedged.",
+          "examples": [
+            "Il est probable que la mesure entraînera moins de voitures.",
+            "Il est peu probable que les commerces ferment.",
+            "Selon toute vraisemblance, la pollution diminuera bientôt."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u1-l2-vocab-mesure",
+          "french": "une mesure",
+          "english": "a measure",
+          "gender": "feminine",
+          "ipa": "/yn mə.zyʁ/",
+          "audioFile": "media/audio/b2-u1-l2-vocab-mesure.mp3",
+          "exampleFrench": "Une nouvelle mesure sera testée en septembre.",
+          "exampleEnglish": "A new measure will be tested in September."
+        },
+        {
+          "id": "b2-u1-l2-vocab-impact",
+          "french": "un impact",
+          "english": "an impact",
+          "gender": "masculine",
+          "ipa": "/œ̃ ɛ̃.pakt/",
+          "audioFile": "media/audio/b2-u1-l2-vocab-impact.mp3",
+          "exampleFrench": "La mesure aura un impact sur la circulation.",
+          "exampleEnglish": "The measure will have an impact on traffic."
+        },
+        {
+          "id": "b2-u1-l2-vocab-durabilite",
+          "french": "la durabilité",
+          "english": "sustainability",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u1-l2-vocab-durabilite.mp3",
+          "exampleFrench": "La durabilité guide le nouveau plan de la ville.",
+          "exampleEnglish": "Sustainability guides the city's new plan."
+        },
+        {
+          "id": "b2-u1-l2-vocab-entrainer",
+          "french": "entraîner",
+          "english": "to lead to; to bring about",
+          "gender": null,
+          "ipa": "/ɑ̃.tʁɛ.ne/",
+          "audioFile": "media/audio/b2-u1-l2-vocab-entrainer.mp3",
+          "exampleFrench": "Cela entraînera moins d'embouteillages.",
+          "exampleEnglish": "This will lead to fewer traffic jams."
+        },
+        {
+          "id": "b2-u1-l2-vocab-reduire",
+          "french": "réduire",
+          "english": "to reduce",
+          "gender": null,
+          "ipa": "/ʁe.dɥiʁ/",
+          "audioFile": "media/audio/b2-u1-l2-vocab-reduire.mp3",
+          "exampleFrench": "La ville veut réduire la pollution.",
+          "exampleEnglish": "The city wants to reduce pollution."
+        },
+        {
+          "id": "b2-u1-l2-vocab-probable",
+          "french": "probable",
+          "english": "likely; probable",
+          "gender": null,
+          "ipa": "/pʁɔ.babl/",
+          "audioFile": "media/audio/b2-u1-l2-vocab-probable.mp3",
+          "exampleFrench": "Un changement rapide est peu probable.",
+          "exampleEnglish": "A rapid change is unlikely."
+        },
+        {
+          "id": "b2-u1-l2-vocab-a-condition-que",
+          "french": "à condition que",
+          "english": "provided that",
+          "gender": null,
+          "ipa": "/a kɔ̃.di.sjɔ̃ kə/",
+          "audioFile": "media/audio/b2-u1-l2-vocab-a-condition-que.mp3",
+          "exampleFrench": "Le projet réussira à condition que les bus soient fiables.",
+          "exampleEnglish": "The project will succeed provided the buses are reliable."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u1-l2-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Activate what you know about cause and effect in city policy.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u1-l2-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson, you can weigh a real condition against a hypothetical one and state how likely an outcome is.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u1-l2-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a recent change in your town. What happened as a result? Try to say it in one French sentence.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l2-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet si clauses and the language of likelihood.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l2-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "Si plus the present gives a real result; si plus the imparfait with the conditional imagines one. Add il est probable que or il est peu probable que to show how certain you feel.",
+              "french": "Si nous réduisons la circulation, l'air s'améliore. Si la ville fermait le centre, les livraisons deviendraient compliquées. Il est probable que la mesure entraînera moins de voitures.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l2-block-03.mp3"
+            },
+            {
+              "id": "b2-u1-l2-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "Two forecasts about the same proposal. The first is cautious, the second more confident; notice how the verb changes with the speaker's certainty.",
+              "french": "Selon toute vraisemblance, la pollution diminuera si les bus sont gratuits. En revanche, si le centre était fermé dès demain, les livraisons deviendraient difficiles et les commerçants perdraient des clients.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l2-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l2-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read a forecast, then state your own hypothesis.",
+          "estimatedMinutes": 7,
+          "blocks": [
+            {
+              "id": "b2-u1-l2-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read the short forecast once for the main prediction, then again for the conditions attached to it. Play the audio to check the rhythm before you answer.",
+              "french": "Le plan de mobilité sera présenté en septembre. Si la ville supprime les places de stationnement du centre, le trafic diminuera selon toute vraisemblance. Toutefois, si les livraisons restent autorisées, l'impact sur les commerces sera limité. Il est peu probable que la mesure soit appliquée avant la fin de l'année.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l2-block-05.mp3"
+            },
+            {
+              "id": "b2-u1-l2-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Now make your own prediction. Use one si clause and one phrase of likelihood about a measure you know.",
+              "french": "Si la ville améliorait les bus, davantage de gens les utiliseraient.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l2-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main points and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l2-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check the five skills: recognition, grammar, production, meaning and listening.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u1-l2-ex-mc-01",
+                "b2-u1-l2-ex-fb-01",
+                "b2-u1-l2-ex-wo-01",
+                "b2-u1-l2-ex-dict-01",
+                "b2-u1-l2-ex-read-01"
+              ]
+            },
+            {
+              "id": "b2-u1-l2-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now distinguish real from hypothetical conditions, state how likely an outcome is, and read a short forecast for its degree of certainty.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u1-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which sentence describes a hypothetical present?",
+          "french": null,
+          "options": [
+            "Si la ville fermait le centre, les livraisons deviendraient difficiles.",
+            "Si la ville ferme le centre, les livraisons deviennent difficiles.",
+            "La ville a fermé le centre et les livraisons sont devenues difficiles.",
+            "Les livraisons seront difficiles demain."
+          ],
+          "answer": "Si la ville fermait le centre, les livraisons deviendraient difficiles.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The imparfait fermait with the conditional deviendraient imagines a present situation; the real-result sentence uses the present.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the hypothetical: 'Si la rue … piétonnière, la pollution diminuerait.'",
+          "french": "Si la rue était piétonnière, la pollution diminuerait.",
+          "options": null,
+          "answer": "était",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "An imaginary present takes the imparfait in the si clause; the conditional diminuerait gives the result.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to state a likely outcome.",
+          "french": null,
+          "options": null,
+          "answer": "Il est probable que la mesure entraînera moins de voitures",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Il",
+            "est",
+            "probable",
+            "que",
+            "la",
+            "mesure",
+            "entraînera",
+            "moins",
+            "de",
+            "voitures"
+          ],
+          "explanation": "Il est probable que is followed by the indicative entraînera.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: 'Il est peu probable que les commerces ferment.'",
+          "french": "Il est peu probable que les commerces ferment.",
+          "options": null,
+          "answer": "It is unlikely that shops will close.",
+          "acceptableAnswers": [
+            "It is unlikely that shops will close",
+            "It is unlikely that the shops will close."
+          ],
+          "tokens": null,
+          "explanation": "Il est peu probable que signals weak likelihood; ferment is the subjunctive after this expression.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Si la ville fermait le centre, les livraisons deviendraient difficiles.",
+          "acceptableAnswers": [
+            "Si la ville fermait le centre, les livraisons deviendraient difficiles",
+            "Si la ville fermait le centre, les livraisons deviendraient difficiles..."
+          ],
+          "tokens": null,
+          "explanation": "The audio imagines a hypothetical closure; trailing punctuation is ignored.",
+          "audioFile": "media/audio/b2-u1-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u1-l2-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the forecast. What is one condition the prediction depends on?",
+          "french": "Si la ville supprime les places de stationnement du centre, le trafic diminuera selon toute vraisemblance. Toutefois, si les livraisons restent autorisées, l'impact sur les commerces sera limité. Il est peu probable que la mesure soit appliquée avant la fin de l'année.",
+          "options": [
+            "Parking spaces in the centre are removed",
+            "Deliveries are banned completely",
+            "The measure starts before the end of the year",
+            "Buses become free"
+          ],
+          "answer": "Parking spaces in the centre are removed",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The forecast says si la ville supprime les places de stationnement, le trafic diminuera. Deliveries remain allowed and the measure is unlikely before year-end.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l2-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn with a cautious prediction.",
+          "french": "— La mesure est-elle sûre de réussir ?\n— ___\n— Et si les bus restent pleins ?",
+          "options": [
+            "Il est peu probable qu'elle réussisse si le réseau reste faible.",
+            "Elle a réussi l'an dernier.",
+            "Les bus sont gratuits dès demain.",
+            "Je ne sais pas où est la gare."
+          ],
+          "answer": "Il est peu probable qu'elle réussisse si le réseau reste faible.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a professional exchange about a policy; a cautious prediction uses il est peu probable que with the subjunctive.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u1-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the forecast",
+          "french": "Selon toute vraisemblance, la pollution diminuera si les bus sont gratuits. En revanche, si le centre était fermé dès demain, les livraisons deviendraient difficiles et les commerçants perdraient des clients.",
+          "englishGuidance": "Play the model audio and repeat both forecasts, keeping the rise of the si clause and the fall of the result.",
+          "checklist": [
+            "Did I keep the si clause and the result distinct?",
+            "Did I pronounce diminuera clearly?",
+            "Did I keep a measured, professional tone?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u1-l2-block-04"
+        },
+        {
+          "id": "b2-u1-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "State your own hypothesis",
+          "french": "Si la ville améliorait le réseau de bus, la circulation diminuerait.",
+          "englishGuidance": "Say one hypothetical sentence about a measure you know, then add a phrase of likelihood.",
+          "checklist": [
+            "Did I use si plus the imparfait and a conditional result?",
+            "Did I add a phrase of likelihood?",
+            "Did I finish the sentence clearly?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l3",
+      "unitId": "b2-u1",
+      "title": "Register and public speaking",
+      "topic": "Formal announcements and reported speech",
+      "summary": "Present a decision in the passive and report what a spokesperson or councillor said in a concise public statement.",
+      "objectives": [
+        "Recognise and form the passive in a formal public statement.",
+        "Report what a speaker said using il a dit que and related forms.",
+        "Choose a formal register for a short announcement to an audience."
+      ],
+      "estimatedMinutes": 21,
+      "prerequisiteLessonIds": [
+        "b2-u1-l2"
+      ],
+      "grammar": [
+        {
+          "id": "b2-u1-l3-grammar-01",
+          "title": "The passive in formal statements",
+          "explanation": "In conversation you can say on a fermé la rue. In a public statement the passive is more detached: la rue a été fermée par la municipalité. Form it with être in the right tense and a past participle that agrees with the subject: les mesures ont été annoncées. Use the passive when the action matters more than who performed it.",
+          "examples": [
+            "La rue a été fermée aux voitures par la municipalité.",
+            "Les mesures ont été annoncées ce matin.",
+            "Un nouveau service sera ouvert au printemps."
+          ]
+        },
+        {
+          "id": "b2-u1-l3-grammar-02",
+          "title": "Reported speech",
+          "explanation": "To report a statement, use il a dit que or il a expliqué que followed by the original tense in many cases: il a dit que la rue serait fermée. After a past reporting verb, a present statement often becomes imparfait and a future becomes conditional. Reported speech lets you summarise a source without quoting it word for word.",
+          "examples": [
+            "La maire a dit que le projet serait présenté en septembre.",
+            "Le porte-parole a expliqué que les bus étaient pleins.",
+            "Selon le rapport, la mesure a été bien accueillie."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u1-l3-vocab-citoyen",
+          "french": "un citoyen",
+          "english": "a citizen (male)",
+          "gender": "masculine",
+          "ipa": "/si.twa.jɛ̃/",
+          "audioFile": "media/audio/b2-u1-l3-vocab-citoyen.mp3",
+          "exampleFrench": "Chaque citoyen peut répondre à la consultation.",
+          "exampleEnglish": "Every citizen can respond to the consultation."
+        },
+        {
+          "id": "b2-u1-l3-vocab-habitant",
+          "french": "un habitant",
+          "english": "a resident",
+          "gender": "masculine",
+          "ipa": "/a.bi.tɑ̃/",
+          "audioFile": "media/audio/b2-u1-l3-vocab-habitant.mp3",
+          "exampleFrench": "Les habitants ont été consultés.",
+          "exampleEnglish": "Residents were consulted."
+        },
+        {
+          "id": "b2-u1-l3-vocab-proposition",
+          "french": "une proposition",
+          "english": "a proposal",
+          "gender": "feminine",
+          "ipa": "/pʁɔ.po.zi.sjɔ̃/",
+          "audioFile": "media/audio/b2-u1-l3-vocab-proposition.mp3",
+          "exampleFrench": "La proposition sera examinée par le conseil.",
+          "exampleEnglish": "The proposal will be examined by the council."
+        },
+        {
+          "id": "b2-u1-l3-vocab-porte-parole",
+          "french": "un porte-parole",
+          "english": "a spokesperson",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u1-l3-vocab-porte-parole.mp3",
+          "exampleFrench": "Le porte-parole a annoncé la décision.",
+          "exampleEnglish": "The spokesperson announced the decision."
+        },
+        {
+          "id": "b2-u1-l3-vocab-annoncer",
+          "french": "annoncer",
+          "english": "to announce",
+          "gender": null,
+          "ipa": "/a.nɔ̃.se/",
+          "audioFile": "media/audio/b2-u1-l3-vocab-annoncer.mp3",
+          "exampleFrench": "La ville a annoncé trois nouvelles mesures.",
+          "exampleEnglish": "The city announced three new measures."
+        },
+        {
+          "id": "b2-u1-l3-vocab-officiellement",
+          "french": "officiellement",
+          "english": "officially",
+          "gender": null,
+          "ipa": "/ɔ.fi.sjɛl.mɑ̃/",
+          "audioFile": "media/audio/b2-u1-l3-vocab-officiellement.mp3",
+          "exampleFrench": "La fermeture a été annoncée officiellement.",
+          "exampleEnglish": "The closure was announced officially."
+        },
+        {
+          "id": "b2-u1-l3-vocab-selon",
+          "french": "selon",
+          "english": "according to",
+          "gender": null,
+          "ipa": "/sə.lɔ̃/",
+          "audioFile": "media/audio/b2-u1-l3-vocab-selon.mp3",
+          "exampleFrench": "Selon le rapport, la mesure est populaire.",
+          "exampleEnglish": "According to the report, the measure is popular."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u1-l3-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Recall who announces policy and how a neutral tone sounds.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u1-l3-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson, you can present a decision in the passive and report what a source said.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u1-l3-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Who announced the last change in your neighbourhood? How would you say it in a neutral, public tone?",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l3-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the passive and reported speech.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l3-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "On a fermé la rue becomes la rue a été fermée aux voitures. In a formal statement the passive puts the action first. To report the announcement, say la maire a expliqué que la rue serait fermée pendant six mois.",
+              "french": "On a fermé la rue aux voitures. La rue a été fermée aux voitures par la municipalité. La maire a expliqué que la rue serait fermée pendant six mois.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l3-block-03.mp3"
+            },
+            {
+              "id": "b2-u1-l3-block-04",
+              "title": "Model statement",
+              "kind": "Example",
+              "english": "A short public statement. Notice the plural agreement in ont été annoncées and the reported clauses after a expliqué que.",
+              "french": "Mesdames, messieurs, trois mesures ont été adoptées par la municipalité. La maire a expliqué que le centre serait fermé aux voitures pendant l'expérience et que les livraisons seraient maintenues le matin. Le porte-parole a précisé que les habitants avaient été consultés.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l3-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l3-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read an announcement, then make one of your own.",
+          "estimatedMinutes": 7,
+          "blocks": [
+            {
+              "id": "b2-u1-l3-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read the press note once for the decision and once for who reported it. Underline the passive forms before you answer.",
+              "french": "Un porte-parole a annoncé ce matin que le plan de mobilité avait été approuvé par la municipalité. Selon le communiqué, la rue serait fermée aux voitures pendant six mois et un service de bus renforcé serait mis en place. Les commerçants ont été consultés la semaine dernière, mais plusieurs ont dit qu'ils restaient inquiets. La maire a précisé que les livraisons seraient autorisées avant dix heures.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l3-block-05.mp3"
+            },
+            {
+              "id": "b2-u1-l3-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Now announce a measure yourself: one passive, then one reported statement.",
+              "french": "Trois mesures ont été annoncées par la municipalité. La maire a expliqué que le centre serait fermé pendant six mois.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l3-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main points and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l3-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check the five skills: recognition, grammar, production, meaning and listening.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u1-l3-ex-mc-01",
+                "b2-u1-l3-ex-fb-01",
+                "b2-u1-l3-ex-wo-01",
+                "b2-u1-l3-ex-dict-01",
+                "b2-u1-l3-ex-read-01"
+              ]
+            },
+            {
+              "id": "b2-u1-l3-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now form a passive with agreement, report what a speaker said, and deliver a short formal announcement.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u1-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line uses the passive voice?",
+          "french": null,
+          "options": [
+            "Trois mesures ont été annoncées par la municipalité.",
+            "La municipalité a annoncé trois mesures.",
+            "La maire dira que les mesures sont prêtes.",
+            "On annonce trois mesures ce matin."
+          ],
+          "answer": "Trois mesures ont été annoncées par la municipalité.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passive uses être plus a past participle agreeing with the subject mesures.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the passive: 'Les livraisons … autorisées avant dix heures.'",
+          "french": "Les livraisons sont autorisées avant dix heures.",
+          "options": null,
+          "answer": "sont",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passive uses être + past participle; the plural subject livraisons takes sont and autorisées agrees.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to write a formal passive sentence.",
+          "french": null,
+          "options": null,
+          "answer": "La rue a été fermée aux voitures par la municipalité",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "rue",
+            "a",
+            "été",
+            "fermée",
+            "aux",
+            "voitures",
+            "par",
+            "la",
+            "municipalité"
+          ],
+          "explanation": "Subject, être, agreeing past participle, then the agent phrase with par.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write about 70 words announcing a city measure in a formal register. Use one passive and one reported statement. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Mesdames, messieurs, une nouvelle mesure a été adoptée par la municipalité. Le centre sera fermé aux voitures pendant trois mois. La maire a expliqué que les livraisons seraient maintenues le matin et que les habitants avaient été consultés. Nous remercions les commerçants pour leurs remarques. Un service de bus renforcé sera mis en place dès septembre. Les accès réservés seront clairement signalés et un bilan sera publié après six mois.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your own register and agreement with the model; this is self-assessment, not automatic scoring.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use a passive form with the correct agreement?",
+            "Did I report a statement with a dit que or a expliqué que?",
+            "Did I keep a formal, neutral tone?",
+            "Did I avoid slang?"
+          ]
+        },
+        {
+          "id": "b2-u1-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Trois mesures ont été annoncées par la municipalité.",
+          "acceptableAnswers": [
+            "Trois mesures ont été annoncées par la municipalité",
+            "Trois mesures ont été annoncées par la municipalité..."
+          ],
+          "tokens": null,
+          "explanation": "The audio states a formal passive in the perfect tense; trailing punctuation is ignored.",
+          "audioFile": "media/audio/b2-u1-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u1-l3-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "According to the announcement, what will remain allowed?",
+          "french": "Selon le communiqué, la rue serait fermée aux voitures pendant six mois et un service de bus renforcé serait mis en place. La maire a précisé que les livraisons seraient autorisées avant dix heures.",
+          "options": [
+            "Deliveries before ten in the morning",
+            "Cars all day",
+            "Night-time deliveries",
+            "No buses"
+          ],
+          "answer": "Deliveries before ten in the morning",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "La maire a précisé que les livraisons seraient autorisées avant dix heures.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l3-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn with a reported statement.",
+          "french": "— Le communiqué est-il clair ?\n— Oui, la maire a expliqué que ___\n— Merci, je vais le résumer.",
+          "options": [
+            "le centre serait fermé pendant six mois",
+            "le centre ferme pendant six mois",
+            "fermer le centre",
+            "centre fermé six mois"
+          ],
+          "answer": "le centre serait fermé pendant six mois",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a professional follow-up to an official statement; a past reporting verb is followed by the conditional.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u1-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the public statement",
+          "french": "Mesdames, messieurs, trois mesures ont été adoptées par la municipalité. La maire a expliqué que le centre serait fermé aux voitures pendant l'expérience et que les livraisons seraient maintenues le matin. Le porte-parole a précisé que les habitants avaient été consultés.",
+          "englishGuidance": "Play the model audio and repeat the statement with a calm, neutral public tone.",
+          "checklist": [
+            "Did I pronounce ont été adoptées clearly?",
+            "Did I keep the reported clauses distinct?",
+            "Did I finish on a falling tone?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u1-l3-block-04"
+        },
+        {
+          "id": "b2-u1-l3-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "A passive or an active perfect?",
+          "french": "a été fermée / a fermé",
+          "englishGuidance": "Both contain fermé, but a été fermée is the passive and a fermé is the active perfect. The subject and the agent decide which one fits.",
+          "checklist": [
+            "Did I notice the extra été in the passive?",
+            "Did I notice the agreement on fermée?",
+            "Did I use context to choose the form?"
+          ],
+          "guidance": "Text-only contrast.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l4",
+      "unitId": "b2-u1",
+      "title": "Reading the news",
+      "topic": "Stance, sources and connectors in a news article",
+      "summary": "Analyse a short original article: identify stance, follow connectors and understand how nominalisation shapes news writing.",
+      "objectives": [
+        "Identify a writer's stance in a short news article.",
+        "Recognise connectors that add, contrast and conclude.",
+        "Understand nominalisations such as la fermeture and their effect on tone."
+      ],
+      "estimatedMinutes": 21,
+      "prerequisiteLessonIds": [
+        "b2-u1-l3"
+      ],
+      "grammar": [
+        {
+          "id": "b2-u1-l4-grammar-01",
+          "title": "Connectors that organise an argument",
+          "explanation": "Connectors signal how ideas fit together. En outre and de plus add a point; toutefois, cependant and néanmoins introduce a contrast; par conséquent and donc mark a result; enfin concludes. Recognising them helps you follow a news article even when the vocabulary is dense.",
+          "examples": [
+            "En outre, le bruit a diminué dans les rues piétonnières.",
+            "Toutefois, les opposants craignent une baisse de clientèle.",
+            "Par conséquent, la municipalité propose un compromis."
+          ]
+        },
+        {
+          "id": "b2-u1-l4-grammar-02",
+          "title": "Nominalisation in news writing",
+          "explanation": "News writing often turns actions into nouns: fermer becomes la fermeture, réduire becomes la réduction, améliorer becomes l'amélioration. This makes the prose more compact and formal. When you read la fermeture du centre, understand that a decision to close the centre is meant.",
+          "examples": [
+            "La fermeture du centre a été annoncée en septembre.",
+            "La réduction du trafic reste limitée.",
+            "L'amélioration du réseau de bus prendra deux ans."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u1-l4-vocab-article",
+          "french": "un article",
+          "english": "an article",
+          "gender": "masculine",
+          "ipa": "/aʁ.tikl/",
+          "audioFile": "media/audio/b2-u1-l4-vocab-article.mp3",
+          "exampleFrench": "L'article analyse les effets de la mesure.",
+          "exampleEnglish": "The article analyses the effects of the measure."
+        },
+        {
+          "id": "b2-u1-l4-vocab-source",
+          "french": "une source",
+          "english": "a source",
+          "gender": "feminine",
+          "ipa": "/suʁs/",
+          "audioFile": "media/audio/b2-u1-l4-vocab-source.mp3",
+          "exampleFrench": "Les chiffres proviennent d'une source officielle.",
+          "exampleEnglish": "The figures come from an official source."
+        },
+        {
+          "id": "b2-u1-l4-vocab-temoignage",
+          "french": "un témoignage",
+          "english": "a testimony; an eyewitness account",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u1-l4-vocab-temoignage.mp3",
+          "exampleFrench": "Le journal publie le témoignage d'un commerçant.",
+          "exampleEnglish": "The paper publishes a shopkeeper's account."
+        },
+        {
+          "id": "b2-u1-l4-vocab-prejuge",
+          "french": "un préjugé",
+          "english": "a preconceived idea; bias",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u1-l4-vocab-prejuge.mp3",
+          "exampleFrench": "L'auteur évite tout préjugé contre les cyclistes.",
+          "exampleEnglish": "The writer avoids any bias against cyclists."
+        },
+        {
+          "id": "b2-u1-l4-vocab-soutenir",
+          "french": "soutenir",
+          "english": "to support; to argue",
+          "gender": null,
+          "ipa": "/su.tə.niʁ/",
+          "audioFile": "media/audio/b2-u1-l4-vocab-soutenir.mp3",
+          "exampleFrench": "L'élu soutient la fermeture du centre.",
+          "exampleEnglish": "The councillor supports closing the centre."
+        },
+        {
+          "id": "b2-u1-l4-vocab-remettre-en-cause",
+          "french": "remettre en cause",
+          "english": "to call into question",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b2-u1-l4-vocab-remettre-en-cause.mp3",
+          "exampleFrench": "Le rapport remet en cause les estimations.",
+          "exampleEnglish": "The report calls the estimates into question."
+        },
+        {
+          "id": "b2-u1-l4-vocab-objectif",
+          "french": "objectif",
+          "english": "objective; unbiased",
+          "gender": null,
+          "ipa": "/ɔb.ʒɛk.tif/",
+          "audioFile": "media/audio/b2-u1-l4-vocab-objectif.mp3",
+          "exampleFrench": "Le ton de l'article reste objectif.",
+          "exampleEnglish": "The article's tone stays objective."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u1-l4-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Connect reading habits to stance and evidence.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u1-l4-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson, you can follow a news article's stance and explain how connectors and nominalisations shape it.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u1-l4-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "When you read a news article, what tells you whether the writer supports a measure? How would you say that in French?",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l4-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet connectors and nominalisations.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l4-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "En outre adds an argument, tandis que toutefois introduces a reserve. La fermeture du centre is a nominalisation: the action of fermer becomes a noun. These choices make the article denser and more formal.",
+              "french": "En outre ajoute un argument, tandis que toutefois introduit une réserve. La fermeture du centre est une nominalisation : l'action de fermer devient un nom. Ces choix rendent l'article plus dense et plus formel.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l4-block-03.mp3"
+            },
+            {
+              "id": "b2-u1-l4-block-04",
+              "title": "Model passage",
+              "kind": "Example",
+              "english": "A short opinion piece. Read it once for the claim, then underline the connectors and circle the nominalisations.",
+              "french": "Plusieurs villes ont fermé leur centre aux voitures. En outre, la réduction du trafic a été mesurée par la municipalité. Toutefois, un commerçant a remis en cause ces chiffres : selon lui, la baisse de clientèle reste réelle. L'article reste objectif en présentant les deux positions.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l4-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l4-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read a fuller article, then notice stance.",
+          "estimatedMinutes": 7,
+          "blocks": [
+            {
+              "id": "b2-u1-l4-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read the article once for the main claim, then again for the reservations. Play the audio to hear how the connectors are stressed.",
+              "french": "Le centre-ville a été fermé aux voitures pendant six mois. Selon un rapport publié la semaine dernière, la réduction du trafic a été de vingt pour cent. En outre, les mesures de qualité de l'air montrent une amélioration nette. Toutefois, plusieurs commerçants ont remis en cause ces résultats ; l'un d'eux a expliqué que sa clientèle avait diminué. La municipalité soutient que la fermeture profite aux piétons, mais elle reconnaît que la question de l'accès reste ouverte. Le ton de l'article reste objectif : les deux positions sont présentées sans préjugé.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l4-block-05.mp3"
+            },
+            {
+              "id": "b2-u1-l4-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Now say one added point and one contrasting point about a measure you know.",
+              "french": "En outre, la réduction du trafic est réelle. Toutefois, les commerçants remettent en cause les chiffres.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l4-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main points and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l4-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check the five skills: recognition, grammar, production, meaning and listening.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u1-l4-ex-mc-01",
+                "b2-u1-l4-ex-fb-01",
+                "b2-u1-l4-ex-wo-01",
+                "b2-u1-l4-ex-dict-01",
+                "b2-u1-l4-ex-read-01"
+              ]
+            },
+            {
+              "id": "b2-u1-l4-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now identify stance, follow connectors such as en outre and toutefois, and understand nominalisations in a news article.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u1-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which connector introduces a contrast?",
+          "french": null,
+          "options": [
+            "Toutefois",
+            "En outre",
+            "Par conséquent",
+            "De plus"
+          ],
+          "answer": "Toutefois",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Toutefois, cependant and néanmoins signal a contrast; en outre and de plus add a point.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the nominalisation: 'La … du centre a été annoncée.'",
+          "french": "La fermeture du centre a été annoncée.",
+          "options": null,
+          "answer": "fermeture",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "fermer becomes the noun fermeture; it is feminine, so la fermeture.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to report a reservation.",
+          "french": null,
+          "options": null,
+          "answer": "Toutefois les commerçants remettent en cause les chiffres",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Toutefois",
+            "les",
+            "commerçants",
+            "remettent",
+            "en",
+            "cause",
+            "les",
+            "chiffres"
+          ],
+          "explanation": "The contrast connector comes first, then the subject and the verb phrase remettre en cause.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: 'L'article remet en cause les estimations officielles.'",
+          "french": "L'article remet en cause les estimations officielles.",
+          "options": null,
+          "answer": "The article calls the official estimates into question.",
+          "acceptableAnswers": [
+            "The article questions the official estimates.",
+            "The article calls into question the official estimates."
+          ],
+          "tokens": null,
+          "explanation": "remettre en cause means to call into question; estimations officielles are official estimates.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "En outre, la réduction du trafic a été mesurée par la municipalité.",
+          "acceptableAnswers": [
+            "En outre, la réduction du trafic a été mesurée par la municipalité",
+            "En outre, la réduction du trafic a été mesurée par la municipalité..."
+          ],
+          "tokens": null,
+          "explanation": "The audio adds a point with en outre and uses a passive perfect; trailing punctuation is ignored.",
+          "audioFile": "media/audio/b2-u1-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u1-l4-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "In the article, what is the writer's overall stance?",
+          "french": "La municipalité soutient que la fermeture profite aux piétons, mais elle reconnaît que la question de l'accès reste ouverte. Le ton de l'article reste objectif : les deux positions sont présentées sans préjugé.",
+          "options": [
+            "The writer stays objective and presents both positions",
+            "The writer rejects the measure entirely",
+            "The writer ignores the shopkeepers",
+            "The writer only discusses pollution"
+          ],
+          "answer": "The writer stays objective and presents both positions",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passage says le ton de l'article reste objectif and that les deux positions sont présentées sans préjugé. The writer reports the council's view but does not adopt it as their own.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l4-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn with an objective comment.",
+          "french": "— Le ton de l'article est-il objectif ?\n— Oui, ___\n— Et la conclusion ?",
+          "options": [
+            "il présente les deux positions sans préjugé",
+            "il soutient seulement les commerçants",
+            "il a publié un témoignage",
+            "il remet en cause la source"
+          ],
+          "answer": "il présente les deux positions sans préjugé",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a professional discussion of a news article; the reply stays neutral and balanced.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u1-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the opinion piece",
+          "french": "Plusieurs villes ont fermé leur centre aux voitures. En outre, la réduction du trafic a été mesurée par la municipalité. Toutefois, un commerçant a remis en cause ces chiffres : selon lui, la baisse de clientèle reste réelle. L'article reste objectif en présentant les deux positions.",
+          "englishGuidance": "Play the model audio and repeat the passage, pausing briefly after each connector.",
+          "checklist": [
+            "Did I stress en outre and toutefois?",
+            "Did I pronounce la réduction du trafic clearly?",
+            "Did I keep a neutral tone to the end?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u1-l4-block-04"
+        },
+        {
+          "id": "b2-u1-l4-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Rise, pause, settle",
+          "french": "En outre, la réduction du trafic est réelle. Toutefois, les commerçants remettent en cause les chiffres.",
+          "englishGuidance": "Let the voice settle after the connector, pause at the full stop, then lift slightly before the contrasting point.",
+          "checklist": [
+            "Did I pause after en outre?",
+            "Did I mark the contrast with toutefois?",
+            "Did I finish on a falling tone?"
+          ],
+          "guidance": "Text-only guidance; repeat slowly.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l5",
+      "unitId": "b2-u1",
+      "title": "Writing a balanced essay",
+      "topic": "Thesis, counterargument, concession and conclusion",
+      "summary": "Plan and write a balanced essay: state a thesis, concede and refute an objection, and close with a reasoned conclusion.",
+      "objectives": [
+        "State a thesis and a counterargument in a balanced essay.",
+        "Use concession and refutation to respond to the opposing view.",
+        "Link paragraphs with formal connectors and write a short conclusion."
+      ],
+      "estimatedMinutes": 21,
+      "prerequisiteLessonIds": [
+        "b2-u1-l4"
+      ],
+      "grammar": [
+        {
+          "id": "b2-u1-l5-grammar-01",
+          "title": "Concession and refutation",
+          "explanation": "To concede a point, use bien que, même si or admettons que: bien que les commerçants craignent une baisse, le centre reste plus calme. To refute, answer the objection with toutefois, en revanche or il n'en reste pas moins que. A balanced essay accepts part of the opposing view before giving a reasoned reply.",
+          "examples": [
+            "Bien que la mesure soit impopulaire, elle améliore la qualité de l'air.",
+            "Admettons que les livraisons soient plus difficiles : des créneaux peuvent être prévus.",
+            "Toutefois, cet inconvénient reste limité."
+          ]
+        },
+        {
+          "id": "b2-u1-l5-grammar-02",
+          "title": "Thesis, counterargument and conclusion",
+          "explanation": "A balanced essay opens with a thesis, d'abord nous soutenons que..., gives one argument, then a counterargument introduced by d'un autre côté or les opposants avancent que..., and closes with en conclusion or il convient de. Nominalisations such as la réduction and l'accès keep the register formal.",
+          "examples": [
+            "D'abord, nous soutenons que le centre doit rester ouvert aux piétons.",
+            "Les opposants avancent que les livraisons deviennent plus coûteuses.",
+            "En conclusion, un compromis est préférable à une interdiction totale."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u1-l5-vocab-these",
+          "french": "une thèse",
+          "english": "a thesis",
+          "gender": "feminine",
+          "ipa": "/tɛz/",
+          "audioFile": "media/audio/b2-u1-l5-vocab-these.mp3",
+          "exampleFrench": "La thèse de l'auteur est claire dès la première phrase.",
+          "exampleEnglish": "The author's thesis is clear from the first sentence."
+        },
+        {
+          "id": "b2-u1-l5-vocab-argument",
+          "french": "un argument",
+          "english": "an argument",
+          "gender": "masculine",
+          "ipa": "/aʁ.gy.mɑ̃/",
+          "audioFile": "media/audio/b2-u1-l5-vocab-argument.mp3",
+          "exampleFrench": "Chaque paragraphe développe un argument.",
+          "exampleEnglish": "Each paragraph develops one argument."
+        },
+        {
+          "id": "b2-u1-l5-vocab-objection",
+          "french": "une objection",
+          "english": "an objection",
+          "gender": "feminine",
+          "ipa": "/ɔb.ʒɛk.sjɔ̃/",
+          "audioFile": "media/audio/b2-u1-l5-vocab-objection.mp3",
+          "exampleFrench": "L'objection des commerçants est sérieuse.",
+          "exampleEnglish": "The shopkeepers' objection is serious."
+        },
+        {
+          "id": "b2-u1-l5-vocab-concession",
+          "french": "une concession",
+          "english": "a concession",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u1-l5-vocab-concession.mp3",
+          "exampleFrench": "La concession renforce la crédibilité de l'essai.",
+          "exampleEnglish": "The concession strengthens the essay's credibility."
+        },
+        {
+          "id": "b2-u1-l5-vocab-refuter",
+          "french": "réfuter",
+          "english": "to refute",
+          "gender": null,
+          "ipa": "/ʁe.fy.te/",
+          "audioFile": "media/audio/b2-u1-l5-vocab-refuter.mp3",
+          "exampleFrench": "L'auteur réfute l'objection avec un chiffre.",
+          "exampleEnglish": "The author refutes the objection with a figure."
+        },
+        {
+          "id": "b2-u1-l5-vocab-conclure",
+          "french": "conclure",
+          "english": "to conclude",
+          "gender": null,
+          "ipa": "/kɔ̃.klyʁ/",
+          "audioFile": "media/audio/b2-u1-l5-vocab-conclure.mp3",
+          "exampleFrench": "L'essai conclut qu'un compromis est possible.",
+          "exampleEnglish": "The essay concludes that a compromise is possible."
+        },
+        {
+          "id": "b2-u1-l5-vocab-compromis",
+          "french": "un compromis",
+          "english": "a compromise",
+          "gender": "masculine",
+          "ipa": "/kɔ̃.pʁɔ.mi/",
+          "audioFile": "media/audio/b2-u1-l5-vocab-compromis.mp3",
+          "exampleFrench": "Le compromis satisfait les deux parties.",
+          "exampleEnglish": "The compromise satisfies both sides."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u1-l5-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Think about what makes an argument balanced.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b2-u1-l5-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson, you can plan and write a balanced essay with a thesis, a counterargument and a conclusion.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u1-l5-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "What makes an argument balanced rather than one-sided? Can you name a French connector for conceding a point?",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l5-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet concession, refutation and essay structure.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l5-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "A balanced argument states a thesis first, then gives a reason. bien que acknowledges an opposing point and toutefois answers it; the ending offers a compromise rather than claiming victory.",
+              "french": "Une thèse s'énonce d'abord ; vient ensuite un argument. La concession avec bien que reconnaît un point adverse, puis la réfutation avec toutefois y répond. La conclusion propose un compromis plutôt qu'une victoire.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l5-block-03.mp3"
+            },
+            {
+              "id": "b2-u1-l5-block-04",
+              "title": "Model paragraph",
+              "kind": "Example",
+              "english": "A compact model essay. Notice bien que, admettons que, toutefois and the final en conclusion.",
+              "french": "Bien que la fermeture du centre gêne les livraisons, elle améliore la qualité de l'air. Admettons que les commerçants perdent des clients : des créneaux de livraison peuvent être prévus. Toutefois, cet inconvénient reste limité. En conclusion, un compromis est préférable à une interdiction totale.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l5-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l5-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read a model essay, then plan your own.",
+          "estimatedMinutes": 7,
+          "blocks": [
+            {
+              "id": "b2-u1-l5-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read the essay once for the thesis and once for the way the objection is answered. Mark the connectors before you write.",
+              "french": "Faut-il fermer le centre-ville aux voitures ? Nous soutenons que la mesure est utile, à condition qu'elle reste progressive. D'abord, la réduction du trafic améliore la qualité de l'air et rend les rues plus calmes. Les opposants avancent que les commerçants perdent une clientèle fidèle. Bien que cette objection soit sérieuse, des créneaux de livraison limités peuvent y répondre. En revanche, une interdiction totale créerait de nouveaux problèmes d'accès. En conclusion, un compromis entre piétons, commerçants et livraisons est préférable à une victoire unilatérale.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l5-block-05.mp3"
+            },
+            {
+              "id": "b2-u1-l5-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Now write your own thesis and one conceded objection aloud, then close with a compromise.",
+              "french": "Bien que l'objection soit sérieuse, une réponse est possible. En conclusion, le compromis reste la meilleure solution.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l5-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main points and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l5-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check the five skills: recognition, grammar, production, meaning and listening.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u1-l5-ex-mc-01",
+                "b2-u1-l5-ex-fb-01",
+                "b2-u1-l5-ex-wo-01",
+                "b2-u1-l5-ex-dict-01",
+                "b2-u1-l5-ex-read-01"
+              ]
+            },
+            {
+              "id": "b2-u1-l5-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now state a thesis, present and answer an objection with concession and refutation, and close with a conclusion.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u1-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which sentence concedes a point before answering it?",
+          "french": null,
+          "options": [
+            "Bien que la mesure gêne les livraisons, elle améliore l'air.",
+            "La mesure améliore l'air.",
+            "Les livraisons sont difficiles.",
+            "La mesure sera testée en septembre."
+          ],
+          "answer": "Bien que la mesure gêne les livraisons, elle améliore l'air.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Bien que introduces a concession; the main clause then gives the writer's reply.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the concession: '… les commerçants craignent une baisse, le centre est plus calme.'",
+          "french": "Bien que les commerçants craignent une baisse, le centre est plus calme.",
+          "options": null,
+          "answer": "Bien que",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Bien que introduces a concession and takes the subjunctive craignent.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to write a conclusion.",
+          "french": null,
+          "options": null,
+          "answer": "En conclusion un compromis est préférable à une interdiction totale",
+          "acceptableAnswers": null,
+          "tokens": [
+            "En",
+            "conclusion",
+            "un",
+            "compromis",
+            "est",
+            "préférable",
+            "à",
+            "une",
+            "interdiction",
+            "totale"
+          ],
+          "explanation": "The conclusion marker comes first, then the balanced judgement.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a balanced essay of about 120 words on car-free city centres. State a thesis, give one argument, concede and refute an objection, then conclude. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Faut-il interdire les voitures en centre-ville ? Nous soutenons que la mesure est utile si elle reste progressive. D'abord, la réduction du trafic rend l'air plus propre et les rues plus calmes. Les opposants avancent que les commerçants perdent des clients. Bien que cette objection soit sérieuse, des créneaux de livraison limités peuvent y répondre. Toutefois, une interdiction totale empêcherait les personnes à mobilité réduite d'accéder au centre. En conclusion, un compromis entre piétons, commerçants et livraisons est préférable à une victoire unilatérale. Cette position ne nie pas les difficultés des commerçants, mais elle cherche à les concilier avec la qualité de l'air et l'accès au centre. Une telle synthèse évite le préjugé et donne à chaque partie une raison d'accepter le changement.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your own structure and connectors with the model; this is self-assessment, not automatic scoring.",
+          "audioFile": null,
+          "checklist": [
+            "Did I state a clear thesis in the first lines?",
+            "Did I present one objection fairly?",
+            "Did I concede and then refute with bien que and toutefois?",
+            "Did I close with a conclusion rather than a new argument?"
+          ]
+        },
+        {
+          "id": "b2-u1-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Bien que l'objection soit sérieuse, une réponse est possible.",
+          "acceptableAnswers": [
+            "Bien que l'objection soit sérieuse, une réponse est possible",
+            "Bien que l'objection soit sérieuse, une réponse est possible..."
+          ],
+          "tokens": null,
+          "explanation": "The audio concedes a point with bien que plus the subjunctive; trailing punctuation is ignored.",
+          "audioFile": "media/audio/b2-u1-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u1-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What is the writer's conclusion in the model essay?",
+          "french": "En revanche, une interdiction totale créerait de nouveaux problèmes d'accès. En conclusion, un compromis entre piétons, commerçants et livraisons est préférable à une victoire unilatérale.",
+          "options": [
+            "A compromise is better than a total ban",
+            "Cars should be banned immediately",
+            "Shopkeepers should close",
+            "Air quality is irrelevant"
+          ],
+          "answer": "A compromise is better than a total ban",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The final sentence states that a compromise is préférable to a one-sided victory.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l5-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn with a balanced self-comment.",
+          "french": "— Votre essai est-il vraiment équilibré ?\n— Oui, ___\n— Et la conclusion ?",
+          "options": [
+            "je présente l'objection avant d'y répondre",
+            "je ne mentionne que mes arguments",
+            "j'écris uniquement la conclusion",
+            "je cite plusieurs sources"
+          ],
+          "answer": "je présente l'objection avant d'y répondre",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a tutor-style exchange about essay writing; the reply describes a balanced method.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u1-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model essay",
+          "french": "Bien que la fermeture du centre gêne les livraisons, elle améliore la qualité de l'air. Admettons que les commerçants perdent des clients : des créneaux de livraison peuvent être prévus. Toutefois, cet inconvénient reste limité. En conclusion, un compromis est préférable à une interdiction totale.",
+          "englishGuidance": "Play the model audio and repeat the paragraph, marking the pause after each concession and refutation.",
+          "checklist": [
+            "Did I pronounce bien que and admettons que clearly?",
+            "Did I mark the turn with toutefois?",
+            "Did I finish the conclusion on a falling tone?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u1-l5-block-04"
+        },
+        {
+          "id": "b2-u1-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Defend a balanced view aloud",
+          "french": "Bien que la mesure soit contestée, un compromis est possible.",
+          "englishGuidance": "State your own thesis aloud, concede one objection, and end with a conclusion.",
+          "checklist": [
+            "Did I state a clear thesis?",
+            "Did I concede an objection fairly?",
+            "Did I close with a compromise?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l6",
+      "unitId": "b2-u1",
+      "title": "City debate and presentation lab",
+      "topic": "Formal debate, reported positions and a balanced response",
+      "summary": "Bring the unit together: debate a city measure, report both sides accurately, and write a balanced 150-word response with a synthesis.",
+      "objectives": [
+        "Take a clear position in a formal debate about city mobility using concession and refutation.",
+        "Report and summarise an opponent's point accurately.",
+        "Write a balanced 150-word response and review the unit's hypotheses, register, reading and essay tools."
+      ],
+      "estimatedMinutes": 25,
+      "prerequisiteLessonIds": [
+        "b2-u1-l1",
+        "b2-u1-l2",
+        "b2-u1-l3",
+        "b2-u1-l4",
+        "b2-u1-l5"
+      ],
+      "grammar": [
+        {
+          "id": "b2-u1-l6-grammar-01",
+          "title": "Concession and refutation in debate",
+          "explanation": "In a debate, concede with certes or bien que, then answer with en revanche, toutefois or il n'en reste pas moins que. Use il est vrai que to acknowledge a point without giving up your position. This pattern keeps the exchange professional even when the disagreement is strong.",
+          "examples": [
+            "Certes, les livraisons sont plus coûteuses ; en revanche, l'air est plus propre.",
+            "Il est vrai que les bus sont pleins, mais le réseau sera renforcé.",
+            "Bien que la mesure soit contestée, elle reste utile."
+          ]
+        },
+        {
+          "id": "b2-u1-l6-grammar-02",
+          "title": "Reported stance and synthesis",
+          "explanation": "When you summarise a debate, report each position with il a soutenu que, elle a objecté que or selon elle. Then give your own view with pour ma part or je conclus que. A synthesis names both sides before stating a balanced judgement, so no participant is caricatured.",
+          "examples": [
+            "La maire a soutenu que la fermeture était nécessaire.",
+            "Un commerçant a objecté que la clientèle avait baissé.",
+            "Pour ma part, je conclus qu'un compromis est préférable."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b2-u1-l6-vocab-debat",
+          "french": "un débat",
+          "english": "a debate",
+          "gender": "masculine",
+          "ipa": "/de.ba/",
+          "audioFile": "media/audio/b2-u1-l6-vocab-debat.mp3",
+          "exampleFrench": "Le débat a duré deux heures.",
+          "exampleEnglish": "The debate lasted two hours."
+        },
+        {
+          "id": "b2-u1-l6-vocab-mobilite",
+          "french": "la mobilité",
+          "english": "mobility",
+          "gender": "feminine",
+          "ipa": "/la mɔ.bi.li.te/",
+          "audioFile": "media/audio/b2-u1-l6-vocab-mobilite.mp3",
+          "exampleFrench": "La mobilité est au cœur du projet.",
+          "exampleEnglish": "Mobility is at the heart of the project."
+        },
+        {
+          "id": "b2-u1-l6-vocab-position",
+          "french": "une position",
+          "english": "a position; a stance",
+          "gender": "feminine",
+          "ipa": "/po.zi.sjɔ̃/",
+          "audioFile": "media/audio/b2-u1-l6-vocab-position.mp3",
+          "exampleFrench": "Chaque participant a présenté sa position.",
+          "exampleEnglish": "Each participant presented their position."
+        },
+        {
+          "id": "b2-u1-l6-vocab-objection",
+          "french": "une objection",
+          "english": "an objection",
+          "gender": "feminine",
+          "ipa": "/ɔb.ʒɛk.sjɔ̃/",
+          "audioFile": "media/audio/b2-u1-l6-vocab-objection.mp3",
+          "exampleFrench": "L'objection du commerçant est claire.",
+          "exampleEnglish": "The shopkeeper's objection is clear."
+        },
+        {
+          "id": "b2-u1-l6-vocab-compromis",
+          "french": "un compromis",
+          "english": "a compromise",
+          "gender": "masculine",
+          "ipa": "/kɔ̃.pʁɔ.mi/",
+          "audioFile": "media/audio/b2-u1-l6-vocab-compromis.mp3",
+          "exampleFrench": "Le compromis satisfait les deux parties.",
+          "exampleEnglish": "The compromise satisfies both sides."
+        },
+        {
+          "id": "b2-u1-l6-vocab-synthese",
+          "french": "une synthèse",
+          "english": "a synthesis; a summary",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/b2-u1-l6-vocab-synthese.mp3",
+          "exampleFrench": "La synthèse présente les deux positions.",
+          "exampleEnglish": "The synthesis presents both positions."
+        },
+        {
+          "id": "b2-u1-l6-vocab-repondre",
+          "french": "répondre",
+          "english": "to reply; to respond",
+          "gender": null,
+          "ipa": "/ʁe.pɔ̃dʁ/",
+          "audioFile": "media/audio/b2-u1-l6-vocab-repondre.mp3",
+          "exampleFrench": "Il a répondu à l'objection avec un chiffre.",
+          "exampleEnglish": "He replied to the objection with a figure."
+        },
+        {
+          "id": "b2-u1-l6-vocab-echange",
+          "french": "un échange",
+          "english": "an exchange",
+          "gender": "masculine",
+          "ipa": "/œ̃ ɛ.ʃɑ̃ʒ/",
+          "audioFile": "media/audio/b2-u1-l6-vocab-echange.mp3",
+          "exampleFrench": "L'échange est resté courtois.",
+          "exampleEnglish": "The exchange remained courteous."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b2-u1-l6-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Activate the whole unit before the lab.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b2-u1-l6-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson, you can debate a city measure, report both sides and write a balanced 150-word response.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b2-u1-l6-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Which argument from the last four lessons do you find strongest? State it in one French sentence.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l6-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Review concession, reported stance and synthesis.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "b2-u1-l6-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "In a debate, concede with certes or bien que, then respond with en revanche or toutefois. To sum up, report the other position with il a soutenu que or elle a objecté que before giving your own.",
+              "french": "Dans un débat, on concède avec certes ou bien que, puis on répond avec en revanche ou toutefois. Pour résumer, on rapporte la position de l'autre avec il a soutenu que ou elle a objecté que, avant de donner la sienne.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l6-block-03.mp3"
+            },
+            {
+              "id": "b2-u1-l6-block-04",
+              "title": "Model exchange",
+              "kind": "Example",
+              "english": "A short model debate turn. Notice certes, the reported positions and the final personal judgement.",
+              "french": "Certes, les livraisons coûtent plus cher ; en revanche, l'air du centre est plus propre. La maire a soutenu que la fermeture était nécessaire. Un commerçant a objecté que sa clientèle avait baissé. Pour ma part, je conclus qu'un compromis est préférable.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l6-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l6-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read a debate record, then rehearse your own turn.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b2-u1-l6-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read the debate record once for each position and once for the synthesis. Mark the concession and the reported verbs.",
+              "french": "Lors du débat sur la mobilité, la maire a soutenu que la fermeture du centre réduirait la pollution. Un commerçant a objecté que les livraisons devenaient plus coûteuses et que la clientèle avait diminué. Une habitante a fait valoir que l'accès des personnes à mobilité réduite devait rester possible. Certes, ces objections sont sérieuses ; en revanche, un réseau de bus renforcé et des créneaux de livraison peuvent y répondre. En conclusion, une synthèse équilibrée propose un compromis plutôt qu'une interdiction totale.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l6-block-05.mp3"
+            },
+            {
+              "id": "b2-u1-l6-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Rehearse one debate turn: concede, refute with a solution, then state your own judgement.",
+              "french": "Certes, l'objection est sérieuse ; en revanche, une solution existe. Pour ma part, je conclus qu'un compromis est préférable.",
+              "ipa": null,
+              "audioFile": "media/audio/b2-u1-l6-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b2-u1-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the whole unit and see what you can now do.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "b2-u1-l6-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check the five skills: recognition, grammar, production, meaning and listening.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b2-u1-l6-ex-mc-01",
+                "b2-u1-l6-ex-fb-01",
+                "b2-u1-l6-ex-wo-01",
+                "b2-u1-l6-ex-dict-01",
+                "b2-u1-l6-ex-read-01"
+              ]
+            },
+            {
+              "id": "b2-u1-l6-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now concede a point and refute it, report both positions in a debate, and write a balanced response that ends with a compromise. The checkpoint revisits concession, reported speech, your own judgement, the debate synthesis and listening for the model turn.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b2-u1-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which reply concedes a point before answering it?",
+          "french": null,
+          "options": [
+            "Certes, les livraisons coûtent plus cher ; en revanche, l'air est plus propre.",
+            "Les livraisons coûtent plus cher.",
+            "L'air est plus propre.",
+            "La maire a soutenu la fermeture."
+          ],
+          "answer": "Certes, les livraisons coûtent plus cher ; en revanche, l'air est plus propre.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Certes acknowledges the objection and en revanche gives the reply; the other lines are simple statements.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the reported stance: 'Le commerçant a … que la clientèle avait baissé.'",
+          "french": "Le commerçant a objecté que la clientèle avait baissé.",
+          "options": null,
+          "answer": "objecté",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "objecter que reports an objection after a past reporting verb; the reported verb stays in the imparfait.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to give your own judgement.",
+          "french": null,
+          "options": null,
+          "answer": "Pour ma part je conclus qu'un compromis est préférable",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Pour",
+            "ma",
+            "part",
+            "je",
+            "conclus",
+            "qu'un",
+            "compromis",
+            "est",
+            "préférable"
+          ],
+          "explanation": "Pour ma part introduces your own position, followed by je conclus que and the judgement.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: 'Une habitante a fait valoir que l'accès devait rester possible.'",
+          "french": "Une habitante a fait valoir que l'accès devait rester possible.",
+          "options": null,
+          "answer": "A resident argued that access had to remain possible.",
+          "acceptableAnswers": [
+            "A resident pointed out that access had to remain possible.",
+            "One resident argued that access must remain possible."
+          ],
+          "tokens": null,
+          "explanation": "faire valoir que means to argue or point out; devait is the imparfait after a past reporting verb.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Certes, ces objections sont sérieuses ; en revanche, un compromis est possible.",
+          "acceptableAnswers": [
+            "Certes, ces objections sont sérieuses ; en revanche, un compromis est possible",
+            "Certes, ces objections sont sérieuses ; en revanche, un compromis est possible..."
+          ],
+          "tokens": null,
+          "explanation": "The audio concedes with certes and answers with en revanche; trailing punctuation is ignored.",
+          "audioFile": "media/audio/b2-u1-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b2-u1-l6-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What compromise does the synthesis propose in the debate record?",
+          "french": "Certes, ces objections sont sérieuses ; en revanche, un réseau de bus renforcé et des créneaux de livraison peuvent y répondre. En conclusion, une synthèse équilibrée propose un compromis plutôt qu'une interdiction totale.",
+          "options": [
+            "A stronger bus network and delivery slots",
+            "An immediate total ban",
+            "Closing all shops",
+            "Free cars all year"
+          ],
+          "answer": "A stronger bus network and delivery slots",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The synthesis answers the objections with a stronger bus network and delivery slots, not a total ban.",
+          "audioFile": null
+        },
+        {
+          "id": "b2-u1-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a balanced response of about 150 words to the debate. State your position, report one objection, concede and refute it, then conclude. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le débat sur la mobilité opposait la maire aux commerçants. Pour ma part, je soutiens une fermeture progressive du centre. La maire a fait valoir que la pollution diminuerait si le trafic baissait. Un commerçant a objecté que sa clientèle avait diminué depuis la fermeture. Certes, cette objection est sérieuse ; en revanche, des créneaux de livraison tôt le matin et un réseau de bus renforcé peuvent y répondre. Il est vrai aussi que les personnes à mobilité réduite ont besoin d'un accès proche : des places réservées peuvent être maintenues. En conclusion, un compromis entre piétons, commerçants et livraisons est préférable à une interdiction totale. Cette synthèse tient compte des deux positions sans les caricaturer. Ce bilan peut être présenté en public avec des chiffres simples, puis discuté avec les habitants. Chacun doit pouvoir reconnaître son point dans la décision finale, même si elle ne va pas entièrement dans son sens.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Check your own balance and reported stances against the model; this is self-assessment, not automatic scoring.",
+          "audioFile": null,
+          "checklist": [
+            "Did I state my own position clearly?",
+            "Did I report an opponent's point with a dit que or objecté que?",
+            "Did I concede and refute with certes and en revanche?",
+            "Did I conclude with a compromise rather than a one-sided claim?"
+          ]
+        },
+        {
+          "id": "b2-u1-l6-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn with a fair summary of the debate.",
+          "french": "— Notre débat est-il équilibré ?\n— Oui, ___\n— Et la synthèse ?",
+          "options": [
+            "j'ai rapporté les deux positions avant de conclure",
+            "j'ai seulement défendu la maire",
+            "je n'ai pas répondu aux objections",
+            "j'ai évité les exemples"
+          ],
+          "answer": "j'ai rapporté les deux positions avant de conclure",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a professional review of a debate; the reply confirms that both positions were represented.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b2-u1-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the debate turn",
+          "french": "Certes, les livraisons coûtent plus cher ; en revanche, l'air du centre est plus propre. La maire a soutenu que la fermeture était nécessaire. Un commerçant a objecté que sa clientèle avait baissé. Pour ma part, je conclus qu'un compromis est préférable.",
+          "englishGuidance": "Play the model audio and repeat the turn, pausing at the semicolon and settling on the final judgement.",
+          "checklist": [
+            "Did I mark the pause after certes?",
+            "Did I report both positions clearly?",
+            "Did I finish on pour ma part, je conclus?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b2-u1-l6-block-04"
+        },
+        {
+          "id": "b2-u1-l6-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Concede, then answer",
+          "french": "Certes, les livraisons coûtent plus cher ; en revanche, l'air du centre est plus propre.",
+          "englishGuidance": "Let the voice settle on certes, pause at the semicolon, then lift slightly on en revanche before falling on propre.",
+          "checklist": [
+            "Did I pause at the semicolon?",
+            "Did I lift the tone on en revanche?",
+            "Did I fall on propre?"
+          ],
+          "guidance": "Text-only guidance; repeat slowly.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ]
+}

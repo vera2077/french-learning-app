@@ -1,0 +1,3733 @@
+{
+  "id": "b1-u5",
+  "title": "Media, technology and opinion",
+  "description": "Discuss media, give nuanced opinions and write a balanced review.",
+  "canDo": [
+    "Identify types of media and the sources behind a short news item.",
+    "Give and qualify an opinion about a media story.",
+    "Follow a discussion and identify agreement, disagreement and concession.",
+    "Discuss a reported story and separate facts from interpretation.",
+    "Write a balanced review with criteria and a recommendation.",
+    "Summarise a media debate and explain the main positions to someone else."
+  ],
+  "lessons": [
+    {
+      "id": "b1-u5-l1",
+      "unitId": "b1-u5",
+      "title": "Media today",
+      "topic": "Media and information",
+      "summary": "Identify media formats and discuss how information reaches the public.",
+      "objectives": [
+        "Name common media formats.",
+        "Identify the source and audience of a short article.",
+        "Express a first reaction to a media story."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u5-l1-grammar-01",
+          "title": "Media vocabulary",
+          "explanation": "Use un média, la presse, un journal, une émission and les réseaux sociaux to talk about where information comes from.",
+          "examples": [
+            "Les réseaux sociaux diffusent une information non vérifiée.",
+            "La presse écrite analyse l'événement en profondeur."
+          ]
+        },
+        {
+          "id": "b1-u5-l1-grammar-02",
+          "title": "Present tense for media habits",
+          "explanation": "Use the present tense for regular media habits and current facts.",
+          "examples": [
+            "Je lis le journal chaque matin.",
+            "Elle regarde les informations à vingt heures."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u5-l1-vocab-v01",
+          "french": "média",
+          "english": "media",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v01.mp3",
+          "exampleFrench": "Les médias jouent un rôle important.",
+          "exampleEnglish": "The media play an important role."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v02",
+          "french": "presse",
+          "english": "press",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v02.mp3",
+          "exampleFrench": "La presse écrite perd des lecteurs.",
+          "exampleEnglish": "The written press is losing readers."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v03",
+          "french": "journal",
+          "english": "newspaper",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v03.mp3",
+          "exampleFrench": "Je lis le journal le matin.",
+          "exampleEnglish": "I read the newspaper in the morning."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v04",
+          "french": "article",
+          "english": "article",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v04.mp3",
+          "exampleFrench": "Cet article est bien documenté.",
+          "exampleEnglish": "This article is well documented."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v05",
+          "french": "émission",
+          "english": "programme",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v05.mp3",
+          "exampleFrench": "L'émission parle de technologie.",
+          "exampleEnglish": "The programme is about technology."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v06",
+          "french": "réseaux sociaux",
+          "english": "social media",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v06.mp3",
+          "exampleFrench": "Les réseaux sociaux diffusent vite l'information.",
+          "exampleEnglish": "Social media spread information quickly."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v07",
+          "french": "information",
+          "english": "piece of information",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v07.mp3",
+          "exampleFrench": "Vérifiez cette information avant de la partager.",
+          "exampleEnglish": "Check this information before sharing it."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v08",
+          "french": "source",
+          "english": "source",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v08.mp3",
+          "exampleFrench": "La source de l'article est anonyme.",
+          "exampleEnglish": "The source of the article is anonymous."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v09",
+          "french": "titre",
+          "english": "headline",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v09.mp3",
+          "exampleFrench": "Le titre est provocateur.",
+          "exampleEnglish": "The headline is provocative."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v10",
+          "french": "publicité",
+          "english": "advertising",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v10.mp3",
+          "exampleFrench": "La publicité finance beaucoup de médias.",
+          "exampleEnglish": "Advertising funds many media outlets."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v11",
+          "french": "abonné",
+          "english": "subscriber",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v11.mp3",
+          "exampleFrench": "Le journal a cent mille abonnés.",
+          "exampleEnglish": "The newspaper has one hundred thousand subscribers."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v12",
+          "french": "chaîne",
+          "english": "channel",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v12.mp3",
+          "exampleFrench": "Cette chaîne diffuse des documentaires.",
+          "exampleEnglish": "This channel broadcasts documentaries."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v13",
+          "french": "direct",
+          "english": "live",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v13.mp3",
+          "exampleFrench": "Le débat est diffusé en direct.",
+          "exampleEnglish": "The debate is broadcast live."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v14",
+          "french": "reportage",
+          "english": "report",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v14.mp3",
+          "exampleFrench": "Le reportage montre la vie à la campagne.",
+          "exampleEnglish": "The report shows life in the countryside."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v15",
+          "french": "journaliste",
+          "english": "journalist",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v15.mp3",
+          "exampleFrench": "La journaliste pose des questions précises.",
+          "exampleEnglish": "The journalist asks precise questions."
+        },
+        {
+          "id": "b1-u5-l1-vocab-v16",
+          "french": "opinion",
+          "english": "opinion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l1-vocab-v16.mp3",
+          "exampleFrench": "Son opinion est clairement exprimée.",
+          "exampleEnglish": "Her opinion is clearly expressed."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u5-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Build media vocabulary and identify sources.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u5-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Identifier les médias et parler de l'information.",
+              "english": "Identify media and talk about information.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u5-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quels médias utilisez-vous pour les nouvelles ?",
+              "english": "Which media do you use for news?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u5-l1-block-03",
+              "kind": "Explanation",
+              "title": "Media vocabulary",
+              "french": "Les réseaux sociaux diffusent une information non vérifiée.",
+              "english": "Use un média, la presse, un journal, une émission and les réseaux sociaux to talk about where information comes from.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l1-block-03.mp3"
+            },
+            {
+              "id": "b1-u5-l1-block-04",
+              "kind": "Explanation",
+              "title": "Present tense for media habits",
+              "french": "Je lis le journal chaque matin.",
+              "english": "Use the present tense for regular media habits and current facts.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l1-block-04.mp3"
+            },
+            {
+              "id": "b1-u5-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je lis un article en ligne, mais je vérifie la source avant de le partager.",
+              "english": "I read an online article, but I check the source before sharing it.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u5-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La journaliste vérifie ses sources avant de publier son reportage.",
+              "english": "The journalist checks her sources before publishing her report.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l1-block-06.mp3"
+            },
+            {
+              "id": "b1-u5-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Choisissez un titre et dites quel média l'a publié.",
+              "english": "Choose a headline and say which medium published it.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l1-block-07.mp3"
+            },
+            {
+              "id": "b1-u5-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Résumez en trois phrases comment une information arrive jusqu'à vous.",
+              "english": "Summarise in three sentences how a piece of information reaches you.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u5-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u5-l1-ex-mc-01",
+                "b1-u5-l1-ex-mc-02",
+                "b1-u5-l1-ex-fb-01",
+                "b1-u5-l1-ex-wo-01",
+                "b1-u5-l1-ex-tr-01",
+                "b1-u5-l1-ex-dict-01",
+                "b1-u5-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u5-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les médias, les sources et la vérification.",
+              "english": "Today: media, sources and verification.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u5-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « source ».",
+          "french": "Je lis un article en ligne, mais je vérifie la source avant de le partager.",
+          "options": [
+            "source",
+            "publicité",
+            "titre",
+            "abonné"
+          ],
+          "answer": "source",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une source is the place or person information comes from.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La journaliste vérifie ses sources avant de publier son reportage.",
+          "options": [
+            "La journaliste vérifie ses sources avant de publier son reportage.",
+            "La publicité finance la chaîne locale.",
+            "Le reportage parle des réseaux sociaux.",
+            "Le journal publie un titre provocateur."
+          ],
+          "answer": "La journaliste vérifie ses sources avant de publier son reportage.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear journaliste, vérifie and sources.",
+          "audioFile": "media/audio/b1-u5-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u5-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the media word.",
+          "french": "Je lis le ___ chaque matin.",
+          "options": [
+            "journal",
+            "publicité",
+            "chaîne",
+            "direct"
+          ],
+          "answer": "journal",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le journal is the newspaper.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I check the source'.",
+          "french": null,
+          "options": null,
+          "answer": "Je vérifie la source",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "vérifie",
+            "la",
+            "source"
+          ],
+          "explanation": "Je vérifie + la source.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Les réseaux sociaux diffusent l'information rapidement.",
+          "options": null,
+          "answer": "Social media spread information quickly.",
+          "acceptableAnswers": [
+            "Social media spread information quickly",
+            "Social media spreads information quickly"
+          ],
+          "tokens": null,
+          "explanation": "Diffusent is the present tense of diffuser.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La journaliste vérifie ses sources.",
+          "acceptableAnswers": [
+            "La journaliste vérifie ses sources"
+          ],
+          "tokens": null,
+          "explanation": "The journalist checks her sources.",
+          "audioFile": "media/audio/b1-u5-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u5-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences about your media habits. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je lis un article en ligne, mais je vérifie la source avant de le partager.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use media vocabulary and the present tense.",
+          "audioFile": null,
+          "checklist": [
+            "I named two media.",
+            "I used the present tense.",
+            "I mentioned a source."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u5-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je lis un article en ligne, mais je vérifie la source avant de le partager.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u5-l1-block-05"
+        },
+        {
+          "id": "b1-u5-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Résumez en trois phrases comment une information arrive jusqu'à vous.",
+          "englishGuidance": "Summarise in three sentences how a piece of information reaches you.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u5-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "source / sauce",
+          "french": "source, sauce",
+          "englishGuidance": "Practise the vowel in source and the different vowel in sauce.",
+          "checklist": [
+            "I distinguished the vowels.",
+            "I kept the consonants clear.",
+            "I repeated both words."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u5-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Information flow",
+          "french": "La journaliste vérifie ses sources avant de publier.",
+          "englishGuidance": "Stress journaliste and sources; pause before avant.",
+          "checklist": [
+            "I stressed two key words.",
+            "I paused before avant.",
+            "I kept a steady rhythm."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u5-l2",
+      "unitId": "b1-u5",
+      "title": "Giving an opinion",
+      "topic": "Opinion and evidence",
+      "summary": "State an opinion with reasons and introduce the subjunctive after expressions of necessity.",
+      "objectives": [
+        "Give an opinion with a reason.",
+        "Use il faut que + subjunctive.",
+        "Respond to a different opinion politely."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u5-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u5-l2-grammar-01",
+          "title": "Opinion phrases",
+          "explanation": "Use à mon avis, selon moi, je trouve que and il me semble que to introduce a view.",
+          "examples": [
+            "À mon avis, l'article est nuancé.",
+            "Selon moi, la source reste faible."
+          ]
+        },
+        {
+          "id": "b1-u5-l2-grammar-02",
+          "title": "il faut que + subjunctive",
+          "explanation": "After il faut que, use the subjunctive: il faut que je sois, que nous vérifiions.",
+          "examples": [
+            "Il faut que je sois plus prudent.",
+            "Il faut que nous vérifiions les chiffres."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u5-l2-vocab-v01",
+          "french": "à mon avis",
+          "english": "in my opinion",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v01.mp3",
+          "exampleFrench": "À mon avis, cette mesure est utile.",
+          "exampleEnglish": "In my opinion, this measure is useful."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v02",
+          "french": "selon moi",
+          "english": "according to me",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v02.mp3",
+          "exampleFrench": "Selon moi, le problème est complexe.",
+          "exampleEnglish": "According to me, the problem is complex."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v03",
+          "french": "je trouve que",
+          "english": "I find that",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v03.mp3",
+          "exampleFrench": "Je trouve que l'article est partial.",
+          "exampleEnglish": "I find that the article is biased."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v04",
+          "french": "il me semble que",
+          "english": "it seems to me that",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v04.mp3",
+          "exampleFrench": "Il me semble que la source est fiable.",
+          "exampleEnglish": "It seems to me that the source is reliable."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v05",
+          "french": "être d'accord",
+          "english": "to agree",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v05.mp3",
+          "exampleFrench": "Je suis d'accord avec cette analyse.",
+          "exampleEnglish": "I agree with this analysis."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v06",
+          "french": "convaincant",
+          "english": "convincing",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v06.mp3",
+          "exampleFrench": "L'argument est convaincant.",
+          "exampleEnglish": "The argument is convincing."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v07",
+          "french": "nuancé",
+          "english": "nuanced",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v07.mp3",
+          "exampleFrench": "La présentation reste nuancée.",
+          "exampleEnglish": "The presentation remains nuanced."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v08",
+          "french": "partial",
+          "english": "biased",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v08.mp3",
+          "exampleFrench": "Ce reportage est trop partial.",
+          "exampleEnglish": "This report is too biased."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v09",
+          "french": "objectif",
+          "english": "objective",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v09.mp3",
+          "exampleFrench": "Un journaliste doit rester objectif.",
+          "exampleEnglish": "A journalist must remain objective."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v10",
+          "french": "souligner",
+          "english": "to highlight",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v10.mp3",
+          "exampleFrench": "L'auteur souligne un risque important.",
+          "exampleEnglish": "The author highlights an important risk."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v11",
+          "french": "critiquer",
+          "english": "to criticise",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v11.mp3",
+          "exampleFrench": "Il critique la décision du gouvernement.",
+          "exampleEnglish": "He criticises the government's decision."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v12",
+          "french": "défendre",
+          "english": "to defend",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v12.mp3",
+          "exampleFrench": "Elle défend la liberté de la presse.",
+          "exampleEnglish": "She defends press freedom."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v13",
+          "french": "croire que",
+          "english": "to believe that",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v13.mp3",
+          "exampleFrench": "Je crois que l'information est exacte.",
+          "exampleEnglish": "I believe that the information is accurate."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v14",
+          "french": "penser que",
+          "english": "to think that",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v14.mp3",
+          "exampleFrench": "Nous pensons que le débat est nécessaire.",
+          "exampleEnglish": "We think that the debate is necessary."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v15",
+          "french": "trouver",
+          "english": "to find",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v15.mp3",
+          "exampleFrench": "Je trouve cette émission intéressante.",
+          "exampleEnglish": "I find this programme interesting."
+        },
+        {
+          "id": "b1-u5-l2-vocab-v16",
+          "french": "point de vue",
+          "english": "point of view",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l2-vocab-v16.mp3",
+          "exampleFrench": "Chaque point de vue mérite d'être entendu.",
+          "exampleEnglish": "Every point of view deserves to be heard."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u5-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Express opinions and introduce the subjunctive.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u5-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Donner une opinion et introduire le subjonctif.",
+              "english": "Give an opinion and introduce the subjunctive.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u5-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Que pensez-vous des réseaux sociaux ?",
+              "english": "What do you think of social media?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u5-l2-block-03",
+              "kind": "Explanation",
+              "title": "Opinion phrases",
+              "french": "À mon avis, l'article est nuancé.",
+              "english": "Use à mon avis, selon moi, je trouve que and il me semble que to introduce a view.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l2-block-03.mp3"
+            },
+            {
+              "id": "b1-u5-l2-block-04",
+              "kind": "Explanation",
+              "title": "il faut que + subjunctive",
+              "french": "Il faut que je sois plus prudent.",
+              "english": "After il faut que, use the subjunctive: il faut que je sois, que nous vérifiions.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l2-block-04.mp3"
+            },
+            {
+              "id": "b1-u5-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "À mon avis, il faut que les plateformes vérifient mieux les sources.",
+              "english": "In my opinion, platforms must check sources better.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u5-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Selon moi, cette émission est trop partiale pour convaincre.",
+              "english": "In my opinion, this programme is too biased to convince.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l2-block-06.mp3"
+            },
+            {
+              "id": "b1-u5-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Donnez votre avis sur un article récent en une phrase.",
+              "english": "Give your opinion on a recent article in one sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l2-block-07.mp3"
+            },
+            {
+              "id": "b1-u5-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Exprimez une opinion nuancée sur les réseaux sociaux.",
+              "english": "Express a nuanced opinion about social media.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u5-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u5-l2-ex-mc-01",
+                "b1-u5-l2-ex-mc-02",
+                "b1-u5-l2-ex-fb-01",
+                "b1-u5-l2-ex-wo-01",
+                "b1-u5-l2-ex-tr-01",
+                "b1-u5-l2-ex-dict-01",
+                "b1-u5-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u5-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : donner son avis et justifier avec il faut que.",
+              "english": "Today: giving an opinion and justifying with il faut que.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u5-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « convaincant ».",
+          "french": "À mon avis, il faut que les plateformes vérifient mieux les sources.",
+          "options": [
+            "convincing",
+            "biased",
+            "boring",
+            "anonymous"
+          ],
+          "answer": "convincing",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Convaincant means convincing.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Selon moi, cette émission est trop partiale pour convaincre.",
+          "options": [
+            "Selon moi, cette émission est trop partiale pour convaincre.",
+            "À mon avis, le reportage est convaincant.",
+            "Je trouve que la source est fiable.",
+            "Il me semble que le débat est nécessaire."
+          ],
+          "answer": "Selon moi, cette émission est trop partiale pour convaincre.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear selon moi and trop partiale.",
+          "audioFile": "media/audio/b1-u5-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u5-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct subjunctive.",
+          "french": "Il faut que je ___ plus prudent.",
+          "options": [
+            "sois",
+            "suis",
+            "être",
+            "serai"
+          ],
+          "answer": "sois",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il faut que triggers the subjunctive sois.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'In my opinion, the article is biased'.",
+          "french": null,
+          "options": null,
+          "answer": "À mon avis l'article est partial",
+          "acceptableAnswers": null,
+          "tokens": [
+            "À",
+            "mon",
+            "avis",
+            "l'article",
+            "est",
+            "partial"
+          ],
+          "explanation": "À mon avis introduces the opinion.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je trouve que cette analyse est convaincante.",
+          "options": null,
+          "answer": "I find that this analysis is convincing.",
+          "acceptableAnswers": [
+            "I find that this analysis is convincing",
+            "I think that this analysis is convincing"
+          ],
+          "tokens": null,
+          "explanation": "Je trouve que expresses a considered opinion.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Il faut que nous vérifiions les sources.",
+          "acceptableAnswers": [
+            "Il faut que nous vérifiions les sources"
+          ],
+          "tokens": null,
+          "explanation": "We must check the sources.",
+          "audioFile": "media/audio/b1-u5-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u5-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short opinion paragraph about a media story. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "À mon avis, il faut que les plateformes vérifient mieux les sources.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use an opinion phrase and a subjunctive after il faut que.",
+          "audioFile": null,
+          "checklist": [
+            "I stated my opinion.",
+            "I gave one reason.",
+            "I used il faut que once."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u5-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "À mon avis, il faut que les plateformes vérifient mieux les sources.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u5-l2-block-05"
+        },
+        {
+          "id": "b1-u5-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Exprimez une opinion nuancée sur les réseaux sociaux.",
+          "englishGuidance": "Express a nuanced opinion about social media.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u5-l3",
+      "unitId": "b1-u5",
+      "title": "Agreeing and disagreeing",
+      "topic": "Discussion and connectors",
+      "summary": "Agree, disagree and qualify a position using contrast and addition connectors.",
+      "objectives": [
+        "Agree and disagree politely.",
+        "Use connectors to structure a response.",
+        "Qualify a claim without dismissing it."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u5-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u5-l3-grammar-01",
+          "title": "Agreement and disagreement",
+          "explanation": "Use d'accord, pas tout à fait, en revanche and je comprends to position yourself politely.",
+          "examples": [
+            "D'accord, mais il faut nuancer.",
+            "Pas tout à fait : la source reste floue."
+          ]
+        },
+        {
+          "id": "b1-u5-l3-grammar-02",
+          "title": "Connectors",
+          "explanation": "Link ideas with cependant, par ailleurs, en effet, donc and or.",
+          "examples": [
+            "La source est faible, donc la conclusion est fragile.",
+            "Or, personne ne vérifie ces chiffres."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u5-l3-vocab-v01",
+          "french": "d'accord",
+          "english": "agreed",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v01.mp3",
+          "exampleFrench": "D'accord, mais il faut nuancer.",
+          "exampleEnglish": "Agreed, but we must qualify that."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v02",
+          "french": "pas tout à fait",
+          "english": "not quite",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v02.mp3",
+          "exampleFrench": "Pas tout à fait : la source reste floue.",
+          "exampleEnglish": "Not quite: the source remains unclear."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v03",
+          "french": "en revanche",
+          "english": "on the other hand",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v03.mp3",
+          "exampleFrench": "En revanche, le coût est élevé.",
+          "exampleEnglish": "On the other hand, the cost is high."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v04",
+          "french": "cependant",
+          "english": "however",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v04.mp3",
+          "exampleFrench": "Cependant, l'article omet un détail.",
+          "exampleEnglish": "However, the article omits a detail."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v05",
+          "french": "par ailleurs",
+          "english": "furthermore",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v05.mp3",
+          "exampleFrench": "Par ailleurs, la méthode est discutable.",
+          "exampleEnglish": "Furthermore, the method is questionable."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v06",
+          "french": "en effet",
+          "english": "indeed",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v06.mp3",
+          "exampleFrench": "En effet, les chiffres confirment cette tendance.",
+          "exampleEnglish": "Indeed, the figures confirm this trend."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v07",
+          "french": "donc",
+          "english": "therefore",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v07.mp3",
+          "exampleFrench": "La source est faible, donc la conclusion est fragile.",
+          "exampleEnglish": "The source is weak, therefore the conclusion is fragile."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v08",
+          "french": "or",
+          "english": "yet",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v08.mp3",
+          "exampleFrench": "Or, personne ne vérifie ces chiffres.",
+          "exampleEnglish": "Yet nobody checks these figures."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v09",
+          "french": "tout de même",
+          "english": "all the same",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v09.mp3",
+          "exampleFrench": "Tout de même, le sujet mérite attention.",
+          "exampleEnglish": "All the same, the topic deserves attention."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v10",
+          "french": "je comprends",
+          "english": "I understand",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v10.mp3",
+          "exampleFrench": "Je comprends votre inquiétude.",
+          "exampleEnglish": "I understand your concern."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v11",
+          "french": "mais",
+          "english": "but",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v11.mp3",
+          "exampleFrench": "Mais cette solution a un coût.",
+          "exampleEnglish": "But this solution has a cost."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v12",
+          "french": "reconnaître",
+          "english": "to acknowledge",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v12.mp3",
+          "exampleFrench": "Je reconnais que l'argument est solide.",
+          "exampleEnglish": "I acknowledge that the argument is strong."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v13",
+          "french": "contester",
+          "english": "to challenge",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v13.mp3",
+          "exampleFrench": "Elle conteste la conclusion de l'étude.",
+          "exampleEnglish": "She challenges the study's conclusion."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v14",
+          "french": "nuancer",
+          "english": "to qualify",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v14.mp3",
+          "exampleFrench": "Il faut nuancer cette affirmation.",
+          "exampleEnglish": "We must qualify this statement."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v15",
+          "french": "accord",
+          "english": "agreement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v15.mp3",
+          "exampleFrench": "Un accord semble possible sur ce point.",
+          "exampleEnglish": "An agreement seems possible on this point."
+        },
+        {
+          "id": "b1-u5-l3-vocab-v16",
+          "french": "désaccord",
+          "english": "disagreement",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l3-vocab-v16.mp3",
+          "exampleFrench": "Le désaccord porte sur les priorités.",
+          "exampleEnglish": "The disagreement concerns priorities."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u5-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Disagree clearly and politely with connectors.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u5-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Exprimer l'accord, le désaccord et nuancer.",
+              "english": "Agree, disagree and qualify.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u5-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Êtes-vous d'accord avec la phrase : les médias exagèrent tout ?",
+              "english": "Do you agree that the media exaggerate everything?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u5-l3-block-03",
+              "kind": "Explanation",
+              "title": "Agreement and disagreement",
+              "french": "D'accord, mais il faut nuancer.",
+              "english": "Use d'accord, pas tout à fait, en revanche and je comprends to position yourself politely.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l3-block-03.mp3"
+            },
+            {
+              "id": "b1-u5-l3-block-04",
+              "kind": "Explanation",
+              "title": "Connectors",
+              "french": "La source est faible, donc la conclusion est fragile.",
+              "english": "Link ideas with cependant, par ailleurs, en effet, donc and or.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l3-block-04.mp3"
+            },
+            {
+              "id": "b1-u5-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je comprends votre inquiétude ; cependant, tous les journalistes ne travaillent pas de la même manière.",
+              "english": "I understand your concern; however, not all journalists work in the same way.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u5-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "D'accord sur le principe, mais je conteste la conclusion.",
+              "english": "Agreed in principle, but I challenge the conclusion.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l3-block-06.mp3"
+            },
+            {
+              "id": "b1-u5-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Répondez à une opinion avec un accord partiel.",
+              "english": "Respond to an opinion with partial agreement.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l3-block-07.mp3"
+            },
+            {
+              "id": "b1-u5-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Défendez une position en répondant à une objection.",
+              "english": "Defend a position by answering an objection.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u5-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u5-l3-ex-mc-01",
+                "b1-u5-l3-ex-mc-02",
+                "b1-u5-l3-ex-fb-01",
+                "b1-u5-l3-ex-wo-01",
+                "b1-u5-l3-ex-tr-01",
+                "b1-u5-l3-ex-dict-01",
+                "b1-u5-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u5-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : accords, désaccords et connecteurs.",
+              "english": "Today: agreement, disagreement and connectors.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u5-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « cependant ».",
+          "french": "Je comprends votre inquiétude ; cependant, tous les journalistes ne travaillent pas de la même manière.",
+          "options": [
+            "however",
+            "therefore",
+            "indeed",
+            "agreed"
+          ],
+          "answer": "however",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Cependant introduces a contrast.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "D'accord sur le principe, mais je conteste la conclusion.",
+          "options": [
+            "D'accord sur le principe, mais je conteste la conclusion.",
+            "Je suis tout à fait d'accord avec vous.",
+            "Selon moi, le débat est inutile.",
+            "En revanche, la source est fiable."
+          ],
+          "answer": "D'accord sur le principe, mais je conteste la conclusion.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear d'accord, mais and conteste.",
+          "audioFile": "media/audio/b1-u5-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u5-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the contrast connector.",
+          "french": "La source est faible, ___ la conclusion est fragile.",
+          "options": [
+            "donc",
+            "cependant",
+            "en effet",
+            "par ailleurs"
+          ],
+          "answer": "donc",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Donc expresses a consequence, not a contrast.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I understand your concern'.",
+          "french": null,
+          "options": null,
+          "answer": "Je comprends votre inquiétude",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "comprends",
+            "votre",
+            "inquiétude"
+          ],
+          "explanation": "Je comprends + votre inquiétude.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je reconnais que l'argument est solide, mais il reste incomplet.",
+          "options": null,
+          "answer": "I acknowledge that the argument is strong, but it remains incomplete.",
+          "acceptableAnswers": [
+            "I acknowledge that the argument is strong but it remains incomplete",
+            "I recognise that the argument is strong but it remains incomplete"
+          ],
+          "tokens": null,
+          "explanation": "Reconnaître means to acknowledge.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je comprends votre point de vue, mais je ne suis pas d'accord.",
+          "acceptableAnswers": [
+            "Je comprends votre point de vue, mais je ne suis pas d'accord"
+          ],
+          "tokens": null,
+          "explanation": "I understand your point of view, but I do not agree.",
+          "audioFile": "media/audio/b1-u5-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u5-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a reply agreeing partly and disagreeing partly with a media opinion. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je comprends votre inquiétude ; cependant, tous les journalistes ne travaillent pas de la même manière.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use d'accord, mais and a contrast connector.",
+          "audioFile": null,
+          "checklist": [
+            "I agreed with one point.",
+            "I disagreed with one point.",
+            "I used two connectors."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u5-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je comprends votre inquiétude ; cependant, tous les journalistes ne travaillent pas de la même manière.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u5-l3-block-05"
+        },
+        {
+          "id": "b1-u5-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Défendez une position en répondant à une objection.",
+          "englishGuidance": "Defend a position by answering an objection.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u5-l4",
+      "unitId": "b1-u5",
+      "title": "Discussing a story",
+      "topic": "Reported story and evaluation",
+      "summary": "Discuss a reported story, distinguish fact from interpretation and evaluate its angle.",
+      "objectives": [
+        "Summarise a reported story.",
+        "Distinguish facts from the journalist's angle.",
+        "Evaluate whether an example is representative."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u5-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u5-l4-grammar-01",
+          "title": "Reported speech",
+          "explanation": "Use il raconte que, elle explique que and le reportage montre que to report content.",
+          "examples": [
+            "Le reportage montre que la famille a déménagé.",
+            "Elle explique que le village perd des habitants."
+          ]
+        },
+        {
+          "id": "b1-u5-l4-grammar-02",
+          "title": "Evaluation adjectives",
+          "explanation": "Use crédible, émouvant, anecdotique and partial to evaluate a story.",
+          "examples": [
+            "Le témoignage est émouvant mais anecdotique.",
+            "Le récit paraît crédible."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u5-l4-vocab-v01",
+          "french": "reportage",
+          "english": "report",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v01.mp3",
+          "exampleFrench": "Le reportage suit une famille pendant un mois.",
+          "exampleEnglish": "The report follows a family for a month."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v02",
+          "french": "témoignage",
+          "english": "testimony",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v02.mp3",
+          "exampleFrench": "Son témoignage change la perspective.",
+          "exampleEnglish": "Her testimony changes the perspective."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v03",
+          "french": "personnage",
+          "english": "character",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v03.mp3",
+          "exampleFrench": "Le personnage principal est un agriculteur.",
+          "exampleEnglish": "The main character is a farmer."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v04",
+          "french": "sujet",
+          "english": "subject",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v04.mp3",
+          "exampleFrench": "Le sujet du reportage est la relocalisation.",
+          "exampleEnglish": "The subject of the report is relocation."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v05",
+          "french": "angle",
+          "english": "angle",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v05.mp3",
+          "exampleFrench": "Le journaliste choisit un angle personnel.",
+          "exampleEnglish": "The journalist chooses a personal angle."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v06",
+          "french": "illustrer",
+          "english": "to illustrate",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v06.mp3",
+          "exampleFrench": "Une photo illustre le problème.",
+          "exampleEnglish": "A photo illustrates the problem."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v07",
+          "french": "raconter",
+          "english": "to tell",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v07.mp3",
+          "exampleFrench": "Le reportage raconte une réussite locale.",
+          "exampleEnglish": "The report tells of a local success."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v08",
+          "french": "décrire",
+          "english": "to describe",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v08.mp3",
+          "exampleFrench": "Il décrit la vie dans un petit village.",
+          "exampleEnglish": "He describes life in a small village."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v09",
+          "french": "souligner",
+          "english": "to emphasise",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v09.mp3",
+          "exampleFrench": "Le texte souligne les difficultés du quotidien.",
+          "exampleEnglish": "The text emphasises everyday difficulties."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v10",
+          "french": "émouvant",
+          "english": "moving",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v10.mp3",
+          "exampleFrench": "Le témoignage est émouvant.",
+          "exampleEnglish": "The testimony is moving."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v11",
+          "french": "crédible",
+          "english": "credible",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v11.mp3",
+          "exampleFrench": "Le récit paraît crédible.",
+          "exampleEnglish": "The story seems credible."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v12",
+          "french": "anecdotique",
+          "english": "anecdotal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v12.mp3",
+          "exampleFrench": "Cet exemple reste anecdotique.",
+          "exampleEnglish": "This example remains anecdotal."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v13",
+          "french": "généraliser",
+          "english": "to generalise",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v13.mp3",
+          "exampleFrench": "On ne peut pas généraliser à partir d'un cas.",
+          "exampleEnglish": "We cannot generalise from one case."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v14",
+          "french": "contexte",
+          "english": "context",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v14.mp3",
+          "exampleFrench": "Le contexte économique est important.",
+          "exampleEnglish": "The economic context is important."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v15",
+          "french": "lecteur",
+          "english": "reader",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v15.mp3",
+          "exampleFrench": "Le lecteur peut se faire son opinion.",
+          "exampleEnglish": "The reader can form an opinion."
+        },
+        {
+          "id": "b1-u5-l4-vocab-v16",
+          "french": "message",
+          "english": "message",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l4-vocab-v16.mp3",
+          "exampleFrench": "Le message du reportage est ambigu.",
+          "exampleEnglish": "The report's message is ambiguous."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u5-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Report a story and evaluate its angle.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u5-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Discuter d'un reportage et distinguer les faits de l'interprétation.",
+              "english": "Discuss a report and separate facts from interpretation.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u5-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce qui rend un reportage crédible ?",
+              "english": "What makes a report credible?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u5-l4-block-03",
+              "kind": "Explanation",
+              "title": "Reported speech",
+              "french": "Le reportage montre que la famille a déménagé.",
+              "english": "Use il raconte que, elle explique que and le reportage montre que to report content.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l4-block-03.mp3"
+            },
+            {
+              "id": "b1-u5-l4-block-04",
+              "kind": "Explanation",
+              "title": "Evaluation adjectives",
+              "french": "Le témoignage est émouvant mais anecdotique.",
+              "english": "Use crédible, émouvant, anecdotique and partial to evaluate a story.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l4-block-04.mp3"
+            },
+            {
+              "id": "b1-u5-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le reportage raconte une réussite locale ; pourtant, on ne peut pas généraliser à partir d'un seul cas.",
+              "english": "The report tells of a local success; yet one cannot generalise from a single case.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u5-l4-block-06",
+              "kind": "Dialogue",
+              "title": "Discussing the report",
+              "french": "— Tu as entendu le reportage sur l'école du village ?\n— Oui, il est émouvant, mais je trouve qu'il généralise un peu.\n— Pourtant, la journaliste précise que le financement reste fragile.\n— C'est vrai, et elle cite deux parents, pas seulement le maire.",
+              "english": "A conversation evaluating the report's angle and evidence.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l4-block-06.mp3"
+            },
+            {
+              "id": "b1-u5-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le journaliste décrit une famille qui a quitté la ville pour la campagne.",
+              "english": "The journalist describes a family that left the city for the countryside.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l4-block-07.mp3"
+            },
+            {
+              "id": "b1-u5-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Résumez le reportage en deux phrases, puis donnez votre évaluation.",
+              "english": "Summarise the report in two sentences, then give your evaluation.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l4-block-08.mp3"
+            },
+            {
+              "id": "b1-u5-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Discutez de l'angle d'un reportage et de sa portée.",
+              "english": "Discuss a report's angle and its scope.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u5-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u5-l4-ex-mc-01",
+                "b1-u5-l4-ex-mc-02",
+                "b1-u5-l4-ex-fb-01",
+                "b1-u5-l4-ex-wo-01",
+                "b1-u5-l4-ex-tr-01",
+                "b1-u5-l4-ex-dict-01",
+                "b1-u5-l4-ex-dialogue-01",
+                "b1-u5-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u5-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : raconter, citer et évaluer un reportage.",
+              "english": "Today: reporting, quoting and evaluating a report.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u5-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « témoignage ».",
+          "french": "Le reportage raconte une réussite locale ; pourtant, on ne peut pas généraliser à partir d'un seul cas.",
+          "options": [
+            "testimony",
+            "headline",
+            "advert",
+            "channel"
+          ],
+          "answer": "testimony",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un témoignage is a first-person account.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le journaliste décrit une famille qui a quitté la ville pour la campagne.",
+          "options": [
+            "Le journaliste décrit une famille qui a quitté la ville pour la campagne.",
+            "Le reportage critique les réseaux sociaux.",
+            "La journaliste interviewe le maire.",
+            "Le témoignage parle d'un nouveau média."
+          ],
+          "answer": "Le journaliste décrit une famille qui a quitté la ville pour la campagne.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear journaliste, décrit and famille.",
+          "audioFile": "media/audio/b1-u5-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u5-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the reported-speech verb.",
+          "french": "Le reportage ___ que la famille a déménagé.",
+          "options": [
+            "montre",
+            "monte",
+            "montrent",
+            "montrer"
+          ],
+          "answer": "montre",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le reportage montre que introduces reported content.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The testimony is moving'.",
+          "french": null,
+          "options": null,
+          "answer": "Le témoignage est émouvant",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "témoignage",
+            "est",
+            "émouvant"
+          ],
+          "explanation": "Le témoignage + est + adjective.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "On ne peut pas généraliser à partir d'un seul cas.",
+          "options": null,
+          "answer": "One cannot generalise from a single case.",
+          "acceptableAnswers": [
+            "One cannot generalise from a single case",
+            "You cannot generalise from a single case"
+          ],
+          "tokens": null,
+          "explanation": "À partir de means from or based on.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le reportage raconte une réussite locale.",
+          "acceptableAnswers": [
+            "Le reportage raconte une réussite locale"
+          ],
+          "tokens": null,
+          "explanation": "The report tells of a local success.",
+          "audioFile": "media/audio/b1-u5-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u5-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the polite disagreement.",
+          "french": "— Le reportage est parfait. — ___, mais il reste anecdotique.",
+          "options": [
+            "Pas tout à fait",
+            "Tout à fait",
+            "Bien sûr",
+            "Sans doute"
+          ],
+          "answer": "Pas tout à fait",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In this informal conversation context, pas tout à fait politely introduces a disagreement.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short evaluation of a report you know. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le reportage raconte une réussite locale ; pourtant, on ne peut pas généraliser à partir d'un seul cas.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use reported speech and evaluation adjectives.",
+          "audioFile": null,
+          "checklist": [
+            "I summarised the story.",
+            "I named the angle.",
+            "I evaluated the evidence."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u5-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le reportage raconte une réussite locale ; pourtant, on ne peut pas généraliser à partir d'un seul cas.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u5-l4-block-05"
+        },
+        {
+          "id": "b1-u5-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Discutez de l'angle d'un reportage et de sa portée.",
+          "englishGuidance": "Discuss a report's angle and its scope.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u5-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "témoignage / témoin",
+          "french": "témoignage, témoin",
+          "englishGuidance": "Practise the final consonant in témoin and the longer ending in témoignage.",
+          "checklist": [
+            "I heard the difference.",
+            "I pronounced both endings.",
+            "I repeated the pair."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "b1-u5-l4-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Reported speech rhythm",
+          "french": "Le reportage montre que la famille a déménagé.",
+          "englishGuidance": "Stress reportage and déménagé; keep que unstressed.",
+          "checklist": [
+            "I stressed two words.",
+            "I kept que light.",
+            "I maintained the rhythm."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u5-l5",
+      "unitId": "b1-u5",
+      "title": "A review",
+      "topic": "Review writing",
+      "summary": "Read a review, identify its criteria and write a balanced review with a recommendation.",
+      "objectives": [
+        "Identify a reviewer's criteria.",
+        "Distinguish strengths from weaknesses.",
+        "Write a recommendation with a reason."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u5-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u5-l5-grammar-01",
+          "title": "Review structure",
+          "explanation": "A review names the work, summarises it briefly, evaluates strengths and weaknesses, then recommends or advises against it.",
+          "examples": [
+            "Ce documentaire est réussi, mais sa fin reste conventionnelle.",
+            "Je le recommande aux spectateurs curieux."
+          ]
+        },
+        {
+          "id": "b1-u5-l5-grammar-02",
+          "title": "Subjunctive after evaluation",
+          "explanation": "Use il est important que, il est dommage que + subjunctive to evaluate.",
+          "examples": [
+            "Il est dommage que la fin soit si prévisible.",
+            "Il est important que le public comprenne le contexte."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u5-l5-vocab-v01",
+          "french": "critique",
+          "english": "review",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v01.mp3",
+          "exampleFrench": "La critique du film paraît demain.",
+          "exampleEnglish": "The film review appears tomorrow."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v02",
+          "french": "œuvre",
+          "english": "work",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v02.mp3",
+          "exampleFrench": "Cette œuvre divise le public.",
+          "exampleEnglish": "This work divides the public."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v03",
+          "french": "intrigue",
+          "english": "plot",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v03.mp3",
+          "exampleFrench": "L'intrigue reste prévisible.",
+          "exampleEnglish": "The plot remains predictable."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v04",
+          "french": "personnage principal",
+          "english": "main character",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v04.mp3",
+          "exampleFrench": "Le personnage principal est convaincant.",
+          "exampleEnglish": "The main character is convincing."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v05",
+          "french": "mise en scène",
+          "english": "direction",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v05.mp3",
+          "exampleFrench": "La mise en scène est inventives.",
+          "exampleEnglish": "The direction is inventive."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v06",
+          "french": "rythme",
+          "english": "pace",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v06.mp3",
+          "exampleFrench": "Le rythme ralentit au milieu.",
+          "exampleEnglish": "The pace slows in the middle."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v07",
+          "french": "dialogue",
+          "english": "dialogue",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v07.mp3",
+          "exampleFrench": "Les dialogues sonnent naturels.",
+          "exampleEnglish": "The dialogue sounds natural."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v08",
+          "french": "thème",
+          "english": "theme",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v08.mp3",
+          "exampleFrench": "Le thème principal est la mémoire.",
+          "exampleEnglish": "The main theme is memory."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v09",
+          "french": "original",
+          "english": "original",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v09.mp3",
+          "exampleFrench": "Le point de vue est original.",
+          "exampleEnglish": "The point of view is original."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v10",
+          "french": "conventionnel",
+          "english": "conventional",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v10.mp3",
+          "exampleFrench": "La fin reste conventionnelle.",
+          "exampleEnglish": "The ending remains conventional."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v11",
+          "french": "réussi",
+          "english": "successful",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v11.mp3",
+          "exampleFrench": "Le portrait est réussi.",
+          "exampleEnglish": "The portrait is successful."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v12",
+          "french": "inégal",
+          "english": "uneven",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v12.mp3",
+          "exampleFrench": "Le résultat est inégal.",
+          "exampleEnglish": "The result is uneven."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v13",
+          "french": "recommander",
+          "english": "to recommend",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v13.mp3",
+          "exampleFrench": "Je recommande ce documentaire.",
+          "exampleEnglish": "I recommend this documentary."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v14",
+          "french": "déconseiller",
+          "english": "to advise against",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v14.mp3",
+          "exampleFrench": "Je le déconseille aux jeunes enfants.",
+          "exampleEnglish": "I advise against it for young children."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v15",
+          "french": "public",
+          "english": "audience",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v15.mp3",
+          "exampleFrench": "Le public applaudit longuement.",
+          "exampleEnglish": "The audience applauds for a long time."
+        },
+        {
+          "id": "b1-u5-l5-vocab-v16",
+          "french": "sortie",
+          "english": "release",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l5-vocab-v16.mp3",
+          "exampleFrench": "La sortie est prévue en mars.",
+          "exampleEnglish": "The release is scheduled for March."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u5-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Evaluate a work and write a recommendation.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u5-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Lire une critique et rédiger un avis équilibré.",
+              "english": "Read a review and write a balanced opinion.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u5-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quels critères utilisez-vous pour juger un film ou un documentaire ?",
+              "english": "What criteria do you use to judge a film or documentary?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u5-l5-block-03",
+              "kind": "Explanation",
+              "title": "Review structure",
+              "french": "Ce documentaire est réussi, mais sa fin reste conventionnelle.",
+              "english": "A review names the work, summarises it briefly, evaluates strengths and weaknesses, then recommends or advises against it.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l5-block-03.mp3"
+            },
+            {
+              "id": "b1-u5-l5-block-04",
+              "kind": "Explanation",
+              "title": "Subjunctive after evaluation",
+              "french": "Il est dommage que la fin soit si prévisible.",
+              "english": "Use il est important que, il est dommage que + subjunctive to evaluate.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l5-block-04.mp3"
+            },
+            {
+              "id": "b1-u5-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La critique reconnaît la qualité des images, mais elle critique le rythme et la fin.",
+              "english": "The review acknowledges the quality of the images but criticises the pace and the ending.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u5-l5-block-06",
+              "kind": "Reading",
+              "title": "Review: a documentary about memory",
+              "french": "Ce documentaire suit trois personnes qui reviennent dans leur village natal. La mise en scène est sobre et les témoignages sont émouvants. Pourtant, le rythme ralentit au milieu et certains exemples restent anecdotiques. Le film pose une question importante : que garde-t-on du passé ? Je le recommande pour la qualité des portraits, mais pas pour son analyse historique.",
+              "english": "A balanced review of a documentary about memory.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l5-block-06.mp3"
+            },
+            {
+              "id": "b1-u5-l5-block-07",
+              "kind": "Reading",
+              "title": "Why the ending divides viewers",
+              "french": "La fin du documentaire laisse volontairement plusieurs questions ouvertes. Certains spectateurs trouvent cette ambiguïté réussie ; d'autres la jugent frustrante. La réalisatrice explique qu'elle ne voulait pas imposer une conclusion morale. Cette choix renforce le thème de la mémoire, mais il affaiblit la portée politique du film.",
+              "english": "The ending divides viewers because it leaves questions open.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l5-block-07.mp3"
+            },
+            {
+              "id": "b1-u5-l5-block-08",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "La critique recommande le documentaire malgré un rythme inégal.",
+              "english": "The review recommends the documentary despite uneven pacing.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l5-block-08.mp3"
+            },
+            {
+              "id": "b1-u5-l5-block-09",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Classez trois arguments en points forts et points faibles.",
+              "english": "Sort three arguments into strengths and weaknesses.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l5-block-09.mp3"
+            },
+            {
+              "id": "b1-u5-l5-block-10",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Rédigez une critique courte avec une recommandation claire.",
+              "english": "Write a short review with a clear recommendation.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l5-block-10.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u5-l5-block-11",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u5-l5-ex-mc-01",
+                "b1-u5-l5-ex-mc-02",
+                "b1-u5-l5-ex-fb-01",
+                "b1-u5-l5-ex-wo-01",
+                "b1-u5-l5-ex-tr-01",
+                "b1-u5-l5-ex-dict-01",
+                "b1-u5-l5-ex-read-01",
+                "b1-u5-l5-ex-read-02",
+                "b1-u5-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u5-l5-block-12",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : critères, équilibre et recommandation.",
+              "english": "Today: criteria, balance and recommendation.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u5-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « inégal ».",
+          "french": "La critique reconnaît la qualité des images, mais elle critique le rythme et la fin.",
+          "options": [
+            "uneven",
+            "original",
+            "moving",
+            "successful"
+          ],
+          "answer": "uneven",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Inégal means uneven or inconsistent.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "La critique recommande le documentaire malgré un rythme inégal.",
+          "options": [
+            "La critique recommande le documentaire malgré un rythme inégal.",
+            "La critique déconseille le film à tout le monde.",
+            "Le public quitte la salle pendant la séance.",
+            "La sortie du documentaire est annulée."
+          ],
+          "answer": "La critique recommande le documentaire malgré un rythme inégal.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear critique, recommande and inégal.",
+          "audioFile": "media/audio/b1-u5-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u5-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct subjunctive.",
+          "french": "Il est dommage que la fin ___ prévisible.",
+          "options": [
+            "soit",
+            "est",
+            "sera",
+            "être"
+          ],
+          "answer": "soit",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il est dommage que triggers the subjunctive soit.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I recommend this documentary'.",
+          "french": null,
+          "options": null,
+          "answer": "Je recommande ce documentaire",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "recommande",
+            "ce",
+            "documentaire"
+          ],
+          "explanation": "Recommander + direct object.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Les dialogues sonnent naturels, mais le rythme ralentit au milieu.",
+          "options": null,
+          "answer": "The dialogue sounds natural, but the pace slows in the middle.",
+          "acceptableAnswers": [
+            "The dialogue sounds natural but the pace slows in the middle",
+            "The dialogues sound natural but the pace slows in the middle"
+          ],
+          "tokens": null,
+          "explanation": "Sonnent is the present tense of sonner.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je recommande ce documentaire malgré un rythme inégal.",
+          "acceptableAnswers": [
+            "Je recommande ce documentaire malgré un rythme inégal"
+          ],
+          "tokens": null,
+          "explanation": "I recommend this documentary despite uneven pacing.",
+          "audioFile": "media/audio/b1-u5-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u5-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What does the review recommend?",
+          "french": "Je le recommande pour la qualité des portraits, mais pas pour son analyse historique.",
+          "options": [
+            "The portraits but not the historical analysis",
+            "The historical analysis but not the portraits",
+            "Nothing in the film",
+            "Only the ending"
+          ],
+          "answer": "The portraits but not the historical analysis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The reviewer recommends it for the portraits, not the historical analysis.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Why does the ending divide viewers?",
+          "french": "La fin du documentaire laisse volontairement plusieurs questions ouvertes. Certains spectateurs trouvent cette ambiguïté réussie ; d'autres la jugent frustrante.",
+          "options": [
+            "It leaves questions open",
+            "It is too short",
+            "It has no characters",
+            "It repeats the beginning"
+          ],
+          "answer": "It leaves questions open",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The ending deliberately leaves several questions open.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 120-word review of a film, book or documentary. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La critique reconnaît la qualité des images, mais elle critique le rythme et la fin.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Keep a balanced structure and justify the recommendation.",
+          "audioFile": null,
+          "checklist": [
+            "I named the work and its theme.",
+            "I gave one strength and one weakness.",
+            "I ended with a recommendation."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u5-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La critique reconnaît la qualité des images, mais elle critique le rythme et la fin.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u5-l5-block-05"
+        },
+        {
+          "id": "b1-u5-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Rédigez une critique courte avec une recommandation claire.",
+          "englishGuidance": "Write a short review with a clear recommendation.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "b1-u5-l6",
+      "unitId": "b1-u5",
+      "title": "Review",
+      "topic": "Consolidation",
+      "summary": "Consolidate media vocabulary, opinion language and review writing in a short discussion and task.",
+      "objectives": [
+        "Summarise a media debate.",
+        "Give a balanced opinion.",
+        "Plan a review with criteria and a recommendation."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "b1-u5-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "b1-u5-l6-grammar-01",
+          "title": "Consolidating opinion",
+          "explanation": "Combine opinion phrases, concession and subjunctive triggers in a short argument.",
+          "examples": [
+            "À mon avis, il faut que les médias expliquent leurs sources, même si la vérification coûte cher.",
+            "Je reconnais les limites du reportage ; cependant, son témoignage reste utile."
+          ]
+        },
+        {
+          "id": "b1-u5-l6-grammar-02",
+          "title": "Review checklist",
+          "explanation": "Use a checklist: work, theme, strength, weakness, evidence, recommendation.",
+          "examples": [
+            "L'œuvre est originale, mais l'analyse reste incomplète.",
+            "Je la recommande pour son témoignage, pas pour sa méthode."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "b1-u5-l6-vocab-v01",
+          "french": "bilan",
+          "english": "assessment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v01.mp3",
+          "exampleFrench": "Le bilan du débat est mitigé.",
+          "exampleEnglish": "The assessment of the debate is mixed."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v02",
+          "french": "synthèse",
+          "english": "summary",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v02.mp3",
+          "exampleFrench": "La synthèse reprend les points principaux.",
+          "exampleEnglish": "The summary covers the main points."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v03",
+          "french": "argument",
+          "english": "argument",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v03.mp3",
+          "exampleFrench": "Chaque argument doit être étayé.",
+          "exampleEnglish": "Each argument must be supported."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v04",
+          "french": "exemple",
+          "english": "example",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v04.mp3",
+          "exampleFrench": "Un exemple concret renforce la thèse.",
+          "exampleEnglish": "A concrete example strengthens the thesis."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v05",
+          "french": "preuve",
+          "english": "evidence",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v05.mp3",
+          "exampleFrench": "La preuve manque encore.",
+          "exampleEnglish": "The evidence is still missing."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v06",
+          "french": "source fiable",
+          "english": "reliable source",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v06.mp3",
+          "exampleFrench": "Une source fiable est indispensable.",
+          "exampleEnglish": "A reliable source is essential."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v07",
+          "french": "vérifier",
+          "english": "to verify",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v07.mp3",
+          "exampleFrench": "Vérifiez les faits avant de conclure.",
+          "exampleEnglish": "Verify the facts before concluding."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v08",
+          "french": "comparer",
+          "english": "to compare",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v08.mp3",
+          "exampleFrench": "Comparez les deux articles.",
+          "exampleEnglish": "Compare the two articles."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v09",
+          "french": "reformuler",
+          "english": "to rephrase",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v09.mp3",
+          "exampleFrench": "Reformulez l'idée avec vos mots.",
+          "exampleEnglish": "Rephrase the idea in your own words."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v10",
+          "french": "conclure",
+          "english": "to conclude",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v10.mp3",
+          "exampleFrench": "Concluez par une position claire.",
+          "exampleEnglish": "Conclude with a clear position."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v11",
+          "french": "recommandation",
+          "english": "recommendation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v11.mp3",
+          "exampleFrench": "La recommandation doit être justifiée.",
+          "exampleEnglish": "The recommendation must be justified."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v12",
+          "french": "limite",
+          "english": "limitation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v12.mp3",
+          "exampleFrench": "Reconnaissez les limites de votre analyse.",
+          "exampleEnglish": "Acknowledge the limitations of your analysis."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v13",
+          "french": "débat",
+          "english": "debate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v13.mp3",
+          "exampleFrench": "Le débat oppose deux visions.",
+          "exampleEnglish": "The debate pits two visions against each other."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v14",
+          "french": "média",
+          "english": "media",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v14.mp3",
+          "exampleFrench": "Les médias influencent l'agenda public.",
+          "exampleEnglish": "The media influence the public agenda."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v15",
+          "french": "opinion publique",
+          "english": "public opinion",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v15.mp3",
+          "exampleFrench": "L'opinion publique évolue vite.",
+          "exampleEnglish": "Public opinion changes quickly."
+        },
+        {
+          "id": "b1-u5-l6-vocab-v16",
+          "french": "responsabilité",
+          "english": "responsibility",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/b1-u5-l6-vocab-v16.mp3",
+          "exampleFrench": "La responsabilité du journaliste est grande.",
+          "exampleEnglish": "The journalist's responsibility is great."
+        }
+      ],
+      "sections": [
+        {
+          "id": "b1-u5-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate opinion and review skills.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "b1-u5-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Consolider les médias, l'opinion et la critique.",
+              "english": "Consolidate media, opinion and review language.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "b1-u5-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel média vous influence le plus ?",
+              "english": "Which medium influences you most?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "b1-u5-l6-block-03",
+              "kind": "Explanation",
+              "title": "Consolidating opinion",
+              "french": "À mon avis, il faut que les médias expliquent leurs sources, même si la vérification coûte cher.",
+              "english": "Combine opinion phrases, concession and subjunctive triggers in a short argument.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l6-block-03.mp3"
+            },
+            {
+              "id": "b1-u5-l6-block-04",
+              "kind": "Explanation",
+              "title": "Review checklist",
+              "french": "L'œuvre est originale, mais l'analyse reste incomplète.",
+              "english": "Use a checklist: work, theme, strength, weakness, evidence, recommendation.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l6-block-04.mp3"
+            },
+            {
+              "id": "b1-u5-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "À mon avis, une critique utile décrit l'œuvre, reconnaît ses limites et justifie sa recommandation.",
+              "english": "In my opinion, a useful review describes the work, acknowledges its limits and justifies its recommendation.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "b1-u5-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le débat oppose ceux qui veulent plus de contrôle et ceux qui défendent la liberté de la presse.",
+              "english": "The debate pits those who want more control against those who defend press freedom.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l6-block-06.mp3"
+            },
+            {
+              "id": "b1-u5-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Préparez trois critères pour votre critique.",
+              "english": "Prepare three criteria for your review.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l6-block-07.mp3"
+            },
+            {
+              "id": "b1-u5-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez votre critique et répondez à une objection.",
+              "english": "Present your review and answer an objection.",
+              "ipa": null,
+              "audioFile": "media/audio/b1-u5-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "b1-u5-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "b1-u5-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "b1-u5-l6-ex-mc-01",
+                "b1-u5-l6-ex-mc-02",
+                "b1-u5-l6-ex-fb-01",
+                "b1-u5-l6-ex-wo-01",
+                "b1-u5-l6-ex-tr-01",
+                "b1-u5-l6-ex-dict-01",
+                "b1-u5-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "b1-u5-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : synthèse, critique et recommandation.",
+              "english": "Today: synthesis, review and recommendation.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "b1-u5-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « bilan ».",
+          "french": "À mon avis, une critique utile décrit l'œuvre, reconnaît ses limites et justifie sa recommandation.",
+          "options": [
+            "assessment",
+            "headline",
+            "source",
+            "subscriber"
+          ],
+          "answer": "assessment",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un bilan is an assessment or review of a situation.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le débat oppose ceux qui veulent plus de contrôle et ceux qui défendent la liberté de la presse.",
+          "options": [
+            "Le débat oppose ceux qui veulent plus de contrôle et ceux qui défendent la liberté de la presse.",
+            "Le journal publie seulement des publicités.",
+            "Les réseaux sociaux ont fermé hier.",
+            "La critique recommande tous les documentaires."
+          ],
+          "answer": "Le débat oppose ceux qui veulent plus de contrôle et ceux qui défendent la liberté de la presse.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear débat, contrôle and liberté de la presse.",
+          "audioFile": "media/audio/b1-u5-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "b1-u5-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct connector.",
+          "french": "La vérification coûte cher ; ___, elle est indispensable.",
+          "options": [
+            "cependant",
+            "donc",
+            "en effet",
+            "par exemple"
+          ],
+          "answer": "cependant",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Cependant marks a contrast between cost and necessity.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The assessment is mixed'.",
+          "french": null,
+          "options": null,
+          "answer": "Le bilan est mitigé",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "bilan",
+            "est",
+            "mitigé"
+          ],
+          "explanation": "Le bilan + est + adjective.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Une source fiable est indispensable, même si elle coûte cher.",
+          "options": null,
+          "answer": "A reliable source is essential, even if it is expensive.",
+          "acceptableAnswers": [
+            "A reliable source is essential even if it is expensive",
+            "A reliable source is indispensable even if it costs a lot"
+          ],
+          "tokens": null,
+          "explanation": "Même si introduces a concession.",
+          "audioFile": null
+        },
+        {
+          "id": "b1-u5-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Une critique utile justifie sa recommandation.",
+          "acceptableAnswers": [
+            "Une critique utile justifie sa recommandation"
+          ],
+          "tokens": null,
+          "explanation": "A useful review justifies its recommendation.",
+          "audioFile": "media/audio/b1-u5-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "b1-u5-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Plan and write a 150-word review with a clear recommendation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "À mon avis, une critique utile décrit l'œuvre, reconnaît ses limites et justifie sa recommandation.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the review structure and at least two connectors.",
+          "audioFile": null,
+          "checklist": [
+            "I described the work and theme.",
+            "I gave a strength and a weakness.",
+            "I justified my recommendation."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "b1-u5-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "À mon avis, une critique utile décrit l'œuvre, reconnaît ses limites et justifie sa recommandation.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "b1-u5-l6-block-05"
+        },
+        {
+          "id": "b1-u5-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez votre critique et répondez à une objection.",
+          "englishGuidance": "Present your review and answer an objection.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "b1-u5-can-01",
+      "level": "B1",
+      "mode": "Reception",
+      "skills": [
+        "Recognition"
+      ],
+      "text": "Identify types of media and the sources behind a short news item.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u5-can-02",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Give and qualify an opinion about a media story.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u5-can-03",
+      "level": "B1",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Follow a discussion and identify agreement, disagreement and concession.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u5-can-04",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Discuss a reported story and separate facts from interpretation.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u5-can-05",
+      "level": "B1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a balanced review with criteria and a recommendation.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "b1-u5-can-06",
+      "level": "B1",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Summarise a media debate and explain the main positions to someone else.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "b1-u5-edge-01",
+      "fromId": "b1-u5-l1",
+      "toId": "b1-u5-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u5-edge-02",
+      "fromId": "b1-u5-l2",
+      "toId": "b1-u5-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u5-edge-03",
+      "fromId": "b1-u5-l3",
+      "toId": "b1-u5-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u5-edge-04",
+      "fromId": "b1-u5-l4",
+      "toId": "b1-u5-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u5-edge-05",
+      "fromId": "b1-u5-l5",
+      "toId": "b1-u5-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u5-edge-06",
+      "fromId": "b1-u5-l6",
+      "toId": "b1-u5-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "b1-u5-edge-07",
+      "fromId": "b1-u5-in-01-check-01",
+      "toId": "b1-u5-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u5-edge-08",
+      "fromId": "b1-u5-in-02-check-01",
+      "toId": "b1-u5-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u5-edge-09",
+      "fromId": "b1-u5-in-03-check-01",
+      "toId": "b1-u5-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u5-edge-10",
+      "fromId": "b1-u5-in-04-check-01",
+      "toId": "b1-u5-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u5-edge-11",
+      "fromId": "b1-u5-in-05-check-01",
+      "toId": "b1-u5-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u5-edge-12",
+      "fromId": "b1-u5-in-06-check-01",
+      "toId": "b1-u5-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u5-edge-13",
+      "fromId": "b1-u5-task-01",
+      "toId": "b1-u5-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u5-edge-14",
+      "fromId": "b1-u5-l2-ex-fb-01",
+      "toId": "b1-u5-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "b1-u5-edge-15",
+      "fromId": "b1-u5-l2-ex-writ-01",
+      "toId": "b1-u5-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u5-edge-16",
+      "fromId": "b1-u5-l4-ex-writ-01",
+      "toId": "b1-u5-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u5-edge-17",
+      "fromId": "b1-u5-l5-ex-writ-01",
+      "toId": "b1-u5-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "b1-u5-edge-18",
+      "fromId": "b1-u5-l6-ex-writ-01",
+      "toId": "b1-u5-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "b1-u5-in-01",
+      "lessonId": "b1-u5-l1",
+      "title": "Morning news brief",
+      "mode": "Reading",
+      "french": "Le journal local publie un article sur le nouveau centre culturel. La journaliste cite trois habitants et vérifie le budget auprès de la mairie. L'article paraît aussi en ligne, mais la version imprimée contient une photo supplémentaire.",
+      "english": "A local newspaper article about a new cultural centre, with residents and budget sources.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u5-l1-vocab-v01",
+        "b1-u5-l1-vocab-v02",
+        "b1-u5-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u5-l1-grammar-01",
+        "b1-u5-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u5-can-01"
+      ],
+      "checks": [
+        {
+          "id": "b1-u5-in-01-check-01",
+          "prompt": "What is the article about?",
+          "options": [
+            "A new cultural centre",
+            "A national election",
+            "A media strike",
+            "A new newspaper"
+          ],
+          "answer": "A new cultural centre",
+          "explanation": "The article is about the new cultural centre.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u5-in-01-check-02",
+          "prompt": "Who does the journalist quote?",
+          "options": [
+            "Three residents",
+            "The mayor only",
+            "A foreign journalist",
+            "No one"
+          ],
+          "answer": "Three residents",
+          "explanation": "The text says trois habitants.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the article's sources to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    },
+    {
+      "id": "b1-u5-in-02",
+      "lessonId": "b1-u5-l2",
+      "title": "Opinion column",
+      "mode": "Reading",
+      "french": "À mon avis, la télévision publique doit rester indépendante. Il faut que les journalistes puissent travailler sans pression commerciale. Selon moi, une information fiable coûte cher, mais elle est indispensable à la démocratie.",
+      "english": "An opinion column arguing that public television must remain independent.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u5-l2-vocab-v01",
+        "b1-u5-l2-vocab-v02",
+        "b1-u5-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u5-l2-grammar-01",
+        "b1-u5-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u5-can-02"
+      ],
+      "checks": [
+        {
+          "id": "b1-u5-in-02-check-01",
+          "prompt": "What does the author defend?",
+          "options": [
+            "Public television independence",
+            "Commercial advertising",
+            "A new channel",
+            "Less journalism"
+          ],
+          "answer": "Public television independence",
+          "explanation": "The column defends public television independence.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u5-in-02-check-02",
+          "prompt": "What does the author say about reliable information?",
+          "options": [
+            "It is expensive but essential",
+            "It is cheap",
+            "It is unnecessary",
+            "It is always commercial"
+          ],
+          "answer": "It is expensive but essential",
+          "explanation": "The text says it costs a lot but is indispensable.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise the author's position for a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    },
+    {
+      "id": "b1-u5-in-03",
+      "lessonId": "b1-u5-l3",
+      "title": "Readers' letters",
+      "mode": "Reading",
+      "french": "Je suis d'accord avec l'idée que la presse doit être indépendante. En revanche, je trouve que certains articles manquent de nuance. Par ailleurs, les lecteurs doivent aussi vérifier leurs sources avant de partager une information.",
+      "english": "Readers discuss press independence, nuance and reader responsibility.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u5-l3-vocab-v01",
+        "b1-u5-l3-vocab-v02",
+        "b1-u5-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u5-l3-grammar-01",
+        "b1-u5-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u5-can-03"
+      ],
+      "checks": [
+        {
+          "id": "b1-u5-in-03-check-01",
+          "prompt": "What does the reader agree with?",
+          "options": [
+            "Press independence",
+            "Lower prices",
+            "Less news",
+            "Commercial advertising"
+          ],
+          "answer": "Press independence",
+          "explanation": "The reader agrees that the press must be independent.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u5-in-03-check-02",
+          "prompt": "What criticism does the reader make?",
+          "options": [
+            "Some articles lack nuance",
+            "The press is too cheap",
+            "There are too many readers",
+            "The sources are always reliable"
+          ],
+          "answer": "Some articles lack nuance",
+          "explanation": "The reader says certains articles manquent de nuance.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Report both agreement and criticism to a partner.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    },
+    {
+      "id": "b1-u5-in-04",
+      "lessonId": "b1-u5-l4",
+      "title": "Radio report: a village school",
+      "mode": "Listening",
+      "french": "Le reportage suit une école de village qui a rouvert grâce à des familles venues de la ville. La journaliste interviewe deux parents et une enseignante. Le reportage montre une réussite locale, mais il précise que le financement reste fragile.",
+      "english": "A radio report about a village school reopened by families moving from the city.",
+      "audioFile": "media/audio/b1-u5-in-04.mp3",
+      "vocabularyIds": [
+        "b1-u5-l4-vocab-v01",
+        "b1-u5-l4-vocab-v02",
+        "b1-u5-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u5-l4-grammar-01",
+        "b1-u5-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u5-can-04"
+      ],
+      "checks": [
+        {
+          "id": "b1-u5-in-04-check-01",
+          "prompt": "Why did the school reopen?",
+          "options": [
+            "Families moved from the city",
+            "The mayor funded a new building",
+            "The pupils moved away",
+            "A company bought the school"
+          ],
+          "answer": "Families moved from the city",
+          "explanation": "The report says families came from the city.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u5-in-04-check-02",
+          "prompt": "What limitation does the report mention?",
+          "options": [
+            "Funding remains fragile",
+            "There are no teachers",
+            "The pupils are too young",
+            "The building is closed"
+          ],
+          "answer": "Funding remains fragile",
+          "explanation": "The report says le financement reste fragile.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the report's success and limitation to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    },
+    {
+      "id": "b1-u5-in-05",
+      "lessonId": "b1-u5-l5",
+      "title": "Review: a documentary about memory",
+      "mode": "Reading",
+      "french": "Ce documentaire suit trois personnes qui reviennent dans leur village natal. La mise en scène est sobre et les témoignages sont émouvants. Pourtant, le rythme ralentit au milieu et certains exemples restent anecdotiques. Le film pose une question importante : que garde-t-on du passé ? Je le recommande pour la qualité des portraits, mais pas pour son analyse historique.",
+      "english": "A balanced review of a documentary about memory, praising portraits but noting uneven analysis.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "b1-u5-l5-vocab-v01",
+        "b1-u5-l5-vocab-v02",
+        "b1-u5-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u5-l5-grammar-01",
+        "b1-u5-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u5-can-05"
+      ],
+      "checks": [
+        {
+          "id": "b1-u5-in-05-check-01",
+          "prompt": "What is praised?",
+          "options": [
+            "The portraits",
+            "The historical analysis",
+            "The pace",
+            "The music"
+          ],
+          "answer": "The portraits",
+          "explanation": "The review praises the quality of the portraits.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u5-in-05-check-02",
+          "prompt": "What is criticised?",
+          "options": [
+            "The pace and some examples",
+            "The photography",
+            "The theme",
+            "The length"
+          ],
+          "answer": "The pace and some examples",
+          "explanation": "The review notes the pace slows and examples are anecdotal.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the review's recommendation to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    },
+    {
+      "id": "b1-u5-in-06",
+      "lessonId": "b1-u5-l6",
+      "title": "Debate: trust in media",
+      "mode": "Listening",
+      "french": "Deux invités discutent de la confiance dans les médias. La première veut obliger les plateformes à publier leurs sources. Le second répond que la transparence ne suffit pas si le public ne vérifie pas. Ils sont d'accord sur un point : l'éducation aux médias est nécessaire.",
+      "english": "Two guests debate trust in media, transparency and media education.",
+      "audioFile": "media/audio/b1-u5-in-06.mp3",
+      "vocabularyIds": [
+        "b1-u5-l6-vocab-v01",
+        "b1-u5-l6-vocab-v02",
+        "b1-u5-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "b1-u5-l6-grammar-01",
+        "b1-u5-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "b1-u5-can-06"
+      ],
+      "checks": [
+        {
+          "id": "b1-u5-in-06-check-01",
+          "prompt": "What does the first guest want?",
+          "options": [
+            "Platforms to publish their sources",
+            "A new television channel",
+            "Lower subscription prices",
+            "An end to newspapers"
+          ],
+          "answer": "Platforms to publish their sources",
+          "explanation": "The first guest wants platforms to publish sources.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "b1-u5-in-06-check-02",
+          "prompt": "What do both guests agree on?",
+          "options": [
+            "Media education is necessary",
+            "Newspapers should close",
+            "Transparency is enough",
+            "The public is uninformed"
+          ],
+          "answer": "Media education is necessary",
+          "explanation": "They agree that media education is necessary.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise the two positions and the shared point.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "B1"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "b1-u5-task-01",
+      "lessonId": "b1-u5-l6",
+      "title": "Review article",
+      "scenarioEnglish": "You are reviewing a documentary for a local cultural website.",
+      "inputIds": [
+        "b1-u5-in-05",
+        "b1-u5-in-06"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez une critique de 150 à 180 mots d'un documentaire. Présentez l'œuvre, donnez un point fort et un point faible, puis justifiez votre recommandation.",
+      "modelText": "Le documentaire suit trois personnes qui reviennent dans leur village. Les portraits sont émouvants et la mise en scène reste sobre. Pourtant, le rythme ralentit au milieu et certains exemples restent anecdotiques. Je le recommande pour la qualité des témoignages, mais pas pour son analyse historique.",
+      "rubric": [
+        {
+          "id": "b1-u5-task-01-rub-01",
+          "text": "The review presents the work and its theme.",
+          "guidance": "Check the title, subject and audience."
+        },
+        {
+          "id": "b1-u5-task-01-rub-02",
+          "text": "The review gives one clear strength.",
+          "guidance": "Look for a justified positive point."
+        },
+        {
+          "id": "b1-u5-task-01-rub-03",
+          "text": "The review gives one clear weakness.",
+          "guidance": "Look for a justified limitation."
+        },
+        {
+          "id": "b1-u5-task-01-rub-04",
+          "text": "The recommendation follows from the evidence.",
+          "guidance": "Check that the conclusion matches the strengths and weaknesses."
+        }
+      ],
+      "canDoIds": [
+        "b1-u5-can-06"
+      ],
+      "reflectionPrompt": "Which criterion mattered most in your final recommendation?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "b1-u5-spiral-01",
+      "fromLessonId": "b1-u5-l1",
+      "toLessonId": "a2-u5-l1",
+      "itemIds": [
+        "a2-u5-l1-ex-mc-01"
+      ],
+      "note": "Recycle work vocabulary to discuss media jobs."
+    },
+    {
+      "id": "b1-u5-spiral-02",
+      "fromLessonId": "b1-u5-l4",
+      "toLessonId": "b1-u3-l4",
+      "itemIds": [
+        "b1-u3-l4-ex-mc-01"
+      ],
+      "note": "Recycle classroom discussion language for a media report."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "b1-u5-cumcheck-01",
+    "title": "Media and opinion cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "b1-u5-l1-ex-mc-01",
+      "b1-u5-l1-ex-mc-02",
+      "b1-u5-l1-ex-fb-01",
+      "b1-u5-l1-ex-wo-01",
+      "b1-u5-l1-ex-tr-01",
+      "b1-u5-l1-ex-dict-01",
+      "b1-u5-l2-ex-mc-01",
+      "b1-u5-l2-ex-mc-02",
+      "b1-u5-l2-ex-fb-01",
+      "b1-u5-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "b1-u5-can-01",
+      "b1-u5-can-02",
+      "b1-u5-can-03",
+      "b1-u5-can-04",
+      "b1-u5-can-05",
+      "b1-u5-can-06"
+    ]
+  }
+}

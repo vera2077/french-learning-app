@@ -1,0 +1,3789 @@
+{
+  "id": "a2-u6",
+  "title": "Past events and leisure",
+  "description": "Talk about weekends, trips and invitations with the passé composé.",
+  "canDo": [
+    "Understand a simple account of a past weekend.",
+    "Understand a short diary entry about a day out.",
+    "Talk about past activities using the passé composé.",
+    "Invite someone and accept or decline politely.",
+    "Write a connected diary entry about a past day.",
+    "Retell a friend's past weekend in simple French."
+  ],
+  "lessons": [
+    {
+      "id": "a2-u6-l1",
+      "unitId": "a2-u6",
+      "title": "Weekend activities",
+      "topic": "Talking about last weekend",
+      "summary": "Use the passé composé with avoir to describe simple weekend activities.",
+      "objectives": [
+        "Name common weekend activities.",
+        "Form regular passé composé with avoir.",
+        "Say when something happened."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u6-l1-grammar-01",
+          "title": "Passé composé with avoir",
+          "explanation": "Use avoir + past participle. Regular -er verbs end in -é: regarder → regardé.",
+          "examples": [
+            "J'ai regardé un film.",
+            "Nous avons dîné au restaurant.",
+            "Ils ont joué au tennis."
+          ]
+        },
+        {
+          "id": "a2-u6-l1-grammar-02",
+          "title": "Past time markers",
+          "explanation": "Place hier, samedi or le soir at the start or end of the sentence.",
+          "examples": [
+            "Hier, j'ai travaillé.",
+            "Samedi, elle a invité ses amis.",
+            "Le soir, nous avons écouté de la musique."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u6-l1-vocab-v01",
+          "french": "week-end",
+          "english": "weekend",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v01.mp3",
+          "exampleFrench": "J'ai passé un bon week-end.",
+          "exampleEnglish": "I had a good weekend."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v02",
+          "french": "samedi",
+          "english": "Saturday",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v02.mp3",
+          "exampleFrench": "Samedi, je suis allé au marché.",
+          "exampleEnglish": "On Saturday, I went to the market."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v03",
+          "french": "dimanche",
+          "english": "Sunday",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v03.mp3",
+          "exampleFrench": "Dimanche, nous avons visité un musée.",
+          "exampleEnglish": "On Sunday, we visited a museum."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v04",
+          "french": "matin",
+          "english": "morning",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v04.mp3",
+          "exampleFrench": "Le matin, j'ai bu un café.",
+          "exampleEnglish": "In the morning, I drank a coffee."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v05",
+          "french": "après-midi",
+          "english": "afternoon",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v05.mp3",
+          "exampleFrench": "L'après-midi, elle a lu un livre.",
+          "exampleEnglish": "In the afternoon, she read a book."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v06",
+          "french": "soir",
+          "english": "evening",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v06.mp3",
+          "exampleFrench": "Le soir, nous avons regardé un film.",
+          "exampleEnglish": "In the evening, we watched a film."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v07",
+          "french": "hier",
+          "english": "yesterday",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v07.mp3",
+          "exampleFrench": "Hier, j'ai travaillé.",
+          "exampleEnglish": "Yesterday, I worked."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v08",
+          "french": "sortir",
+          "english": "to go out",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v08.mp3",
+          "exampleFrench": "Je suis sorti avec des amis.",
+          "exampleEnglish": "I went out with friends."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v09",
+          "french": "regarder",
+          "english": "to watch",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v09.mp3",
+          "exampleFrench": "Nous avons regardé un match.",
+          "exampleEnglish": "We watched a match."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v10",
+          "french": "écouter",
+          "english": "to listen",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v10.mp3",
+          "exampleFrench": "J'ai écouté de la musique.",
+          "exampleEnglish": "I listened to music."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v11",
+          "french": "jouer",
+          "english": "to play",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v11.mp3",
+          "exampleFrench": "Ils ont joué au tennis.",
+          "exampleEnglish": "They played tennis."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v12",
+          "french": "dîner",
+          "english": "to have dinner",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v12.mp3",
+          "exampleFrench": "Nous avons dîné au restaurant.",
+          "exampleEnglish": "We had dinner at a restaurant."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v13",
+          "french": "inviter",
+          "english": "to invite",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v13.mp3",
+          "exampleFrench": "Elle a invité ses amis.",
+          "exampleEnglish": "She invited her friends."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v14",
+          "french": "ami",
+          "english": "friend",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v14.mp3",
+          "exampleFrench": "Mon ami est arrivé à midi.",
+          "exampleEnglish": "My friend arrived at noon."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v15",
+          "french": "film",
+          "english": "film",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v15.mp3",
+          "exampleFrench": "Le film a commencé à huit heures.",
+          "exampleEnglish": "The film started at eight."
+        },
+        {
+          "id": "a2-u6-l1-vocab-v16",
+          "french": "musique",
+          "english": "music",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l1-vocab-v16.mp3",
+          "exampleFrench": "J'ai écouté de la musique française.",
+          "exampleEnglish": "I listened to French music."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u6-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Talk about last weekend.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u6-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Parler de mon week-end.",
+              "english": "Talk about my weekend.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u6-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce que tu as fait samedi ?",
+              "english": "What did you do on Saturday?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u6-l1-block-03",
+              "kind": "Explanation",
+              "title": "Passé composé with avoir",
+              "french": "J'ai regardé un film.",
+              "english": "Use avoir + past participle. Regular -er verbs end in -é: regarder → regardé.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l1-block-03.mp3"
+            },
+            {
+              "id": "a2-u6-l1-block-04",
+              "kind": "Explanation",
+              "title": "Past time markers",
+              "french": "Hier, j'ai travaillé.",
+              "english": "Place hier, samedi or le soir at the start or end of the sentence.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l1-block-04.mp3"
+            },
+            {
+              "id": "a2-u6-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Samedi, j'ai retrouvé mes amis et nous avons regardé un film.",
+              "english": "On Saturday, I met my friends and we watched a film.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u6-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Hier soir, j'ai dîné chez un ami.",
+              "english": "Yesterday evening, I had dinner at a friend's place.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l1-block-06.mp3"
+            },
+            {
+              "id": "a2-u6-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Complétez : J'___ un film hier.",
+              "english": "Complete: I watched a film yesterday.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l1-block-07.mp3"
+            },
+            {
+              "id": "a2-u6-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Racontez deux activités de votre week-end.",
+              "english": "Talk about two weekend activities.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u6-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u6-l1-ex-mc-01",
+                "a2-u6-l1-ex-mc-02",
+                "a2-u6-l1-ex-fb-01",
+                "a2-u6-l1-ex-wo-01",
+                "a2-u6-l1-ex-tr-01",
+                "a2-u6-l1-ex-dict-01",
+                "a2-u6-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u6-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le passé composé avec avoir.",
+              "english": "Today: the passé composé with avoir.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u6-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « week-end ».",
+          "french": "Samedi, j'ai retrouvé mes amis et nous avons regardé un film.",
+          "options": [
+            "weekend",
+            "weekday",
+            "morning",
+            "holiday"
+          ],
+          "answer": "weekend",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un week-end is a weekend.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Hier soir, j'ai dîné chez un ami.",
+          "options": [
+            "Hier soir, j'ai dîné chez un ami.",
+            "Hier matin, j'ai travaillé à la maison.",
+            "Samedi, j'ai joué au tennis.",
+            "Dimanche, nous avons visité un musée."
+          ],
+          "answer": "Hier soir, j'ai dîné chez un ami.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear hier soir, dîné and chez un ami.",
+          "audioFile": "media/audio/a2-u6-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u6-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the past participle.",
+          "french": "J'ai ___ un film.",
+          "options": [
+            "regardé",
+            "regarder",
+            "regarde",
+            "regardes"
+          ],
+          "answer": "regardé",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "After avoir, use the past participle regardé.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'We had dinner at a restaurant'.",
+          "french": null,
+          "options": null,
+          "answer": "Nous avons dîné au restaurant",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Nous",
+            "avons",
+            "dîné",
+            "au",
+            "restaurant"
+          ],
+          "explanation": "Nous avons + dîné.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Hier, elle a invité ses amis.",
+          "options": null,
+          "answer": "Yesterday, she invited her friends.",
+          "acceptableAnswers": [
+            "Yesterday she invited her friends",
+            "Yesterday, she invited her friends"
+          ],
+          "tokens": null,
+          "explanation": "A invité is the passé composé of inviter.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Samedi, nous avons joué au tennis.",
+          "acceptableAnswers": [
+            "Samedi, nous avons joué au tennis"
+          ],
+          "tokens": null,
+          "explanation": "On Saturday, we played tennis.",
+          "audioFile": "media/audio/a2-u6-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u6-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences about last weekend. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Samedi, j'ai retrouvé mes amis et nous avons regardé un film.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the passé composé with avoir.",
+          "audioFile": null,
+          "checklist": [
+            "I used avoir + past participle.",
+            "I named two activities.",
+            "I added a time marker.",
+            "I checked accents."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u6-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Samedi, j'ai retrouvé mes amis et nous avons regardé un film.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u6-l1-block-05"
+        },
+        {
+          "id": "a2-u6-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Racontez deux activités de votre week-end.",
+          "englishGuidance": "Talk about two weekend activities.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u6-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "é or er",
+          "french": "J'ai regardé. / Je regarder.",
+          "englishGuidance": "The past participle ends with the closed é sound.",
+          "checklist": [
+            "I heard the difference.",
+            "I repeated both forms.",
+            "I used the past form in a sentence."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u6-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Past tense rhythm",
+          "french": "Hier, j'ai regardé un film.",
+          "englishGuidance": "Stress the final syllable of regardé and keep the sentence flowing.",
+          "checklist": [
+            "I kept a steady rhythm.",
+            "I linked j'ai to regardé.",
+            "I finished clearly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u6-l2",
+      "unitId": "a2-u6",
+      "title": "The passé composé",
+      "topic": "Passé composé with être",
+      "summary": "Use être as the auxiliary for a small set of movement and change-of-state verbs.",
+      "objectives": [
+        "Recognise verbs that take être.",
+        "Agree the past participle.",
+        "Describe a journey."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u6-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u6-l2-grammar-01",
+          "title": "Passé composé with être",
+          "explanation": "Movement verbs such as aller, venir, partir, arriver, rester, rentrer, monter and descendre use être.",
+          "examples": [
+            "Je suis allé à la gare.",
+            "Elle est venue avec moi.",
+            "Nous sommes partis tôt."
+          ]
+        },
+        {
+          "id": "a2-u6-l2-grammar-02",
+          "title": "Participle agreement",
+          "explanation": "With être, the past participle agrees with the subject: allé, allée, allés, allées.",
+          "examples": [
+            "Il est resté.",
+            "Elle est restée.",
+            "Ils sont arrivés."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u6-l2-vocab-v01",
+          "french": "aller",
+          "english": "to go",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v01.mp3",
+          "exampleFrench": "Je suis allé à la gare.",
+          "exampleEnglish": "I went to the station."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v02",
+          "french": "venir",
+          "english": "to come",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v02.mp3",
+          "exampleFrench": "Elle est venue avec moi.",
+          "exampleEnglish": "She came with me."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v03",
+          "french": "partir",
+          "english": "to leave",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v03.mp3",
+          "exampleFrench": "Nous sommes partis tôt.",
+          "exampleEnglish": "We left early."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v04",
+          "french": "rester",
+          "english": "to stay",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v04.mp3",
+          "exampleFrench": "Je suis resté à la maison.",
+          "exampleEnglish": "I stayed at home."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v05",
+          "french": "arriver",
+          "english": "to arrive",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v05.mp3",
+          "exampleFrench": "Ils sont arrivés à midi.",
+          "exampleEnglish": "They arrived at noon."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v06",
+          "french": "rentrer",
+          "english": "to go home",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v06.mp3",
+          "exampleFrench": "Elle est rentrée tard.",
+          "exampleEnglish": "She went home late."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v07",
+          "french": "descendre",
+          "english": "to go down",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v07.mp3",
+          "exampleFrench": "Nous sommes descendus du train.",
+          "exampleEnglish": "We got off the train."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v08",
+          "french": "monter",
+          "english": "to go up",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v08.mp3",
+          "exampleFrench": "Il est monté dans le bus.",
+          "exampleEnglish": "He got on the bus."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v09",
+          "french": "né",
+          "english": "born",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v09.mp3",
+          "exampleFrench": "Elle est née à Lyon.",
+          "exampleEnglish": "She was born in Lyon."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v10",
+          "french": "mort",
+          "english": "died",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v10.mp3",
+          "exampleFrench": "Mon grand-père est mort en 2020.",
+          "exampleEnglish": "My grandfather died in 2020."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v11",
+          "french": "tout seul",
+          "english": "alone",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v11.mp3",
+          "exampleFrench": "Il est parti tout seul.",
+          "exampleEnglish": "He left alone."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v12",
+          "french": "ensemble",
+          "english": "together",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v12.mp3",
+          "exampleFrench": "Nous sommes sortis ensemble.",
+          "exampleEnglish": "We went out together."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v13",
+          "french": "tard",
+          "english": "late",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v13.mp3",
+          "exampleFrench": "Ils sont rentrés tard.",
+          "exampleEnglish": "They came home late."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v14",
+          "french": "tôt",
+          "english": "early",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v14.mp3",
+          "exampleFrench": "Je suis arrivé tôt.",
+          "exampleEnglish": "I arrived early."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v15",
+          "french": "gare",
+          "english": "station",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v15.mp3",
+          "exampleFrench": "Le train part de la gare.",
+          "exampleEnglish": "The train leaves from the station."
+        },
+        {
+          "id": "a2-u6-l2-vocab-v16",
+          "french": "chez",
+          "english": "at someone's place",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l2-vocab-v16.mp3",
+          "exampleFrench": "Je suis allé chez Léa.",
+          "exampleEnglish": "I went to Léa's place."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u6-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Describe a trip with être.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u6-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Raconter un déplacement.",
+              "english": "Describe a trip.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u6-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Où es-tu allé hier ?",
+              "english": "Where did you go yesterday?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u6-l2-block-03",
+              "kind": "Explanation",
+              "title": "Passé composé with être",
+              "french": "Je suis allé à la gare.",
+              "english": "Movement verbs such as aller, venir, partir, arriver, rester, rentrer, monter and descendre use être.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l2-block-03.mp3"
+            },
+            {
+              "id": "a2-u6-l2-block-04",
+              "kind": "Explanation",
+              "title": "Participle agreement",
+              "french": "Il est resté.",
+              "english": "With être, the past participle agrees with the subject: allé, allée, allés, allées.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l2-block-04.mp3"
+            },
+            {
+              "id": "a2-u6-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Hier, je suis allé à la gare et je suis monté dans le train.",
+              "english": "Yesterday, I went to the station and got on the train.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u6-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Elle est venue avec moi et nous sommes restés jusqu'à midi.",
+              "english": "She came with me and we stayed until noon.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l2-block-06.mp3"
+            },
+            {
+              "id": "a2-u6-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Complétez : Elle ___ à la gare.",
+              "english": "Complete: She went to the station.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l2-block-07.mp3"
+            },
+            {
+              "id": "a2-u6-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez un petit voyage d'hier.",
+              "english": "Describe a short trip yesterday.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u6-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u6-l2-ex-mc-01",
+                "a2-u6-l2-ex-mc-02",
+                "a2-u6-l2-ex-fb-01",
+                "a2-u6-l2-ex-wo-01",
+                "a2-u6-l2-ex-tr-01",
+                "a2-u6-l2-ex-dict-01",
+                "a2-u6-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u6-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : être au passé composé et l'accord.",
+              "english": "Today: être in the passé composé and agreement.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u6-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « gare ».",
+          "french": "Hier, je suis allé à la gare et je suis monté dans le train.",
+          "options": [
+            "station",
+            "garden",
+            "garage",
+            "shop"
+          ],
+          "answer": "station",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "La gare is the station.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Elle est venue avec moi et nous sommes restés jusqu'à midi.",
+          "options": [
+            "Elle est venue avec moi et nous sommes restés jusqu'à midi.",
+            "Elle est partie seule et nous sommes rentrés tard.",
+            "Il est arrivé tôt et il est monté dans le bus.",
+            "Ils sont allés à la gare et ils ont attendu."
+          ],
+          "answer": "Elle est venue avec moi et nous sommes restés jusqu'à midi.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear venue, restés and jusqu'à midi.",
+          "audioFile": "media/audio/a2-u6-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u6-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct auxiliary.",
+          "french": "Elle ___ venue avec moi.",
+          "options": [
+            "est",
+            "a",
+            "es",
+            "sont"
+          ],
+          "answer": "est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Venir takes être: elle est venue.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'We left early'.",
+          "french": null,
+          "options": null,
+          "answer": "Nous sommes partis tôt",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Nous",
+            "sommes",
+            "partis",
+            "tôt"
+          ],
+          "explanation": "Partir takes être; partis agrees with nous.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Ils sont arrivés à midi.",
+          "options": null,
+          "answer": "They arrived at noon.",
+          "acceptableAnswers": [
+            "They arrived at noon",
+            "They arrived at midday"
+          ],
+          "tokens": null,
+          "explanation": "Arriver takes être; arrivés agrees with ils.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Elle est rentrée tard.",
+          "acceptableAnswers": [
+            "Elle est rentrée tard"
+          ],
+          "tokens": null,
+          "explanation": "She went home late.",
+          "audioFile": "media/audio/a2-u6-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u6-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short account of a trip using three être verbs. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Hier, je suis allé à la gare et je suis monté dans le train.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use aller, venir, partir or rester.",
+          "audioFile": null,
+          "checklist": [
+            "I used être as the auxiliary.",
+            "I agreed the participle.",
+            "I described a route.",
+            "I checked the tense."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u6-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Hier, je suis allé à la gare et je suis monté dans le train.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u6-l2-block-05"
+        },
+        {
+          "id": "a2-u6-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez un petit voyage d'hier.",
+          "englishGuidance": "Describe a short trip yesterday.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u6-l2-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "é or è",
+          "french": "Il est allé. / Il est allait.",
+          "englishGuidance": "Allé has a closed é; the imperfect allait is a different tense.",
+          "checklist": [
+            "I heard the vowel difference.",
+            "I repeated both forms.",
+            "I chose the past form correctly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u6-l3",
+      "unitId": "a2-u6",
+      "title": "Telling a story",
+      "topic": "Sequencing a past story",
+      "summary": "Link past events with sequencing words and a simple narrative arc.",
+      "objectives": [
+        "Use d'abord, ensuite, puis and enfin.",
+        "Tell a short past story.",
+        "React to a story."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u6-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u6-l3-grammar-01",
+          "title": "Sequencing words",
+          "explanation": "Order events with d'abord, ensuite, puis, enfin and finalement.",
+          "examples": [
+            "D'abord, nous avons pris le petit-déjeuner.",
+            "Ensuite, nous sommes partis.",
+            "Enfin, nous avons dîné."
+          ]
+        },
+        {
+          "id": "a2-u6-l3-grammar-02",
+          "title": "Negation in the past",
+          "explanation": "Place ne ... pas around the auxiliary: je n'ai pas vu.",
+          "examples": [
+            "Je n'ai pas vu le film.",
+            "Elle n'est pas venue.",
+            "Nous n'avons pas attendu."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u6-l3-vocab-v01",
+          "french": "d'abord",
+          "english": "first",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v01.mp3",
+          "exampleFrench": "D'abord, nous avons pris le petit-déjeuner.",
+          "exampleEnglish": "First, we had breakfast."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v02",
+          "french": "ensuite",
+          "english": "then",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v02.mp3",
+          "exampleFrench": "Ensuite, nous sommes partis.",
+          "exampleEnglish": "Then, we left."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v03",
+          "french": "puis",
+          "english": "then",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v03.mp3",
+          "exampleFrench": "Puis, nous avons visité le marché.",
+          "exampleEnglish": "Then, we visited the market."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v04",
+          "french": "enfin",
+          "english": "finally",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v04.mp3",
+          "exampleFrench": "Enfin, nous avons dîné.",
+          "exampleEnglish": "Finally, we had dinner."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v05",
+          "french": "finalement",
+          "english": "eventually",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v05.mp3",
+          "exampleFrench": "Finalement, il a plu.",
+          "exampleEnglish": "Eventually, it rained."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v06",
+          "french": "soudain",
+          "english": "suddenly",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v06.mp3",
+          "exampleFrench": "Soudain, le téléphone a sonné.",
+          "exampleEnglish": "Suddenly, the phone rang."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v07",
+          "french": "raconter",
+          "english": "to tell",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v07.mp3",
+          "exampleFrench": "Elle m'a raconté son week-end.",
+          "exampleEnglish": "She told me about her weekend."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v08",
+          "french": "histoire",
+          "english": "story",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v08.mp3",
+          "exampleFrench": "C'est une histoire drôle.",
+          "exampleEnglish": "It is a funny story."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v09",
+          "french": "souvenir",
+          "english": "memory",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v09.mp3",
+          "exampleFrench": "J'ai un bon souvenir de ce jour.",
+          "exampleEnglish": "I have a good memory of that day."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v10",
+          "french": "oublier",
+          "english": "to forget",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v10.mp3",
+          "exampleFrench": "J'ai oublié mon parapluie.",
+          "exampleEnglish": "I forgot my umbrella."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v11",
+          "french": "décider",
+          "english": "to decide",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v11.mp3",
+          "exampleFrench": "Nous avons décidé de rester.",
+          "exampleEnglish": "We decided to stay."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v12",
+          "french": "commencer",
+          "english": "to begin",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v12.mp3",
+          "exampleFrench": "La fête a commencé à sept heures.",
+          "exampleEnglish": "The party began at seven."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v13",
+          "french": "finir",
+          "english": "to finish",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v13.mp3",
+          "exampleFrench": "Le film a fini tard.",
+          "exampleEnglish": "The film finished late."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v14",
+          "french": "heureux",
+          "english": "happy",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v14.mp3",
+          "exampleFrench": "Elle était heureuse de me voir.",
+          "exampleEnglish": "She was happy to see me."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v15",
+          "french": "fatigué",
+          "english": "tired",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v15.mp3",
+          "exampleFrench": "Après la marche, j'étais fatigué.",
+          "exampleEnglish": "After the walk, I was tired."
+        },
+        {
+          "id": "a2-u6-l3-vocab-v16",
+          "french": "drôle",
+          "english": "funny",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l3-vocab-v16.mp3",
+          "exampleFrench": "Il a raconté une histoire drôle.",
+          "exampleEnglish": "He told a funny story."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u6-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Sequence a short past story.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u6-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Raconter une histoire courte.",
+              "english": "Tell a short story.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u6-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Raconte une journée drôle.",
+              "english": "Tell me about a funny day.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u6-l3-block-03",
+              "kind": "Explanation",
+              "title": "Sequencing words",
+              "french": "D'abord, nous avons pris le petit-déjeuner.",
+              "english": "Order events with d'abord, ensuite, puis, enfin and finalement.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l3-block-03.mp3"
+            },
+            {
+              "id": "a2-u6-l3-block-04",
+              "kind": "Explanation",
+              "title": "Negation in the past",
+              "french": "Je n'ai pas vu le film.",
+              "english": "Place ne ... pas around the auxiliary: je n'ai pas vu.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l3-block-04.mp3"
+            },
+            {
+              "id": "a2-u6-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "D'abord, j'ai pris le bus. Ensuite, j'ai retrouvé mes amis. Enfin, nous avons ri ensemble.",
+              "english": "First, I took the bus. Then, I met my friends. Finally, we laughed together.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u6-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "D'abord, elle a oublié son sac, puis elle est retournée au café.",
+              "english": "First, she forgot her bag, then she went back to the café.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l3-block-06.mp3"
+            },
+            {
+              "id": "a2-u6-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Mettez l'histoire dans l'ordre : puis, d'abord, enfin.",
+              "english": "Put the story in order: then, first, finally.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l3-block-07.mp3"
+            },
+            {
+              "id": "a2-u6-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Racontez une petite histoire en trois étapes.",
+              "english": "Tell a short story in three steps.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u6-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u6-l3-ex-mc-01",
+                "a2-u6-l3-ex-mc-02",
+                "a2-u6-l3-ex-fb-01",
+                "a2-u6-l3-ex-wo-01",
+                "a2-u6-l3-ex-tr-01",
+                "a2-u6-l3-ex-dict-01",
+                "a2-u6-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u6-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : raconter avec des mots d'ordre.",
+              "english": "Today: telling a story with sequencing words.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u6-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « d'abord ».",
+          "french": "D'abord, j'ai pris le bus. Ensuite, j'ai retrouvé mes amis. Enfin, nous avons ri ensemble.",
+          "options": [
+            "first",
+            "then",
+            "finally",
+            "suddenly"
+          ],
+          "answer": "first",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "D'abord introduces the first event.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "D'abord, elle a oublié son sac, puis elle est retournée au café.",
+          "options": [
+            "D'abord, elle a oublié son sac, puis elle est retournée au café.",
+            "Ensuite, elle a pris le train et elle est arrivée tôt.",
+            "Enfin, elle a retrouvé son sac et elle est rentrée.",
+            "Soudain, elle a décidé de rester à la maison."
+          ],
+          "answer": "D'abord, elle a oublié son sac, puis elle est retournée au café.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear d'abord, oublié son sac and puis.",
+          "audioFile": "media/audio/a2-u6-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u6-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the sequencing word for 'finally'.",
+          "french": "___, nous avons dîné.",
+          "options": [
+            "Enfin",
+            "D'abord",
+            "Soudain",
+            "Puis"
+          ],
+          "answer": "Enfin",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Enfin marks the final event.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'Then, we visited the market'.",
+          "french": null,
+          "options": null,
+          "answer": "Puis nous avons visité le marché",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Puis",
+            "nous",
+            "avons",
+            "visité",
+            "le",
+            "marché"
+          ],
+          "explanation": "Puis introduces the next event.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Soudain, le téléphone a sonné.",
+          "options": null,
+          "answer": "Suddenly, the phone rang.",
+          "acceptableAnswers": [
+            "Suddenly the phone rang",
+            "Suddenly, the phone rang"
+          ],
+          "tokens": null,
+          "explanation": "Soudain means suddenly.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord, j'ai oublié mon parapluie.",
+          "acceptableAnswers": [
+            "D'abord, j'ai oublié mon parapluie"
+          ],
+          "tokens": null,
+          "explanation": "First, I forgot my umbrella.",
+          "audioFile": "media/audio/a2-u6-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u6-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a five-sentence story with a beginning, middle and end. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord, j'ai pris le bus. Ensuite, j'ai retrouvé mes amis. Enfin, nous avons ri ensemble.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use d'abord, ensuite and enfin.",
+          "audioFile": null,
+          "checklist": [
+            "I used three sequencing words.",
+            "I kept the past tense.",
+            "I included a reaction.",
+            "I checked participle agreement."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u6-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "D'abord, j'ai pris le bus. Ensuite, j'ai retrouvé mes amis. Enfin, nous avons ri ensemble.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u6-l3-block-05"
+        },
+        {
+          "id": "a2-u6-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Racontez une petite histoire en trois étapes.",
+          "englishGuidance": "Tell a short story in three steps.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u6-l3-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Story rhythm",
+          "french": "D'abord, ensuite, puis, enfin.",
+          "englishGuidance": "Say each connector as a beat, then add the event.",
+          "checklist": [
+            "I kept four clear beats.",
+            "I did not rush the list.",
+            "I used the words in a story."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u6-l4",
+      "unitId": "a2-u6",
+      "title": "Invitations",
+      "topic": "Inviting and responding",
+      "summary": "Invite someone to an outing and accept or decline politely.",
+      "objectives": [
+        "Make a spoken invitation.",
+        "Accept or decline politely.",
+        "Suggest another time."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u6-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u6-l4-grammar-01",
+          "title": "Ça te dit de ... ?",
+          "explanation": "Use ça te dit de + infinitive for a friendly invitation.",
+          "examples": [
+            "Ça te dit de venir samedi ?",
+            "Ça te dit d'aller au cinéma ?",
+            "Ça te dit de dîner avec nous ?"
+          ]
+        },
+        {
+          "id": "a2-u6-l4-grammar-02",
+          "title": "Polite acceptance and refusal",
+          "explanation": "Accept with avec plaisir; refuse with je suis désolé and a reason.",
+          "examples": [
+            "J'accepte avec plaisir.",
+            "Je suis désolé, je suis occupé.",
+            "Peut-être dimanche ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u6-l4-vocab-v01",
+          "french": "invitation",
+          "english": "invitation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v01.mp3",
+          "exampleFrench": "Merci pour ton invitation.",
+          "exampleEnglish": "Thank you for your invitation."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v02",
+          "french": "ça te dit",
+          "english": "would you like",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v02.mp3",
+          "exampleFrench": "Ça te dit de venir samedi ?",
+          "exampleEnglish": "Would you like to come on Saturday?"
+        },
+        {
+          "id": "a2-u6-l4-vocab-v03",
+          "french": "on pourrait",
+          "english": "we could",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v03.mp3",
+          "exampleFrench": "On pourrait aller au cinéma.",
+          "exampleEnglish": "We could go to the cinema."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v04",
+          "french": "libre",
+          "english": "free",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v04.mp3",
+          "exampleFrench": "Tu es libre samedi soir ?",
+          "exampleEnglish": "Are you free on Saturday evening?"
+        },
+        {
+          "id": "a2-u6-l4-vocab-v05",
+          "french": "occupé",
+          "english": "busy",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v05.mp3",
+          "exampleFrench": "Je suis occupé ce week-end.",
+          "exampleEnglish": "I am busy this weekend."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v06",
+          "french": "accepter",
+          "english": "to accept",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v06.mp3",
+          "exampleFrench": "J'accepte avec plaisir.",
+          "exampleEnglish": "I accept with pleasure."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v07",
+          "french": "refuser",
+          "english": "to decline",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v07.mp3",
+          "exampleFrench": "Elle a refusé poliment.",
+          "exampleEnglish": "She declined politely."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v08",
+          "french": "désolé",
+          "english": "sorry",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v08.mp3",
+          "exampleFrench": "Je suis désolé, je ne peux pas.",
+          "exampleEnglish": "I am sorry, I cannot."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v09",
+          "french": "peut-être",
+          "english": "maybe",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v09.mp3",
+          "exampleFrench": "Peut-être dimanche ?",
+          "exampleEnglish": "Maybe Sunday?"
+        },
+        {
+          "id": "a2-u6-l4-vocab-v10",
+          "french": "rendez-vous",
+          "english": "appointment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v10.mp3",
+          "exampleFrench": "Nous avons un rendez-vous à huit heures.",
+          "exampleEnglish": "We have an appointment at eight."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v11",
+          "french": "place",
+          "english": "seat",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v11.mp3",
+          "exampleFrench": "J'ai réservé deux places.",
+          "exampleEnglish": "I booked two seats."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v12",
+          "french": "concert",
+          "english": "concert",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v12.mp3",
+          "exampleFrench": "Le concert commence à neuf heures.",
+          "exampleEnglish": "The concert starts at nine."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v13",
+          "french": "restaurant",
+          "english": "restaurant",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v13.mp3",
+          "exampleFrench": "On pourrait essayer ce restaurant.",
+          "exampleEnglish": "We could try this restaurant."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v14",
+          "french": "préférer",
+          "english": "to prefer",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v14.mp3",
+          "exampleFrench": "Je préfère le samedi.",
+          "exampleEnglish": "I prefer Saturday."
+        },
+        {
+          "id": "a2-u6-l4-vocab-v15",
+          "french": "apporter",
+          "english": "to bring",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v15.mp3",
+          "exampleFrench": "Tu peux apporter un dessert ?",
+          "exampleEnglish": "Can you bring a dessert?"
+        },
+        {
+          "id": "a2-u6-l4-vocab-v16",
+          "french": "soirée",
+          "english": "evening party",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l4-vocab-v16.mp3",
+          "exampleFrench": "La soirée était très sympa.",
+          "exampleEnglish": "The party was very nice."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u6-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Make and answer an invitation.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u6-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Inviter un ami.",
+              "english": "Invite a friend.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u6-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Tu es libre samedi soir ?",
+              "english": "Are you free on Saturday evening?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u6-l4-block-03",
+              "kind": "Explanation",
+              "title": "Ça te dit de ... ?",
+              "french": "Ça te dit de venir samedi ?",
+              "english": "Use ça te dit de + infinitive for a friendly invitation.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l4-block-03.mp3"
+            },
+            {
+              "id": "a2-u6-l4-block-04",
+              "kind": "Explanation",
+              "title": "Polite acceptance and refusal",
+              "french": "J'accepte avec plaisir.",
+              "english": "Accept with avec plaisir; refuse with je suis désolé and a reason.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l4-block-04.mp3"
+            },
+            {
+              "id": "a2-u6-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Ça te dit d'aller au concert samedi ? Je suis libre et j'ai deux places.",
+              "english": "Would you like to go to the concert on Saturday? I am free and I have two seats.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u6-l4-block-06",
+              "kind": "Dialogue",
+              "title": "An invitation by phone",
+              "french": "— Allô, ça te dit d'aller au concert samedi ?\n— Oh oui, j'accepte avec plaisir ! À quelle heure ?\n— À huit heures, devant la salle.\n— Parfait, j'apporte les billets.",
+              "english": "— Hello, would you like to go to the concert on Saturday?\n— Oh yes, I accept with pleasure! At what time?\n— At eight, in front of the hall.\n— Perfect, I will bring the tickets.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l4-block-06.mp3"
+            },
+            {
+              "id": "a2-u6-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je suis désolé, je suis occupé samedi. On pourrait dimanche ?",
+              "english": "I am sorry, I am busy on Saturday. Could we do Sunday?",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l4-block-07.mp3"
+            },
+            {
+              "id": "a2-u6-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Acceptez l'invitation : Ça te dit de dîner ?",
+              "english": "Accept the invitation: Would you like to have dinner?",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l4-block-08.mp3"
+            },
+            {
+              "id": "a2-u6-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Invitez un ami et proposez une autre heure.",
+              "english": "Invite a friend and suggest another time.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u6-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u6-l4-ex-mc-01",
+                "a2-u6-l4-ex-mc-02",
+                "a2-u6-l4-ex-fb-01",
+                "a2-u6-l4-ex-wo-01",
+                "a2-u6-l4-ex-tr-01",
+                "a2-u6-l4-ex-dict-01",
+                "a2-u6-l4-ex-dialogue-01",
+                "a2-u6-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u6-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : inviter, accepter et refuser.",
+              "english": "Today: inviting, accepting and declining.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u6-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « invitation ».",
+          "french": "Ça te dit d'aller au concert samedi ? Je suis libre et j'ai deux places.",
+          "options": [
+            "invitation",
+            "invention",
+            "instruction",
+            "impression"
+          ],
+          "answer": "invitation",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une invitation is an invitation.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je suis désolé, je suis occupé samedi. On pourrait dimanche ?",
+          "options": [
+            "Je suis désolé, je suis occupé samedi. On pourrait dimanche ?",
+            "Je suis libre samedi et j'accepte avec plaisir.",
+            "Ça te dit de venir au concert à huit heures ?",
+            "Nous avons un rendez-vous et deux places."
+          ],
+          "answer": "Je suis désolé, je suis occupé samedi. On pourrait dimanche ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear désolé, occupé and dimanche.",
+          "audioFile": "media/audio/a2-u6-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u6-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the invitation.",
+          "french": "Ça te dit ___ venir samedi ?",
+          "options": [
+            "de",
+            "à",
+            "pour",
+            "en"
+          ],
+          "answer": "de",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The pattern is ça te dit de + infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'We could go to the cinema'.",
+          "french": null,
+          "options": null,
+          "answer": "On pourrait aller au cinéma",
+          "acceptableAnswers": null,
+          "tokens": [
+            "On",
+            "pourrait",
+            "aller",
+            "au",
+            "cinéma"
+          ],
+          "explanation": "On pourrait + infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je suis désolé, je suis occupé.",
+          "options": null,
+          "answer": "I am sorry, I am busy.",
+          "acceptableAnswers": [
+            "I am sorry I am busy",
+            "I am sorry, I am busy"
+          ],
+          "tokens": null,
+          "explanation": "Désolé means sorry; occupé means busy.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Ça te dit de venir samedi ?",
+          "acceptableAnswers": [
+            "Ça te dit de venir samedi "
+          ],
+          "tokens": null,
+          "explanation": "Would you like to come on Saturday?",
+          "audioFile": "media/audio/a2-u6-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u6-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the polite acceptance.",
+          "french": "— Ça te dit de venir samedi ?\n— ___",
+          "options": [
+            "J'accepte avec plaisir.",
+            "Je suis occupé.",
+            "Je ne comprends pas.",
+            "Ce n'est pas vrai."
+          ],
+          "answer": "J'accepte avec plaisir.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "J'accepte avec plaisir is a polite acceptance in this friendly context.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short invitation and a polite reply. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Ça te dit d'aller au concert samedi ? Je suis libre et j'ai deux places.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the invitation phrases from the lesson.",
+          "audioFile": null,
+          "checklist": [
+            "I used ça te dit de.",
+            "I gave a time.",
+            "The reply accepted or declined.",
+            "I was polite."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u6-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Ça te dit d'aller au concert samedi ? Je suis libre et j'ai deux places.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u6-l4-block-05"
+        },
+        {
+          "id": "a2-u6-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Invitez un ami et proposez une autre heure.",
+          "englishGuidance": "Invite a friend and suggest another time.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u6-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "tu or vous",
+          "french": "Tu es libre ? / Vous êtes libre ?",
+          "englishGuidance": "Use tu with a friend and vous in a formal situation.",
+          "checklist": [
+            "I heard the difference.",
+            "I chose the right register.",
+            "I kept a friendly tone."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u6-l5",
+      "unitId": "a2-u6",
+      "title": "A diary entry",
+      "topic": "Writing about a day",
+      "summary": "Read and write a short diary entry about a past day out.",
+      "objectives": [
+        "Read a diary entry for sequence and detail.",
+        "Use past time expressions.",
+        "Write a connected diary entry."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u6-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u6-l5-grammar-01",
+          "title": "Past time expressions",
+          "explanation": "Use hier, samedi dernier, le matin and plus tard to locate events.",
+          "examples": [
+            "Hier, je me suis levé tôt.",
+            "Plus tard, nous avons marché.",
+            "Le soir, j'étais fatigué."
+          ]
+        },
+        {
+          "id": "a2-u6-l5-grammar-02",
+          "title": "Connecting past events",
+          "explanation": "Link sentences with et, puis, mais and parce que.",
+          "examples": [
+            "J'ai acheté un cadeau et je suis rentré.",
+            "Il a plu, mais nous sommes sortis.",
+            "J'étais content parce que j'ai vu ma famille."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u6-l5-vocab-v01",
+          "french": "journal",
+          "english": "diary",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v01.mp3",
+          "exampleFrench": "J'écris dans mon journal.",
+          "exampleEnglish": "I write in my diary."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v02",
+          "french": "page",
+          "english": "page",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v02.mp3",
+          "exampleFrench": "La page est pleine.",
+          "exampleEnglish": "The page is full."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v03",
+          "french": "écrire",
+          "english": "to write",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v03.mp3",
+          "exampleFrench": "J'ai écrit trois phrases.",
+          "exampleEnglish": "I wrote three sentences."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v04",
+          "french": "noter",
+          "english": "to note",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v04.mp3",
+          "exampleFrench": "J'ai noté les détails.",
+          "exampleEnglish": "I noted the details."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v05",
+          "french": "journée",
+          "english": "day",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v05.mp3",
+          "exampleFrench": "La journée a été longue.",
+          "exampleEnglish": "The day was long."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v06",
+          "french": "promenade",
+          "english": "walk",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v06.mp3",
+          "exampleFrench": "Nous avons fait une promenade.",
+          "exampleEnglish": "We went for a walk."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v07",
+          "french": "marché",
+          "english": "market",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v07.mp3",
+          "exampleFrench": "Le marché était animé.",
+          "exampleEnglish": "The market was lively."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v08",
+          "french": "cadeau",
+          "english": "gift",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v08.mp3",
+          "exampleFrench": "J'ai acheté un cadeau.",
+          "exampleEnglish": "I bought a gift."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v09",
+          "french": "surprise",
+          "english": "surprise",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v09.mp3",
+          "exampleFrench": "La surprise était réussie.",
+          "exampleEnglish": "The surprise worked."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v10",
+          "french": "famille",
+          "english": "family",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v10.mp3",
+          "exampleFrench": "Ma famille est venue.",
+          "exampleEnglish": "My family came."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v11",
+          "french": "temps",
+          "english": "weather",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v11.mp3",
+          "exampleFrench": "Le temps était beau.",
+          "exampleEnglish": "The weather was nice."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v12",
+          "french": "beau",
+          "english": "beautiful",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v12.mp3",
+          "exampleFrench": "Il a fait beau toute la journée.",
+          "exampleEnglish": "The weather was beautiful all day."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v13",
+          "french": "pluvieux",
+          "english": "rainy",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v13.mp3",
+          "exampleFrench": "Le dimanche était pluvieux.",
+          "exampleEnglish": "Sunday was rainy."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v14",
+          "french": "content",
+          "english": "happy",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v14.mp3",
+          "exampleFrench": "J'étais content de les voir.",
+          "exampleEnglish": "I was happy to see them."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v15",
+          "french": "se souvenir",
+          "english": "to remember",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v15.mp3",
+          "exampleFrench": "Je me souviens de ce moment.",
+          "exampleEnglish": "I remember that moment."
+        },
+        {
+          "id": "a2-u6-l5-vocab-v16",
+          "french": "raconter",
+          "english": "to recount",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l5-vocab-v16.mp3",
+          "exampleFrench": "J'ai raconté ma journée.",
+          "exampleEnglish": "I recounted my day."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u6-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Read and write a diary entry.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u6-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Écrire une page de journal.",
+              "english": "Write a diary page.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u6-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce que tu écris dans un journal ?",
+              "english": "What do you write in a diary?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u6-l5-block-03",
+              "kind": "Explanation",
+              "title": "Past time expressions",
+              "french": "Hier, je me suis levé tôt.",
+              "english": "Use hier, samedi dernier, le matin and plus tard to locate events.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l5-block-03.mp3"
+            },
+            {
+              "id": "a2-u6-l5-block-04",
+              "kind": "Explanation",
+              "title": "Connecting past events",
+              "french": "J'ai acheté un cadeau et je suis rentré.",
+              "english": "Link sentences with et, puis, mais and parce que.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l5-block-04.mp3"
+            },
+            {
+              "id": "a2-u6-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Hier, je suis allé au marché. J'ai acheté un cadeau pour ma famille. Le soir, j'étais content.",
+              "english": "Yesterday, I went to the market. I bought a gift for my family. In the evening, I was happy.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u6-l5-block-06",
+              "kind": "Reading",
+              "title": "Sunday in town",
+              "french": "Dimanche dernier, je me suis levé à neuf heures. Le temps était beau, alors je suis allé au marché. J'ai acheté du pain, du fromage et un cadeau pour ma sœur. Ensuite, j'ai retrouvé mes amis près de la gare. Nous avons fait une promenade et nous avons pris un café. L'après-midi, il a plu, alors nous sommes rentrés. Le soir, j'ai écrit dans mon journal. J'étais fatigué mais content.",
+              "english": "Last Sunday, I got up at nine. The weather was nice, so I went to the market. I bought bread, cheese and a gift for my sister. Then I met my friends near the station. We went for a walk and had a coffee. In the afternoon it rained, so we went home. In the evening I wrote in my diary. I was tired but happy.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l5-block-06.mp3"
+            },
+            {
+              "id": "a2-u6-l5-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le matin, il a fait beau, mais l'après-midi il a plu.",
+              "english": "In the morning, the weather was nice, but in the afternoon it rained.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l5-block-07.mp3"
+            },
+            {
+              "id": "a2-u6-l5-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Ajoutez un moment : ___, j'ai visité le marché.",
+              "english": "Add a time: ___, I visited the market.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l5-block-08.mp3"
+            },
+            {
+              "id": "a2-u6-l5-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Écrivez une page de journal sur votre samedi.",
+              "english": "Write a diary page about your Saturday.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l5-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u6-l5-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u6-l5-ex-mc-01",
+                "a2-u6-l5-ex-mc-02",
+                "a2-u6-l5-ex-fb-01",
+                "a2-u6-l5-ex-wo-01",
+                "a2-u6-l5-ex-tr-01",
+                "a2-u6-l5-ex-dict-01",
+                "a2-u6-l5-ex-read-01",
+                "a2-u6-l5-ex-read-02",
+                "a2-u6-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u6-l5-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le journal et les moments de la journée.",
+              "english": "Today: diary writing and times of day.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u6-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « journal ».",
+          "french": "Hier, je suis allé au marché. J'ai acheté un cadeau pour ma famille. Le soir, j'étais content.",
+          "options": [
+            "diary",
+            "newspaper",
+            "letter",
+            "book"
+          ],
+          "answer": "diary",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un journal can be a diary or newspaper; here it is a diary.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le matin, il a fait beau, mais l'après-midi il a plu.",
+          "options": [
+            "Le matin, il a fait beau, mais l'après-midi il a plu.",
+            "Le matin, il a plu, mais le soir il a fait beau.",
+            "Hier, j'ai acheté un cadeau au marché.",
+            "La journée a été longue et fatigante."
+          ],
+          "answer": "Le matin, il a fait beau, mais l'après-midi il a plu.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear le matin, beau, mais and il a plu.",
+          "audioFile": "media/audio/a2-u6-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u6-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the weather expression.",
+          "french": "Il a ___ beau.",
+          "options": [
+            "fait",
+            "été",
+            "eu",
+            "vu"
+          ],
+          "answer": "fait",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The weather expression is il a fait beau.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'In the evening, I was happy'.",
+          "french": null,
+          "options": null,
+          "answer": "Le soir j'étais content",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "soir",
+            "j'étais",
+            "content"
+          ],
+          "explanation": "Le soir sets the time; j'étais is the imperfect.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "J'ai acheté un cadeau pour ma famille.",
+          "options": null,
+          "answer": "I bought a gift for my family.",
+          "acceptableAnswers": [
+            "I bought a gift for my family",
+            "I bought a present for my family"
+          ],
+          "tokens": null,
+          "explanation": "Un cadeau is a gift.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le matin, il a fait beau.",
+          "acceptableAnswers": [
+            "Le matin, il a fait beau"
+          ],
+          "tokens": null,
+          "explanation": "In the morning, the weather was nice.",
+          "audioFile": "media/audio/a2-u6-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u6-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Why did the writer go to the market?",
+          "french": "Le temps était beau, alors je suis allé au marché.",
+          "options": [
+            "The weather was nice",
+            "He was hungry",
+            "He missed the bus",
+            "He wanted to meet friends"
+          ],
+          "answer": "The weather was nice",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text says the weather was nice, so he went.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What did the writer do in the evening?",
+          "french": "Le soir, j'ai écrit dans mon journal.",
+          "options": [
+            "Wrote in his diary",
+            "Went to the market",
+            "Met his friends",
+            "Took a train"
+          ],
+          "answer": "Wrote in his diary",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le soir, j'ai écrit dans mon journal.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a diary entry of 60–80 words about a day out. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Hier, je suis allé au marché. J'ai acheté un cadeau pour ma famille. Le soir, j'étais content.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use hier, le matin and le soir.",
+          "audioFile": null,
+          "checklist": [
+            "I used past tenses.",
+            "I included times of day.",
+            "I described the weather.",
+            "I gave a reaction."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u6-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Hier, je suis allé au marché. J'ai acheté un cadeau pour ma famille. Le soir, j'étais content.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u6-l5-block-05"
+        },
+        {
+          "id": "a2-u6-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Écrivez une page de journal sur votre samedi.",
+          "englishGuidance": "Write a diary page about your Saturday.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u6-l5-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Diary intonation",
+          "french": "Le matin, il a fait beau. Le soir, j'étais content.",
+          "englishGuidance": "Pause after each time phrase and keep a calm, storytelling tone.",
+          "checklist": [
+            "I paused after the time phrase.",
+            "I kept a steady pace.",
+            "I finished each sentence clearly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u6-l6",
+      "unitId": "a2-u6",
+      "title": "Review",
+      "topic": "Consolidating past events",
+      "summary": "Consolidate passé composé forms, sequencing and everyday past narration.",
+      "objectives": [
+        "Choose avoir or être correctly.",
+        "Retell a past event.",
+        "Check agreement and time markers."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u6-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u6-l6-grammar-01",
+          "title": "Avoir or être?",
+          "explanation": "Most verbs use avoir; movement and change-of-state verbs use être with agreement.",
+          "examples": [
+            "J'ai rencontré une amie.",
+            "Elle est tombée dans la rue.",
+            "Nous sommes rentrés tard."
+          ]
+        },
+        {
+          "id": "a2-u6-l6-grammar-02",
+          "title": "Questioning the past",
+          "explanation": "Use inversion or est-ce que to ask about the past.",
+          "examples": [
+            "Tu as aimé le film ?",
+            "Est-ce que tu es allé au marché ?",
+            "Où est-ce que vous avez dîné ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u6-l6-vocab-v01",
+          "french": "passé",
+          "english": "past",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v01.mp3",
+          "exampleFrench": "Le passé composé raconte le passé.",
+          "exampleEnglish": "The passé composé tells the past."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v02",
+          "french": "semaine dernière",
+          "english": "last week",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v02.mp3",
+          "exampleFrench": "La semaine dernière, j'ai déménagé.",
+          "exampleEnglish": "Last week, I moved."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v03",
+          "french": "mois dernier",
+          "english": "last month",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v03.mp3",
+          "exampleFrench": "Le mois dernier, nous avons voyagé.",
+          "exampleEnglish": "Last month, we travelled."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v04",
+          "french": "année",
+          "english": "year",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v04.mp3",
+          "exampleFrench": "L'année dernière, elle a commencé.",
+          "exampleEnglish": "Last year, she started."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v05",
+          "french": "jeune",
+          "english": "young",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v05.mp3",
+          "exampleFrench": "Il était jeune.",
+          "exampleEnglish": "He was young."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v06",
+          "french": "vieux",
+          "english": "old",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v06.mp3",
+          "exampleFrench": "Le bâtiment est vieux.",
+          "exampleEnglish": "The building is old."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v07",
+          "french": "rencontrer",
+          "english": "to meet",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v07.mp3",
+          "exampleFrench": "J'ai rencontré une amie.",
+          "exampleEnglish": "I met a friend."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v08",
+          "french": "tomber",
+          "english": "to fall",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v08.mp3",
+          "exampleFrench": "Elle est tombée dans la rue.",
+          "exampleEnglish": "She fell in the street."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v09",
+          "french": "casser",
+          "english": "to break",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v09.mp3",
+          "exampleFrench": "J'ai cassé un verre.",
+          "exampleEnglish": "I broke a glass."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v10",
+          "french": "perdre",
+          "english": "to lose",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v10.mp3",
+          "exampleFrench": "Il a perdu ses clés.",
+          "exampleEnglish": "He lost his keys."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v11",
+          "french": "retrouver",
+          "english": "to find again",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v11.mp3",
+          "exampleFrench": "J'ai retrouvé mon sac.",
+          "exampleEnglish": "I found my bag again."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v12",
+          "french": "attendre",
+          "english": "to wait",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v12.mp3",
+          "exampleFrench": "Nous avons attendu le bus.",
+          "exampleEnglish": "We waited for the bus."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v13",
+          "french": "répondre",
+          "english": "to answer",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v13.mp3",
+          "exampleFrench": "Elle a répondu vite.",
+          "exampleEnglish": "She answered quickly."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v14",
+          "french": "demander",
+          "english": "to ask",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v14.mp3",
+          "exampleFrench": "J'ai demandé de l'aide.",
+          "exampleEnglish": "I asked for help."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v15",
+          "french": "expliquer",
+          "english": "to explain",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v15.mp3",
+          "exampleFrench": "Il a expliqué le problème.",
+          "exampleEnglish": "He explained the problem."
+        },
+        {
+          "id": "a2-u6-l6-vocab-v16",
+          "french": "terminer",
+          "english": "to finish",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u6-l6-vocab-v16.mp3",
+          "exampleFrench": "Nous avons terminé la visite.",
+          "exampleEnglish": "We finished the visit."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u6-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate past narration.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u6-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Réviser le passé.",
+              "english": "Review the past.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u6-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel est ton meilleur souvenir de la semaine ?",
+              "english": "What is your best memory of the week?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u6-l6-block-03",
+              "kind": "Explanation",
+              "title": "Avoir or être?",
+              "french": "J'ai rencontré une amie.",
+              "english": "Most verbs use avoir; movement and change-of-state verbs use être with agreement.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l6-block-03.mp3"
+            },
+            {
+              "id": "a2-u6-l6-block-04",
+              "kind": "Explanation",
+              "title": "Questioning the past",
+              "french": "Tu as aimé le film ?",
+              "english": "Use inversion or est-ce que to ask about the past.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l6-block-04.mp3"
+            },
+            {
+              "id": "a2-u6-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La semaine dernière, j'ai rencontré une amie et nous sommes allés au marché.",
+              "english": "Last week, I met a friend and we went to the market.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u6-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "J'ai perdu mes clés, mais je les ai retrouvées dans mon sac.",
+              "english": "I lost my keys, but I found them in my bag.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l6-block-06.mp3"
+            },
+            {
+              "id": "a2-u6-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Choisissez : Elle ___ tombée.",
+              "english": "Choose: She fell.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l6-block-07.mp3"
+            },
+            {
+              "id": "a2-u6-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Racontez un événement de la semaine dernière.",
+              "english": "Tell about an event last week.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u6-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u6-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u6-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u6-l6-ex-mc-01",
+                "a2-u6-l6-ex-mc-02",
+                "a2-u6-l6-ex-fb-01",
+                "a2-u6-l6-ex-wo-01",
+                "a2-u6-l6-ex-tr-01",
+                "a2-u6-l6-ex-dict-01",
+                "a2-u6-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u6-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : révision du passé composé.",
+              "english": "Today: passé composé review.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u6-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « rencontrer ».",
+          "french": "La semaine dernière, j'ai rencontré une amie et nous sommes allés au marché.",
+          "options": [
+            "to meet",
+            "to lose",
+            "to wait",
+            "to break"
+          ],
+          "answer": "to meet",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Rencontrer means to meet.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "J'ai perdu mes clés, mais je les ai retrouvées dans mon sac.",
+          "options": [
+            "J'ai perdu mes clés, mais je les ai retrouvées dans mon sac.",
+            "J'ai cassé un verre, mais j'ai retrouvé mon sac.",
+            "J'ai attendu le bus, mais je suis rentré à pied.",
+            "J'ai rencontré une amie, mais j'ai oublié son nom."
+          ],
+          "answer": "J'ai perdu mes clés, mais je les ai retrouvées dans mon sac.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear perdu, clés and retrouvées.",
+          "audioFile": "media/audio/a2-u6-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u6-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct auxiliary.",
+          "french": "Elle ___ tombée dans la rue.",
+          "options": [
+            "est",
+            "a",
+            "sont",
+            "ont"
+          ],
+          "answer": "est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Tomber takes être: elle est tombée.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I met a friend last week'.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai rencontré une amie la semaine dernière",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "rencontré",
+            "une",
+            "amie",
+            "la",
+            "semaine",
+            "dernière"
+          ],
+          "explanation": "J'ai rencontré + time marker.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Nous sommes rentrés tard.",
+          "options": null,
+          "answer": "We came home late.",
+          "acceptableAnswers": [
+            "We came home late",
+            "We returned home late"
+          ],
+          "tokens": null,
+          "explanation": "Rentrer takes être; rentrés agrees with nous.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u6-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai retrouvé mon sac.",
+          "acceptableAnswers": [
+            "J'ai retrouvé mon sac"
+          ],
+          "tokens": null,
+          "explanation": "I found my bag again.",
+          "audioFile": "media/audio/a2-u6-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u6-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write 80–100 words about a memorable day, using both avoir and être. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La semaine dernière, j'ai rencontré une amie et nous sommes allés au marché.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Review the unit's past-tense patterns.",
+          "audioFile": null,
+          "checklist": [
+            "I used avoir and être.",
+            "I agreed past participles.",
+            "I sequenced events.",
+            "I checked time markers."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u6-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La semaine dernière, j'ai rencontré une amie et nous sommes allés au marché.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u6-l6-block-05"
+        },
+        {
+          "id": "a2-u6-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Racontez un événement de la semaine dernière.",
+          "englishGuidance": "Tell about an event last week.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u6-l6-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "ai or é",
+          "french": "J'ai parlé. / Je parlais.",
+          "englishGuidance": "The passé composé has a clear é; the imperfect has an open è sound.",
+          "checklist": [
+            "I heard the tense difference.",
+            "I repeated both forms.",
+            "I used the past form in context."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "a2-u6-can-01",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Understand a simple account of a past weekend.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u6-can-02",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Understand a short diary entry about a day out.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u6-can-03",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Talk about past activities using the passé composé.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u6-can-04",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Invite someone and accept or decline politely.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u6-can-05",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a connected diary entry about a past day.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u6-can-06",
+      "level": "A2",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Retell a friend's past weekend in simple French.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "a2-u6-edge-01",
+      "fromId": "a2-u6-l1",
+      "toId": "a2-u6-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u6-edge-02",
+      "fromId": "a2-u6-l2",
+      "toId": "a2-u6-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u6-edge-03",
+      "fromId": "a2-u6-l3",
+      "toId": "a2-u6-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u6-edge-04",
+      "fromId": "a2-u6-l4",
+      "toId": "a2-u6-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u6-edge-05",
+      "fromId": "a2-u6-l5",
+      "toId": "a2-u6-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u6-edge-06",
+      "fromId": "a2-u6-l6",
+      "toId": "a2-u6-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u6-edge-07",
+      "fromId": "a2-u6-in-01-check-01",
+      "toId": "a2-u6-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u6-edge-08",
+      "fromId": "a2-u6-in-02-check-01",
+      "toId": "a2-u6-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u6-edge-09",
+      "fromId": "a2-u6-in-03-check-01",
+      "toId": "a2-u6-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u6-edge-10",
+      "fromId": "a2-u6-in-04-check-01",
+      "toId": "a2-u6-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u6-edge-11",
+      "fromId": "a2-u6-in-05-check-01",
+      "toId": "a2-u6-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u6-edge-12",
+      "fromId": "a2-u6-in-06-check-01",
+      "toId": "a2-u6-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u6-edge-13",
+      "fromId": "a2-u6-task-01",
+      "toId": "a2-u6-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u6-edge-14",
+      "fromId": "a2-u6-l2-ex-fb-01",
+      "toId": "a2-u6-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "a2-u6-edge-15",
+      "fromId": "a2-u6-l2-ex-writ-01",
+      "toId": "a2-u6-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u6-edge-16",
+      "fromId": "a2-u6-l4-ex-writ-01",
+      "toId": "a2-u6-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u6-edge-17",
+      "fromId": "a2-u6-l5-ex-writ-01",
+      "toId": "a2-u6-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u6-edge-18",
+      "fromId": "a2-u6-l6-ex-writ-01",
+      "toId": "a2-u6-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "a2-u6-in-01",
+      "lessonId": "a2-u6-l1",
+      "title": "Weekend message",
+      "mode": "Reading",
+      "french": "Salut ! Samedi, j'ai retrouvé mes amis au café. Nous avons parlé et nous avons regardé un film. Dimanche, j'ai écouté de la musique à la maison.",
+      "english": "A short message about a weekend.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u6-l1-vocab-v01",
+        "a2-u6-l1-vocab-v02",
+        "a2-u6-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u6-l1-grammar-01",
+        "a2-u6-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u6-can-01"
+      ],
+      "checks": [
+        {
+          "id": "a2-u6-in-01-check-01",
+          "prompt": "What did they do on Saturday?",
+          "options": [
+            "Watched a film",
+            "Worked",
+            "Visited a museum",
+            "Stayed home"
+          ],
+          "answer": "Watched a film",
+          "explanation": "The message says they watched a film.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u6-in-01-check-02",
+          "prompt": "What did the writer do on Sunday?",
+          "options": [
+            "Listened to music",
+            "Played tennis",
+            "Had dinner out",
+            "Invited friends"
+          ],
+          "answer": "Listened to music",
+          "explanation": "Dimanche, j'ai écouté de la musique.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Tell a partner which activity you would prefer.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u6-in-02",
+      "lessonId": "a2-u6-l2",
+      "title": "Station announcement",
+      "mode": "Listening",
+      "french": "Le train de huit heures est arrivé. Les voyageurs sont descendus et ils sont partis vers la sortie.",
+      "english": "A short station announcement.",
+      "audioFile": "media/audio/a2-u6-in-02.mp3",
+      "vocabularyIds": [
+        "a2-u6-l2-vocab-v01",
+        "a2-u6-l2-vocab-v02",
+        "a2-u6-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u6-l2-grammar-01",
+        "a2-u6-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u6-can-02"
+      ],
+      "checks": [
+        {
+          "id": "a2-u6-in-02-check-01",
+          "prompt": "What happened at eight?",
+          "options": [
+            "The train arrived",
+            "The train left",
+            "The station closed",
+            "The passengers waited"
+          ],
+          "answer": "The train arrived",
+          "explanation": "Le train de huit heures est arrivé.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u6-in-02-check-02",
+          "prompt": "Where did the passengers go?",
+          "options": [
+            "Towards the exit",
+            "To the café",
+            "To the platform",
+            "Home"
+          ],
+          "answer": "Towards the exit",
+          "explanation": "Ils sont partis vers la sortie.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the announcement to a traveller in simple French.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u6-in-03",
+      "lessonId": "a2-u6-l3",
+      "title": "A funny mishap",
+      "mode": "Reading",
+      "french": "D'abord, Léa est arrivée au marché. Ensuite, elle a perdu son portefeuille. Puis, un ami l'a retrouvé sous un banc. Enfin, ils ont ri et ils ont bu un café.",
+      "english": "A short story about a lost wallet.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u6-l3-vocab-v01",
+        "a2-u6-l3-vocab-v02",
+        "a2-u6-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u6-l3-grammar-01",
+        "a2-u6-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u6-can-03"
+      ],
+      "checks": [
+        {
+          "id": "a2-u6-in-03-check-01",
+          "prompt": "What did Léa lose?",
+          "options": [
+            "Her wallet",
+            "Her bag",
+            "Her keys",
+            "Her phone"
+          ],
+          "answer": "Her wallet",
+          "explanation": "Elle a perdu son portefeuille.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u6-in-03-check-02",
+          "prompt": "Where was it found?",
+          "options": [
+            "Under a bench",
+            "In a café",
+            "At the station",
+            "In her car"
+          ],
+          "answer": "Under a bench",
+          "explanation": "Un ami l'a retrouvé sous un banc.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Retell the story in three sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u6-in-04",
+      "lessonId": "a2-u6-l4",
+      "title": "Invitation message",
+      "mode": "Reading",
+      "french": "Salut ! Ça te dit de venir dîner samedi ? Je suis libre et j'ai réservé une table. Si tu es occupé, on pourrait dimanche.",
+      "english": "A short invitation message.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u6-l4-vocab-v01",
+        "a2-u6-l4-vocab-v02",
+        "a2-u6-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u6-l4-grammar-01",
+        "a2-u6-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u6-can-04"
+      ],
+      "checks": [
+        {
+          "id": "a2-u6-in-04-check-01",
+          "prompt": "What is the invitation for?",
+          "options": [
+            "Dinner on Saturday",
+            "Lunch on Sunday",
+            "A concert",
+            "A film"
+          ],
+          "answer": "Dinner on Saturday",
+          "explanation": "The message invites the friend to dinner on Saturday.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u6-in-04-check-02",
+          "prompt": "What is the alternative?",
+          "options": [
+            "Sunday",
+            "Friday",
+            "Monday",
+            "No alternative"
+          ],
+          "answer": "Sunday",
+          "explanation": "On pourrait dimanche.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Reply to the invitation in French.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u6-in-05",
+      "lessonId": "a2-u6-l5",
+      "title": "Diary page",
+      "mode": "Reading",
+      "french": "Samedi, je suis allé au marché avec ma famille. J'ai acheté des fruits et un cadeau. Le soir, nous avons dîné ensemble. J'étais content.",
+      "english": "A short diary page.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u6-l5-vocab-v01",
+        "a2-u6-l5-vocab-v02",
+        "a2-u6-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u6-l5-grammar-01",
+        "a2-u6-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u6-can-05"
+      ],
+      "checks": [
+        {
+          "id": "a2-u6-in-05-check-01",
+          "prompt": "Who did the writer go with?",
+          "options": [
+            "His family",
+            "His friends",
+            "His teacher",
+            "Alone"
+          ],
+          "answer": "His family",
+          "explanation": "Avec ma famille.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u6-in-05-check-02",
+          "prompt": "What did they do in the evening?",
+          "options": [
+            "Had dinner together",
+            "Went to the cinema",
+            "Took a train",
+            "Wrote letters"
+          ],
+          "answer": "Had dinner together",
+          "explanation": "Le soir, nous avons dîné ensemble.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Summarise the diary page in two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    },
+    {
+      "id": "a2-u6-in-06",
+      "lessonId": "a2-u6-l6",
+      "title": "A week in review",
+      "mode": "Reading",
+      "french": "La semaine dernière, j'ai commencé un nouveau cours. Lundi, j'ai rencontré le professeur. Mercredi, je suis allé à la bibliothèque. Vendredi, j'ai perdu mon carnet, mais je l'ai retrouvé. J'étais fatigué, mais content.",
+      "english": "A short weekly review.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u6-l6-vocab-v01",
+        "a2-u6-l6-vocab-v02",
+        "a2-u6-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u6-l6-grammar-01",
+        "a2-u6-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u6-can-06"
+      ],
+      "checks": [
+        {
+          "id": "a2-u6-in-06-check-01",
+          "prompt": "What did the writer start?",
+          "options": [
+            "A new course",
+            "A new job",
+            "A diary",
+            "A journey"
+          ],
+          "answer": "A new course",
+          "explanation": "J'ai commencé un nouveau cours.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u6-in-06-check-02",
+          "prompt": "Where did the writer go on Wednesday?",
+          "options": [
+            "To the library",
+            "To the market",
+            "To the station",
+            "To a café"
+          ],
+          "answer": "To the library",
+          "explanation": "Mercredi, je suis allé à la bibliothèque.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Tell a partner about your week in three sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "a2-u6-task-01",
+      "lessonId": "a2-u6-l6",
+      "title": "Diary entry and retelling",
+      "scenarioEnglish": "You spent Saturday in town. Write a diary entry, then tell a friend what you did.",
+      "inputIds": [
+        "a2-u6-in-05",
+        "a2-u6-in-06"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez une page de journal de 80–100 mots sur votre samedi. Utilisez le passé composé, des moments de la journée et des mots d'ordre. Ensuite, racontez la journée à un ami en trois phrases.",
+      "modelText": "Samedi, je me suis levé à neuf heures. D'abord, je suis allé au marché et j'ai acheté des fruits. Ensuite, j'ai retrouvé mes amis près de la gare. Nous avons fait une promenade et nous avons pris un café. L'après-midi, il a plu, alors nous sommes rentrés. Le soir, j'ai écrit dans mon journal. J'étais fatigué mais content.",
+      "rubric": [
+        {
+          "id": "a2-u6-task-01-rub-01",
+          "text": "The diary gives a clear sequence of events.",
+          "guidance": "Look for d'abord, ensuite, puis or enfin."
+        },
+        {
+          "id": "a2-u6-task-01-rub-02",
+          "text": "The past tense is formed correctly.",
+          "guidance": "Check avoir/être and participle agreement."
+        },
+        {
+          "id": "a2-u6-task-01-rub-03",
+          "text": "The entry includes times of day and a reaction.",
+          "guidance": "Check le matin, l'après-midi, le soir and a feeling."
+        },
+        {
+          "id": "a2-u6-task-01-rub-04",
+          "text": "The retelling is shorter and accurate.",
+          "guidance": "The spoken version should keep the main events."
+        }
+      ],
+      "canDoIds": [
+        "a2-u6-can-06"
+      ],
+      "reflectionPrompt": "Which past participle was hardest to agree, and why?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "a2-u6-spiral-01",
+      "fromLessonId": "a2-u6-l1",
+      "toLessonId": "a1-u5-l6",
+      "itemIds": [
+        "a1-u5-l6-ex-mc-01"
+      ],
+      "note": "Recycle daily routine vocabulary in a past context."
+    },
+    {
+      "id": "a2-u6-spiral-02",
+      "fromLessonId": "a2-u6-l4",
+      "toLessonId": "a2-u3-l5",
+      "itemIds": [
+        "a2-u3-l5-ex-mc-01"
+      ],
+      "note": "Recycle shopping vocabulary in an invitation to town."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "a2-u6-cumcheck-01",
+    "title": "Past events cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "a2-u6-l1-ex-mc-01",
+      "a2-u6-l1-ex-mc-02",
+      "a2-u6-l1-ex-fb-01",
+      "a2-u6-l1-ex-wo-01",
+      "a2-u6-l1-ex-tr-01",
+      "a2-u6-l1-ex-dict-01",
+      "a2-u6-l2-ex-mc-01",
+      "a2-u6-l2-ex-mc-02",
+      "a2-u6-l2-ex-fb-01",
+      "a2-u6-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "a2-u6-can-01",
+      "a2-u6-can-02",
+      "a2-u6-can-03",
+      "a2-u6-can-04",
+      "a2-u6-can-05",
+      "a2-u6-can-06"
+    ]
+  }
+}

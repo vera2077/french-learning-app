@@ -1,0 +1,2472 @@
+{
+  "id": "c1-u1",
+  "title": "Persuasion and professional communication",
+  "description": "Interpret implicit attitudes, compare registers, hedge and persuade carefully, and write a nuanced professional response about the future of work.",
+  "canDo": [
+    "Understand implicit meaning, attitude and reservations in a natural professional discussion.",
+    "Compare formal, neutral and colloquial register and explain the effect of each choice.",
+    "Hedge claims and persuade without overclaiming, conceding counterarguments fairly.",
+    "Analyse a longer opinion text for stance, assumptions and rhetorical strategy.",
+    "Write a persuasive, balanced response of about 150 words with a self-check.",
+    "Shadow a formal exchange and self-assess style, rhythm and emphasis.",
+    "Recognise and use advanced vocabulary for autonomy, oversight, collaboration, inclusion and productivity.",
+    "Interpret understatement, irony and euphemism to identify a speaker's real attitude and reservations in a professional exchange.",
+    "Calibrate a claim with modalisation, the conditional and explicit limits on the evidence behind it.",
+    "Recognise anaphora, antithesis and rhetorical questions, and use them to frame a persuasive argument.",
+    "Write a courteous formal email that makes a precise request, disagrees respectfully and synthesises two positions.",
+    "Summarise an executive briefing, defend a nuanced position with reported stance, and write a balanced 150–180-word professional response."
+  ],
+  "lessons": [
+    {
+      "id": "c1-u1-l1",
+      "unitId": "c1-u1",
+      "title": "The future of work: flexibility or control?",
+      "topic": "Remote and hybrid work, autonomy, oversight and responsible management",
+      "summary": "Examine a nuanced professional debate about flexibility and control, learn to read between the lines, and write a persuasive response that concedes the opposing view.",
+      "grammar": [
+        {
+          "id": "c1-u1-l1-grammar-01",
+          "title": "Nominalisation and complex subordination",
+          "explanation": "Advanced professional French often turns verbs into nouns: la mise en place d'un cadre, l'évaluation de la productivité, une réserve sur cette hypothèse. This packs more meaning into a compact sentence and creates a detached, analytical tone. It is paired with subordination that frames conditions and scope: dès lors que (as long as), à mesure que (as), si bien que (so that), and non pas... mais... (not... but...). Use these tools to qualify a position rather than to state it flatly.",
+          "examples": [
+            "La mise en place d'un suivi trop serré peut éroder la confiance.",
+            "Dès lors que les objectifs sont clairs, l'autonomie devient un levier.",
+            "À mesure que les équipes se dispersent, la coordination devient plus délicate.",
+            "Il ne s'agit pas de surveiller, mais de rendre les équipes responsables."
+          ]
+        },
+        {
+          "id": "c1-u1-l1-grammar-02",
+          "title": "Reported speech, stance and hedging",
+          "explanation": "To report a position without adopting it, choose a stance verb carefully: soutenir suggests endorsement, objecter signals resistance, concéder marks a concession, and faire valoir presents an argument. Pair these with hedges such as semble, paraît, à première vue, dans une certaine mesure and il est permis de penser que. A hedge protects you from overclaiming: il ne faut pas en déduire que... explicitly blocks an unwarranted conclusion. Recognising these signals is as important as producing them, because they often carry the speaker's real attitude.",
+          "examples": [
+            "La direction soutient que la souplesse accroît l'engagement.",
+            "Les syndicats objectent que le suivi constant nuit à l'autonomie.",
+            "Cette mesure semble, à première vue, favorable.",
+            "Il ne faut pas en déduire que toute supervision est inutile."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u1-l1-vocab-autonomie",
+          "french": "l'autonomie",
+          "english": "autonomy",
+          "gender": "feminine",
+          "ipa": "/lo.tɔ.nɔ.mi/",
+          "audioFile": "media/audio/c1-u1-l1-vocab-autonomie.mp3",
+          "exampleFrench": "L'autonomie suppose une confiance réciproque.",
+          "exampleEnglish": "Autonomy relies on mutual trust."
+        },
+        {
+          "id": "c1-u1-l1-vocab-surveillance",
+          "french": "la surveillance",
+          "english": "monitoring; oversight",
+          "gender": "feminine",
+          "ipa": "/la syʁ.vɛ.jɑ̃s/",
+          "audioFile": "media/audio/c1-u1-l1-vocab-surveillance.mp3",
+          "exampleFrench": "Une surveillance excessive érode la confiance.",
+          "exampleEnglish": "Excessive monitoring erodes trust."
+        },
+        {
+          "id": "c1-u1-l1-vocab-inclusion",
+          "french": "l'inclusion",
+          "english": "inclusion",
+          "gender": "feminine",
+          "ipa": "/lɛ̃.kly.zjɔ̃/",
+          "audioFile": "media/audio/c1-u1-l1-vocab-inclusion.mp3",
+          "exampleFrench": "L'inclusion commence par l'accès aux outils.",
+          "exampleEnglish": "Inclusion begins with access to tools."
+        },
+        {
+          "id": "c1-u1-l1-vocab-productivite",
+          "french": "la productivité",
+          "english": "productivity",
+          "gender": "feminine",
+          "ipa": "/la pʁɔ.dyk.ti.vite/",
+          "audioFile": "media/audio/c1-u1-l1-vocab-productivite.mp3",
+          "exampleFrench": "La productivité ne se réduit pas au nombre d'heures.",
+          "exampleEnglish": "Productivity is not reducible to hours worked."
+        },
+        {
+          "id": "c1-u1-l1-vocab-collaboration",
+          "french": "la collaboration",
+          "english": "collaboration",
+          "gender": "feminine",
+          "ipa": "/la kɔ.la.bɔ.ʁa.sjɔ̃/",
+          "audioFile": "media/audio/c1-u1-l1-vocab-collaboration.mp3",
+          "exampleFrench": "La collaboration gagne en qualité quand les rôles sont clairs.",
+          "exampleEnglish": "Collaboration improves when roles are clear."
+        },
+        {
+          "id": "c1-u1-l1-vocab-teletravail",
+          "french": "le télétravail",
+          "english": "remote work",
+          "gender": "masculine",
+          "ipa": "/lə te.le.tʁa.vaj/",
+          "audioFile": "media/audio/c1-u1-l1-vocab-teletravail.mp3",
+          "exampleFrench": "Le télétravail élargit le vivier de talents.",
+          "exampleEnglish": "Remote work widens the talent pool."
+        },
+        {
+          "id": "c1-u1-l1-vocab-reserve",
+          "french": "une réserve",
+          "english": "a reservation; a caveat",
+          "gender": "feminine",
+          "ipa": "/yn ʁe.zɛʁv/",
+          "audioFile": "media/audio/c1-u1-l1-vocab-reserve.mp3",
+          "exampleFrench": "Je formule une réserve : les données restent partielles.",
+          "exampleEnglish": "I have one reservation: the data remains partial."
+        },
+        {
+          "id": "c1-u1-l1-vocab-responsabilite",
+          "french": "une responsabilité",
+          "english": "responsibility; accountability",
+          "gender": "feminine",
+          "ipa": "/yn ʁɛs.pɔ̃.sa.bi.li.te/",
+          "audioFile": "media/audio/c1-u1-l1-vocab-responsabilite.mp3",
+          "exampleFrench": "La responsabilité doit accompagner l'autonomie.",
+          "exampleEnglish": "Accountability should accompany autonomy."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u1-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen to the extract. What is the speaker's real attitude?",
+          "french": "Nous sommes favorables au télétravail, à condition, naturellement, que les résultats restent au rendez-vous.",
+          "options": [
+            "Guarded support",
+            "Open opposition",
+            "Complete enthusiasm",
+            "Indifference"
+          ],
+          "answer": "Guarded support",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Favorables is positive, but à condition and naturellement add a reservation. The attitude is supportive with a caveat, not neutral or opposed.",
+          "audioFile": "media/audio/c1-u1-l1-ex-mc-01.mp3"
+        },
+        {
+          "id": "c1-u1-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Read and listen. Which phrase hedges a claim instead of asserting it?",
+          "french": "Il est permis de penser que cette mesure mérite discussion.",
+          "options": [
+            "Il est permis de penser que",
+            "Il est prouvé que",
+            "Tous les experts affirment que",
+            "C'est certain"
+          ],
+          "answer": "Il est permis de penser que",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il est permis de penser que presents a possibility without claiming certainty; the other options assert a fact or universal agreement.",
+          "audioFile": "media/audio/c1-u1-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "c1-u1-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the nominalisation: 'La … en place d'un cadre clair renforce l'autonomie.'",
+          "french": "La mise en place d'un cadre clair renforce l'autonomie.",
+          "options": null,
+          "answer": "mise",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Mettre en place becomes the noun phrase la mise en place, a typical C1 nominalisation.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l1-ex-fb-02",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the reported stance: 'Les syndicats … que le suivi constant nuit à l'autonomie.'",
+          "french": "Les syndicats objectent que le suivi constant nuit à l'autonomie.",
+          "options": null,
+          "answer": "objectent",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Objecter reports resistance to a position. Here it is followed by que and the indicative nuit, stating the content of the objection.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to write a compact professional sentence.",
+          "french": null,
+          "options": null,
+          "answer": "La mise en place d'un cadre clair renforce l'autonomie",
+          "acceptableAnswers": null,
+          "tokens": [
+            "La",
+            "mise",
+            "en",
+            "place",
+            "d'un",
+            "cadre",
+            "clair",
+            "renforce",
+            "l'autonomie"
+          ],
+          "explanation": "The nominalised subject comes first, followed by the verb and its object.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l1-ex-wo-02",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to block an unwarranted conclusion.",
+          "french": null,
+          "options": null,
+          "answer": "Il ne faut pas en déduire que toute supervision est inutile",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Il",
+            "ne",
+            "faut",
+            "pas",
+            "en",
+            "déduire",
+            "que",
+            "toute",
+            "supervision",
+            "est",
+            "inutile"
+          ],
+          "explanation": "The impersonal hedge il ne faut pas en déduire que is followed by the conclusion being rejected.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Production",
+          "prompt": "Write in French: 'It would be prudent not to equate flexibility with a lack of accountability.'",
+          "french": null,
+          "options": null,
+          "answer": "Il serait prudent de ne pas confondre souplesse et absence de responsabilité.",
+          "acceptableAnswers": [
+            "Il serait prudent de ne pas confondre la souplesse avec une absence de responsabilité.",
+            "Il serait prudent de ne pas assimiler souplesse et absence de responsabilité"
+          ],
+          "tokens": null,
+          "explanation": "Use the hedge il serait prudent de, then a nominalised contrast between souplesse and absence de responsabilité.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l1-ex-tr-02",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: 'À première vue, cette mesure semble favorable ; elle risque toutefois de fragiliser les plus vulnérables.'",
+          "french": "À première vue, cette mesure semble favorable ; elle risque toutefois de fragiliser les plus vulnérables.",
+          "options": null,
+          "answer": "At first sight, this measure seems favourable; it nevertheless risks making the most vulnerable more fragile.",
+          "acceptableAnswers": [
+            "At first glance, this measure appears favourable; however, it risks weakening the most vulnerable.",
+            "At first sight, the measure seems beneficial, but it may make the most vulnerable more fragile."
+          ],
+          "tokens": null,
+          "explanation": "À première vue and semble are hedges; toutefois introduces the reservation. The audio lets you check the intonation of the contrast.",
+          "audioFile": "media/audio/c1-u1-l1-ex-tr-02.mp3"
+        },
+        {
+          "id": "c1-u1-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "À première vue, cette mesure semble favorable.",
+          "acceptableAnswers": [
+            "A première vue, cette mesure semble favorable.",
+            "À première vue cette mesure semble favorable"
+          ],
+          "tokens": null,
+          "explanation": "The audio hedges rather than asserts; the accent on À and the comma do not change the answer.",
+          "audioFile": "media/audio/c1-u1-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u1-l1-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the passage. What is the writer's stance towards the cited studies?",
+          "french": "Le débat sur le retour au bureau se joue moins sur les chiffres que sur la confiance. Les études citées, à première vue favorables au télétravail, reposent toutefois sur des échantillons limités. Il serait imprudent d'en déduire une règle universelle.",
+          "options": [
+            "The data is conclusive",
+            "The author questions the evidence",
+            "Remote work is rejected",
+            "Managers want full surveillance"
+          ],
+          "answer": "The author questions the evidence",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "à première vue, toutefois and imprudent signal a cautious, questioning stance.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write about 150 words arguing a balanced position on flexibility and oversight. Hedge at least two claims and concede one counterargument. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Il est permis de penser que la souplesse renforce l'engagement. Certes, une surveillance numérique peut protéger la qualité du travail ; elle risque toutefois de transformer la confiance en contrôle. Il ne faut pas en déduire que toute supervision est inutile. Une approche nuancée consisterait à définir des objectifs clairs et à préserver le droit de chacun à la déconnexion.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Check stance, hedging and register yourself against the model; there is no automatic score.",
+          "audioFile": null,
+          "checklist": [
+            "Did I hedge at least two claims?",
+            "Did I concede the opposing view fairly?",
+            "Did I use a nominalisation?",
+            "Did I keep a professional tone?"
+          ]
+        },
+        {
+          "id": "c1-u1-l1-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn in this formal exchange.",
+          "french": "— Nous préconisons une organisation hybride, bien entendu.\n— Certes. ___\n— C'est précisément ce que nous souhaitons éviter.",
+          "options": null,
+          "answer": "Je formule une réserve : la surveillance numérique risque de transformer la confiance en contrôle.",
+          "acceptableAnswers": [
+            "Je formule une réserve : le suivi numérique risque de transformer la confiance en contrôle.",
+            "J'émets une réserve : la surveillance numérique risque de transformer la confiance en contrôle."
+          ],
+          "tokens": null,
+          "explanation": "Register/context: a formal professional exchange; the reply is polite but introduces a caveat.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u1-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow a hedged stance",
+          "french": "Nous sommes favorables au télétravail, à condition, naturellement, que les résultats restent au rendez-vous.",
+          "englishGuidance": "Repeat the cautious professional line, keeping à condition light and the final phrase settled.",
+          "checklist": [
+            "Did I keep a measured tone?",
+            "Did I link naturellement smoothly?",
+            "Did I fall on rendez-vous?"
+          ],
+          "guidance": "Uses the existing lecture block audio.",
+          "modelItemId": "c1-u1-l1-block-01"
+        },
+        {
+          "id": "c1-u1-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "State a hedged professional position",
+          "french": "Il est permis de penser que la souplesse renforce l'engagement ; il ne faut pas en déduire que toute supervision est inutile.",
+          "englishGuidance": "Hedge a claim and explicitly block an over-generalisation.",
+          "checklist": [
+            "Did I hedge at least one claim?",
+            "Did I avoid overclaiming?",
+            "Did I keep a professional register?",
+            "Did I pause at the semicolon?"
+          ],
+          "guidance": "Self-assessment only; no automatic speech scoring.",
+          "modelItemId": null
+        },
+        {
+          "id": "c1-u1-l1-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "Hedge or assert?",
+          "french": "il est permis / il est prouvé",
+          "englishGuidance": "The first phrase opens a possibility; the second claims proof. Choose the one that matches your evidence.",
+          "checklist": [
+            "Did I hear the stance difference?",
+            "Did I use the hedge when evidence is partial?",
+            "Did I avoid asserting proof?"
+          ],
+          "guidance": "Text-only contrast.",
+          "modelItemId": null
+        },
+        {
+          "id": "c1-u1-l1-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Emphasise the concession",
+          "french": "À première vue, cette mesure semble favorable ; elle risque toutefois de fragiliser les plus vulnérables.",
+          "englishGuidance": "Pause at the semicolon and place contrastive stress on toutefois.",
+          "checklist": [
+            "Did I pause at the semicolon?",
+            "Did I stress toutefois?",
+            "Did I keep the final phrase measured?"
+          ],
+          "guidance": "Repeat twice.",
+          "modelItemId": null
+        }
+      ],
+      "objectives": [
+        "Understand implicit meaning, attitude and reservations in a natural professional discussion.",
+        "Compare formal, neutral and colloquial register and explain the effect of each choice.",
+        "Hedge claims and persuade without overclaiming, conceding counterarguments fairly."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [],
+      "sections": [
+        {
+          "id": "c1-u1-l1-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Notice the topic and activate what you already know.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u1-l1-block-01",
+              "kind": "Explanation",
+              "english": "Listening for attitude, not just facts. Play the management extract with the transcript hidden. Do not list what was said; decide what was meant. Which speaker is genuinely convinced, and which is being diplomatic? Listen twice, then open the transcript and check whether the tone matches your impression.",
+              "french": "Nous sommes favorables au télétravail, à condition, naturellement, que les résultats restent au rendez-vous.",
+              "ipa": "/nu sɔ̃ fa.vɔ.ʁabl o te.le.tʁa.vaj, a kɔ̃.di.sjɔ̃, na.ty.ʁɛl.mɑ̃, kə le ʁe.zyl.ta ʁɛst o ʁɑ̃d.vu/",
+              "audioFile": "media/audio/c1-u1-l1-block-01.mp3"
+            },
+            {
+              "id": "c1-u1-l1-block-02",
+              "kind": "Explanation",
+              "english": "Nominalisation lets a professional writer compress an action into a noun and sound analytical: la mise en place, l'évaluation, une réserve. Complex subordination then sets the limits of the claim: dès lors que introduces a condition, à mesure que a parallel development, and il ne s'agit pas de... mais de... replaces a simple contrast. Read the sentence once for its structure, then again for its caution.",
+              "french": "La mise en place d'un cadre clair, dès lors que les objectifs sont partagés, renforce l'autonomie sans affaiblir la coordination.",
+              "ipa": "/la miz ɑ̃ plas dœ̃ ka.dʁ klɛʁ, dɛ lɔʁ kə le.z‿ɔb.ʒɛk.tif sɔ̃ paʁ.ta.ʒe, ʁɑ̃.fɔʁs lo.tɔ.nɔ.mi sɑ̃z‿a.fɛb.liʁ la kɔ.ɔʁ.di.na.sjɔ̃/",
+              "audioFile": "media/audio/c1-u1-l1-block-02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l1-section-02",
+          "kind": "Presentation",
+          "title": "Model language",
+          "objective": "See the key language in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l1-block-03",
+              "kind": "Example",
+              "english": "Three register choices for a similar idea. The formal version signals institutional authority, the neutral version simply states a preference, and the colloquial version reduces professional distance. None is right in every setting; each implies a different relationship with the listener.",
+              "french": "Formel : nous préconisons une souplesse encadrée. Neutre : nous préférons un peu de souplesse. Courant : on s'arrange, quoi.",
+              "ipa": "/fɔʁ.mɛl : nu pʁe.kɔ.ni.zɔ̃ yn su.plɛs ɑ̃.kad.ʁe/ /nøtʁ : nu pʁe.fɛ.ʁɔ̃z‿œ̃ pø də su.plɛs/ /ku.ʁɑ̃ : ɔ̃ s.a.ʁɑ̃ʒ, kwa/",
+              "audioFile": "media/audio/c1-u1-l1-block-03.mp3"
+            },
+            {
+              "id": "c1-u1-l1-block-04",
+              "kind": "Example",
+              "english": "Longer reading and stance analysis. Read the text once for its thesis. Then annotate: underline the hedges, circle the concession, and note which sources are given authority. Finally, ask what the writer leaves unsaid. Read the last sentence aloud with the audio.",
+              "french": "Le débat sur le retour au bureau se joue moins sur les chiffres que sur la confiance. Les partisans de la souplesse invoquent l'autonomie et l'inclusion ; leurs opposants craignent une dilution de la responsabilité. Les études citées, à première vue favorables au télétravail, reposent toutefois sur des échantillons limités. Il serait donc imprudent d'en déduire une règle universelle. Une politique raisonnable tiendrait compte des métiers, des trajectoires individuelles et du droit de chacun à la déconnexion.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l1-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l1-section-03",
+          "kind": "Communication",
+          "title": "In conversation",
+          "objective": "Follow a model exchange and notice how it works.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l1-block-05",
+              "kind": "Dialogue",
+              "english": "A formal professional exchange with subtext: the words are polite, but the attitudes are not identical. Shadow each turn for style, rhythm and emphasis. Self-assess with your own checklist: Did I mark the second speaker's hesitation? Did I place emphasis on the concession rather than on the verb? No recording, score or judgement is involved.",
+              "french": "— Nous préconisons une organisation hybride, bien entendu. — Certes. Je formule simplement une réserve : la surveillance numérique risque de transformer la confiance en contrôle. — C'est précisément ce que nous souhaitons éviter.",
+              "ipa": "— /nu pʁe.kɔ.ni.zɔ̃z‿yn ɔʁ.ɡa.ni.za.sjɔ̃ i.bʁid, bjɛ̃z‿ɑ̃.tɑ̃.dy/ — /sɛʁt/ /ʒə fɔʁ.my.l sɛ̃plə.mɑ̃ yn ʁe.zɛʁv : la syʁ.vɛ.jɑ̃s ny.mɛ.ʁik ʁisk də tʁɑ̃s.fɔʁ.me la kɔ̃.fjɑ̃s ɑ̃ kɔ̃.tʁol/ — /sɛ pʁe.si.zə.mɑ̃ sə kə nu swɛ.tɔ̃z‿e.vite/",
+              "audioFile": "media/audio/c1-u1-l1-block-05.mp3"
+            },
+            {
+              "id": "c1-u1-l1-block-06",
+              "kind": "Dialogue",
+              "english": "The same disagreement in two registers. Listen for what changes: not the opinion, but the distance, the politeness and the choice of nouns. Then rewrite one colloquial line in a professional register of your own and check whether the stance stayed the same.",
+              "french": "— Franchement, le suivi en continu, c'est lourd. — Je comprends, mais sans cadre, on perd le fil. — Le suivi continu est perçu comme intrusif ; un cadre minimal me semblerait plus approprié.",
+              "ipa": "— /fʁɑ̃ʃ.mɑ̃, lə sy.vi ɑ̃ kɔ̃.ti.ny, sɛ luʁ/ — /ʒə kɔ̃.pʁɛ̃, mɛ sɑ̃ ka.dʁ, ɔ̃ pɛʁ lə fil/ — /lə sy.vi kɔ̃.ti.ny ɛ pɛʁ.sy kɔm ɛ̃.tʁy.zif ; œ̃ ka.dʁ mi.ni.mal mə sɑ̃.blə.ʁɛ plyz‿a.pʁɔ.pʁi.e/",
+              "audioFile": "media/audio/c1-u1-l1-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Try it yourself",
+          "objective": "Use the language in a short guided task.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "c1-u1-l1-block-07",
+              "kind": "PracticePrompt",
+              "english": "Persuasive writing with a self-check. Write about 150 words in French arguing for a balanced position on flexibility and oversight. Acknowledge one counterargument fairly, hedge at least two claims, and avoid absolute statements. Check your own work: did I concede without weakening my point, use a nominalisation and a hedge, and keep a professional tone?",
+              "french": "Il est permis de penser que … Certes, … Il ne faut pas en déduire que … Une approche nuancée consisterait à …",
+              "ipa": "/il ɛ pɛʁ.mi də pɑ̃.se kə/ /sɛʁt/ /il nə fo pɑz‿ɑ̃ de.dyiʁ kə/ /yn a.pʁoʃ ny.ɑ̃.se kɔ̃.sis.tə.ʁɛ a/",
+              "audioFile": "media/audio/c1-u1-l1-block-07.mp3"
+            },
+            {
+              "id": "c1-u1-l1-block-08",
+              "kind": "PracticePrompt",
+              "english": "Connected speech, emphasis and review. In careful French, emphasis tends to fall on the contrastive word rather than on the verb, and links such as il est and à condition stay smooth. Listen for where the voice settles, then replay blocks 1 to 4 and summarise the implicit position of each speaker in two sentences. IPA is a rough aid, not a pronunciation score.",
+              "french": "Il est permis de douter. Ce n'est pas la quantité de contrôle, mais sa qualité qui compte.",
+              "ipa": "/il ɛ pɛʁ.mi də du.te/ /sə nɛ pa la kɑ̃.ti.te də kɔ̃.tʁol, mɛ sa ka.li.te ki kɔ̃t/",
+              "audioFile": "media/audio/c1-u1-l1-block-08.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l2",
+      "unitId": "c1-u1",
+      "title": "Implicit meaning and tone",
+      "topic": "Reading between the lines: understatement, irony and reservation",
+      "summary": "Learn to hear what a professional speaker implies rather than states, notice understatement and irony, and answer with a measured, courteous reservation.",
+      "objectives": [
+        "Recognise understatement, irony and euphemism in a professional exchange.",
+        "Infer a speaker's real attitude from hedges and reservations.",
+        "Reply with a calibrated statement that preserves the working relationship."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "c1-u1-l1"
+      ],
+      "grammar": [
+        {
+          "id": "c1-u1-l2-grammar-01",
+          "title": "Understatement and attenuation",
+          "explanation": "Professional French often softens a criticism so the relationship stays intact. Attenuators such as plutôt, assez, en quelque sorte, pour ainsi dire and ne pas tout à fait reduce the force of a judgement; il est permis de douter and je ne dirais pas que... turn a blunt disagreement into a cautious one. The words are mild, but the hearer still understands the reservation.",
+          "examples": [
+            "Le résultat est, disons, plutôt mitigé.",
+            "Je ne dirais pas que la méthode était idéale.",
+            "Il est permis de douter de cette conclusion.",
+            "C'est, en quelque sorte, un succès."
+          ]
+        },
+        {
+          "id": "c1-u1-l2-grammar-02",
+          "title": "Irony, euphemism and reservation",
+          "explanation": "Irony says the opposite of what is meant, with a tone that signals the gap: une belle réussite ! after a poor result. Euphemism replaces a harsh word with a milder one: un ajustement rather than des licenciements. Reservations such as à vrai dire, avec réserve and je reste dubitatif tell the listener that agreement is only partial. Recognise the signal before deciding how to reply.",
+          "examples": [
+            "Brillante décision, vraiment.",
+            "L'entreprise a procédé à un ajustement d'effectifs.",
+            "À vrai dire, je reste dubitatif.",
+            "Je souscris à la démarche, avec quelques réserves."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u1-l2-vocab-sous-entendu",
+          "french": "un sous-entendu",
+          "english": "an implied meaning; a subtext",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l2-vocab-sous-entendu.mp3",
+          "exampleFrench": "Le sous-entendu était clair pour tous.",
+          "exampleEnglish": "The subtext was clear to everyone."
+        },
+        {
+          "id": "c1-u1-l2-vocab-attenuation",
+          "french": "une atténuation",
+          "english": "an attenuation; a softening",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l2-vocab-attenuation.mp3",
+          "exampleFrench": "L'atténuation adoucit la critique.",
+          "exampleEnglish": "Attenuation softens the criticism."
+        },
+        {
+          "id": "c1-u1-l2-vocab-ironie",
+          "french": "l'ironie",
+          "english": "irony",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l2-vocab-ironie.mp3",
+          "exampleFrench": "L'ironie masquait le mécontentement.",
+          "exampleEnglish": "Irony masked the dissatisfaction."
+        },
+        {
+          "id": "c1-u1-l2-vocab-euphemisme",
+          "french": "un euphémisme",
+          "english": "a euphemism",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l2-vocab-euphemisme.mp3",
+          "exampleFrench": "« Ajustement » est un euphémisme.",
+          "exampleEnglish": "'Adjustment' is a euphemism."
+        },
+        {
+          "id": "c1-u1-l2-vocab-reserve",
+          "french": "une réserve",
+          "english": "a reservation; a caveat",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l2-vocab-reserve.mp3",
+          "exampleFrench": "Je formule une réserve sur ce point.",
+          "exampleEnglish": "I have a reservation on this point."
+        },
+        {
+          "id": "c1-u1-l2-vocab-dubitatif",
+          "french": "dubitatif",
+          "english": "doubtful; sceptical",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l2-vocab-dubitatif.mp3",
+          "exampleFrench": "Je reste dubitatif sur cette conclusion.",
+          "exampleEnglish": "I remain doubtful about this conclusion."
+        },
+        {
+          "id": "c1-u1-l2-vocab-mitige",
+          "french": "mitigé",
+          "english": "mixed; lukewarm",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l2-vocab-mitige.mp3",
+          "exampleFrench": "L'accueil a été mitigé.",
+          "exampleEnglish": "The reception was mixed."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u1-l2-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Notice the topic and activate what you already know.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u1-l2-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson you can hear what a professional speaker implies rather than states, and answer without either overreacting or pretending agreement.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u1-l2-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a time when someone said 'with all due respect' or 'that is one way of looking at it'. What did they really mean? In French, the same work is done by polite-looking hedges.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l2-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l2-block-03",
+              "title": "Softening a criticism",
+              "kind": "Explanation",
+              "english": "Attenuators make a criticism bearable without hiding it. Read the sentence once for its mild wording, then again for the reservation underneath.",
+              "french": "Le résultat est, disons, plutôt mitigé. Je ne dirais pas que la méthode était idéale, mais elle a le mérite d'être claire.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l2-block-03.mp3"
+            },
+            {
+              "id": "c1-u1-l2-block-04",
+              "title": "Three signals of tone",
+              "kind": "Example",
+              "english": "Attenuation, irony and reservation can sit side by side. Notice how the voice changes for each one.",
+              "french": "Atténuation : le dossier est plutôt mince. Ironie : belle performance, vraiment. Réserve : je souscris à la démarche, avec quelques réserves.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l2-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l2-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen, then reply with a measured reservation.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "c1-u1-l2-block-05",
+              "title": "Listen for the subtext",
+              "kind": "Listening",
+              "english": "Listen twice before reading. The words sound encouraging, but the second speaker gently corrects that reading.",
+              "french": "— Votre proposition est, à vrai dire, assez ambitieuse. — Je l'entends comme un compliment. — Disons que je voulais être encourageant.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l2-block-05.mp3"
+            },
+            {
+              "id": "c1-u1-l2-block-06",
+              "title": "Answer with a reservation",
+              "kind": "GuidedPractice",
+              "english": "Now make the pattern your own: acknowledge first, then add a clearly signalled caveat.",
+              "french": "Je comprends votre point ; j'émets toutefois une réserve.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l2-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skills and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l2-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can recognise tone, infer a subtext and answer politely. Open the linked exercises; your answers stay part of normal practice.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u1-l2-ex-mc-01",
+                "c1-u1-l2-ex-fb-01",
+                "c1-u1-l2-ex-wo-01",
+                "c1-u1-l2-ex-dict-01",
+                "c1-u1-l2-ex-read-01"
+              ]
+            },
+            {
+              "id": "c1-u1-l2-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now spot attenuation, irony and euphemism, read a speaker's real attitude from their hedges, and reply with a courteous reservation.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u1-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Read the line. Which attitude does it actually convey?",
+          "french": "Belle décision, vraiment. Après une semaine de délibération, on aurait espéré mieux.",
+          "options": [
+            "Dry criticism",
+            "Sincere praise",
+            "Neutral reporting",
+            "Enthusiastic agreement"
+          ],
+          "answer": "Dry criticism",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The word vraiment and the follow-up on aurait espéré mieux signal irony: the apparent praise is a criticism.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the attenuated judgement: 'Le résultat est, disons, … mitigé.'",
+          "french": "Le résultat est, disons, plutôt mitigé.",
+          "options": null,
+          "answer": "plutôt",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Plutôt softens the adjective; it is a typical attenuator in professional French.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Order the words to state a reservation politely.",
+          "french": null,
+          "options": null,
+          "answer": "Je souscris à la démarche avec quelques réserves",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "souscris",
+            "à",
+            "la",
+            "démarche",
+            "avec",
+            "quelques",
+            "réserves"
+          ],
+          "explanation": "Start with agreement, then mark the limit with avec quelques réserves.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: 'À vrai dire, je reste dubitatif sur cette conclusion.'",
+          "french": "À vrai dire, je reste dubitatif sur cette conclusion.",
+          "options": null,
+          "answer": "To tell the truth, I remain doubtful about this conclusion.",
+          "acceptableAnswers": [
+            "To tell the truth, I remain doubtful about this conclusion",
+            "To tell the truth, I remain doubtful about this conclusion!"
+          ],
+          "tokens": null,
+          "explanation": "À vrai dire and dubitatif signal a polite but genuine reservation.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je ne dirais pas que la méthode était idéale.",
+          "acceptableAnswers": [
+            "Je ne dirais pas que la méthode etait idéale.",
+            "Je ne dirais pas que la méthode était idéale"
+          ],
+          "tokens": null,
+          "explanation": "The audio states a gentle disagreement; homographs and the final period do not change the answer.",
+          "audioFile": "media/audio/c1-u1-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u1-l2-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the passage. What is the writer's real view of the announcement?",
+          "french": "L'annonce a été présentée comme une « simplification bienvenue ». Les équipes concernées parlent plutôt d'un ajustement sans consultation. À vrai dire, la formulation laisse peu de doutes sur l'intention réelle.",
+          "options": [
+            "The writer fully welcomes the change",
+            "The writer suspects the wording hides a cut",
+            "The writer is indifferent",
+            "The writer praises the consultation"
+          ],
+          "answer": "The writer suspects the wording hides a cut",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Plutôt, ajustement and à vrai dire show that the official wording is being questioned.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l2-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn in this formal exchange.",
+          "french": "— Nous espérons que ce calendrier vous convient.\n— Certes. ___\n— Je comprends ; reprenons le point ensemble.",
+          "options": [
+            "Je réserve mon jugement : le délai me semble court.",
+            "Merci, c'est parfait.",
+            "Je ne comprends pas.",
+            "À demain."
+          ],
+          "answer": "Je réserve mon jugement : le délai me semble court.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a formal professional exchange; the reply is courteous but clearly reserves judgement.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u1-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the three tone signals",
+          "french": "Atténuation : le dossier est plutôt mince. Ironie : belle performance, vraiment. Réserve : je souscris à la démarche, avec quelques réserves.",
+          "englishGuidance": "Repeat the three labelled signals, keeping the attenuation light and the final reservation measured.",
+          "checklist": [
+            "Did I keep a measured tone?",
+            "Did I mark the irony clearly?",
+            "Did I finish the reservation smoothly?"
+          ],
+          "guidance": "Uses the model audio from block 04 of this lesson.",
+          "modelItemId": "c1-u1-l2-block-04"
+        },
+        {
+          "id": "c1-u1-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "State a tone you intend",
+          "french": "Je souscris à la démarche, avec quelques réserves.",
+          "englishGuidance": "Say a short line that agrees and then adds a clear limit. Compare your version with this model.",
+          "checklist": [
+            "Did I agree first?",
+            "Did I signal the reservation?",
+            "Did I keep a professional register?"
+          ],
+          "guidance": "Self-assessment only; no automatic speech scoring.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l3",
+      "unitId": "c1-u1",
+      "title": "Hedging and claims",
+      "topic": "Modalisation, evidence and calibrated statements",
+      "summary": "Match every claim to the evidence behind it: use modalisation, the conditional and explicit limits so a statement stays precise and credible.",
+      "objectives": [
+        "Use modalisation to show how certain a claim is.",
+        "Distinguish reported, apparent and established information.",
+        "Write a short calibrated claim with a clear self-check."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "c1-u1-l2"
+      ],
+      "grammar": [
+        {
+          "id": "c1-u1-l3-grammar-01",
+          "title": "Modalisation: how strong is the claim?",
+          "explanation": "French marks the speaker's commitment with small words. Selon and d'après attribute a claim to a source; il semble que, il apparaît que and en apparence present it as an impression; vraisemblablement and il est probable que grade the likelihood. A claim with none of these signals sounds absolute, which is rarely what a careful professional wants.",
+          "examples": [
+            "Selon le rapport, la demande aurait baissé.",
+            "Il apparaît que le problème est plus large.",
+            "En apparence, la mesure fonctionne.",
+            "Vraisemblablement, le calendrier sera revu."
+          ]
+        },
+        {
+          "id": "c1-u1-l3-grammar-02",
+          "title": "The conditional and the limits of evidence",
+          "explanation": "The conditional present reports a claim without vouching for it: le rapport affirme que le coût serait moindre. Combine it with pour autant que, dans la mesure où and sauf à to state exactly how far the evidence goes. Il ne s'ensuit pas que explicitly refuses an inference the data does not support.",
+          "examples": [
+            "Le rapport affirme que le coût serait inférieur.",
+            "Dans la mesure où les données sont partielles, restons prudents.",
+            "Il ne s'ensuit pas que la réforme soit inutile.",
+            "Sauf à disposer d'un audit complet, rien n'est certain."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u1-l3-vocab-modalisation",
+          "french": "la modalisation",
+          "english": "modalisation; grading of a claim",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l3-vocab-modalisation.mp3",
+          "exampleFrench": "La modalisation indique le degré de certitude.",
+          "exampleEnglish": "Modalisation indicates the degree of certainty."
+        },
+        {
+          "id": "c1-u1-l3-vocab-hypothese",
+          "french": "une hypothèse",
+          "english": "a hypothesis",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l3-vocab-hypothese.mp3",
+          "exampleFrench": "Cette hypothèse reste à vérifier.",
+          "exampleEnglish": "This hypothesis remains to be checked."
+        },
+        {
+          "id": "c1-u1-l3-vocab-vraisemblable",
+          "french": "vraisemblable",
+          "english": "likely; plausible",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l3-vocab-vraisemblable.mp3",
+          "exampleFrench": "Il est vraisemblable que le dossier aboutisse.",
+          "exampleEnglish": "It is likely that the file will succeed."
+        },
+        {
+          "id": "c1-u1-l3-vocab-apparence",
+          "french": "l'apparence",
+          "english": "appearance",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l3-vocab-apparence.mp3",
+          "exampleFrench": "L'apparence peut tromper.",
+          "exampleEnglish": "Appearances can deceive."
+        },
+        {
+          "id": "c1-u1-l3-vocab-donnees",
+          "french": "les données",
+          "english": "data",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l3-vocab-donnees.mp3",
+          "exampleFrench": "Les données restent partielles.",
+          "exampleEnglish": "The data remains partial."
+        },
+        {
+          "id": "c1-u1-l3-vocab-inference",
+          "french": "une inférence",
+          "english": "an inference",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l3-vocab-inference.mp3",
+          "exampleFrench": "Cette inférence dépasse les données.",
+          "exampleEnglish": "This inference goes beyond the data."
+        },
+        {
+          "id": "c1-u1-l3-vocab-nuance",
+          "french": "une nuance",
+          "english": "a nuance",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l3-vocab-nuance.mp3",
+          "exampleFrench": "Il convient d'apporter une nuance.",
+          "exampleEnglish": "A nuance should be added."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u1-l3-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Notice the topic and activate what you already know.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u1-l3-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson you can grade a claim to match its evidence and state exactly what the data does and does not support.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u1-l3-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a claim you heard recently that was presented as certain. What evidence was actually given? French has small words that show the difference between a fact, a hypothesis and an impression.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l3-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l3-block-03",
+              "title": "Grading a claim",
+              "kind": "Explanation",
+              "english": "A claim has value only through the evidence behind it. Selon attributes the words to a source, il semble que marks an impression, and vraisemblablement grades the probability. Choose the signal that matches what you really know.",
+              "french": "Selon le rapport, la demande aurait baissé ; il apparaît toutefois que le phénomène est plus large.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l3-block-03.mp3"
+            },
+            {
+              "id": "c1-u1-l3-block-04",
+              "title": "Three degrees of certainty",
+              "kind": "Example",
+              "english": "Compare a fact, a hypothesis and an appearance. Notice how the verb form changes with each degree.",
+              "french": "Fait établi : les chiffres sont publiés. Hypothèse : le coût serait inférieur. Apparence : la mesure semble efficace.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l3-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l3-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read for the claim, then for the hedges.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "c1-u1-l3-block-05",
+              "title": "Read for the hedges",
+              "kind": "Reading",
+              "english": "Read the note once for its claim and again for the words that limit it. Underline the signals before you answer.",
+              "french": "Des études internes suggèrent que la nouvelle organisation pourrait améliorer la réactivité. Ces résultats, obtenus sur un trimestre, ne permettent pas d'affirmer un effet durable. Il est donc permis de penser que la tendance est encourageante, sans en déduire une certitude.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l3-block-05.mp3"
+            },
+            {
+              "id": "c1-u1-l3-block-06",
+              "title": "Grade your own claim",
+              "kind": "GuidedPractice",
+              "english": "Now produce a cautious claim of your own: state what the data suggests, then stop short of a conclusion.",
+              "french": "Les données disponibles suggèrent une amélioration, sans permettre une conclusion définitive.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l3-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skills and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l3-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can recognise hedges, form the conditional and keep a claim within its evidence. Open the linked exercises; your answers stay part of normal practice.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u1-l3-ex-mc-01",
+                "c1-u1-l3-ex-fb-01",
+                "c1-u1-l3-ex-wo-01",
+                "c1-u1-l3-ex-dict-01",
+                "c1-u1-l3-ex-read-01"
+              ]
+            },
+            {
+              "id": "c1-u1-l3-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now distinguish a source, an impression and a fact, grade a claim with modalisation, and write a calibrated statement with an honest limit.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u1-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which phrase marks a claim as coming from a source rather than from the speaker?",
+          "french": null,
+          "options": [
+            "Selon le rapport",
+            "C'est certain",
+            "Tous les experts savent",
+            "Il est prouvé"
+          ],
+          "answer": "Selon le rapport",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Selon attributes the statement to a source; the other options assert certainty or universal agreement.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the reported claim: 'Le rapport affirme que le coût … inférieur.'",
+          "french": "Le rapport affirme que le coût serait inférieur.",
+          "options": null,
+          "answer": "serait",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The conditional serait reports the claim without endorsing it.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Order the words to refuse an unwarranted inference.",
+          "french": null,
+          "options": null,
+          "answer": "Il ne s'ensuit pas que la réforme soit inutile",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Il",
+            "ne",
+            "s'ensuit",
+            "pas",
+            "que",
+            "la",
+            "réforme",
+            "soit",
+            "inutile"
+          ],
+          "explanation": "The impersonal phrase il ne s'ensuit pas que blocks a conclusion the evidence does not allow.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write 120–150 words calibrating a claim: use at least two hedges and state one limit on the evidence. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Selon une note interne, la nouvelle organisation pourrait améliorer la réactivité des équipes et réduire les délais de réponse. Ces observations portent sur un seul trimestre et sur un effectif réduit ; il est donc permis de penser que la tendance est encourageante, sans en déduire une règle générale applicable à toute l'entreprise. Il apparaît également que la charge de travail reste inégalement répartie selon les métiers. Dans la mesure où les données sont partielles, il serait prudent d'attendre un second examen avant de généraliser la mesure. En l'état, le rapport suggère une piste intéressante plutôt qu'une certitude. Une présentation prudente éviterait de transformer cette tendance en engagement ferme et laisserait la possibilité d'un réexamen. Il convient donc d'accompagner cette recommandation de la réserve qui convient à des résultats encore limités.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your hedges and your stated limit with this model; check your own work.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use at least two hedges?",
+            "Did I name a limit on the evidence?",
+            "Did I avoid an absolute claim?",
+            "Did I keep a professional tone?"
+          ]
+        },
+        {
+          "id": "c1-u1-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Il est permis de penser que la tendance est encourageante.",
+          "acceptableAnswers": [
+            "Il est permis de penser que la tendance est encourageante",
+            "Il est permis de penser que la tendance est encourageante !"
+          ],
+          "tokens": null,
+          "explanation": "The audio offers a cautious claim; spelling variants and the final period do not change the answer.",
+          "audioFile": "media/audio/c1-u1-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u1-l3-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the note. What limit does it place on the claim?",
+          "french": "Une note interne affirme que le télétravail augmenterait la productivité. L'étude porte sur quarante personnes et sur six semaines ; les auteurs eux-mêmes parlent d'une tendance, pas d'une règle. Il serait donc imprudent de généraliser ces résultats à toute l'organisation.",
+          "options": [
+            "It applies to all staff",
+            "It rests on a small, short sample",
+            "It proves remote work is better",
+            "It was written by managers"
+          ],
+          "answer": "It rests on a small, short sample",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The size and duration of the study are given as reasons not to generalise.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l3-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn in this formal exchange.",
+          "french": "— Les chiffres sont donc concluants ?\n— Pas tout à fait. ___\n— Je comprends, gardons cette réserve.",
+          "options": [
+            "Les données suggèrent une tendance, sans la prouver.",
+            "Les données prouvent tout.",
+            "C'est évident.",
+            "Je n'ai pas d'avis."
+          ],
+          "answer": "Les données suggèrent une tendance, sans la prouver.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a formal professional exchange; the reply is careful and explicitly limits the claim.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u1-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the three degrees",
+          "french": "Fait établi : les chiffres sont publiés. Hypothèse : le coût serait inférieur. Apparence : la mesure semble efficace.",
+          "englishGuidance": "Repeat each label and its sentence, changing your tone for fact, hypothesis and appearance.",
+          "checklist": [
+            "Did I say fait établi clearly?",
+            "Did I mark the conditional on serait?",
+            "Did I keep apparence light?"
+          ],
+          "guidance": "Uses the model audio from block 04 of this lesson.",
+          "modelItemId": "c1-u1-l3-block-04"
+        },
+        {
+          "id": "c1-u1-l3-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "Hedge or assert?",
+          "french": "il apparaît que / il est prouvé que",
+          "englishGuidance": "Say both phrases. The first presents an impression; the second claims proof. Choose the one that matches your evidence.",
+          "checklist": [
+            "Did I notice the stance difference?",
+            "Did I use the hedge when evidence is partial?",
+            "Did I avoid claiming proof?"
+          ],
+          "guidance": "Text-only contrast; no extra audio is bundled.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l4",
+      "unitId": "c1-u1",
+      "title": "Rhetoric and persuasion",
+      "topic": "Anaphora, antithesis and the framing of an argument",
+      "summary": "See how a persuasive speaker builds conviction through repetition, contrast and well-placed questions, then shape your own argument with the same tools.",
+      "objectives": [
+        "Identify anaphora, antithesis and rhetorical questions in a speech.",
+        "Explain how framing changes the audience's response.",
+        "Deliver a short persuasive passage with controlled emphasis."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "c1-u1-l3"
+      ],
+      "grammar": [
+        {
+          "id": "c1-u1-l4-grammar-01",
+          "title": "Anaphora: repetition that builds force",
+          "explanation": "Anaphora repeats the same opening words across successive clauses: nous voulons..., nous voulons...; il faut..., il faut.... The repetition creates rhythm and lets the listener anticipate the next clause. In professional French it works best when the repeated frame is short and the ending changes.",
+          "examples": [
+            "Nous voulons des délais clairs, nous voulons des responsabilités claires.",
+            "Il faut écouter, il faut expliquer, il faut décider.",
+            "Nous voulons de la méthode, nous voulons de la transparence."
+          ]
+        },
+        {
+          "id": "c1-u1-l4-grammar-02",
+          "title": "Antithesis and the rhetorical question",
+          "explanation": "Antithesis sets two opposites against each other: plus de souplesse, moins d'improvisation; non pas surveiller, mais accompagner. A rhetorical question asks something the speaker expects the audience to answer silently: qui donc accepterait un tel risque ? Together they frame the issue before the answer is given.",
+          "examples": [
+            "Plus d'autonomie, moins de contrôle.",
+            "Non pas une contrainte, mais une garantie.",
+            "Qui donc refuserait une décision aussi raisonnable ?",
+            "Comment expliquer un tel retard ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u1-l4-vocab-anaphore",
+          "french": "une anaphore",
+          "english": "anaphora; repetition",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l4-vocab-anaphore.mp3",
+          "exampleFrench": "L'anaphore renforce le rythme du discours.",
+          "exampleEnglish": "Anaphora strengthens the rhythm of a speech."
+        },
+        {
+          "id": "c1-u1-l4-vocab-antithese",
+          "french": "une antithèse",
+          "english": "antithesis; contrast",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l4-vocab-antithese.mp3",
+          "exampleFrench": "L'antithèse oppose deux termes.",
+          "exampleEnglish": "Antithesis sets two terms against each other."
+        },
+        {
+          "id": "c1-u1-l4-vocab-cadrage",
+          "french": "un cadrage",
+          "english": "framing",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l4-vocab-cadrage.mp3",
+          "exampleFrench": "Le cadrage oriente la réponse de l'auditoire.",
+          "exampleEnglish": "Framing guides the audience's response."
+        },
+        {
+          "id": "c1-u1-l4-vocab-conviction",
+          "french": "la conviction",
+          "english": "conviction",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l4-vocab-conviction.mp3",
+          "exampleFrench": "La conviction se lit dans la répétition.",
+          "exampleEnglish": "Conviction can be heard in the repetition."
+        },
+        {
+          "id": "c1-u1-l4-vocab-auditoire",
+          "french": "un auditoire",
+          "english": "an audience",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l4-vocab-auditoire.mp3",
+          "exampleFrench": "L'auditoire répond avant même la conclusion.",
+          "exampleEnglish": "The audience responds before the conclusion."
+        },
+        {
+          "id": "c1-u1-l4-vocab-figure",
+          "french": "une figure de style",
+          "english": "a figure of speech",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l4-vocab-figure.mp3",
+          "exampleFrench": "Cette figure de style est simple et forte.",
+          "exampleEnglish": "This figure of speech is simple and strong."
+        },
+        {
+          "id": "c1-u1-l4-vocab-interrogation",
+          "french": "une interrogation",
+          "english": "a question; an interrogation",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l4-vocab-interrogation.mp3",
+          "exampleFrench": "L'interrogation relance l'attention.",
+          "exampleEnglish": "The question renews attention."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u1-l4-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Notice the topic and activate what you already know.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u1-l4-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson you can recognise the devices of a persuasive speech and use repetition and contrast to frame your own point.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u1-l4-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Recall a speech that stayed with you. Was it the words or the way they were repeated? Persuasion often depends on rhythm as much as on argument.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l4-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l4-block-03",
+              "title": "Devices that build force",
+              "kind": "Explanation",
+              "english": "Anaphora repeats an opening; antithesis opposes two terms; a rhetorical question invites a silent answer. Each device frames the point before it is stated.",
+              "french": "Nous voulons de la clarté, nous voulons de la cohérence. Plus d'autonomie, moins d'improvisation. Qui donc s'y opposerait ?",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l4-block-03.mp3"
+            },
+            {
+              "id": "c1-u1-l4-block-04",
+              "title": "A short persuasive appeal",
+              "kind": "Example",
+              "english": "Notice the order: correction, repetition, then a question that seems to answer itself.",
+              "french": "Ce n'est pas une faveur que nous demandons, c'est un cadre. Nous voulons des objectifs clairs, nous voulons les moyens de les atteindre. Qui donc préférerait l'improvisation à la confiance ?",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l4-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l4-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen to the framing, then frame your own point.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "c1-u1-l4-block-05",
+              "title": "Listen for the frame",
+              "kind": "Listening",
+              "english": "Listen twice. The speaker reframes flexibility before asking the audience to choose a side.",
+              "french": "On nous présente souvent la souplesse comme un privilège. Permettez-moi de la présenter autrement : plus d'autonomie, plus de responsabilité. Ce n'est pas un avantage accordé, c'est un accord de confiance. Qui, dans cette salle, préférerait un contrôle sans fin ?",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l4-block-05.mp3"
+            },
+            {
+              "id": "c1-u1-l4-block-06",
+              "title": "Frame your own point",
+              "kind": "GuidedPractice",
+              "english": "Now build a short appeal with one antithesis and one repeated opening.",
+              "french": "Ce n'est pas une concession que je demande, c'est une méthode. Nous voulons des faits, nous voulons des délais.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l4-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skills and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l4-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can recognise these devices, complete an antithesis and read the frame of a text. Open the linked exercises; your answers stay part of normal practice.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u1-l4-ex-mc-01",
+                "c1-u1-l4-ex-fb-01",
+                "c1-u1-l4-ex-wo-01",
+                "c1-u1-l4-ex-dict-01",
+                "c1-u1-l4-ex-read-01"
+              ]
+            },
+            {
+              "id": "c1-u1-l4-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now identify anaphora, antithesis and rhetorical questions, explain how a speech frames an issue, and deliver a short persuasive passage.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u1-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line uses anaphora rather than antithesis?",
+          "french": null,
+          "options": [
+            "Nous voulons des faits, nous voulons des délais.",
+            "Plus de souplesse, moins de contrôle.",
+            "Qui donc s'y opposerait ?",
+            "Il est permis de douter."
+          ],
+          "answer": "Nous voulons des faits, nous voulons des délais.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Anaphora repeats the opening words; the second option is an antithesis and the third a rhetorical question.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the antithesis: 'Non pas une contrainte, … une garantie.'",
+          "french": "Non pas une contrainte, mais une garantie.",
+          "options": null,
+          "answer": "mais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Non pas... mais... is the classic corrective contrast in French.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Order the words to make a corrective contrast.",
+          "french": null,
+          "options": null,
+          "answer": "Ce n'est pas une faveur que nous demandons mais un cadre",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Ce",
+            "n'est",
+            "pas",
+            "une",
+            "faveur",
+            "que",
+            "nous",
+            "demandons",
+            "mais",
+            "un",
+            "cadre"
+          ],
+          "explanation": "The correction mais un cadre completes the contrast introduced by ce n'est pas.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: 'Qui donc accepterait un tel risque ?'",
+          "french": "Qui donc accepterait un tel risque ?",
+          "options": null,
+          "answer": "Who would accept such a risk?",
+          "acceptableAnswers": [
+            "Who would accept such a risk",
+            "Who would accept such a risk !"
+          ],
+          "tokens": null,
+          "explanation": "The conditional accepterait and donc make this a rhetorical question, not a request for information.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Plus d'autonomie, moins d'improvisation.",
+          "acceptableAnswers": [
+            "Plus d'autonomie, moins d'improvisation",
+            "Plus d'autonomie moins d'improvisation."
+          ],
+          "tokens": null,
+          "explanation": "The audio gives a compact antithesis; punctuation variants keep the same answer key.",
+          "audioFile": "media/audio/c1-u1-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u1-l4-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the analysis. What does the speaker do first?",
+          "french": "Le discours commence par une concession : la mesure peut sembler audacieuse. Il enchaîne sur une anaphore, « nous voulons », avant de conclure par une antithèse entre contrainte et garantie. L'auditoire est amené à acquiescer avant même que la proposition soit formulée.",
+          "options": [
+            "States a concession",
+            "Asks a rhetorical question",
+            "Uses anaphora",
+            "Gives a statistic"
+          ],
+          "answer": "States a concession",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The passage says the speech begins with a concession before the repetition and the contrast.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l4-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn in this formal exchange.",
+          "french": "— Notre proposition demande un effort à tous.\n— Certes. ___\n— C'est précisément l'argument que nous voulions entendre.",
+          "options": [
+            "Mais cet effort est un investissement, pas une perte.",
+            "Mais c'est impossible.",
+            "Je ne suis pas d'accord.",
+            "On verra plus tard."
+          ],
+          "answer": "Mais cet effort est un investissement, pas une perte.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a formal professional exchange; the reply reframes the effort with an antithesis.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u1-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the persuasive appeal",
+          "french": "Ce n'est pas une faveur que nous demandons, c'est un cadre. Nous voulons des objectifs clairs, nous voulons les moyens de les atteindre. Qui donc préférerait l'improvisation à la confiance ?",
+          "englishGuidance": "Repeat the appeal, keeping equal stress on the repeated Nous voulons and a questioning rise on the final clause.",
+          "checklist": [
+            "Did I keep equal stress on the repetition?",
+            "Did I mark the contrast?",
+            "Did I let the final question rise?"
+          ],
+          "guidance": "Uses the model audio from block 04 of this lesson.",
+          "modelItemId": "c1-u1-l4-block-04"
+        },
+        {
+          "id": "c1-u1-l4-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Hold the repeated frame",
+          "french": "Nous voulons des objectifs clairs, nous voulons les moyens de les atteindre.",
+          "englishGuidance": "Say the line twice. Give the repeated frame the same weight each time and let the ending carry the new information.",
+          "checklist": [
+            "Did I give both openings equal weight?",
+            "Did I stress the word clairs?",
+            "Did I finish on atteindre?"
+          ],
+          "guidance": "Text-only rhythm practice; no extra audio.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l5",
+      "unitId": "c1-u1",
+      "title": "Professional writing and diplomacy",
+      "topic": "Courteous requests, reservations and courteous disagreement in writing",
+      "summary": "Write a formal email that asks clearly, disagrees politely and synthesises several positions without losing your own.",
+      "objectives": [
+        "Formulate a courteous, precise request in a formal email.",
+        "Disagree with a colleague while preserving the working relationship.",
+        "Synthesise two positions in a short written response with a self-check."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "c1-u1-l4"
+      ],
+      "grammar": [
+        {
+          "id": "c1-u1-l5-grammar-01",
+          "title": "Courteous requests and formal conditionals",
+          "explanation": "A formal request softens the imperative: pourriez-vous..., serait-il possible de..., je vous serais reconnaissant de..., je vous saurais gré de.... The conditional is not vagueness; it marks respect for the reader's freedom to decide. Add a precise object and a deadline so the courtesy does not become confusion.",
+          "examples": [
+            "Pourriez-vous transmettre le rapport avant vendredi ?",
+            "Serait-il possible de reporter le point à mardi ?",
+            "Je vous serais reconnaissant de confirmer la réception.",
+            "Je vous saurais gré de préciser le calendrier."
+          ]
+        },
+        {
+          "id": "c1-u1-l5-grammar-02",
+          "title": "Disagreement, concession and synthesis",
+          "explanation": "To disagree without confrontation, first acknowledge the other position: je comprends votre point, je partage votre préoccupation. Then mark the turn with toutefois, néanmoins or permettez-moi de nuancer. Finish with a synthesis: il ressort de notre échange que..., en définitive.... Your own position stays visible while showing that you have listened.",
+          "examples": [
+            "Je comprends votre point ; toutefois, le délai me semble court.",
+            "Permettez-moi de nuancer cette affirmation.",
+            "Il ressort de notre échange que la méthode doit être revue.",
+            "En définitive, une solution intermédiaire est possible."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u1-l5-vocab-diplomatie",
+          "french": "la diplomatie",
+          "english": "diplomacy; tact",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l5-vocab-diplomatie.mp3",
+          "exampleFrench": "La diplomatie adoucit le désaccord.",
+          "exampleEnglish": "Tact softens the disagreement."
+        },
+        {
+          "id": "c1-u1-l5-vocab-solliciter",
+          "french": "solliciter",
+          "english": "to request; to call on",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l5-vocab-solliciter.mp3",
+          "exampleFrench": "Je sollicite votre avis sur ce point.",
+          "exampleEnglish": "I am asking for your view on this point."
+        },
+        {
+          "id": "c1-u1-l5-vocab-desaccord",
+          "french": "un désaccord",
+          "english": "a disagreement",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l5-vocab-desaccord.mp3",
+          "exampleFrench": "Le désaccord reste constructif.",
+          "exampleEnglish": "The disagreement remains constructive."
+        },
+        {
+          "id": "c1-u1-l5-vocab-synthese",
+          "french": "une synthèse",
+          "english": "a synthesis",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l5-vocab-synthese.mp3",
+          "exampleFrench": "La synthèse reprend les deux positions.",
+          "exampleEnglish": "The synthesis takes up both positions."
+        },
+        {
+          "id": "c1-u1-l5-vocab-formulation",
+          "french": "une formulation",
+          "english": "wording",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l5-vocab-formulation.mp3",
+          "exampleFrench": "Cette formulation est plus courtoise.",
+          "exampleEnglish": "This wording is more courteous."
+        },
+        {
+          "id": "c1-u1-l5-vocab-consideration",
+          "french": "une considération",
+          "english": "a consideration",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l5-vocab-consideration.mp3",
+          "exampleFrench": "Une considération mérite d'être ajoutée.",
+          "exampleEnglish": "One consideration should be added."
+        },
+        {
+          "id": "c1-u1-l5-vocab-accuser",
+          "french": "accuser réception",
+          "english": "to acknowledge receipt",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l5-vocab-accuser.mp3",
+          "exampleFrench": "Je vous remercie d'accuser réception.",
+          "exampleEnglish": "Thank you for acknowledging receipt."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u1-l5-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Notice the topic and activate what you already know.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "c1-u1-l5-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson you can write a formal email that requests precisely, disagrees courteously and synthesises more than one position.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u1-l5-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a message you rewrote to sound less abrupt. What changed: the words, the verb form, or the order? In French, the conditional often does most of the work.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l5-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l5-block-03",
+              "title": "The courteous request",
+              "kind": "Explanation",
+              "english": "A formal request softens the imperative with the conditional and stays precise about what is wanted and when.",
+              "french": "Pourriez-vous transmettre le rapport avant vendredi ? Je vous serais reconnaissant de confirmer la réception.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l5-block-03.mp3"
+            },
+            {
+              "id": "c1-u1-l5-block-04",
+              "title": "Acknowledge, turn, synthesise",
+              "kind": "Example",
+              "english": "Notice the three moves: acknowledge the other view, mark a respectful turn, then draw a synthesis.",
+              "french": "Je comprends votre point ; toutefois, le délai me semble court. Permettez-moi de nuancer : il ressort de notre échange qu'une solution intermédiaire est possible.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l5-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l5-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read the email, then rewrite a blunt line.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "c1-u1-l5-block-05",
+              "title": "Read the email",
+              "kind": "Reading",
+              "english": "Read for the request, the reservation and the synthesis. Underline each of the three moves.",
+              "french": "Madame, Monsieur, je vous saurais gré de bien vouloir revoir le calendrier proposé. Je partage l'objectif d'une réponse rapide ; toutefois, le délai actuel laisse peu de place aux vérifications. Il ressort de nos échanges qu'un report d'une semaine serait accepté par toutes les parties. Je reste à votre disposition pour en discuter.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l5-block-05.mp3"
+            },
+            {
+              "id": "c1-u1-l5-block-06",
+              "title": "Rewrite it politely",
+              "kind": "GuidedPractice",
+              "english": "Now turn a blunt line into a courteous request that still says exactly what you need.",
+              "french": "Je comprends votre position ; serait-il possible de revoir le calendrier ?",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l5-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skills and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l5-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can form a courteous request, complete a polite turn and read the structure of an email. Open the linked exercises; your answers stay part of normal practice.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u1-l5-ex-mc-01",
+                "c1-u1-l5-ex-fb-01",
+                "c1-u1-l5-ex-wo-01",
+                "c1-u1-l5-ex-dict-01",
+                "c1-u1-l5-ex-read-01"
+              ]
+            },
+            {
+              "id": "c1-u1-l5-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now make a precise formal request, disagree with a clear mark of respect, and synthesise two positions in polished written French.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u1-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line makes a courteous and precise request?",
+          "french": null,
+          "options": [
+            "Pourriez-vous transmettre le rapport avant vendredi ?",
+            "Envoie le rapport.",
+            "Le rapport, c'est urgent.",
+            "Tu dois le faire."
+          ],
+          "answer": "Pourriez-vous transmettre le rapport avant vendredi ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The conditional pourriez-vous plus a precise object and deadline is the formal choice.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the formal request: 'Je vous … reconnaissant de confirmer la réception.'",
+          "french": "Je vous serais reconnaissant de confirmer la réception.",
+          "options": null,
+          "answer": "serais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The conditional serais softens the request while keeping it precise.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Order the words to disagree politely.",
+          "french": null,
+          "options": null,
+          "answer": "Je comprends votre point toutefois le délai me semble court",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "comprends",
+            "votre",
+            "point",
+            "toutefois",
+            "le",
+            "délai",
+            "me",
+            "semble",
+            "court"
+          ],
+          "explanation": "Acknowledge first, then mark the respectful turn with toutefois.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a 150-word formal email that makes a courteous request, introduces one reservation and synthesises two positions. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Madame, Monsieur, je vous serais reconnaissant de bien vouloir examiner le calendrier que nous proposons. Je partage pleinement l'objectif d'une réponse rapide ; toutefois, le délai retenu laisse peu de place aux vérifications nécessaires. Permettez-moi de nuancer la position de notre équipe : nous ne demandons pas un report indéfini, mais une semaine supplémentaire. Cette semaine supplémentaire permettrait de vérifier les chiffres et de consulter les représentants du personnel, dont les réserves ont été exprimées lors de notre dernière réunion. Je sais gré à chacun de la clarté de ses contributions ; c'est précisément cette clarté que je souhaite préserver dans la décision finale. Serait-il possible de confirmer ce report avant vendredi, afin que nous puissions organiser la suite ? Il ressort de nos échanges qu'une telle solution serait acceptée par toutes les parties concernées. En définitive, un compromis me semblerait à la fois courtois et réaliste. Je reste bien entendu à votre disposition pour en discuter et vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your request, reservation and synthesis with this model; check your own work.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use a conditional request?",
+            "Did I acknowledge before disagreeing?",
+            "Did I synthesise both positions?",
+            "Did I keep a formal tone?"
+          ]
+        },
+        {
+          "id": "c1-u1-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vous serais reconnaissant de confirmer la réception.",
+          "acceptableAnswers": [
+            "Je vous serais reconnaissant de confirmer la reception.",
+            "Je vous serais reconnaissant de confirmer la réception"
+          ],
+          "tokens": null,
+          "explanation": "The audio gives a formal request; accent and final punctuation variants keep the same key.",
+          "audioFile": "media/audio/c1-u1-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u1-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the email. How does the writer handle disagreement?",
+          "french": "Le message propose un report d'une semaine. Il reconnaît d'abord l'objectif de rapidité, puis formule une réserve sur les délais de vérification. En conclusion, il présente le report comme une solution acceptée par toutes les parties, sans imposer de décision.",
+          "options": [
+            "By ignoring the other view",
+            "By acknowledging it, then adding a reservation",
+            "By imposing a deadline",
+            "By changing the subject"
+          ],
+          "answer": "By acknowledging it, then adding a reservation",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The writer acknowledges the goal first, then adds toutefois and a synthesis.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l5-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn in this formal exchange.",
+          "french": "— Nous devons publier dès demain.\n— Je comprends l'urgence. ___\n— C'est une réserve raisonnable ; consultons l'équipe.",
+          "options": [
+            "Serait-il possible d'attendre la validation finale ?",
+            "Non, c'est impossible.",
+            "Peu importe.",
+            "Je refuse."
+          ],
+          "answer": "Serait-il possible d'attendre la validation finale ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a formal workplace exchange; the reply disagrees through a courteous conditional question.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u1-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the diplomatic turn",
+          "french": "Je comprends votre point ; toutefois, le délai me semble court. Permettez-moi de nuancer : il ressort de notre échange qu'une solution intermédiaire est possible.",
+          "englishGuidance": "Repeat the three moves, pausing after toutefois and letting the synthesis settle.",
+          "checklist": [
+            "Did I acknowledge first?",
+            "Did I pause after toutefois?",
+            "Did I keep the final synthesis calm?"
+          ],
+          "guidance": "Uses the model audio from block 04 of this lesson.",
+          "modelItemId": "c1-u1-l5-block-04"
+        },
+        {
+          "id": "c1-u1-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Make a courteous request aloud",
+          "french": "Je comprends votre position ; serait-il possible de revoir le calendrier ?",
+          "englishGuidance": "Say a line that acknowledges a colleague, then asks politely for a change. Compare your version with this model.",
+          "checklist": [
+            "Did I use the conditional?",
+            "Did I name a precise request?",
+            "Did I keep a professional tone?"
+          ],
+          "guidance": "Self-assessment only; no automatic speech scoring.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l6",
+      "unitId": "c1-u1",
+      "title": "Executive briefing and discussion lab",
+      "topic": "Summarising evidence, defending a nuanced position and writing a professional response",
+      "summary": "Bring the unit together: read a longer briefing, summarise it faithfully, defend a nuanced position in discussion and write a 150–180-word professional response.",
+      "objectives": [
+        "Summarise a professional briefing without exaggerating its findings.",
+        "Defend a nuanced position using hedges and reported stance.",
+        "Write a 150–180-word response and check it against a clear self-checklist."
+      ],
+      "estimatedMinutes": 25,
+      "prerequisiteLessonIds": [
+        "c1-u1-l1",
+        "c1-u1-l2",
+        "c1-u1-l3",
+        "c1-u1-l4",
+        "c1-u1-l5"
+      ],
+      "grammar": [
+        {
+          "id": "c1-u1-l6-grammar-01",
+          "title": "Complex subordination in a briefing",
+          "explanation": "A briefing compresses conditions and scope into subordinate clauses: dès lors que (as soon as / given that), à mesure que (as), si bien que (so much so that), bien que (although), encore que (though). Non pas... mais... replaces a simple contrast. These links let you state precisely under which conditions a recommendation holds.",
+          "examples": [
+            "Dès lors que les objectifs sont clairs, l'autonomie devient un levier.",
+            "À mesure que les équipes se dispersent, la coordination se complexifie.",
+            "Bien que les données soient partielles, la tendance est nette.",
+            "Il ne s'agit pas de surveiller, mais de rendre responsables."
+          ]
+        },
+        {
+          "id": "c1-u1-l6-grammar-02",
+          "title": "Reported stance and nuanced recommendation",
+          "explanation": "In a discussion you report others without adopting their words: la direction estime que..., les équipes craignent que..., il ressort de l'analyse que.... Recommendations are graded: il est recommandé de, il serait préférable de, sous réserve de. Add a hedge where the evidence is thin so your position stays credible.",
+          "examples": [
+            "La direction estime que la souplesse accroît l'engagement.",
+            "Il ressort de l'analyse que le suivi constant nuit à la confiance.",
+            "Il serait préférable de reporter la décision.",
+            "Sous réserve d'un audit, la recommandation tient."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "c1-u1-l6-vocab-briefing",
+          "french": "un briefing",
+          "english": "a briefing",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l6-vocab-briefing.mp3",
+          "exampleFrench": "Le briefing résume trois constats.",
+          "exampleEnglish": "The briefing summarises three findings."
+        },
+        {
+          "id": "c1-u1-l6-vocab-recommandation",
+          "french": "une recommandation",
+          "english": "a recommendation",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l6-vocab-recommandation.mp3",
+          "exampleFrench": "La recommandation est assortie d'une réserve.",
+          "exampleEnglish": "The recommendation comes with a caveat."
+        },
+        {
+          "id": "c1-u1-l6-vocab-etat",
+          "french": "un état des lieux",
+          "english": "a status review; an assessment",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l6-vocab-etat.mp3",
+          "exampleFrench": "Un état des lieux s'impose avant de décider.",
+          "exampleEnglish": "An assessment is needed before deciding."
+        },
+        {
+          "id": "c1-u1-l6-vocab-portee",
+          "french": "la portée",
+          "english": "scope; reach",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l6-vocab-portee.mp3",
+          "exampleFrench": "La portée de l'étude est limitée.",
+          "exampleEnglish": "The scope of the study is limited."
+        },
+        {
+          "id": "c1-u1-l6-vocab-reserve",
+          "french": "une réserve",
+          "english": "a reservation; a caveat",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l6-vocab-reserve.mp3",
+          "exampleFrench": "Les équipes émettent une réserve.",
+          "exampleEnglish": "The teams voice a reservation."
+        },
+        {
+          "id": "c1-u1-l6-vocab-arbitrage",
+          "french": "un arbitrage",
+          "english": "a decision; a judgement call",
+          "gender": "masculine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l6-vocab-arbitrage.mp3",
+          "exampleFrench": "L'arbitrage reste délicat.",
+          "exampleEnglish": "The judgement call remains delicate."
+        },
+        {
+          "id": "c1-u1-l6-vocab-modalisation",
+          "french": "la modalisation",
+          "english": "modalisation; grading of a claim",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l6-vocab-modalisation.mp3",
+          "exampleFrench": "La modalisation protège la recommandation.",
+          "exampleEnglish": "Modalisation protects the recommendation."
+        },
+        {
+          "id": "c1-u1-l6-vocab-diplomatie",
+          "french": "la diplomatie",
+          "english": "diplomacy; tact",
+          "gender": "feminine",
+          "ipa": null,
+          "audioFile": "media/audio/c1-u1-l6-vocab-diplomatie.mp3",
+          "exampleFrench": "La diplomatie aide à défendre une nuance.",
+          "exampleEnglish": "Tact helps to defend a nuance."
+        }
+      ],
+      "sections": [
+        {
+          "id": "c1-u1-l6-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Notice the task and activate what you already know.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l6-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "By the end of this lesson you can summarise a briefing, report others' stances accurately, defend a nuanced position and write a measured professional response.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "c1-u1-l6-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "Think of a meeting where a recommendation was accepted with reservations. What was agreed, and what was left open? A good briefing keeps both.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l6-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 7,
+          "blocks": [
+            {
+              "id": "c1-u1-l6-block-03",
+              "title": "Condition and scope in one sentence",
+              "kind": "Explanation",
+              "english": "Subordinate clauses set the exact limits of a claim: dès lors que gives a condition, à mesure que a parallel development, bien que a concession.",
+              "french": "Dès lors que les objectifs sont clairs, l'autonomie devient un levier ; à mesure que les équipes se dispersent, la coordination se complexifie.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l6-block-03.mp3"
+            },
+            {
+              "id": "c1-u1-l6-block-04",
+              "title": "Report a stance, then recommend",
+              "kind": "Example",
+              "english": "Notice the order: report the direction's view, give the analysis, then make a graded recommendation.",
+              "french": "La direction estime que la souplesse accroît l'engagement. Il ressort toutefois de l'analyse que le suivi constant érode la confiance ; sous réserve d'un audit, il serait préférable de reporter la décision.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l6-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l6-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Read the briefing, then summarise it cautiously.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "c1-u1-l6-block-05",
+              "title": "The executive briefing",
+              "kind": "Reading",
+              "english": "Read once for the three findings, then again for the stances and the limits. Underline every hedge before you summarise.",
+              "french": "Le rapport présente trois constats. D'abord, la souplesse d'organisation est associée à une plus grande satisfaction, sans que l'on puisse en déduire une hausse de productivité. Ensuite, le suivi numérique est perçu comme intrusif par les équipes interrogées, bien qu'il réponde à une exigence de traçabilité. Enfin, les auteurs recommandent un cadre minimal, sous réserve d'une évaluation trimestrielle. La direction soutient cette recommandation ; les représentants du personnel émettent une réserve sur la fréquence des contrôles. À mesure que le déploiement avance, l'arbitrage entre confiance et vérification restera central.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l6-block-05.mp3"
+            },
+            {
+              "id": "c1-u1-l6-block-06",
+              "title": "Summarise in one sentence",
+              "kind": "GuidedPractice",
+              "english": "Now compress the briefing without overstating it: report the recommendation and keep its condition.",
+              "french": "Il ressort du rapport qu'un cadre minimal est recommandé, sous réserve d'une évaluation trimestrielle.",
+              "ipa": null,
+              "audioFile": "media/audio/c1-u1-l6-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "c1-u1-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the full unit and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "c1-u1-l6-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "Check that you can read subordination, report a stance, order a cautious sentence, summarise a text and transcribe a recommendation. Open the linked exercises; your answers stay part of normal practice.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "c1-u1-l6-ex-mc-01",
+                "c1-u1-l6-ex-fb-01",
+                "c1-u1-l6-ex-wo-01",
+                "c1-u1-l6-ex-dict-01",
+                "c1-u1-l6-ex-read-01"
+              ]
+            },
+            {
+              "id": "c1-u1-l6-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "You can now read a longer briefing, distinguish established facts from hypotheses, defend a nuanced position with reported stance, and write a measured 150–180-word professional response.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "c1-u1-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which phrase states a condition under which a claim holds?",
+          "french": null,
+          "options": [
+            "Dès lors que les objectifs sont clairs",
+            "Il est prouvé que",
+            "Tous les experts affirment que",
+            "C'est certain"
+          ],
+          "answer": "Dès lors que les objectifs sont clairs",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Dès lors que introduces the condition; the other options assert certainty.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the reported finding: 'Il … de l'analyse que le suivi constant érode la confiance.'",
+          "french": "Il ressort de l'analyse que le suivi constant érode la confiance.",
+          "options": null,
+          "answer": "ressort",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il ressort de... que reports what an analysis shows without adding a personal claim.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Order the words to make a graded recommendation.",
+          "french": null,
+          "options": null,
+          "answer": "Sous réserve d'un audit il serait préférable de reporter la décision",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Sous",
+            "réserve",
+            "d'un",
+            "audit",
+            "il",
+            "serait",
+            "préférable",
+            "de",
+            "reporter",
+            "la",
+            "décision"
+          ],
+          "explanation": "The condition comes first, followed by the conditional recommendation.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate into English: 'Bien que les données soient partielles, la tendance est nette.'",
+          "french": "Bien que les données soient partielles, la tendance est nette.",
+          "options": null,
+          "answer": "Although the data is partial, the trend is clear.",
+          "acceptableAnswers": [
+            "Although the data is partial, the trend is clear",
+            "Although the data is partial, the trend is clear!"
+          ],
+          "tokens": null,
+          "explanation": "Bien que concedes a limit while the main clause states the trend.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Il serait préférable de reporter la décision.",
+          "acceptableAnswers": [
+            "Il serait préférable de reporter la decision.",
+            "Il serait préférable de reporter la décision"
+          ],
+          "tokens": null,
+          "explanation": "The audio gives a conditional recommendation; accent and final punctuation variants keep the same key.",
+          "audioFile": "media/audio/c1-u1-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "c1-u1-l6-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the briefing extract. Which claim is presented as established rather than hypothetical?",
+          "french": "Le briefing distingue trois niveaux de certitude. Les chiffres de satisfaction sont établis ; le lien avec la productivité reste une hypothèse ; l'effet du suivi numérique dépend des métiers. Les auteurs proposent donc un cadre minimal, recommandé sous réserve d'un nouvel examen dans six mois. Les représentants du personnel acceptent le principe, mais demandent que la fréquence des contrôles soit limitée.",
+          "options": [
+            "Higher productivity from flexibility",
+            "Satisfaction figures",
+            "The effect of digital monitoring",
+            "The need for audits"
+          ],
+          "answer": "Satisfaction figures",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text says the satisfaction figures are established; the other claims are hedged or conditional.",
+          "audioFile": null
+        },
+        {
+          "id": "c1-u1-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write 150–180 words summarising the briefing, stating a nuanced position and one reservation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le rapport estime que la souplesse d'organisation est associée à une plus grande satisfaction des équipes. Ce constat est établi, mais il ne permet pas d'affirmer un gain de productivité : les auteurs parlent d'une tendance et non d'une règle. Les personnes interrogées perçoivent le suivi numérique comme intrusif, bien qu'il réponde à une exigence de traçabilité. Les auteurs recommandent donc un cadre minimal, sous réserve d'une évaluation trimestrielle. La direction soutient cette recommandation ; les représentants du personnel émettent une réserve sur la fréquence des contrôles et demandent que celle-ci soit limitée. Il ressort de ces positions qu'un compromis est possible : maintenir des objectifs clairs, réduire les vérifications inutiles et réexaminer la situation dans six mois. À mesure que le déploiement avance, l'arbitrage entre confiance et vérification restera central. Une telle approche me semblerait à la fois prudente et respectueuse de l'autonomie des équipes, tout en répondant aux attentes légitimes de la direction.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your summary, your nuance and your reservation with this model; check your own work.",
+          "audioFile": null,
+          "checklist": [
+            "Did I keep the summary faithful?",
+            "Did I use reported stance?",
+            "Did I state one clear reservation?",
+            "Did I stay within 150–180 words?"
+          ]
+        },
+        {
+          "id": "c1-u1-l6-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing turn in this formal discussion.",
+          "french": "— Nous devons trancher aujourd'hui.\n— Je comprends l'urgence. ___\n— C'est une nuance utile ; procédons par étapes.",
+          "options": [
+            "Sous réserve d'un audit, il serait préférable d'attendre la validation finale.",
+            "Il faut décider maintenant.",
+            "Je refuse de discuter.",
+            "Peu importe les données."
+          ],
+          "answer": "Sous réserve d'un audit, il serait préférable d'attendre la validation finale.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a formal executive discussion; the reply acknowledges urgency, then proposes a graded recommendation.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "c1-u1-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the recommendation",
+          "french": "La direction estime que la souplesse accroît l'engagement. Il ressort toutefois de l'analyse que le suivi constant érode la confiance ; sous réserve d'un audit, il serait préférable de reporter la décision.",
+          "englishGuidance": "Repeat the reported stance, the analysis and the recommendation, pausing before sous réserve.",
+          "checklist": [
+            "Did I report the direction's view clearly?",
+            "Did I pause before sous réserve?",
+            "Did I keep the recommendation measured?"
+          ],
+          "guidance": "Uses the model audio from block 04 of this lesson.",
+          "modelItemId": "c1-u1-l6-block-04"
+        },
+        {
+          "id": "c1-u1-l6-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Place the contrast",
+          "french": "Il ressort toutefois de l'analyse que le suivi constant érode la confiance.",
+          "englishGuidance": "Say the line twice. Pause after toutefois and let the voice fall on confiance rather than on the verb.",
+          "checklist": [
+            "Did I pause after toutefois?",
+            "Did I fall on confiance?",
+            "Did I keep the pace calm?"
+          ],
+          "guidance": "Text-only rhythm practice; no extra audio.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ]
+}

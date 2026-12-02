@@ -1,0 +1,236 @@
+<UserControl x:Class="FrenchLearningApp.Views.PlacementView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             d:DesignHeight="650" d:DesignWidth="900"
+             Background="{DynamicResource PageBackgroundBrush}">
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/FrenchLearningApp;component/Themes/FrenchTheme.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <Style x:Key="PlacementFrenchStyle" TargetType="TextBlock" BasedOn="{StaticResource FrenchTextStyle}">
+                <Setter Property="Visibility" Value="Visible"/>
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding CurrentQuestion.French}" Value="">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                    <DataTrigger Binding="{Binding CurrentQuestion.French}" Value="{x:Null}">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+
+            <Style x:Key="PlacementFeedbackStyle" TargetType="TextBlock" BasedOn="{StaticResource BodyTextStyle}">
+                <Setter Property="Visibility" Value="Visible"/>
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding Feedback}" Value="">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                    <DataTrigger Binding="{Binding Feedback}" Value="{x:Null}">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+
+            <Style x:Key="PlacementResultStyle" TargetType="Border" BasedOn="{StaticResource CardStyle}">
+                <Setter Property="Visibility" Value="Visible"/>
+                <Setter Property="Padding" Value="18"/>
+                <Setter Property="Margin" Value="0,0,0,16"/>
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding IsComplete}" Value="False">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+
+            <Style x:Key="PlacementQuestionCardStyle" TargetType="Border" BasedOn="{StaticResource CardStyle}">
+                <Setter Property="Visibility" Value="Visible"/>
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding HasCurrentQuestion}" Value="False">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+
+            <Style x:Key="PlacementProgressStyle" TargetType="Grid">
+                <Setter Property="Visibility" Value="Visible"/>
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding IsComplete}" Value="True">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+
+            <Style x:Key="PlacementPreviousButtonStyle" TargetType="Button"
+                   BasedOn="{StaticResource GhostButtonStyle}">
+                <Setter Property="Visibility" Value="Collapsed"/>
+                <Setter Property="Padding" Value="10,6"/>
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding CanGoBack}" Value="True">
+                        <Setter Property="Visibility" Value="Visible"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+
+            <Style x:Key="PlacementOptionsStyle" TargetType="ListBox" BasedOn="{StaticResource ListBoxStyle}">
+                <Setter Property="Visibility" Value="Visible"/>
+                <Style.Triggers>
+                    <DataTrigger Binding="{Binding CurrentQuestion.Options.Count}" Value="0">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                    <DataTrigger Binding="{Binding CurrentQuestion.Options}" Value="{x:Null}">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                </Style.Triggers>
+            </Style>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <Grid Margin="{DynamicResource PageMargin}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <ContentControl Content="{Binding}" ContentTemplate="{StaticResource PageHeaderTemplate}"/>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <StackPanel MaxWidth="800">
+
+                <Border Style="{StaticResource SoftCardStyle}" Padding="18,16" Margin="0,0,0,18">
+                    <StackPanel>
+                        <TextBlock Text="Optional placement check" Style="{StaticResource SectionTextStyle}"/>
+                        <TextBlock Margin="0,6,0,0" Style="{StaticResource BodyTextStyle}"
+                                   Text="A short grammar and structure sample that suggests a starting level. It is not a certification or a full diagnosis of all four skills. You can skip it or change the suggestion at any time."/>
+                    </StackPanel>
+                </Border>
+
+                <Grid Margin="0,0,0,14" Style="{StaticResource PlacementProgressStyle}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <ProgressBar Height="5" Minimum="0" Maximum="{Binding QuestionCount, Mode=OneWay}"
+                                 Value="{Binding QuestionNumber, Mode=OneWay}" VerticalAlignment="Center"
+                                 Style="{StaticResource SubtleProgressStyle}"/>
+                    <TextBlock Grid.Column="1" Margin="14,0,0,0" Style="{StaticResource CaptionTextStyle}">
+                        <Run Text="Question "/>
+                        <Run Text="{Binding QuestionNumber, Mode=OneWay}"/>
+                        <Run Text=" of "/>
+                        <Run Text="{Binding QuestionCount, Mode=OneWay}"/>
+                    </TextBlock>
+                </Grid>
+
+                <Border Style="{StaticResource PlacementQuestionCardStyle}" Margin="0,0,0,16">
+                    <StackPanel>
+                        <TextBlock x:Name="PlacementPromptText" Text="{Binding CurrentQuestion.Prompt}"
+                                   Style="{StaticResource SectionTextStyle}" FontSize="{DynamicResource SectionFontSize}" Margin="0,0,0,10"/>
+                        <TextBlock x:Name="PlacementFrenchText" Text="{Binding CurrentQuestion.French}"
+                                   Style="{StaticResource PlacementFrenchStyle}" FontSize="{DynamicResource ReadingFontSize}" Margin="0,0,0,12"/>
+
+                        <ListBox x:Name="PlacementOptionsList" ItemsSource="{Binding CurrentQuestion.Options}"
+                                 SelectedItem="{Binding UserAnswer, Mode=TwoWay}"
+                                 ItemContainerStyle="{StaticResource ListBoxItemStyle}"
+                                 Style="{StaticResource PlacementOptionsStyle}" MaxHeight="200" Margin="0,0,0,12">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Style="{StaticResource SoftCardStyle}" Padding="12,8">
+                                        <TextBlock Text="{Binding}" Style="{StaticResource BodyTextStyle}"/>
+                                    </Border>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+
+                        <TextBlock Text="Type your answer" Style="{StaticResource CaptionTextStyle}" Margin="0,0,0,6"/>
+                        <TextBox x:Name="PlacementAnswerBox" Style="{StaticResource TextBoxStyle}"
+                                 Text="{Binding UserAnswer, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                 AcceptsReturn="True" MinLines="2" MaxLines="5"
+                                 AutomationProperties.Name="Type your placement answer"/>
+                    </StackPanel>
+                </Border>
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,14">
+                    <Button x:Name="PlacementPreviousButton" Content="Previous question"
+                            Command="{Binding PreviousCommand}"
+                            Style="{StaticResource PlacementPreviousButtonStyle}"
+                            Margin="0,0,10,0" AutomationProperties.Name="Previous question"/>
+                    <Button x:Name="PlacementSubmitButton" Content="Check answer" IsDefault="True"
+                            Command="{Binding SubmitCommand}" Style="{StaticResource PrimaryButtonStyle}"
+                            Margin="0,0,10,0" AutomationProperties.Name="Check placement answer"/>
+                    <Button x:Name="PlacementSkipButton" Content="Skip this check"
+                            Command="{Binding SkipCommand}" Style="{StaticResource GhostButtonStyle}"
+                            AutomationProperties.Name="Skip the optional placement check"/>
+                </StackPanel>
+
+                <TextBlock x:Name="PlacementFeedbackText" Text="{Binding Feedback}"
+                           Style="{StaticResource PlacementFeedbackStyle}" Margin="0,0,0,14"/>
+
+                <Border x:Name="PlacementResultPanel" Style="{StaticResource PlacementResultStyle}">
+                    <StackPanel>
+                        <TextBlock Text="Suggested starting point" Style="{StaticResource SectionTextStyle}"
+                                   Margin="0,0,0,8"/>
+                        <TextBlock x:Name="PlacementResultText" Text="{Binding ResultText}"
+                                   Style="{StaticResource StatValueTextStyle}"/>
+                        <TextBlock Text="Accept this suggestion or choose your own starting level. Nothing here is required."
+                                   Style="{StaticResource CaptionTextStyle}" Margin="0,8,0,14"/>
+                        <TextBlock Text="Your answers" Style="{StaticResource CaptionTextStyle}" Margin="0,0,0,6"/>
+                        <ListBox x:Name="PlacementAnswerReviewList" ItemsSource="{Binding AnswerReview}"
+                                 Style="{StaticResource ListBoxStyle}"
+                                 ItemContainerStyle="{StaticResource ListBoxItemStyle}"
+                                 MaxHeight="180" Margin="0,0,0,14">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding}" Style="{StaticResource BodyTextStyle}"/>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                        <WrapPanel>
+                            <Button x:Name="PlacementStartRecommendedButton" Content="Start recommended lesson"
+                                    Command="{Binding StartRecommendedCommand}"
+                                    AutomationProperties.Name="Start the recommended lesson">
+                                <Button.Style>
+                                    <Style TargetType="Button" BasedOn="{StaticResource SecondaryButtonStyle}">
+                                        <Setter Property="Padding" Value="12,7"/>
+                                        <Setter Property="Margin" Value="0,0,8,0"/>
+                                        <Setter Property="Visibility" Value="Visible"/>
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding RecommendedLessonId}" Value="">
+                                                <Setter Property="Visibility" Value="Collapsed"/>
+                                            </DataTrigger>
+                                            <DataTrigger Binding="{Binding RecommendedLessonId}" Value="{x:Null}">
+                                                <Setter Property="Visibility" Value="Collapsed"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </Button.Style>
+                            </Button>
+                            <Button x:Name="PlacementOverrideButton" Content="Choose a different level"
+                                    Command="{Binding OverrideCommand}"
+                                    AutomationProperties.Name="Override the suggested starting level">
+                                <Button.Style>
+                                    <Style TargetType="Button" BasedOn="{StaticResource GhostButtonStyle}">
+                                        <Setter Property="Padding" Value="10,6"/>
+                                        <Setter Property="Visibility" Value="Visible"/>
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding RecommendedLessonId}" Value="">
+                                                <Setter Property="Visibility" Value="Collapsed"/>
+                                            </DataTrigger>
+                                            <DataTrigger Binding="{Binding RecommendedLessonId}" Value="{x:Null}">
+                                                <Setter Property="Visibility" Value="Collapsed"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </Button.Style>
+                            </Button>
+                        </WrapPanel>
+                    </StackPanel>
+                </Border>
+
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

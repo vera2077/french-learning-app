@@ -1,0 +1,2467 @@
+{
+  "id": "a1-u1",
+  "title": "First words: hello and my name",
+  "description": "A gentle starting unit built around greetings and simple introductions.",
+  "canDo": [
+    "Greet someone and say your name in French.",
+    "Notice when to use tu or vous in a simple introduction.",
+    "Introduce yourself with one short spoken or written sentence.",
+    "Count from 0 to 20 and say how old you are.",
+    "Introduce another person with c'est, il and elle.",
+    "Take part in a short first conversation using greetings, names, age and introductions."
+  ],
+  "lessons": [
+    {
+      "id": "a1-u1-l1",
+      "unitId": "a1-u1",
+      "title": "Bonjour / introductions",
+      "topic": "Greetings and introducing yourself",
+      "summary": "Learn a polite greeting, say your name with je m'appelle, and notice the informal tu and formal vous without pressure or time limits.",
+      "grammar": [
+        {
+          "id": "a1-u1-l1-grammar-01",
+          "title": "Saying your name with s'appeler",
+          "explanation": "The verb s'appeler means 'to be called'. In its most useful A1 form, je m'appelle means 'I am called' or 'my name is'. The little word me changes to m' before a vowel, which is why we write m'appelle. You can answer a name question with just your name, or with a full sentence.",
+          "examples": [
+            "Je m'appelle Camille.",
+            "Tu t'appelles comment ?",
+            "Vous vous appelez comment ?"
+          ]
+        },
+        {
+          "id": "a1-u1-l1-grammar-02",
+          "title": "Noticing tu and vous",
+          "explanation": "French has two common ways to say 'you'. Tu is for one person you know well, such as a friend, a child, or someone your age. Vous is polite, and it is also the plural 'you' for a group. Both are correct in the right situation. For now, simply notice which one you hear; you do not need to make a perfect choice yet.",
+          "examples": [
+            "Salut ! Tu t'appelles comment ?",
+            "Bonjour ! Vous vous appelez comment ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u1-l1-vocab-bonjour",
+          "french": "bonjour",
+          "english": "hello; good day (an all-purpose, polite greeting)",
+          "gender": null,
+          "ipa": "/bɔ̃.ʒuʁ/",
+          "audioFile": "media/audio/a1-u1-l1-vocab-bonjour.mp3",
+          "exampleFrench": "Bonjour, je m'appelle Léa.",
+          "exampleEnglish": "Hello, my name is Léa."
+        },
+        {
+          "id": "a1-u1-l1-vocab-salut",
+          "french": "salut",
+          "english": "hi; bye (relaxed, used with people you know)",
+          "gender": null,
+          "ipa": "/sa.ly/",
+          "audioFile": "media/audio/a1-u1-l1-vocab-salut.mp3",
+          "exampleFrench": "Salut, comment ça va ?",
+          "exampleEnglish": "Hi, how are you?"
+        },
+        {
+          "id": "a1-u1-l1-vocab-sappeler",
+          "french": "s'appeler",
+          "english": "to be called; to give one's name",
+          "gender": null,
+          "ipa": "/sa.pe.le/",
+          "audioFile": "media/audio/a1-u1-l1-vocab-sappeler.mp3",
+          "exampleFrench": "Je m'appelle Camille.",
+          "exampleEnglish": "My name is Camille."
+        },
+        {
+          "id": "a1-u1-l1-vocab-je",
+          "french": "je",
+          "english": "I",
+          "gender": null,
+          "ipa": "/ʒə/",
+          "audioFile": "media/audio/a1-u1-l1-vocab-je.mp3",
+          "exampleFrench": "Je m'appelle Amira.",
+          "exampleEnglish": "My name is Amira."
+        },
+        {
+          "id": "a1-u1-l1-vocab-tu",
+          "french": "tu",
+          "english": "you (informal, one person)",
+          "gender": null,
+          "ipa": "/ty/",
+          "audioFile": "media/audio/a1-u1-l1-vocab-tu.mp3",
+          "exampleFrench": "Tu t'appelles comment ?",
+          "exampleEnglish": "What's your name? (informal)"
+        },
+        {
+          "id": "a1-u1-l1-vocab-vous",
+          "french": "vous",
+          "english": "you (polite, or more than one person)",
+          "gender": null,
+          "ipa": "/vu/",
+          "audioFile": "media/audio/a1-u1-l1-vocab-vous.mp3",
+          "exampleFrench": "Vous vous appelez comment ?",
+          "exampleEnglish": "What is your name? (polite or plural)"
+        },
+        {
+          "id": "a1-u1-l1-vocab-enchante",
+          "french": "enchanté",
+          "english": "pleased to meet you (said by a man; a woman says enchantée)",
+          "gender": "masculine",
+          "ipa": "/ɑ̃.ʃɑ̃.te/",
+          "audioFile": "media/audio/a1-u1-l1-vocab-enchante.mp3",
+          "exampleFrench": "Enchanté, moi c'est Julien.",
+          "exampleEnglish": "Pleased to meet you, I'm Julien."
+        },
+        {
+          "id": "a1-u1-l1-vocab-prenom",
+          "french": "le prénom",
+          "english": "the first name",
+          "gender": "masculine",
+          "ipa": "/lə pʁe.nɔ̃/",
+          "audioFile": "media/audio/a1-u1-l1-vocab-prenom.mp3",
+          "exampleFrench": "Quel est ton prénom ?",
+          "exampleEnglish": "What is your first name?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u1-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "You hear a polite greeting at the start of a first meeting. Which French sentence do you hear?",
+          "french": "Bonjour, je m'appelle Camille.",
+          "options": [
+            "Bonjour, je m'appelle Camille.",
+            "Salut, moi c'est Camille.",
+            "Au revoir, Camille.",
+            "Merci, Camille."
+          ],
+          "answer": "Bonjour, je m'appelle Camille.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Bonjour is the safe, polite greeting; salut suits friends. The audio repeats the exact sentence so you can listen again.",
+          "audioFile": "media/audio/a1-u1-l1-ex-mc-01.mp3"
+        },
+        {
+          "id": "a1-u1-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Meaning",
+          "prompt": "What does 'Vous vous appelez comment ?' mean?",
+          "french": "Vous vous appelez comment ?",
+          "options": [
+            "What is your name? (polite or plural)",
+            "How are you?",
+            "Where do you live?",
+            "What is your first name?"
+          ],
+          "answer": "What is your name? (polite or plural)",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Vous is the polite or plural 'you', and s'appeler means 'to be called', so this asks for a name.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the informal question: '… t'appelles comment ?'",
+          "french": "Tu t'appelles comment ?",
+          "options": null,
+          "answer": "Tu",
+          "acceptableAnswers": [
+            "tu"
+          ],
+          "tokens": null,
+          "explanation": "Use tu for one person you know well. The polite version is 'Vous vous appelez comment ?'.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l1-ex-fb-02",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the introduction: 'Je … Léa.'",
+          "french": "Je m'appelle Léa.",
+          "options": null,
+          "answer": "m'appelle",
+          "acceptableAnswers": [
+            "m’appelle"
+          ],
+          "tokens": null,
+          "explanation": "The verb s'appeler changes with its subject: je m'appelle, tu t'appelles, vous vous appelez.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to introduce yourself.",
+          "french": null,
+          "options": null,
+          "answer": "Je m'appelle Amira",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "m'appelle",
+            "Amira"
+          ],
+          "explanation": "Start with je, add the verb m'appelle, then give the name.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l1-ex-wo-02",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Build a polite question that asks someone's name.",
+          "french": null,
+          "options": null,
+          "answer": "Vous vous appelez comment ?",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Vous",
+            "vous",
+            "appelez",
+            "comment",
+            "?"
+          ],
+          "explanation": "The polite subject Vous comes first, followed by vous appelez and the question word comment.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French line into English: 'Enchanté, moi c'est Julien.'",
+          "french": "Enchanté, moi c'est Julien.",
+          "options": null,
+          "answer": "Pleased to meet you, I'm Julien.",
+          "acceptableAnswers": [
+            "Nice to meet you, I'm Julien.",
+            "Pleased to meet you, my name is Julien."
+          ],
+          "tokens": null,
+          "explanation": "Enchanté is said by a man (a woman says enchantée), and moi c'est is a casual way to give a name.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l1-ex-tr-02",
+          "type": "Translation",
+          "skill": "Production",
+          "prompt": "Translate into French: 'Hello, my name is Sophie.'",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je m'appelle Sophie.",
+          "acceptableAnswers": [
+            "Bonjour, je m'appelle Sophie",
+            "Bonjour ! Je m'appelle Sophie."
+          ],
+          "tokens": null,
+          "explanation": "Use the polite greeting bonjour, then je m'appelle and the name. Listen to the audio to check the rhythm.",
+          "audioFile": "media/audio/a1-u1-l1-ex-tr-02.mp3"
+        },
+        {
+          "id": "a1-u1-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je m'appelle Camille.",
+          "acceptableAnswers": [
+            "Bonjour, je m'appelle Camille",
+            "Bonjour ! Je m'appelle Camille."
+          ],
+          "tokens": null,
+          "explanation": "The audio gives a polite greeting and a name; both spellings of the apostrophe are accepted.",
+          "audioFile": "media/audio/a1-u1-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u1-l1-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the short exchange. What is the second speaker's name?",
+          "french": "Salut ! Moi, c'est Thomas. Et toi ? Je m'appelle Léa. Enchantée !",
+          "options": [
+            "Léa",
+            "Thomas",
+            "Camille",
+            "Julien"
+          ],
+          "answer": "Léa",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Moi, c'est Thomas gives the first name; the reply Je m'appelle Léa gives the second.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences: a greeting, your name, and a polite reply. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je m'appelle Alex. Enchanté.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your sentences with the model and check your own work.",
+          "audioFile": null,
+          "checklist": [
+            "Did I start with a greeting?",
+            "Did I use je m'appelle + my name?",
+            "Did I add a polite reply?"
+          ]
+        },
+        {
+          "id": "a1-u1-l1-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the dialogue with the missing phrase.",
+          "french": "— Bonjour, je m'appelle Léa.\n— Enchanté, moi ___ Thomas.\n— Enchantée !",
+          "options": [
+            "c'est",
+            "est",
+            "suis",
+            "a"
+          ],
+          "answer": "c'est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a polite first meeting; the relaxed phrase moi c'est introduces a name.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u1-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow a first greeting",
+          "french": "Salut ! Moi, c'est Thomas.",
+          "englishGuidance": "Play the model audio and speak along with the transcript. Repeat until the rhythm feels easy.",
+          "checklist": [
+            "Did I say salut clearly?",
+            "Did I say Thomas clearly?",
+            "Did I stop at the end of the sentence?"
+          ],
+          "guidance": "Model audio comes from the existing lecture block; no new recording is needed.",
+          "modelItemId": "a1-u1-l1-block-04"
+        },
+        {
+          "id": "a1-u1-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Introduce yourself aloud",
+          "french": "Bonjour, je m'appelle Alex. Enchanté.",
+          "englishGuidance": "Say a greeting, your name and a polite reply. Compare your version with this model.",
+          "checklist": [
+            "Did I start with a greeting?",
+            "Did I use je m'appelle and my name?",
+            "Did I add a polite reply?"
+          ],
+          "guidance": "Speak at a calm pace; this is self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u1-l1-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "tu or vous?",
+          "french": "tu / vous",
+          "englishGuidance": "Say both pronouns. tu is for a friend; vous is polite or plural.",
+          "checklist": [
+            "Did I keep the two sounds distinct?",
+            "Did I think of a friend for tu?",
+            "Did I think of a formal situation for vous?"
+          ],
+          "guidance": "Text-only contrast this pass: no extra audio is bundled.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u1-l1-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Link a short introduction",
+          "french": "Bonjour, je m'appelle Camille.",
+          "englishGuidance": "Keep bonjour and je m'appelle as one smooth phrase rather than separate beats.",
+          "checklist": [
+            "Did I link bonjour to je?",
+            "Did I stress m'appelle?",
+            "Did my voice fall at the end?"
+          ],
+          "guidance": "Say it slowly once, then at a natural pace.",
+          "modelItemId": null
+        }
+      ],
+      "objectives": [
+        "Greet someone and say your name in French.",
+        "Notice when to use tu or vous in a simple introduction.",
+        "Introduce yourself with one short spoken or written sentence."
+      ],
+      "estimatedMinutes": 25,
+      "prerequisiteLessonIds": [],
+      "sections": [
+        {
+          "id": "a1-u1-l1-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "Notice the topic and activate what you already know.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u1-l1-block-01",
+              "kind": "Explanation",
+              "english": "Welcome. This first lesson keeps things small: a greeting, your name, and one short reply. You do not need to remember everything at once. Listen, repeat when you feel like it, and come back as often as you like.",
+              "french": "Bonjour. Je m'appelle Camille.",
+              "ipa": "/bɔ̃.ʒuʁ/ /ʒə ma.pɛl ka.mij/",
+              "audioFile": "media/audio/a1-u1-l1-block-01.mp3"
+            },
+            {
+              "id": "a1-u1-l1-block-02",
+              "kind": "Explanation",
+              "english": "French has two common ways to say 'you'. Use tu with a friend, a child, or someone your age. Use vous when you want to be polite, or when you are speaking to a group. Both are right in the right situation. Today we only notice the difference; there is nothing to memorize yet.",
+              "french": "Tu t'appelles comment ? Vous vous appelez comment ?",
+              "ipa": "/ty ta.pɛl kɔ.mɑ̃/ — /vu vu.z‿a.pɛl kɔ.mɑ̃/",
+              "audioFile": "media/audio/a1-u1-l1-block-02.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l1-section-02",
+          "kind": "Presentation",
+          "title": "Model language",
+          "objective": "See the key language in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l1-block-03",
+              "kind": "Example",
+              "english": "A first meeting in a polite register. A woman says enchantée; a man says enchanté. The meaning is the same.",
+              "french": "Bonjour, je m'appelle Léa. Enchantée !",
+              "ipa": "/bɔ̃.ʒuʁ, ʒə ma.pɛl le.a/ /ɑ̃.ʃɑ̃.te/",
+              "audioFile": "media/audio/a1-u1-l1-block-03.mp3"
+            },
+            {
+              "id": "a1-u1-l1-block-04",
+              "kind": "Example",
+              "english": "Among friends the greeting is shorter. Moi, c'est ... is a relaxed way to offer your name.",
+              "french": "Salut ! Moi, c'est Thomas.",
+              "ipa": "/sa.ly/ /mwa, sɛ tɔ.ma/",
+              "audioFile": "media/audio/a1-u1-l1-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l1-section-03",
+          "kind": "Communication",
+          "title": "In conversation",
+          "objective": "Follow a model exchange and notice how it works.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l1-block-05",
+              "kind": "Dialogue",
+              "english": "A short exchange between two people. Listen once for the greetings, then again for the names.",
+              "french": "— Bonjour, je m'appelle Amira. — Enchanté, moi c'est Julien.",
+              "ipa": "— /bɔ̃.ʒuʁ, ʒə ma.pɛl a.mi.ʁa/ — /ɑ̃.ʃɑ̃.te, mwa sɛ ʒy.ljɛ̃/",
+              "audioFile": "media/audio/a1-u1-l1-block-05.mp3"
+            },
+            {
+              "id": "a1-u1-l1-block-06",
+              "kind": "Dialogue",
+              "english": "The same idea in an informal exchange. Et toi ? simply means 'and you?'.",
+              "french": "— Tu t'appelles comment ? — Je m'appelle Sophie. Et toi ?",
+              "ipa": "— /ty ta.pɛl kɔ.mɑ̃/ — /ʒə ma.pɛl sɔ.fi/ /e twa/",
+              "audioFile": "media/audio/a1-u1-l1-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l1-section-04",
+          "kind": "GuidedPractice",
+          "title": "Guided practice",
+          "objective": "Produce a short introduction with feedback from the model.",
+          "estimatedMinutes": 7,
+          "blocks": [
+            {
+              "id": "a1-u1-l1-block-07",
+              "kind": "PracticePrompt",
+              "english": "Now make the line your own. Say the greeting, then replace Camille with your name. There is no timer and no score.",
+              "french": "Bonjour, je m'appelle …",
+              "ipa": "/bɔ̃.ʒuʁ, ʒə ma.pɛl …/",
+              "audioFile": "media/audio/a1-u1-l1-block-07.mp3"
+            },
+            {
+              "id": "a1-u1-l1-block-08",
+              "kind": "PracticePrompt",
+              "english": "A pronunciation note, not a test. The IPA here is a rough guide to help you notice sounds: in bonjour, the nasal on is not the English 'on', and the final r is soft and made far back in the mouth. Listen, repeat slowly, and try a slower playback speed if you want. These notes are learning aids, not a certification of pronunciation.",
+              "french": "Bonjour. Salut. Enchanté.",
+              "ipa": "/bɔ̃.ʒuʁ/ /sa.ly/ /ɑ̃.ʃɑ̃.te/",
+              "audioFile": "media/audio/a1-u1-l1-block-08.mp3"
+            },
+            {
+              "id": "a1-u1-l1-block-09",
+              "title": "Guided practice: say a full introduction",
+              "kind": "GuidedPractice",
+              "english": "Now put the pieces together. Listen to the model, then say your own greeting and name. Pause the audio whenever you want and repeat at your own pace.",
+              "french": "Bonjour, je m'appelle Camille. Enchantée !",
+              "ipa": "/bɔ̃.ʒuʁ, ʒə ma.pɛl ka.mij/ /ɑ̃.ʃɑ̃.te/",
+              "audioFile": "media/audio/a1-u1-l1-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l1-section-05",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check core skills and see what you can now do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u1-l1-block-10",
+              "title": "Checkpoint: greetings and names",
+              "kind": "Checkpoint",
+              "english": "Before you move on, check that you can greet someone, give your name and understand a short reply. Open the linked exercises; your answers stay part of normal practice.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u1-l1-ex-mc-01",
+                "a1-u1-l1-ex-mc-02",
+                "a1-u1-l1-ex-fb-01",
+                "a1-u1-l1-ex-fb-02",
+                "a1-u1-l1-ex-wo-01",
+                "a1-u1-l1-ex-wo-02",
+                "a1-u1-l1-ex-tr-01",
+                "a1-u1-l1-ex-tr-02",
+                "a1-u1-l1-ex-dict-01",
+                "a1-u1-l1-ex-read-01",
+                "a1-u1-l1-ex-writ-01",
+                "a1-u1-l1-ex-dlg-01"
+              ]
+            },
+            {
+              "id": "a1-u1-l1-block-11",
+              "title": "Recap: what you can now do",
+              "kind": "Recap",
+              "english": "You can now greet someone politely, say your name with je m'appelle, notice tu and vous, and recognise a few common replies. Replay any block with the previous control if you want to hear it again.",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l2",
+      "unitId": "a1-u1",
+      "title": "Saying your name",
+      "topic": "Giving your name in French",
+      "summary": "Learn two natural ways to say your name and use them in a short first exchange.",
+      "objectives": [
+        "Say your name with je m'appelle.",
+        "Use moi c'est in a relaxed introduction.",
+        "Recognise a name in a short spoken introduction."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a1-u1-l1"
+      ],
+      "grammar": [
+        {
+          "id": "a1-u1-l2-grammar-01",
+          "title": "Saying your name with s'appeler",
+          "explanation": "S'appeler means to be called. With je it becomes m'appelle, so je m'appelle means my name is. Answer a name question with just your name or with the full sentence.",
+          "examples": [
+            "Je m'appelle Léa.",
+            "Je m'appelle Camille.",
+            "Moi, c'est Thomas."
+          ]
+        },
+        {
+          "id": "a1-u1-l2-grammar-02",
+          "title": "Two ways to introduce yourself",
+          "explanation": "Je m'appelle is neutral and works in most situations. Moi c'est is relaxed and suits friends or classmates. Both are correct when the situation fits.",
+          "examples": [
+            "Bonjour, je m'appelle Léa.",
+            "Salut, moi c'est Thomas."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u1-l2-vocab-je-mappelle",
+          "french": "je m'appelle",
+          "english": "my name is",
+          "gender": null,
+          "ipa": "/ʒə ma.pɛl/",
+          "audioFile": "media/audio/a1-u1-l2-vocab-je-mappelle.mp3",
+          "exampleFrench": "Je m'appelle Léa.",
+          "exampleEnglish": "My name is Léa."
+        },
+        {
+          "id": "a1-u1-l2-vocab-moi-cest",
+          "french": "moi c'est",
+          "english": "I am (informal introduction)",
+          "gender": null,
+          "ipa": "/mwa sɛ/",
+          "audioFile": "media/audio/a1-u1-l2-vocab-moi-cest.mp3",
+          "exampleFrench": "Moi, c'est Thomas.",
+          "exampleEnglish": "I am Thomas."
+        },
+        {
+          "id": "a1-u1-l2-vocab-le-nom",
+          "french": "le nom",
+          "english": "the name",
+          "gender": "masculine",
+          "ipa": "/lə nɔ̃/",
+          "audioFile": "media/audio/a1-u1-l2-vocab-le-nom.mp3",
+          "exampleFrench": "Quel est ton nom ?",
+          "exampleEnglish": "What is your name?"
+        },
+        {
+          "id": "a1-u1-l2-vocab-sappeler",
+          "french": "s'appeler",
+          "english": "to be called",
+          "gender": null,
+          "ipa": "/sa.pe.le/",
+          "audioFile": "media/audio/a1-u1-l2-vocab-sappeler.mp3",
+          "exampleFrench": "Je m'appelle Camille.",
+          "exampleEnglish": "My name is Camille."
+        },
+        {
+          "id": "a1-u1-l2-vocab-bonjour",
+          "french": "bonjour",
+          "english": "hello; good day",
+          "gender": null,
+          "ipa": "/bɔ̃.ʒuʁ/",
+          "audioFile": "media/audio/a1-u1-l2-vocab-bonjour.mp3",
+          "exampleFrench": "Bonjour, je m'appelle Léa.",
+          "exampleEnglish": "Hello, my name is Léa."
+        },
+        {
+          "id": "a1-u1-l2-vocab-salut",
+          "french": "salut",
+          "english": "hi; bye",
+          "gender": null,
+          "ipa": "/sa.ly/",
+          "audioFile": "media/audio/a1-u1-l2-vocab-salut.mp3",
+          "exampleFrench": "Salut, moi c'est Thomas.",
+          "exampleEnglish": "Hi, I am Thomas."
+        },
+        {
+          "id": "a1-u1-l2-vocab-enchante",
+          "french": "enchanté",
+          "english": "pleased to meet you",
+          "gender": "masculine",
+          "ipa": "/ɑ̃.ʃɑ̃.te/",
+          "audioFile": "media/audio/a1-u1-l2-vocab-enchante.mp3",
+          "exampleFrench": "Enchanté, moi c'est Julien.",
+          "exampleEnglish": "Pleased to meet you, I am Julien."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u1-l2-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u1-l2-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "I",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u1-l2-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "T",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l2-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l2-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "Use je m'appelle to give your name. It literally means I call myself. After je, the verb becomes m'appelle.",
+              "french": "Je m'appelle Léa.",
+              "ipa": "/ʒə ma.pɛl le.a/",
+              "audioFile": "media/audio/a1-u1-l2-block-03.mp3"
+            },
+            {
+              "id": "a1-u1-l2-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A formal greeting and a relaxed one can sit side by side. Moi c'est is a friendly way to add your name.",
+              "french": "Bonjour, je m'appelle Léa. Et moi, c'est Thomas.",
+              "ipa": "/bɔ̃.ʒuʁ, ʒə ma.pɛl le.a/ /e mwa, sɛ tɔ.ma/",
+              "audioFile": "media/audio/a1-u1-l2-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l2-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen or read, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a1-u1-l2-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen to two short introductions and note the two names. Play the audio twice before reading.",
+              "french": "Bonjour, je m'appelle Léa. Salut, moi c'est Thomas.",
+              "ipa": "/bɔ̃.ʒuʁ, ʒə ma.pɛl le.a/ /sa.ly, mwa sɛ tɔ.ma/",
+              "audioFile": "media/audio/a1-u1-l2-block-05.mp3"
+            },
+            {
+              "id": "a1-u1-l2-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Now say your own name. Choose je m'appelle for a neutral line or moi c'est with friends.",
+              "french": "Je m'appelle Alex.",
+              "ipa": "/ʒə ma.pɛl a.lɛks/",
+              "audioFile": "media/audio/a1-u1-l2-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l2-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "C",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u1-l2-ex-mc-01",
+                "a1-u1-l2-ex-fb-01",
+                "a1-u1-l2-ex-wo-01",
+                "a1-u1-l2-ex-dict-01",
+                "a1-u1-l2-ex-read-01"
+              ]
+            },
+            {
+              "id": "a1-u1-l2-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "Y",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u1-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line means my name is Léa?",
+          "french": null,
+          "options": [
+            "Je m'appelle Léa.",
+            "Moi c'est Thomas.",
+            "Bonjour, Léa.",
+            "Salut !"
+          ],
+          "answer": "Je m'appelle Léa.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je m'appelle is the neutral way to give a name.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: Je … Camille.",
+          "french": "Je m'appelle Camille.",
+          "options": null,
+          "answer": "m'appelle",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "After je, s'appeler takes m'appelle.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to give your name.",
+          "french": null,
+          "options": null,
+          "answer": "Je m'appelle Léa",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "m'appelle",
+            "Léa"
+          ],
+          "explanation": "Subject, verb, then the name.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Production",
+          "prompt": "Write in French: My name is Alex.",
+          "french": null,
+          "options": null,
+          "answer": "Je m'appelle Alex.",
+          "acceptableAnswers": [
+            "Je m'appelle Alex",
+            "Moi c'est Alex."
+          ],
+          "tokens": null,
+          "explanation": "Je m'appelle is the standard neutral choice.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je m'appelle Camille.",
+          "acceptableAnswers": [
+            "Je m'appelle Camille",
+            "Je m’appelle Camille."
+          ],
+          "tokens": null,
+          "explanation": "The audio gives the name Camille.",
+          "audioFile": "media/audio/a1-u1-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u1-l2-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the two lines. Who says salut?",
+          "french": "Bonjour, je m'appelle Léa. Salut, moi c'est Thomas.",
+          "options": [
+            "Thomas",
+            "Léa",
+            "Camille",
+            "Nobody"
+          ],
+          "answer": "Thomas",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Salut comes before moi c'est Thomas.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l2-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the missing phrase.",
+          "french": "— Bonjour, je m'appelle Léa.\n— Enchanté, moi ___ Thomas.",
+          "options": [
+            "c'est",
+            "est",
+            "suis",
+            "a"
+          ],
+          "answer": "c'est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a polite first meeting; the relaxed phrase moi c'est gives the name.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u1-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model line",
+          "french": "Je m'appelle Léa.",
+          "englishGuidance": "Play the model audio and repeat the line, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u1-l2-block-03"
+        },
+        {
+          "id": "a1-u1-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say your own line",
+          "french": "Je m'appelle Alex.",
+          "englishGuidance": "Say a similar line using your own name or details.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l3",
+      "unitId": "a1-u1",
+      "title": "Asking someone's name",
+      "topic": "Questions, tu/vous and intonation",
+      "summary": "Practise polite and informal name questions and answer with confidence.",
+      "objectives": [
+        "Ask a name with tu or vous.",
+        "Answer with je m'appelle.",
+        "Notice rising intonation in a question."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a1-u1-l1",
+        "a1-u1-l2"
+      ],
+      "grammar": [
+        {
+          "id": "a1-u1-l3-grammar-01",
+          "title": "Asking a name with comment",
+          "explanation": "Comment asks how or what. Put it at the end of tu t'appelles comment or vous vous appelez comment. In a friendly chat, et toi ? repeats the question in three words.",
+          "examples": [
+            "Tu t'appelles comment ?",
+            "Vous vous appelez comment ?",
+            "Et toi ?"
+          ]
+        },
+        {
+          "id": "a1-u1-l3-grammar-02",
+          "title": "Choosing tu or vous",
+          "explanation": "Use tu with a friend, a child or someone your age. Use vous to be polite or to address a group. Your voice can rise at the end of the question to show it is a question.",
+          "examples": [
+            "Salut, tu t'appelles comment ?",
+            "Bonjour, vous vous appelez comment ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u1-l3-vocab-comment",
+          "french": "comment",
+          "english": "how; what",
+          "gender": null,
+          "ipa": "/kɔ.mɑ̃/",
+          "audioFile": "media/audio/a1-u1-l3-vocab-comment.mp3",
+          "exampleFrench": "Comment tu t'appelles ?",
+          "exampleEnglish": "What is your name?"
+        },
+        {
+          "id": "a1-u1-l3-vocab-tu",
+          "french": "tu",
+          "english": "you (informal)",
+          "gender": null,
+          "ipa": "/ty/",
+          "audioFile": "media/audio/a1-u1-l3-vocab-tu.mp3",
+          "exampleFrench": "Tu t'appelles comment ?",
+          "exampleEnglish": "What is your name? (informal)"
+        },
+        {
+          "id": "a1-u1-l3-vocab-vous",
+          "french": "vous",
+          "english": "you (polite or plural)",
+          "gender": null,
+          "ipa": "/vu/",
+          "audioFile": "media/audio/a1-u1-l3-vocab-vous.mp3",
+          "exampleFrench": "Vous vous appelez comment ?",
+          "exampleEnglish": "What is your name? (polite)"
+        },
+        {
+          "id": "a1-u1-l3-vocab-tappelles",
+          "french": "t'appelles",
+          "english": "you are called",
+          "gender": null,
+          "ipa": "/ta.pɛl/",
+          "audioFile": "media/audio/a1-u1-l3-vocab-tappelles.mp3",
+          "exampleFrench": "Tu t'appelles Léa ?",
+          "exampleEnglish": "Are you called Léa?"
+        },
+        {
+          "id": "a1-u1-l3-vocab-appelez",
+          "french": "appelez",
+          "english": "you are called (polite)",
+          "gender": null,
+          "ipa": "/a.pɛl/",
+          "audioFile": "media/audio/a1-u1-l3-vocab-appelez.mp3",
+          "exampleFrench": "Vous vous appelez comment ?",
+          "exampleEnglish": "What is your name? (polite)"
+        },
+        {
+          "id": "a1-u1-l3-vocab-et-toi",
+          "french": "et toi",
+          "english": "and you?",
+          "gender": null,
+          "ipa": "/e twa/",
+          "audioFile": "media/audio/a1-u1-l3-vocab-et-toi.mp3",
+          "exampleFrench": "Et toi ?",
+          "exampleEnglish": "And you?"
+        },
+        {
+          "id": "a1-u1-l3-vocab-sil-vous-plait",
+          "french": "s'il vous plaît",
+          "english": "please",
+          "gender": null,
+          "ipa": "/sil vu plɛ/",
+          "audioFile": "media/audio/a1-u1-l3-vocab-sil-vous-plait.mp3",
+          "exampleFrench": "S'il vous plaît, comment ?",
+          "exampleEnglish": "Please, what was that?"
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u1-l3-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u1-l3-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "I",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u1-l3-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "R",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l3-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l3-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "To ask a name informally, say tu t'appelles comment ? For a polite question, say vous vous appelez comment ? The question word comment means how.",
+              "french": "Tu t'appelles comment ?",
+              "ipa": "/ty ta.pɛl kɔ.mɑ̃/",
+              "audioFile": "media/audio/a1-u1-l3-block-03.mp3"
+            },
+            {
+              "id": "a1-u1-l3-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A short exchange can link a question and an answer. Et toi ? asks the same question back in a friendly way.",
+              "french": "— Tu t'appelles comment ? — Je m'appelle Camille. Et toi ?",
+              "ipa": "/ty ta.pɛl kɔ.mɑ̃/ /ʒə ma.pɛl ka.mij/ /e twa/",
+              "audioFile": "media/audio/a1-u1-l3-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l3-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen or read, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a1-u1-l3-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen to two ways of asking a name. Notice which one uses vous and which one uses tu.",
+              "french": "— Vous vous appelez comment ? — Je m'appelle Léa. — Et toi ?",
+              "ipa": "/vu vu.z‿a.pɛl kɔ.mɑ̃/ /ʒə ma.pɛl le.a/ /e twa/",
+              "audioFile": "media/audio/a1-u1-l3-block-05.mp3"
+            },
+            {
+              "id": "a1-u1-l3-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Ask your partner's name. Choose tu with a friend and vous when you want to be polite.",
+              "french": "Tu t'appelles comment ?",
+              "ipa": "/ty ta.pɛl kɔ.mɑ̃/",
+              "audioFile": "media/audio/a1-u1-l3-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l3-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "C",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u1-l3-ex-mc-01",
+                "a1-u1-l3-ex-fb-01",
+                "a1-u1-l3-ex-wo-01",
+                "a1-u1-l3-ex-dict-01",
+                "a1-u1-l3-ex-read-01"
+              ]
+            },
+            {
+              "id": "a1-u1-l3-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "Y",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u1-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which question is polite?",
+          "french": null,
+          "options": [
+            "Vous vous appelez comment ?",
+            "Tu t'appelles comment ?",
+            "Et toi ?",
+            "Salut !"
+          ],
+          "answer": "Vous vous appelez comment ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Vous marks the polite form.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: Tu … appelles comment ?",
+          "french": "Tu t'appelles comment ?",
+          "options": null,
+          "answer": "t'",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "With tu, the reflexive word is t' before a vowel.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to ask informally.",
+          "french": null,
+          "options": null,
+          "answer": "Tu t'appelles comment ?",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Tu",
+            "t'appelles",
+            "comment",
+            "?"
+          ],
+          "explanation": "Subject, reflexive verb, question word.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write two short lines asking a name and answering. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Tu t'appelles comment ? Je m'appelle Camille.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your two lines with this model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use a question form?",
+            "Did I answer with je m'appelle?",
+            "Did I check my punctuation?"
+          ]
+        },
+        {
+          "id": "a1-u1-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Tu t'appelles comment ?",
+          "acceptableAnswers": [
+            "Tu t'appelles comment",
+            "Tu t’appelles comment ?"
+          ],
+          "tokens": null,
+          "explanation": "The audio asks an informal name question.",
+          "audioFile": "media/audio/a1-u1-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u1-l3-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the exchange. Which form is polite?",
+          "french": "— Bonjour, vous vous appelez comment ? — Je m'appelle Léa.",
+          "options": [
+            "Vous vous appelez comment ?",
+            "Tu t'appelles comment ?",
+            "Et toi ?",
+            "Moi c'est Léa."
+          ],
+          "answer": "Vous vous appelez comment ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Bonjour and vous signal the polite register.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l3-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the question.",
+          "french": "— Salut ! ___\n— Je m'appelle Thomas.",
+          "options": [
+            "Tu t'appelles comment ?",
+            "Vous vous appelez comment ?",
+            "Comment tu t'appelles ?",
+            "Quel âge as-tu ?"
+          ],
+          "answer": "Tu t'appelles comment ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: salut is informal, so the tu question fits.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u1-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model line",
+          "french": "Tu t'appelles comment ?",
+          "englishGuidance": "Play the model audio and repeat the line, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u1-l3-block-03"
+        },
+        {
+          "id": "a1-u1-l3-spk-pair-01",
+          "kind": "MinimalPair",
+          "title": "Hear the contrast",
+          "french": "Tu t'appelles comment ?",
+          "englishGuidance": "Say both forms and notice the difference in meaning.",
+          "checklist": [
+            "Did I hear the contrast?",
+            "Did I say both forms?",
+            "Did I choose the right one?"
+          ],
+          "guidance": "Text-only contrast.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l4",
+      "unitId": "a1-u1",
+      "title": "Numbers and age",
+      "topic": "Numbers 0-20 and asking about age",
+      "summary": "Count to twenty, say your age and ask a simple age question.",
+      "objectives": [
+        "Count from 0 to 20.",
+        "Say your age with j'ai.",
+        "Ask a friend's age."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a1-u1-l1",
+        "a1-u1-l2",
+        "a1-u1-l3"
+      ],
+      "grammar": [
+        {
+          "id": "a1-u1-l4-grammar-01",
+          "title": "Numbers 0 to 20",
+          "explanation": "Learn zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, then onze to vingt. Numbers do not change for gender when you state an age.",
+          "examples": [
+            "zéro, un, deux, trois",
+            "dix, onze, douze",
+            "quinze, vingt"
+          ]
+        },
+        {
+          "id": "a1-u1-l4-grammar-02",
+          "title": "Using avoir for age",
+          "explanation": "French says I have twelve years where English says I am twelve. Ask Quel âge as-tu ? with a friend, or Quel âge avez-vous ? politely.",
+          "examples": [
+            "J'ai douze ans.",
+            "Quel âge as-tu ?",
+            "Quel âge avez-vous ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u1-l4-vocab-zero",
+          "french": "zéro",
+          "english": "zero",
+          "gender": null,
+          "ipa": "/ze.ʁo/",
+          "audioFile": "media/audio/a1-u1-l4-vocab-zero.mp3",
+          "exampleFrench": "J'ai zéro points.",
+          "exampleEnglish": "I have zero points."
+        },
+        {
+          "id": "a1-u1-l4-vocab-un",
+          "french": "un",
+          "english": "one",
+          "gender": "masculine",
+          "ipa": "/œ̃/",
+          "audioFile": "media/audio/a1-u1-l4-vocab-un.mp3",
+          "exampleFrench": "J'ai un ami.",
+          "exampleEnglish": "I have one friend."
+        },
+        {
+          "id": "a1-u1-l4-vocab-dix",
+          "french": "dix",
+          "english": "ten",
+          "gender": null,
+          "ipa": "/dis/",
+          "audioFile": "media/audio/a1-u1-l4-vocab-dix.mp3",
+          "exampleFrench": "J'ai dix ans.",
+          "exampleEnglish": "I am ten."
+        },
+        {
+          "id": "a1-u1-l4-vocab-quinze",
+          "french": "quinze",
+          "english": "fifteen",
+          "gender": null,
+          "ipa": "/kɛ̃z/",
+          "audioFile": "media/audio/a1-u1-l4-vocab-quinze.mp3",
+          "exampleFrench": "J'ai quinze ans.",
+          "exampleEnglish": "I am fifteen."
+        },
+        {
+          "id": "a1-u1-l4-vocab-vingt",
+          "french": "vingt",
+          "english": "twenty",
+          "gender": null,
+          "ipa": "/vɛ̃/",
+          "audioFile": "media/audio/a1-u1-l4-vocab-vingt.mp3",
+          "exampleFrench": "J'ai vingt ans.",
+          "exampleEnglish": "I am twenty."
+        },
+        {
+          "id": "a1-u1-l4-vocab-lage",
+          "french": "l'âge",
+          "english": "the age",
+          "gender": "masculine",
+          "ipa": "/laʒ/",
+          "audioFile": "media/audio/a1-u1-l4-vocab-lage.mp3",
+          "exampleFrench": "Quel âge as-tu ?",
+          "exampleEnglish": "How old are you?"
+        },
+        {
+          "id": "a1-u1-l4-vocab-ans",
+          "french": "ans",
+          "english": "years old",
+          "gender": null,
+          "ipa": "/ɑ̃/",
+          "audioFile": "media/audio/a1-u1-l4-vocab-ans.mp3",
+          "exampleFrench": "J'ai douze ans.",
+          "exampleEnglish": "I am twelve years old."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u1-l4-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u1-l4-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "I",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u1-l4-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "S",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l4-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l4-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "French numbers from zéro to vingt are short and regular once you know the first ten. Use J'ai with an age.",
+              "french": "J'ai douze ans.",
+              "ipa": "/ʒe duz ɑ̃/",
+              "audioFile": "media/audio/a1-u1-l4-block-03.mp3"
+            },
+            {
+              "id": "a1-u1-l4-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "Age questions use quel âge as-tu ? A friend can answer with j'ai and a number.",
+              "french": "— Quel âge as-tu ? — J'ai quinze ans.",
+              "ipa": "/kɛl aʒ a.ty/ /ʒe kɛ̃z ɑ̃/",
+              "audioFile": "media/audio/a1-u1-l4-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l4-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen or read, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a1-u1-l4-block-05",
+              "title": "Listen and notice",
+              "kind": "Listening",
+              "english": "Listen for the two ages in the short exchange and write them down.",
+              "french": "J'ai quinze ans et ma sœur a dix ans.",
+              "ipa": "/ʒe kɛ̃z ɑ̃ e ma sœʁ a diz ɑ̃/",
+              "audioFile": "media/audio/a1-u1-l4-block-05.mp3"
+            },
+            {
+              "id": "a1-u1-l4-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Say your own age and ask a friend's age using the model.",
+              "french": "J'ai douze ans. Et toi ?",
+              "ipa": "/ʒe duz ɑ̃/ /e twa/",
+              "audioFile": "media/audio/a1-u1-l4-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l4-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "C",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u1-l4-ex-mc-01",
+                "a1-u1-l4-ex-fb-01",
+                "a1-u1-l4-ex-wo-01",
+                "a1-u1-l4-ex-dict-01",
+                "a1-u1-l4-ex-read-01"
+              ]
+            },
+            {
+              "id": "a1-u1-l4-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "Y",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u1-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line says I am twelve?",
+          "french": null,
+          "options": [
+            "J'ai douze ans.",
+            "J'ai quinze ans.",
+            "J'ai dix ans.",
+            "J'ai vingt ans."
+          ],
+          "answer": "J'ai douze ans.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Douze means twelve.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: J'… quinze ans.",
+          "french": "J'ai quinze ans.",
+          "options": null,
+          "answer": "ai",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Age uses avoir: j'ai.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to give your age.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai douze ans",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "douze",
+            "ans"
+          ],
+          "explanation": "Subject plus avoir, then the number and ans.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Production",
+          "prompt": "Write in French: I am ten years old.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai dix ans.",
+          "acceptableAnswers": [
+            "J'ai dix ans",
+            "J’ai dix ans."
+          ],
+          "tokens": null,
+          "explanation": "Use avoir plus a number and ans.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai douze ans.",
+          "acceptableAnswers": [
+            "J'ai douze ans",
+            "J’ai douze ans."
+          ],
+          "tokens": null,
+          "explanation": "The audio states an age.",
+          "audioFile": "media/audio/a1-u1-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u1-l4-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the lines. How old is Camille?",
+          "french": "Camille a douze ans. Son frère a quinze ans.",
+          "options": [
+            "12",
+            "15",
+            "20",
+            "10"
+          ],
+          "answer": "12",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Camille a douze ans gives the age.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l4-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the age question.",
+          "french": "— Quel âge as-tu ?\n— ___",
+          "options": [
+            "J'ai douze ans.",
+            "Je m'appelle Léa.",
+            "Bonjour !",
+            "C'est Thomas."
+          ],
+          "answer": "J'ai douze ans.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a friendly age question needs an age answer.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u1-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model line",
+          "french": "J'ai douze ans.",
+          "englishGuidance": "Play the model audio and repeat the line, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u1-l4-block-03"
+        },
+        {
+          "id": "a1-u1-l4-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Find the rhythm",
+          "french": "— Quel âge as-tu ? — J'ai quinze ans.",
+          "englishGuidance": "Repeat with the same stress and linking as the model.",
+          "checklist": [
+            "Did I stress the key word?",
+            "Did I link the small words?",
+            "Did I finish smoothly?"
+          ],
+          "guidance": "Text-only rhythm practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l5",
+      "unitId": "a1-u1",
+      "title": "Introducing someone else",
+      "topic": "c'est, il and elle",
+      "summary": "Introduce another person and add one simple detail.",
+      "objectives": [
+        "Introduce someone with c'est.",
+        "Use il or elle for a detail.",
+        "Read a short profile about a friend."
+      ],
+      "estimatedMinutes": 20,
+      "prerequisiteLessonIds": [
+        "a1-u1-l1",
+        "a1-u1-l2",
+        "a1-u1-l3",
+        "a1-u1-l4"
+      ],
+      "grammar": [
+        {
+          "id": "a1-u1-l5-grammar-01",
+          "title": "Introducing with c'est",
+          "explanation": "C'est means this is or it is. Use it before a name or noun when you point someone out: c'est Léa, c'est mon ami.",
+          "examples": [
+            "C'est Léa.",
+            "C'est mon ami Thomas.",
+            "C'est mon amie Léa."
+          ]
+        },
+        {
+          "id": "a1-u1-l5-grammar-02",
+          "title": "il and elle in a short detail",
+          "explanation": "After you name someone, il or elle can say something about them. Use il for a male person and elle for a female person.",
+          "examples": [
+            "Il est étudiant.",
+            "Elle habite à Lyon.",
+            "Elle est française."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u1-l5-vocab-cest",
+          "french": "c'est",
+          "english": "this is; it is",
+          "gender": null,
+          "ipa": "/sɛ/",
+          "audioFile": "media/audio/a1-u1-l5-vocab-cest.mp3",
+          "exampleFrench": "C'est Léa.",
+          "exampleEnglish": "This is Léa."
+        },
+        {
+          "id": "a1-u1-l5-vocab-il",
+          "french": "il",
+          "english": "he",
+          "gender": null,
+          "ipa": "/il/",
+          "audioFile": "media/audio/a1-u1-l5-vocab-il.mp3",
+          "exampleFrench": "Il est étudiant.",
+          "exampleEnglish": "He is a student."
+        },
+        {
+          "id": "a1-u1-l5-vocab-elle",
+          "french": "elle",
+          "english": "she",
+          "gender": null,
+          "ipa": "/ɛl/",
+          "audioFile": "media/audio/a1-u1-l5-vocab-elle.mp3",
+          "exampleFrench": "Elle habite à Lyon.",
+          "exampleEnglish": "She lives in Lyon."
+        },
+        {
+          "id": "a1-u1-l5-vocab-mon-ami",
+          "french": "mon ami",
+          "english": "my friend (male)",
+          "gender": "masculine",
+          "ipa": "/mɔ̃n‿a.mi/",
+          "audioFile": "media/audio/a1-u1-l5-vocab-mon-ami.mp3",
+          "exampleFrench": "Voici mon ami Thomas.",
+          "exampleEnglish": "Here is my friend Thomas."
+        },
+        {
+          "id": "a1-u1-l5-vocab-mon-amie",
+          "french": "mon amie",
+          "english": "my friend (female)",
+          "gender": "feminine",
+          "ipa": "/mɔ̃n‿a.mi/",
+          "audioFile": "media/audio/a1-u1-l5-vocab-mon-amie.mp3",
+          "exampleFrench": "Voici mon amie Léa.",
+          "exampleEnglish": "Here is my friend Léa."
+        },
+        {
+          "id": "a1-u1-l5-vocab-francais",
+          "french": "français",
+          "english": "French",
+          "gender": null,
+          "ipa": "/fʁɑ̃.sɛ/",
+          "audioFile": "media/audio/a1-u1-l5-vocab-francais.mp3",
+          "exampleFrench": "Elle est française.",
+          "exampleEnglish": "She is French."
+        },
+        {
+          "id": "a1-u1-l5-vocab-habiter",
+          "french": "habiter",
+          "english": "to live",
+          "gender": null,
+          "ipa": "/a.bi.te/",
+          "audioFile": "media/audio/a1-u1-l5-vocab-habiter.mp3",
+          "exampleFrench": "J'habite à Lyon.",
+          "exampleEnglish": "I live in Lyon."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u1-l5-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u1-l5-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "I",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u1-l5-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "T",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l5-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l5-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "To introduce someone, use c'est plus a name. With a known person you can add il or elle and a detail such as where they live.",
+              "french": "C'est Léa. Elle habite à Lyon.",
+              "ipa": "/sɛ le.a/ /ɛl a.bit a ljɔ̃/",
+              "audioFile": "media/audio/a1-u1-l5-block-03.mp3"
+            },
+            {
+              "id": "a1-u1-l5-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "A polite introduction names the person and gives one friendly detail. Keep il for a boy or man and elle for a girl or woman.",
+              "french": "Voici Thomas. C'est mon ami. Il est étudiant.",
+              "ipa": "/vwa.si tɔ.ma/ /sɛ mɔ̃n‿a.mi/ /il ɛt e.ty.djɑ̃/",
+              "audioFile": "media/audio/a1-u1-l5-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l5-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen or read, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a1-u1-l5-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read the short profile and notice how c'est, il and elle introduce two people.",
+              "french": "Léa est mon amie. Elle est française et elle habite à Lyon. Thomas est mon ami. Il est étudiant.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u1-l5-block-05.mp3"
+            },
+            {
+              "id": "a1-u1-l5-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Introduce someone you know with c'est, then add one detail with il or elle.",
+              "french": "C'est mon amie Léa. Elle habite à Lyon.",
+              "ipa": "/sɛ mɔ̃n‿a.mi le.a/ /ɛl a.bit a ljɔ̃/",
+              "audioFile": "media/audio/a1-u1-l5-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l5-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "C",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u1-l5-ex-mc-01",
+                "a1-u1-l5-ex-fb-01",
+                "a1-u1-l5-ex-wo-01",
+                "a1-u1-l5-ex-dict-01",
+                "a1-u1-l5-ex-read-01"
+              ]
+            },
+            {
+              "id": "a1-u1-l5-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "Y",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u1-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line introduces a woman?",
+          "french": null,
+          "options": [
+            "C'est Léa. Elle habite à Lyon.",
+            "C'est Thomas. Il est étudiant.",
+            "J'ai douze ans.",
+            "Tu t'appelles comment ?"
+          ],
+          "answer": "C'est Léa. Elle habite à Lyon.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Elle refers to Léa.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: … est mon amie Léa.",
+          "french": "C'est mon amie Léa.",
+          "options": null,
+          "answer": "C'est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use c'est to introduce someone.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to introduce a friend.",
+          "french": null,
+          "options": null,
+          "answer": "C'est mon ami Thomas",
+          "acceptableAnswers": null,
+          "tokens": [
+            "C'est",
+            "mon",
+            "ami",
+            "Thomas"
+          ],
+          "explanation": "C'est comes first, then the noun phrase.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write two lines introducing a friend. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "C'est mon amie Léa. Elle habite à Lyon.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Compare your lines with the model.",
+          "audioFile": null,
+          "checklist": [
+            "Did I use c'est?",
+            "Did I choose il or elle?",
+            "Did I add one detail?"
+          ]
+        },
+        {
+          "id": "a1-u1-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "C'est mon amie Léa.",
+          "acceptableAnswers": [
+            "C'est mon amie Léa",
+            "C’est mon amie Léa."
+          ],
+          "tokens": null,
+          "explanation": "The audio introduces a female friend.",
+          "audioFile": "media/audio/a1-u1-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u1-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the profile. Where does Léa live?",
+          "french": "Léa est mon amie. Elle est française et elle habite à Lyon.",
+          "options": [
+            "Paris",
+            "Lyon",
+            "Lille",
+            "Marseille"
+          ],
+          "answer": "Lyon",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Elle habite à Lyon states the city.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l5-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the introduction.",
+          "french": "— Qui est-ce ?\n— ___ Thomas. C'est mon ami.",
+          "options": [
+            "C'est",
+            "Il est",
+            "Elle est",
+            "J'ai"
+          ],
+          "answer": "C'est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a neutral introduction uses c'est before a name.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u1-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model line",
+          "french": "C'est Léa. Elle habite à Lyon.",
+          "englishGuidance": "Play the model audio and repeat the line, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u1-l5-block-03"
+        },
+        {
+          "id": "a1-u1-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say your own line",
+          "french": "C'est mon amie Léa. Elle habite à Lyon.",
+          "englishGuidance": "Say a similar line using your own name or details.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l6",
+      "unitId": "a1-u1",
+      "title": "First conversation lab",
+      "topic": "Integrated greetings, names, age and introductions",
+      "summary": "Bring the unit together in one short conversation with cumulative review.",
+      "objectives": [
+        "Greet and name yourself.",
+        "Add your age.",
+        "Introduce another person.",
+        "Review the whole unit in one exchange."
+      ],
+      "estimatedMinutes": 25,
+      "prerequisiteLessonIds": [
+        "a1-u1-l1",
+        "a1-u1-l2",
+        "a1-u1-l3",
+        "a1-u1-l4",
+        "a1-u1-l5"
+      ],
+      "grammar": [
+        {
+          "id": "a1-u1-l6-grammar-01",
+          "title": "Review: s'appeler and avoir",
+          "explanation": "Je m'appelle gives a name and j'ai gives an age. Both are short present-tense forms you can combine in one sentence: je m'appelle Léa, j'ai douze ans.",
+          "examples": [
+            "Je m'appelle Léa, j'ai douze ans.",
+            "Je m'appelle Alex, j'ai quinze ans."
+          ]
+        },
+        {
+          "id": "a1-u1-l6-grammar-02",
+          "title": "Review: c'est, il and elle",
+          "explanation": "C'est introduces a person; il and elle add a detail. Choose il for a male person and elle for a female person.",
+          "examples": [
+            "C'est mon ami Thomas. Il est étudiant.",
+            "C'est mon amie Léa. Elle habite à Lyon."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u1-l6-vocab-bonjour",
+          "french": "bonjour",
+          "english": "hello",
+          "gender": null,
+          "ipa": "/bɔ̃.ʒuʁ/",
+          "audioFile": "media/audio/a1-u1-l6-vocab-bonjour.mp3",
+          "exampleFrench": "Bonjour, je m'appelle Léa.",
+          "exampleEnglish": "Hello, my name is Léa."
+        },
+        {
+          "id": "a1-u1-l6-vocab-je-mappelle",
+          "french": "je m'appelle",
+          "english": "my name is",
+          "gender": null,
+          "ipa": "/ʒə ma.pɛl/",
+          "audioFile": "media/audio/a1-u1-l6-vocab-je-mappelle.mp3",
+          "exampleFrench": "Je m'appelle Alex.",
+          "exampleEnglish": "My name is Alex."
+        },
+        {
+          "id": "a1-u1-l6-vocab-lage",
+          "french": "l'âge",
+          "english": "the age",
+          "gender": "masculine",
+          "ipa": "/laʒ/",
+          "audioFile": "media/audio/a1-u1-l6-vocab-lage.mp3",
+          "exampleFrench": "Quel âge as-tu ?",
+          "exampleEnglish": "How old are you?"
+        },
+        {
+          "id": "a1-u1-l6-vocab-ans",
+          "french": "ans",
+          "english": "years old",
+          "gender": null,
+          "ipa": "/ɑ̃/",
+          "audioFile": "media/audio/a1-u1-l6-vocab-ans.mp3",
+          "exampleFrench": "J'ai douze ans.",
+          "exampleEnglish": "I am twelve."
+        },
+        {
+          "id": "a1-u1-l6-vocab-cest",
+          "french": "c'est",
+          "english": "this is",
+          "gender": null,
+          "ipa": "/sɛ/",
+          "audioFile": "media/audio/a1-u1-l6-vocab-cest.mp3",
+          "exampleFrench": "C'est mon amie Léa.",
+          "exampleEnglish": "This is my friend Léa."
+        },
+        {
+          "id": "a1-u1-l6-vocab-il",
+          "french": "il",
+          "english": "he",
+          "gender": null,
+          "ipa": "/il/",
+          "audioFile": "media/audio/a1-u1-l6-vocab-il.mp3",
+          "exampleFrench": "Il est étudiant.",
+          "exampleEnglish": "He is a student."
+        },
+        {
+          "id": "a1-u1-l6-vocab-elle",
+          "french": "elle",
+          "english": "she",
+          "gender": null,
+          "ipa": "/ɛl/",
+          "audioFile": "media/audio/a1-u1-l6-vocab-elle.mp3",
+          "exampleFrench": "Elle habite à Lyon.",
+          "exampleEnglish": "She lives in Lyon."
+        },
+        {
+          "id": "a1-u1-l6-vocab-enchantee",
+          "french": "enchantée",
+          "english": "pleased to meet you (female speaker)",
+          "gender": "feminine",
+          "ipa": "/ɑ̃.ʃɑ̃.te/",
+          "audioFile": "media/audio/a1-u1-l6-vocab-enchantee.mp3",
+          "exampleFrench": "Enchantée, moi c'est Léa.",
+          "exampleEnglish": "Pleased to meet you, I am Léa."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u1-l6-section-01",
+          "kind": "Orientation",
+          "title": "Getting started",
+          "objective": "See what this lesson will help you do.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u1-l6-block-01",
+              "title": "Lesson objective",
+              "kind": "Objective",
+              "english": "I",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u1-l6-block-02",
+              "title": "Warm up",
+              "kind": "WarmUp",
+              "english": "R",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l6-section-02",
+          "kind": "Presentation",
+          "title": "New language",
+          "objective": "Meet the key forms in clear examples.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l6-block-03",
+              "title": "Key language",
+              "kind": "Explanation",
+              "english": "A first conversation has four small steps: greet, give your name, give your age, then introduce someone.",
+              "french": "Bonjour, je m'appelle Léa, j'ai douze ans.",
+              "ipa": "/bɔ̃.ʒuʁ, ʒə ma.pɛl le.a, ʒe duz ɑ̃/",
+              "audioFile": "media/audio/a1-u1-l6-block-03.mp3"
+            },
+            {
+              "id": "a1-u1-l6-block-04",
+              "title": "Model sentences",
+              "kind": "Example",
+              "english": "Each step can be short. C'est mon ami adds a person to the conversation without a long speech.",
+              "french": "C'est mon ami Thomas. Il est étudiant.",
+              "ipa": "/sɛ mɔ̃n‿a.mi tɔ.ma/ /il ɛt e.ty.djɑ̃/",
+              "audioFile": "media/audio/a1-u1-l6-block-04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l6-section-03",
+          "kind": "Communication",
+          "title": "Using the language",
+          "objective": "Listen or read, then try the language yourself.",
+          "estimatedMinutes": 6,
+          "blocks": [
+            {
+              "id": "a1-u1-l6-block-05",
+              "title": "Read and notice",
+              "kind": "Reading",
+              "english": "Read the integrated dialogue and mark each of the four steps in order.",
+              "french": "Bonjour, je m'appelle Léa. J'ai douze ans. Voici Thomas, c'est mon ami. Enchantée !",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u1-l6-block-05.mp3"
+            },
+            {
+              "id": "a1-u1-l6-block-06",
+              "title": "Guided practice",
+              "kind": "GuidedPractice",
+              "english": "Now build your own four-step conversation: greeting, name, age and one introduction.",
+              "french": "Bonjour, je m'appelle Alex, j'ai douze ans. C'est mon amie Léa.",
+              "ipa": "/bɔ̃.ʒuʁ, ʒə ma.pɛl a.lɛks, ʒe duz ɑ̃/ /sɛ mɔ̃n‿a.mi le.a/",
+              "audioFile": "media/audio/a1-u1-l6-block-06.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u1-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Check and recap",
+          "objective": "Check the main skill and see what you can now do.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u1-l6-block-07",
+              "title": "Checkpoint",
+              "kind": "Checkpoint",
+              "english": "C",
+              "french": null,
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u1-l6-ex-mc-01",
+                "a1-u1-l6-ex-fb-01",
+                "a1-u1-l6-ex-wo-01",
+                "a1-u1-l6-ex-dict-01",
+                "a1-u1-l6-ex-read-01"
+              ]
+            },
+            {
+              "id": "a1-u1-l6-block-08",
+              "title": "Recap",
+              "kind": "Recap",
+              "english": "Y",
+              "french": null,
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u1-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Which line gives a name and an age?",
+          "french": null,
+          "options": [
+            "Je m'appelle Léa, j'ai douze ans.",
+            "C'est mon ami Thomas.",
+            "Bonjour !",
+            "Elle habite à Lyon."
+          ],
+          "answer": "Je m'appelle Léa, j'ai douze ans.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Both m'appelle and j'ai appear in the sentence.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete: Je … Léa.",
+          "french": "Je m'appelle Léa.",
+          "options": null,
+          "answer": "m'appelle",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use m'appelle after je.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write your own first conversation: greet someone, give your name, say your age and introduce a friend. This is self-assessment; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je m'appelle Léa, j'ai douze ans. C'est mon ami Thomas.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "checklist": [
+            "Did I include a greeting?",
+            "Did I give my name and age?",
+            "Did I introduce someone with c'est?",
+            "Did I read my conversation aloud?"
+          ],
+          "explanation": "Compare your four steps with the model and check your own work.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to introduce a friend.",
+          "french": null,
+          "options": null,
+          "answer": "C'est mon amie Léa",
+          "acceptableAnswers": null,
+          "tokens": [
+            "C'est",
+            "mon",
+            "amie",
+            "Léa"
+          ],
+          "explanation": "C'est plus the noun phrase.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Production",
+          "prompt": "Write in French: Hello, my name is Alex and I am twelve.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je m'appelle Alex et j'ai douze ans.",
+          "acceptableAnswers": [
+            "Bonjour, je m'appelle Alex et j'ai douze ans",
+            "Bonjour, je m'appelle Alex, j'ai douze ans."
+          ],
+          "tokens": null,
+          "explanation": "Join a greeting, name and age.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je m'appelle Léa.",
+          "acceptableAnswers": [
+            "Bonjour, je m'appelle Léa",
+            "Bonjour, je m’appelle Léa."
+          ],
+          "tokens": null,
+          "explanation": "The audio gives a greeting and a name.",
+          "audioFile": "media/audio/a1-u1-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u1-l6-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Read the dialogue. Who is introduced?",
+          "french": "Bonjour, je m'appelle Léa. J'ai douze ans. Voici Thomas, c'est mon ami. Enchantée !",
+          "options": [
+            "Thomas",
+            "Alex",
+            "Camille",
+            "Nobody"
+          ],
+          "answer": "Thomas",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Voici Thomas, c'est mon ami makes the introduction.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u1-l6-ex-dlg-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Complete the conversation.",
+          "french": "— Bonjour, je m'appelle Léa. J'ai douze ans.\n— Enchanté, moi ___ Thomas.",
+          "options": [
+            "c'est",
+            "suis",
+            "est",
+            "ai"
+          ],
+          "answer": "c'est",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Register/context: a polite first conversation uses moi c'est for a name.",
+          "audioFile": null
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u1-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model line",
+          "french": "Bonjour, je m'appelle Léa, j'ai douze ans.",
+          "englishGuidance": "Play the model audio and repeat the line, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u1-l6-block-03"
+        },
+        {
+          "id": "a1-u1-l6-spk-rhythm-01",
+          "kind": "RhythmGuidance",
+          "title": "Rhythm of a full introduction",
+          "french": "Bonjour, je m'appelle Léa, j'ai douze ans. C'est mon ami Thomas.",
+          "englishGuidance": "Let the greeting settle, keep the name and age in one smooth phrase, then pause before c'est mon ami.",
+          "checklist": [
+            "Did I keep the greeting separate from the name?",
+            "Did I link je m'appelle and j'ai smoothly?",
+            "Did I pause before the introduction?",
+            "Did my voice fall at the end?"
+          ],
+          "guidance": "Text-only rhythm practice; no new model audio.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ]
+}

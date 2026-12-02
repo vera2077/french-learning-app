@@ -1,0 +1,3762 @@
+{
+  "id": "a1-u5",
+  "title": "Daily routine and time",
+  "description": "Talk about your day, tell the time, make appointments and describe a weekly routine.",
+  "canDo": [
+    "Understand a simple description of someone's daily routine.",
+    "Understand clock times and a simple weekly schedule.",
+    "Tell the time and ask for an appointment.",
+    "Describe your day with reflexive verbs and sequencing words.",
+    "Write a simple daily or weekly schedule.",
+    "Explain someone's routine and comment on balance."
+  ],
+  "lessons": [
+    {
+      "id": "a1-u5-l1",
+      "unitId": "a1-u5",
+      "title": "My day",
+      "topic": "Daily routine and reflexive verbs",
+      "summary": "Describe your day with common reflexive verbs.",
+      "objectives": [
+        "Name daily actions.",
+        "Use reflexive verbs.",
+        "Say when actions happen."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u5-l1-grammar-01",
+          "title": "Reflexive verbs",
+          "explanation": "Reflexive verbs use me, te, se, nous, vous, se before the verb: je me réveille, tu te lèves, il se couche.",
+          "examples": [
+            "Je me réveille à sept heures.",
+            "Elle se lave le matin.",
+            "Nous nous couchons tard."
+          ]
+        },
+        {
+          "id": "a1-u5-l1-grammar-02",
+          "title": "Time expressions",
+          "explanation": "Use le matin, l'après-midi, le soir and la nuit to place an action in the day.",
+          "examples": [
+            "Le matin, je bois du café.",
+            "L'après-midi, je travaille.",
+            "Le soir, je lis."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u5-l1-vocab-v01",
+          "french": "se réveiller",
+          "english": "to wake up",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v01.mp3",
+          "exampleFrench": "Je me réveille à sept heures.",
+          "exampleEnglish": "I wake up at seven."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v02",
+          "french": "se lever",
+          "english": "to get up",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v02.mp3",
+          "exampleFrench": "Je me lève tout de suite.",
+          "exampleEnglish": "I get up right away."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v03",
+          "french": "se laver",
+          "english": "to wash",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v03.mp3",
+          "exampleFrench": "Je me lave le matin.",
+          "exampleEnglish": "I wash in the morning."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v04",
+          "french": "s'habiller",
+          "english": "to get dressed",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v04.mp3",
+          "exampleFrench": "Elle s'habille vite.",
+          "exampleEnglish": "She gets dressed quickly."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v05",
+          "french": "prendre le petit-déjeuner",
+          "english": "to have breakfast",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v05.mp3",
+          "exampleFrench": "Je prends le petit-déjeuner à huit heures.",
+          "exampleEnglish": "I have breakfast at eight."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v06",
+          "french": "aller au travail",
+          "english": "to go to work",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v06.mp3",
+          "exampleFrench": "Il va au travail en bus.",
+          "exampleEnglish": "He goes to work by bus."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v07",
+          "french": "déjeuner",
+          "english": "to have lunch",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v07.mp3",
+          "exampleFrench": "Nous déjeunons à midi.",
+          "exampleEnglish": "We have lunch at noon."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v08",
+          "french": "rentrer",
+          "english": "to come home",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v08.mp3",
+          "exampleFrench": "Je rentre à six heures.",
+          "exampleEnglish": "I come home at six."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v09",
+          "french": "dîner",
+          "english": "to have dinner",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v09.mp3",
+          "exampleFrench": "Ils dînent à dix-neuf heures.",
+          "exampleEnglish": "They have dinner at seven p.m."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v10",
+          "french": "se coucher",
+          "english": "to go to bed",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v10.mp3",
+          "exampleFrench": "Je me couche à onze heures.",
+          "exampleEnglish": "I go to bed at eleven."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v11",
+          "french": "tôt",
+          "english": "early",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v11.mp3",
+          "exampleFrench": "Elle se lève tôt.",
+          "exampleEnglish": "She gets up early."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v12",
+          "french": "tard",
+          "english": "late",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v12.mp3",
+          "exampleFrench": "Il se couche tard.",
+          "exampleEnglish": "He goes to bed late."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v13",
+          "french": "le matin",
+          "english": "in the morning",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v13.mp3",
+          "exampleFrench": "Le matin, je bois du café.",
+          "exampleEnglish": "In the morning, I drink coffee."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v14",
+          "french": "l'après-midi",
+          "english": "in the afternoon",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v14.mp3",
+          "exampleFrench": "L'après-midi, je travaille.",
+          "exampleEnglish": "In the afternoon, I work."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v15",
+          "french": "le soir",
+          "english": "in the evening",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v15.mp3",
+          "exampleFrench": "Le soir, je lis.",
+          "exampleEnglish": "In the evening, I read."
+        },
+        {
+          "id": "a1-u5-l1-vocab-v16",
+          "french": "la nuit",
+          "english": "at night",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l1-vocab-v16.mp3",
+          "exampleFrench": "La nuit, la ville est calme.",
+          "exampleEnglish": "At night, the city is quiet."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u5-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet reflexive verbs for daily actions.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u5-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Décrire ma journée avec des verbes pronominaux.",
+              "english": "Describe my day with reflexive verbs.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u5-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "À quelle heure vous réveillez-vous ?",
+              "english": "What time do you wake up?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u5-l1-block-03",
+              "kind": "Explanation",
+              "title": "Reflexive verbs",
+              "french": "Je me réveille à sept heures.",
+              "english": "Reflexive verbs use me, te, se, nous, vous, se before the verb: je me réveille, tu te lèves, il se couche.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l1-block-03.mp3"
+            },
+            {
+              "id": "a1-u5-l1-block-04",
+              "kind": "Explanation",
+              "title": "Time expressions",
+              "french": "Le matin, je bois du café.",
+              "english": "Use le matin, l'après-midi, le soir and la nuit to place an action in the day.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l1-block-04.mp3"
+            },
+            {
+              "id": "a1-u5-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je me réveille à sept heures. Je me lève et je me lave. Je prends le petit-déjeuner, puis je vais au travail.",
+              "english": "I wake up at seven. I get up and wash. I have breakfast, then I go to work.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u5-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je me lève tôt et je me couche tard.",
+              "english": "I get up early and go to bed late.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l1-block-06.mp3"
+            },
+            {
+              "id": "a1-u5-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je me réveille à six heures et demie.",
+              "english": "I wake up at half past six.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l1-block-07.mp3"
+            },
+            {
+              "id": "a1-u5-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez votre matin en trois phrases.",
+              "english": "Describe your morning in three sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u5-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u5-l1-ex-mc-01",
+                "a1-u5-l1-ex-mc-02",
+                "a1-u5-l1-ex-fb-01",
+                "a1-u5-l1-ex-wo-01",
+                "a1-u5-l1-ex-tr-01",
+                "a1-u5-l1-ex-dict-01",
+                "a1-u5-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u5-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : se réveiller, se lever, se coucher.",
+              "english": "Today: to wake up, to get up, to go to bed.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u5-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « se réveiller ».",
+          "french": "Je me réveille à sept heures.",
+          "options": [
+            "se réveiller",
+            "se coucher",
+            "dîner",
+            "rentrer"
+          ],
+          "answer": "se réveiller",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Se réveiller means to wake up.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je me lève à sept heures et je me couche à onze heures.",
+          "options": [
+            "Je me lève à sept heures et je me couche à onze heures.",
+            "Je me lève à onze heures et je me couche à sept heures.",
+            "Je me lave à sept heures et je dîne à midi.",
+            "Je rentre à sept heures et je travaille à onze heures."
+          ],
+          "answer": "Je me lève à sept heures et je me couche à onze heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear se lève at seven and se couche at eleven.",
+          "audioFile": "media/audio/a1-u5-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u5-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct reflexive form.",
+          "french": "Je ___ à sept heures.",
+          "options": [
+            "me lève",
+            "te lèves",
+            "se lève",
+            "nous levons"
+          ],
+          "answer": "me lève",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "With je, the reflexive pronoun is me: je me lève.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I go to bed late'.",
+          "french": null,
+          "options": null,
+          "answer": "Je me couche tard",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "me",
+            "couche",
+            "tard"
+          ],
+          "explanation": "Je me couche, then tard.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je me réveille tôt.",
+          "options": null,
+          "answer": "I wake up early.",
+          "acceptableAnswers": [
+            "I wake up early"
+          ],
+          "tokens": null,
+          "explanation": "Se réveiller means to wake up.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je me lève et je prends le petit-déjeuner.",
+          "acceptableAnswers": [
+            "Je me lève et je prends le petit-déjeuner"
+          ],
+          "tokens": null,
+          "explanation": "I get up and have breakfast.",
+          "audioFile": "media/audio/a1-u5-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u5-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences about your morning. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je me réveille à sept heures. Je me lève et je me lave. Je prends le petit-déjeuner, puis je vais au travail.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use je me + verb and time expressions.",
+          "audioFile": null,
+          "checklist": [
+            "I used three reflexive verbs.",
+            "I gave times.",
+            "I used le matin or tôt.",
+            "I checked the reflexive pronouns."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u5-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je me réveille à sept heures. Je me lève et je me lave. Je prends le petit-déjeuner, puis je vais au travail.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u5-l1-block-05"
+        },
+        {
+          "id": "a1-u5-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez votre matin en trois phrases.",
+          "englishGuidance": "Describe your morning in three sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u5-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "Reflexive or not?",
+          "french": "je me lève / je lève",
+          "englishGuidance": "Listen for the reflexive pronoun me. Repeat both, then use the first in a sentence.",
+          "checklist": [
+            "I heard me.",
+            "I kept the vowel clear.",
+            "I used je me lève."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u5-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Morning rhythm",
+          "french": "Je me réveille, je me lève, je me lave.",
+          "englishGuidance": "Group each action and pause briefly between them.",
+          "checklist": [
+            "I grouped each verb.",
+            "I paused between actions.",
+            "I kept a steady speed."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l2",
+      "unitId": "a1-u5",
+      "title": "Telling the time",
+      "topic": "Clock times and schedules",
+      "summary": "Ask and answer questions about clock time.",
+      "objectives": [
+        "Ask what time it is.",
+        "Say times with heures, quart and demie.",
+        "Read a simple schedule."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u5-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u5-l2-grammar-01",
+          "title": "Quelle heure est-il ?",
+          "explanation": "Ask Quelle heure est-il ? Answer Il est + number + heure(s). Add et quart, et demie or pile.",
+          "examples": [
+            "Quelle heure est-il ?",
+            "Il est sept heures et quart.",
+            "Il est neuf heures pile."
+          ]
+        },
+        {
+          "id": "a1-u5-l2-grammar-02",
+          "title": "At a specific time",
+          "explanation": "Use à + time for when something happens: à huit heures, à midi, à minuit.",
+          "examples": [
+            "Le cours commence à neuf heures.",
+            "Je mange à midi.",
+            "Le train part à minuit."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u5-l2-vocab-v01",
+          "french": "l'heure",
+          "english": "hour; time",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v01.mp3",
+          "exampleFrench": "Quelle heure est-il ?",
+          "exampleEnglish": "What time is it?"
+        },
+        {
+          "id": "a1-u5-l2-vocab-v02",
+          "french": "la minute",
+          "english": "minute",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v02.mp3",
+          "exampleFrench": "Il reste dix minutes.",
+          "exampleEnglish": "Ten minutes remain."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v03",
+          "french": "et quart",
+          "english": "quarter past",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v03.mp3",
+          "exampleFrench": "Il est sept heures et quart.",
+          "exampleEnglish": "It is quarter past seven."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v04",
+          "french": "et demie",
+          "english": "half past",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v04.mp3",
+          "exampleFrench": "Il est huit heures et demie.",
+          "exampleEnglish": "It is half past eight."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v05",
+          "french": "midi",
+          "english": "noon",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v05.mp3",
+          "exampleFrench": "Je mange à midi.",
+          "exampleEnglish": "I eat at noon."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v06",
+          "french": "minuit",
+          "english": "midnight",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v06.mp3",
+          "exampleFrench": "Le train arrive à minuit.",
+          "exampleEnglish": "The train arrives at midnight."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v07",
+          "french": "pile",
+          "english": "exactly; on the hour",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v07.mp3",
+          "exampleFrench": "Il est neuf heures pile.",
+          "exampleEnglish": "It is exactly nine o'clock."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v08",
+          "french": "en retard",
+          "english": "late",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v08.mp3",
+          "exampleFrench": "Je suis en retard.",
+          "exampleEnglish": "I am late."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v09",
+          "french": "en avance",
+          "english": "early",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v09.mp3",
+          "exampleFrench": "Elle arrive en avance.",
+          "exampleEnglish": "She arrives early."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v10",
+          "french": "l'horloge",
+          "english": "clock",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v10.mp3",
+          "exampleFrench": "L'horloge est dans la cuisine.",
+          "exampleEnglish": "The clock is in the kitchen."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v11",
+          "french": "la montre",
+          "english": "watch",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v11.mp3",
+          "exampleFrench": "Ma montre est neuve.",
+          "exampleEnglish": "My watch is new."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v12",
+          "french": "vers",
+          "english": "around",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v12.mp3",
+          "exampleFrench": "Je viens vers huit heures.",
+          "exampleEnglish": "I am coming around eight."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v13",
+          "french": "à",
+          "english": "at",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v13.mp3",
+          "exampleFrench": "Le cours commence à neuf heures.",
+          "exampleEnglish": "The class starts at nine."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v14",
+          "french": "combien de temps",
+          "english": "how long",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v14.mp3",
+          "exampleFrench": "Combien de temps dure le trajet ?",
+          "exampleEnglish": "How long does the journey take?"
+        },
+        {
+          "id": "a1-u5-l2-vocab-v15",
+          "french": "durer",
+          "english": "to last",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v15.mp3",
+          "exampleFrench": "La réunion dure une heure.",
+          "exampleEnglish": "The meeting lasts an hour."
+        },
+        {
+          "id": "a1-u5-l2-vocab-v16",
+          "french": "l'emploi du temps",
+          "english": "schedule",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l2-vocab-v16.mp3",
+          "exampleFrench": "Mon emploi du temps est chargé.",
+          "exampleEnglish": "My schedule is busy."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u5-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Practise clock times and schedule language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u5-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Demander et dire l'heure.",
+              "english": "Ask and tell the time.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u5-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quelle heure est-il maintenant ?",
+              "english": "What time is it now?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u5-l2-block-03",
+              "kind": "Explanation",
+              "title": "Quelle heure est-il ?",
+              "french": "Quelle heure est-il ?",
+              "english": "Ask Quelle heure est-il ? Answer Il est + number + heure(s). Add et quart, et demie or pile.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l2-block-03.mp3"
+            },
+            {
+              "id": "a1-u5-l2-block-04",
+              "kind": "Explanation",
+              "title": "At a specific time",
+              "french": "Le cours commence à neuf heures.",
+              "english": "Use à + time for when something happens: à huit heures, à midi, à minuit.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l2-block-04.mp3"
+            },
+            {
+              "id": "a1-u5-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Il est huit heures et demie. Le cours commence à neuf heures et finit à dix heures.",
+              "english": "It is half past eight. The class starts at nine and finishes at ten.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u5-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le train part à dix heures et quart.",
+              "english": "The train leaves at quarter past ten.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l2-block-06.mp3"
+            },
+            {
+              "id": "a1-u5-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Il est midi et je déjeune.",
+              "english": "It is noon and I am having lunch.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l2-block-07.mp3"
+            },
+            {
+              "id": "a1-u5-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Dites l'heure de trois activités de votre journée.",
+              "english": "Give the time of three activities in your day.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u5-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u5-l2-ex-mc-01",
+                "a1-u5-l2-ex-mc-02",
+                "a1-u5-l2-ex-fb-01",
+                "a1-u5-l2-ex-wo-01",
+                "a1-u5-l2-ex-tr-01",
+                "a1-u5-l2-ex-dict-01",
+                "a1-u5-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u5-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : l'heure, et quart, et demie, midi.",
+              "english": "Today: time, quarter past, half past, noon.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u5-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « l'heure ».",
+          "french": "Quelle heure est-il ?",
+          "options": [
+            "l'heure",
+            "la minute",
+            "le matin",
+            "le soir"
+          ],
+          "answer": "l'heure",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "L'heure means hour or time.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Il est neuf heures et quart.",
+          "options": [
+            "Il est neuf heures et quart.",
+            "Il est neuf heures et demie.",
+            "Il est neuf heures.",
+            "Il est neuf heures moins le quart."
+          ],
+          "answer": "Il est neuf heures et quart.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Neuf heures et quart is quarter past nine.",
+          "audioFile": "media/audio/a1-u5-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u5-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the time.",
+          "french": "Il est huit heures et ___.",
+          "options": [
+            "demie",
+            "quart",
+            "midi",
+            "minuit"
+          ],
+          "answer": "demie",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Et demie means half past.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to ask the time.",
+          "french": null,
+          "options": null,
+          "answer": "Quelle heure est-il",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Quelle",
+            "heure",
+            "est-il"
+          ],
+          "explanation": "Quelle heure, then est-il.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Il est midi.",
+          "options": null,
+          "answer": "It is noon.",
+          "acceptableAnswers": [
+            "It is noon",
+            "It's noon"
+          ],
+          "tokens": null,
+          "explanation": "Midi means noon.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le cours commence à neuf heures.",
+          "acceptableAnswers": [
+            "Le cours commence à neuf heures"
+          ],
+          "tokens": null,
+          "explanation": "The class starts at nine.",
+          "audioFile": "media/audio/a1-u5-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u5-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short schedule with three times. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Il est huit heures et demie. Le cours commence à neuf heures et finit à dix heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use à + time and spell heures.",
+          "audioFile": null,
+          "checklist": [
+            "I wrote three times.",
+            "I used à before each time.",
+            "I used heures correctly.",
+            "I checked quart and demie."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u5-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Il est huit heures et demie. Le cours commence à neuf heures et finit à dix heures.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u5-l2-block-05"
+        },
+        {
+          "id": "a1-u5-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Dites l'heure de trois activités de votre journée.",
+          "englishGuidance": "Give the time of three activities in your day.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u5-l2-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "heure or heures?",
+          "french": "une heure / deux heures",
+          "englishGuidance": "Listen for the plural s sound in deux heures. Repeat both.",
+          "checklist": [
+            "I heard the difference.",
+            "I pronounced heures clearly.",
+            "I used deux heures."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l3",
+      "unitId": "a1-u5",
+      "title": "Morning to evening",
+      "topic": "Sequencing a routine",
+      "summary": "Link daily actions with sequencing words and frequency.",
+      "objectives": [
+        "Order actions with d'abord, ensuite, puis, enfin.",
+        "Use frequency adverbs.",
+        "Negate reflexive verbs."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u5-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u5-l3-grammar-01",
+          "title": "Sequencing words",
+          "explanation": "Use d'abord, ensuite, puis, après and enfin to order actions.",
+          "examples": [
+            "D'abord, je me réveille.",
+            "Ensuite, je me lave.",
+            "Enfin, je me couche."
+          ]
+        },
+        {
+          "id": "a1-u5-l3-grammar-02",
+          "title": "Negating reflexive verbs",
+          "explanation": "Put ne before the reflexive pronoun and pas after the verb: je ne me couche pas tard.",
+          "examples": [
+            "Je ne me lève pas tôt.",
+            "Elle ne se lave pas le soir.",
+            "Nous ne nous couchons pas tard."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u5-l3-vocab-v01",
+          "french": "d'abord",
+          "english": "first",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v01.mp3",
+          "exampleFrench": "D'abord, je me réveille.",
+          "exampleEnglish": "First, I wake up."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v02",
+          "french": "ensuite",
+          "english": "then",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v02.mp3",
+          "exampleFrench": "Ensuite, je me lave.",
+          "exampleEnglish": "Then I wash."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v03",
+          "french": "puis",
+          "english": "then; next",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v03.mp3",
+          "exampleFrench": "Puis, je prends mon petit-déjeuner.",
+          "exampleEnglish": "Then I have breakfast."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v04",
+          "french": "après",
+          "english": "after",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v04.mp3",
+          "exampleFrench": "Après, je pars au travail.",
+          "exampleEnglish": "After that, I leave for work."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v05",
+          "french": "enfin",
+          "english": "finally",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v05.mp3",
+          "exampleFrench": "Enfin, je me couche.",
+          "exampleEnglish": "Finally, I go to bed."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v06",
+          "french": "avant",
+          "english": "before",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v06.mp3",
+          "exampleFrench": "Je lis avant de dormir.",
+          "exampleEnglish": "I read before sleeping."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v07",
+          "french": "pendant",
+          "english": "during",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v07.mp3",
+          "exampleFrench": "Je travaille pendant la journée.",
+          "exampleEnglish": "I work during the day."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v08",
+          "french": "souvent",
+          "english": "often",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v08.mp3",
+          "exampleFrench": "Je marche souvent.",
+          "exampleEnglish": "I often walk."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v09",
+          "french": "parfois",
+          "english": "sometimes",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v09.mp3",
+          "exampleFrench": "Parfois, je prends le bus.",
+          "exampleEnglish": "Sometimes I take the bus."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v10",
+          "french": "toujours",
+          "english": "always",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v10.mp3",
+          "exampleFrench": "Elle est toujours ponctuelle.",
+          "exampleEnglish": "She is always on time."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v11",
+          "french": "jamais",
+          "english": "never",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v11.mp3",
+          "exampleFrench": "Je ne suis jamais en retard.",
+          "exampleEnglish": "I am never late."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v12",
+          "french": "vite",
+          "english": "quickly",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v12.mp3",
+          "exampleFrench": "Il mange vite.",
+          "exampleEnglish": "He eats quickly."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v13",
+          "french": "lentement",
+          "english": "slowly",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v13.mp3",
+          "exampleFrench": "Parlez lentement, s'il vous plaît.",
+          "exampleEnglish": "Please speak slowly."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v14",
+          "french": "le moment",
+          "english": "moment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v14.mp3",
+          "exampleFrench": "C'est le moment de partir.",
+          "exampleEnglish": "It is time to leave."
+        },
+        {
+          "id": "a1-u5-l3-vocab-v15",
+          "french": "la journée",
+          "english": "daytime; the day",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v15.mp3",
+          "exampleFrench": "Bonne journée !",
+          "exampleEnglish": "Have a good day!"
+        },
+        {
+          "id": "a1-u5-l3-vocab-v16",
+          "french": "la soirée",
+          "english": "evening",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l3-vocab-v16.mp3",
+          "exampleFrench": "Nous passons la soirée ensemble.",
+          "exampleEnglish": "We spend the evening together."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u5-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Link routine actions and add frequency.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u5-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Raconter sa journée dans l'ordre.",
+              "english": "Tell your day in order.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u5-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce que vous faites d'abord le matin ?",
+              "english": "What do you do first in the morning?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u5-l3-block-03",
+              "kind": "Explanation",
+              "title": "Sequencing words",
+              "french": "D'abord, je me réveille.",
+              "english": "Use d'abord, ensuite, puis, après and enfin to order actions.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l3-block-03.mp3"
+            },
+            {
+              "id": "a1-u5-l3-block-04",
+              "kind": "Explanation",
+              "title": "Negating reflexive verbs",
+              "french": "Je ne me lève pas tôt.",
+              "english": "Put ne before the reflexive pronoun and pas after the verb: je ne me couche pas tard.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l3-block-04.mp3"
+            },
+            {
+              "id": "a1-u5-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "D'abord, je me réveille. Ensuite, je me lave. Puis, je prends le petit-déjeuner. Enfin, je pars au travail.",
+              "english": "First, I wake up. Then I wash. Then I have breakfast. Finally, I leave for work.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u5-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "D'abord je me lève, puis je me lave, enfin je déjeune.",
+              "english": "First I get up, then I wash, finally I have lunch.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l3-block-06.mp3"
+            },
+            {
+              "id": "a1-u5-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je ne me couche jamais avant vingt-deux heures.",
+              "english": "I never go to bed before ten p.m.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l3-block-07.mp3"
+            },
+            {
+              "id": "a1-u5-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Racontez votre soirée avec d'abord, puis et enfin.",
+              "english": "Tell your evening with first, then and finally.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u5-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u5-l3-ex-mc-01",
+                "a1-u5-l3-ex-mc-02",
+                "a1-u5-l3-ex-fb-01",
+                "a1-u5-l3-ex-wo-01",
+                "a1-u5-l3-ex-tr-01",
+                "a1-u5-l3-ex-dict-01",
+                "a1-u5-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u5-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : d'abord, ensuite, puis, enfin.",
+              "english": "Today: first, then, next, finally.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u5-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « ensuite ».",
+          "french": "Ensuite, je me lave.",
+          "options": [
+            "ensuite",
+            "enfin",
+            "tôt",
+            "tard"
+          ],
+          "answer": "ensuite",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Ensuite means then or next.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "D'abord je me réveille, ensuite je me lève.",
+          "options": [
+            "D'abord je me réveille, ensuite je me lève.",
+            "D'abord je me couche, ensuite je me réveille.",
+            "Ensuite je me réveille, d'abord je me lève.",
+            "D'abord je me lave, ensuite je me couche."
+          ],
+          "answer": "D'abord je me réveille, ensuite je me lève.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear d'abord réveiller, ensuite lever.",
+          "audioFile": "media/audio/a1-u5-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u5-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct negative form.",
+          "french": "Je ___ me couche pas tard.",
+          "options": [
+            "ne",
+            "pas",
+            "me",
+            "se"
+          ],
+          "answer": "ne",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Ne goes before the reflexive pronoun: je ne me couche pas.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'First, I wake up'.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord je me réveille",
+          "acceptableAnswers": null,
+          "tokens": [
+            "D'abord",
+            "je",
+            "me",
+            "réveille"
+          ],
+          "explanation": "D'abord, then je me réveille.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Ensuite, je me lave.",
+          "options": null,
+          "answer": "Then I wash.",
+          "acceptableAnswers": [
+            "Then I wash",
+            "Next I wash"
+          ],
+          "tokens": null,
+          "explanation": "Ensuite means then or next.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord je me lève, puis je me lave.",
+          "acceptableAnswers": [
+            "D'abord je me lève, puis je me lave"
+          ],
+          "tokens": null,
+          "explanation": "First I get up, then I wash.",
+          "audioFile": "media/audio/a1-u5-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u5-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write five sentences sequencing your evening. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "D'abord, je me réveille. Ensuite, je me lave. Puis, je prends le petit-déjeuner. Enfin, je pars au travail.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Sequence actions and add souvent, parfois or jamais.",
+          "audioFile": null,
+          "checklist": [
+            "I used d'abord and ensuite.",
+            "I used puis or enfin.",
+            "I included a frequency word.",
+            "I checked reflexive pronouns."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u5-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "D'abord, je me réveille. Ensuite, je me lave. Puis, je prends le petit-déjeuner. Enfin, je pars au travail.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u5-l3-block-05"
+        },
+        {
+          "id": "a1-u5-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Racontez votre soirée avec d'abord, puis et enfin.",
+          "englishGuidance": "Tell your evening with first, then and finally.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u5-l3-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Sequence rhythm",
+          "french": "D'abord je me réveille, ensuite je me lave, enfin je me couche.",
+          "englishGuidance": "Pause after each sequencing word and keep the verbs even.",
+          "checklist": [
+            "I paused after d'abord.",
+            "I kept ensuite clear.",
+            "I finished with enfin."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l4",
+      "unitId": "a1-u5",
+      "title": "Making an appointment",
+      "topic": "Appointments and availability",
+      "summary": "Make, confirm and cancel a simple appointment.",
+      "objectives": [
+        "Ask for an appointment.",
+        "Say when you are available.",
+        "Confirm or cancel."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u5-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u5-l4-grammar-01",
+          "title": "Asking for an appointment",
+          "explanation": "Use Je voudrais un rendez-vous + time: Je voudrais un rendez-vous lundi à dix heures.",
+          "examples": [
+            "Je voudrais un rendez-vous.",
+            "Je voudrais un rendez-vous mardi.",
+            "Avez-vous un rendez-vous libre ?"
+          ]
+        },
+        {
+          "id": "a1-u5-l4-grammar-02",
+          "title": "Availability",
+          "explanation": "Use être disponible or être libre + time: Je suis disponible à quinze heures.",
+          "examples": [
+            "Êtes-vous disponible lundi ?",
+            "Je suis libre à quinze heures.",
+            "Le matin est complet."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u5-l4-vocab-v01",
+          "french": "le rendez-vous",
+          "english": "appointment",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v01.mp3",
+          "exampleFrench": "J'ai un rendez-vous à dix heures.",
+          "exampleEnglish": "I have an appointment at ten."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v02",
+          "french": "le médecin",
+          "english": "doctor",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v02.mp3",
+          "exampleFrench": "Je vais chez le médecin.",
+          "exampleEnglish": "I am going to the doctor."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v03",
+          "french": "le dentiste",
+          "english": "dentist",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v03.mp3",
+          "exampleFrench": "Elle voit le dentiste demain.",
+          "exampleEnglish": "She sees the dentist tomorrow."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v04",
+          "french": "disponible",
+          "english": "available",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v04.mp3",
+          "exampleFrench": "Êtes-vous disponible lundi ?",
+          "exampleEnglish": "Are you available on Monday?"
+        },
+        {
+          "id": "a1-u5-l4-vocab-v05",
+          "french": "libre",
+          "english": "free",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v05.mp3",
+          "exampleFrench": "Je suis libre à quinze heures.",
+          "exampleEnglish": "I am free at three p.m."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v06",
+          "french": "occupé",
+          "english": "busy",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v06.mp3",
+          "exampleFrench": "Le médecin est occupé.",
+          "exampleEnglish": "The doctor is busy."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v07",
+          "french": "la semaine",
+          "english": "week",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v07.mp3",
+          "exampleFrench": "La semaine prochaine, je suis en congé.",
+          "exampleEnglish": "Next week, I am on leave."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v08",
+          "french": "demain",
+          "english": "tomorrow",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v08.mp3",
+          "exampleFrench": "À demain !",
+          "exampleEnglish": "See you tomorrow!"
+        },
+        {
+          "id": "a1-u5-l4-vocab-v09",
+          "french": "après-demain",
+          "english": "the day after tomorrow",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v09.mp3",
+          "exampleFrench": "Le rendez-vous est après-demain.",
+          "exampleEnglish": "The appointment is the day after tomorrow."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v10",
+          "french": "téléphoner",
+          "english": "to phone",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v10.mp3",
+          "exampleFrench": "Je téléphone au cabinet.",
+          "exampleEnglish": "I phone the practice."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v11",
+          "french": "confirmer",
+          "english": "to confirm",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v11.mp3",
+          "exampleFrench": "Pouvez-vous confirmer l'heure ?",
+          "exampleEnglish": "Can you confirm the time?"
+        },
+        {
+          "id": "a1-u5-l4-vocab-v12",
+          "french": "annuler",
+          "english": "to cancel",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v12.mp3",
+          "exampleFrench": "Je dois annuler mon rendez-vous.",
+          "exampleEnglish": "I must cancel my appointment."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v13",
+          "french": "la salle d'attente",
+          "english": "waiting room",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v13.mp3",
+          "exampleFrench": "Attendez dans la salle d'attente.",
+          "exampleEnglish": "Wait in the waiting room."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v14",
+          "french": "le cabinet",
+          "english": "practice; office",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v14.mp3",
+          "exampleFrench": "Le cabinet ouvre à huit heures.",
+          "exampleEnglish": "The practice opens at eight."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v15",
+          "french": "l'après-midi",
+          "english": "afternoon",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v15.mp3",
+          "exampleFrench": "Je préfère l'après-midi.",
+          "exampleEnglish": "I prefer the afternoon."
+        },
+        {
+          "id": "a1-u5-l4-vocab-v16",
+          "french": "le matin",
+          "english": "morning",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l4-vocab-v16.mp3",
+          "exampleFrench": "Le matin est complet.",
+          "exampleEnglish": "The morning is fully booked."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u5-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Handle a simple appointment by phone.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u5-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Prendre un rendez-vous simple.",
+              "english": "Make a simple appointment.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u5-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Avez-vous un rendez-vous cette semaine ?",
+              "english": "Do you have an appointment this week?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u5-l4-block-03",
+              "kind": "Explanation",
+              "title": "Asking for an appointment",
+              "french": "Je voudrais un rendez-vous.",
+              "english": "Use Je voudrais un rendez-vous + time: Je voudrais un rendez-vous lundi à dix heures.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l4-block-03.mp3"
+            },
+            {
+              "id": "a1-u5-l4-block-04",
+              "kind": "Explanation",
+              "title": "Availability",
+              "french": "Êtes-vous disponible lundi ?",
+              "english": "Use être disponible or être libre + time: Je suis disponible à quinze heures.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l4-block-04.mp3"
+            },
+            {
+              "id": "a1-u5-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Bonjour, je voudrais un rendez-vous avec le médecin. Je suis disponible mardi à dix heures. Pouvez-vous confirmer ?",
+              "english": "Hello, I would like an appointment with the doctor. I am available on Tuesday at ten. Can you confirm?",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u5-l4-block-06",
+              "kind": "Dialogue",
+              "title": "Au cabinet",
+              "french": "Bonjour, je voudrais un rendez-vous. — Bien sûr. Êtes-vous disponible mardi ? — Oui, mardi à dix heures. — Parfait, je confirme.",
+              "english": "Hello, I would like an appointment. — Of course. Are you available on Tuesday? — Yes, Tuesday at ten. — Perfect, I confirm.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l4-block-06.mp3"
+            },
+            {
+              "id": "a1-u5-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le cabinet est complet le matin, mais il est libre l'après-midi.",
+              "english": "The practice is fully booked in the morning, but it is free in the afternoon.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l4-block-07.mp3"
+            },
+            {
+              "id": "a1-u5-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je voudrais annuler mon rendez-vous de demain.",
+              "english": "I would like to cancel tomorrow's appointment.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l4-block-08.mp3"
+            },
+            {
+              "id": "a1-u5-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Téléphonez au cabinet et demandez un rendez-vous.",
+              "english": "Phone the practice and ask for an appointment.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u5-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u5-l4-ex-mc-01",
+                "a1-u5-l4-ex-mc-02",
+                "a1-u5-l4-ex-fb-01",
+                "a1-u5-l4-ex-wo-01",
+                "a1-u5-l4-ex-tr-01",
+                "a1-u5-l4-ex-dict-01",
+                "a1-u5-l4-ex-dialogue-01",
+                "a1-u5-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u5-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : un rendez-vous, disponible, annuler.",
+              "english": "Today: an appointment, available, to cancel.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u5-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « le rendez-vous ».",
+          "french": "J'ai un rendez-vous à dix heures.",
+          "options": [
+            "le rendez-vous",
+            "le médecin",
+            "la semaine",
+            "le cabinet"
+          ],
+          "answer": "le rendez-vous",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un rendez-vous is an appointment.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je voudrais un rendez-vous mardi à dix heures.",
+          "options": [
+            "Je voudrais un rendez-vous mardi à dix heures.",
+            "Je voudrais annuler mardi à dix heures.",
+            "Je suis libre lundi à dix heures.",
+            "Le cabinet est complet mardi."
+          ],
+          "answer": "Je voudrais un rendez-vous mardi à dix heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear a request for Tuesday at ten.",
+          "audioFile": "media/audio/a1-u5-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u5-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the availability sentence.",
+          "french": "Je suis ___ à quinze heures.",
+          "options": [
+            "libre",
+            "occupé",
+            "complet",
+            "tard"
+          ],
+          "answer": "libre",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Être libre means to be free.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to ask for an appointment.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais un rendez-vous",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "un",
+            "rendez-vous"
+          ],
+          "explanation": "Je voudrais, then un rendez-vous.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je suis disponible lundi.",
+          "options": null,
+          "answer": "I am available on Monday.",
+          "acceptableAnswers": [
+            "I am available on Monday",
+            "I'm available on Monday"
+          ],
+          "tokens": null,
+          "explanation": "Disponible means available.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Pouvez-vous confirmer le rendez-vous ?",
+          "acceptableAnswers": [
+            "Pouvez-vous confirmer le rendez-vous "
+          ],
+          "tokens": null,
+          "explanation": "Can you confirm the appointment?",
+          "audioFile": "media/audio/a1-u5-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u5-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the polite request for an appointment.",
+          "french": "___ un rendez-vous, s'il vous plaît.",
+          "options": [
+            "Je voudrais",
+            "Je suis",
+            "Où est",
+            "Combien"
+          ],
+          "answer": "Je voudrais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je voudrais is the polite request in this formal appointment context.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short message to make or cancel an appointment. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je voudrais un rendez-vous avec le médecin. Je suis disponible mardi à dix heures. Pouvez-vous confirmer ?",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Include a day, a time and a polite request.",
+          "audioFile": null,
+          "checklist": [
+            "I gave a day and time.",
+            "I used je voudrais.",
+            "I said if I am available.",
+            "I used a polite closing."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u5-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Bonjour, je voudrais un rendez-vous avec le médecin. Je suis disponible mardi à dix heures. Pouvez-vous confirmer ?",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u5-l4-block-05"
+        },
+        {
+          "id": "a1-u5-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Téléphonez au cabinet et demandez un rendez-vous.",
+          "englishGuidance": "Phone the practice and ask for an appointment.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u5-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "libre or livré?",
+          "french": "libre / livré",
+          "englishGuidance": "Listen for the b sound in libre. Repeat both words.",
+          "checklist": [
+            "I heard the b.",
+            "I kept the final e silent.",
+            "I used je suis libre."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l5",
+      "unitId": "a1-u5",
+      "title": "A busy week",
+      "topic": "Weekly schedules and time spans",
+      "summary": "Talk about a week's activities and how long they last.",
+      "objectives": [
+        "Name the days of the week.",
+        "Use depuis and à partir de.",
+        "Read a weekly agenda."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u5-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u5-l5-grammar-01",
+          "title": "Days of the week",
+          "explanation": "Use le + day for a regular activity: le lundi, je travaille. Use the day alone for a one-off: lundi, je travaille.",
+          "examples": [
+            "Le lundi, j'ai un cours.",
+            "Mardi, je travaille.",
+            "Le week-end, je me repose."
+          ]
+        },
+        {
+          "id": "a1-u5-l5-grammar-02",
+          "title": "Depuis, à partir de, jusqu'à",
+          "explanation": "Depuis marks a starting point in the past; à partir de marks a future start; jusqu'à marks an end.",
+          "examples": [
+            "J'étudie depuis un an.",
+            "Je suis libre à partir de midi.",
+            "Je travaille jusqu'à dix-huit heures."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u5-l5-vocab-v01",
+          "french": "l'agenda",
+          "english": "diary; planner",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v01.mp3",
+          "exampleFrench": "Mon agenda est sur le bureau.",
+          "exampleEnglish": "My diary is on the desk."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v02",
+          "french": "lundi",
+          "english": "Monday",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v02.mp3",
+          "exampleFrench": "Lundi, j'ai un cours.",
+          "exampleEnglish": "On Monday, I have a class."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v03",
+          "french": "mardi",
+          "english": "Tuesday",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v03.mp3",
+          "exampleFrench": "Mardi, je travaille.",
+          "exampleEnglish": "On Tuesday, I work."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v04",
+          "french": "mercredi",
+          "english": "Wednesday",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v04.mp3",
+          "exampleFrench": "Mercredi, je fais du sport.",
+          "exampleEnglish": "On Wednesday, I do sport."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v05",
+          "french": "jeudi",
+          "english": "Thursday",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v05.mp3",
+          "exampleFrench": "Jeudi, j'ai une réunion.",
+          "exampleEnglish": "On Thursday, I have a meeting."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v06",
+          "french": "vendredi",
+          "english": "Friday",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v06.mp3",
+          "exampleFrench": "Vendredi, je termine tôt.",
+          "exampleEnglish": "On Friday, I finish early."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v07",
+          "french": "samedi",
+          "english": "Saturday",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v07.mp3",
+          "exampleFrench": "Samedi, je me repose.",
+          "exampleEnglish": "On Saturday, I rest."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v08",
+          "french": "dimanche",
+          "english": "Sunday",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v08.mp3",
+          "exampleFrench": "Dimanche, je vois ma famille.",
+          "exampleEnglish": "On Sunday, I see my family."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v09",
+          "french": "le week-end",
+          "english": "weekend",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v09.mp3",
+          "exampleFrench": "Le week-end, je lis.",
+          "exampleEnglish": "At the weekend, I read."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v10",
+          "french": "le cours",
+          "english": "class; course",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v10.mp3",
+          "exampleFrench": "Le cours dure deux heures.",
+          "exampleEnglish": "The class lasts two hours."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v11",
+          "french": "la réunion",
+          "english": "meeting",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v11.mp3",
+          "exampleFrench": "La réunion commence à dix heures.",
+          "exampleEnglish": "The meeting starts at ten."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v12",
+          "french": "le sport",
+          "english": "sport",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v12.mp3",
+          "exampleFrench": "Je fais du sport le mercredi.",
+          "exampleEnglish": "I do sport on Wednesday."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v13",
+          "french": "le repos",
+          "english": "rest",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v13.mp3",
+          "exampleFrench": "J'ai besoin de repos.",
+          "exampleEnglish": "I need rest."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v14",
+          "french": "à partir de",
+          "english": "from",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v14.mp3",
+          "exampleFrench": "Je suis libre à partir de midi.",
+          "exampleEnglish": "I am free from noon."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v15",
+          "french": "depuis",
+          "english": "since; for",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v15.mp3",
+          "exampleFrench": "J'étudie depuis un an.",
+          "exampleEnglish": "I have been studying for a year."
+        },
+        {
+          "id": "a1-u5-l5-vocab-v16",
+          "french": "jusqu'à",
+          "english": "until",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l5-vocab-v16.mp3",
+          "exampleFrench": "Je travaille jusqu'à dix-huit heures.",
+          "exampleEnglish": "I work until six p.m."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u5-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Read and describe a weekly agenda.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u5-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Parler de mon emploi du temps hebdomadaire.",
+              "english": "Talk about my weekly schedule.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u5-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Qu'est-ce que vous faites le lundi ?",
+              "english": "What do you do on Monday?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u5-l5-block-03",
+              "kind": "Explanation",
+              "title": "Days of the week",
+              "french": "Le lundi, j'ai un cours.",
+              "english": "Use le + day for a regular activity: le lundi, je travaille. Use the day alone for a one-off: lundi, je travaille.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l5-block-03.mp3"
+            },
+            {
+              "id": "a1-u5-l5-block-04",
+              "kind": "Explanation",
+              "title": "Depuis, à partir de, jusqu'à",
+              "french": "J'étudie depuis un an.",
+              "english": "Depuis marks a starting point in the past; à partir de marks a future start; jusqu'à marks an end.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l5-block-04.mp3"
+            },
+            {
+              "id": "a1-u5-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le lundi, j'ai un cours à neuf heures. Le mercredi, je fais du sport. Le week-end, je me repose.",
+              "english": "On Monday, I have a class at nine. On Wednesday, I do sport. At the weekend, I rest.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u5-l5-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je travaille du lundi au vendredi, mais je suis libre le week-end.",
+              "english": "I work Monday to Friday, but I am free at the weekend.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l5-block-06.mp3"
+            },
+            {
+              "id": "a1-u5-l5-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je suis disponible à partir de midi jusqu'à cinq heures.",
+              "english": "I am available from noon until five.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l5-block-07.mp3"
+            },
+            {
+              "id": "a1-u5-l5-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez votre semaine en cinq phrases.",
+              "english": "Describe your week in five sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l5-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u5-l5-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u5-l5-ex-mc-01",
+                "a1-u5-l5-ex-mc-02",
+                "a1-u5-l5-ex-fb-01",
+                "a1-u5-l5-ex-wo-01",
+                "a1-u5-l5-ex-tr-01",
+                "a1-u5-l5-ex-dict-01",
+                "a1-u5-l5-ex-read-01",
+                "a1-u5-l5-ex-read-02",
+                "a1-u5-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u5-l5-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les jours, depuis, à partir de.",
+              "english": "Today: the days, since, from.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u5-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « mercredi ».",
+          "french": "Le mercredi, je fais du sport.",
+          "options": [
+            "mercredi",
+            "lundi",
+            "samedi",
+            "dimanche"
+          ],
+          "answer": "mercredi",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Mercredi is Wednesday.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je suis libre à partir de midi.",
+          "options": [
+            "Je suis libre à partir de midi.",
+            "Je suis libre jusqu'à midi.",
+            "Je suis occupé à midi.",
+            "Je travaille à midi."
+          ],
+          "answer": "Je suis libre à partir de midi.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "À partir de midi means from noon.",
+          "audioFile": "media/audio/a1-u5-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u5-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct time expression.",
+          "french": "Je travaille ___ dix-huit heures.",
+          "options": [
+            "jusqu'à",
+            "depuis",
+            "à partir de",
+            "pendant"
+          ],
+          "answer": "jusqu'à",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Jusqu'à marks the end time.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I have a meeting on Thursday'.",
+          "french": null,
+          "options": null,
+          "answer": "Jeudi j'ai une réunion",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Jeudi",
+            "j'ai",
+            "une",
+            "réunion"
+          ],
+          "explanation": "Jeudi, then j'ai une réunion.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je fais du sport le mercredi.",
+          "options": null,
+          "answer": "I do sport on Wednesday.",
+          "acceptableAnswers": [
+            "I do sport on Wednesday",
+            "I play sport on Wednesday"
+          ],
+          "tokens": null,
+          "explanation": "Faire du sport means to do sport.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le week-end, je me repose.",
+          "acceptableAnswers": [
+            "Le week-end, je me repose"
+          ],
+          "tokens": null,
+          "explanation": "At the weekend, I rest.",
+          "audioFile": "media/audio/a1-u5-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u5-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "When does the Monday class end?",
+          "french": "Le lundi, j'ai un cours de neuf heures à midi. Le mardi, je travaille jusqu'à dix-huit heures. Le mercredi, je fais du sport à partir de dix-sept heures. Le jeudi, j'ai une réunion. Le vendredi, je termine tôt. Le week-end, je me repose.",
+          "options": [
+            "Noon",
+            "Nine",
+            "Six",
+            "Five"
+          ],
+          "answer": "Noon",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le cours finit à midi.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What does the writer do on Wednesday?",
+          "french": "Le lundi, j'ai un cours de neuf heures à midi. Le mardi, je travaille jusqu'à dix-huit heures. Le mercredi, je fais du sport à partir de dix-sept heures. Le jeudi, j'ai une réunion. Le vendredi, je termine tôt. Le week-end, je me repose.",
+          "options": [
+            "Sport",
+            "A meeting",
+            "A class",
+            "Rest"
+          ],
+          "answer": "Sport",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le mercredi, je fais du sport.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write your weekly schedule in five sentences. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le lundi, j'ai un cours à neuf heures. Le mercredi, je fais du sport. Le week-end, je me repose.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use days, activities and depuis or jusqu'à.",
+          "audioFile": null,
+          "checklist": [
+            "I named four days.",
+            "I used le + day.",
+            "I included one time span.",
+            "I checked accents."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u5-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le lundi, j'ai un cours à neuf heures. Le mercredi, je fais du sport. Le week-end, je me repose.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u5-l5-block-05"
+        },
+        {
+          "id": "a1-u5-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez votre semaine en cinq phrases.",
+          "englishGuidance": "Describe your week in five sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u5-l5-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Week rhythm",
+          "french": "Lundi je travaille, mercredi je fais du sport, samedi je me repose.",
+          "englishGuidance": "Stress each day and keep a steady list rhythm.",
+          "checklist": [
+            "I stressed the days.",
+            "I paused between items.",
+            "I kept the verbs clear."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l6",
+      "unitId": "a1-u5",
+      "title": "Routine review",
+      "topic": "Consolidating routine language",
+      "summary": "Review reflexive verbs, times and weekly routines.",
+      "objectives": [
+        "Review reflexive verbs.",
+        "Review time expressions.",
+        "Describe and evaluate a routine."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u5-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u5-l6-grammar-01",
+          "title": "Routine review",
+          "explanation": "Combine reflexive verbs, time expressions and sequencing words to describe a full day.",
+          "examples": [
+            "Le matin, je me réveille à sept heures.",
+            "Ensuite, je me lave et je prends le petit-déjeuner.",
+            "Le soir, je me couche à onze heures."
+          ]
+        },
+        {
+          "id": "a1-u5-l6-grammar-02",
+          "title": "Frequency and balance",
+          "explanation": "Use souvent, parfois, jamais and régulier to comment on a routine.",
+          "examples": [
+            "Je marche souvent.",
+            "Je ne suis jamais en retard.",
+            "Ma routine est régulière."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u5-l6-vocab-v01",
+          "french": "l'habitude",
+          "english": "habit",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v01.mp3",
+          "exampleFrench": "J'ai une nouvelle habitude.",
+          "exampleEnglish": "I have a new habit."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v02",
+          "french": "la routine",
+          "english": "routine",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v02.mp3",
+          "exampleFrench": "Ma routine est simple.",
+          "exampleEnglish": "My routine is simple."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v03",
+          "french": "le quotidien",
+          "english": "daily life",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v03.mp3",
+          "exampleFrench": "Le quotidien est parfois répétitif.",
+          "exampleEnglish": "Daily life is sometimes repetitive."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v04",
+          "french": "le réveil",
+          "english": "alarm clock",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v04.mp3",
+          "exampleFrench": "Mon réveil sonne à six heures.",
+          "exampleEnglish": "My alarm clock rings at six."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v05",
+          "french": "la douche",
+          "english": "shower",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v05.mp3",
+          "exampleFrench": "Je prends une douche.",
+          "exampleEnglish": "I take a shower."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v06",
+          "french": "le petit-déjeuner",
+          "english": "breakfast",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v06.mp3",
+          "exampleFrench": "Le petit-déjeuner est prêt.",
+          "exampleEnglish": "Breakfast is ready."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v07",
+          "french": "le trajet",
+          "english": "journey; commute",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v07.mp3",
+          "exampleFrench": "Le trajet dure trente minutes.",
+          "exampleEnglish": "The journey takes thirty minutes."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v08",
+          "french": "la pause",
+          "english": "break",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v08.mp3",
+          "exampleFrench": "Je fais une pause à midi.",
+          "exampleEnglish": "I take a break at noon."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v09",
+          "french": "le retour",
+          "english": "return",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v09.mp3",
+          "exampleFrench": "Le retour est plus rapide.",
+          "exampleEnglish": "The return is faster."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v10",
+          "french": "la soirée",
+          "english": "evening",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v10.mp3",
+          "exampleFrench": "Je passe la soirée à la maison.",
+          "exampleEnglish": "I spend the evening at home."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v11",
+          "french": "le coucher",
+          "english": "bedtime",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v11.mp3",
+          "exampleFrench": "Le coucher est à vingt-deux heures.",
+          "exampleEnglish": "Bedtime is at ten p.m."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v12",
+          "french": "régulier",
+          "english": "regular",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v12.mp3",
+          "exampleFrench": "Mon sommeil est régulier.",
+          "exampleEnglish": "My sleep is regular."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v13",
+          "french": "exceptionnel",
+          "english": "exceptional",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v13.mp3",
+          "exampleFrench": "C'est un jour exceptionnel.",
+          "exampleEnglish": "It is an exceptional day."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v14",
+          "french": "changer",
+          "english": "to change",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v14.mp3",
+          "exampleFrench": "Je veux changer ma routine.",
+          "exampleEnglish": "I want to change my routine."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v15",
+          "french": "organiser",
+          "english": "to organise",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v15.mp3",
+          "exampleFrench": "J'organise ma semaine.",
+          "exampleEnglish": "I organise my week."
+        },
+        {
+          "id": "a1-u5-l6-vocab-v16",
+          "french": "l'équilibre",
+          "english": "balance",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u5-l6-vocab-v16.mp3",
+          "exampleFrench": "Je cherche un équilibre.",
+          "exampleEnglish": "I am looking for balance."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u5-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate daily routine language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u5-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Récapituler et évaluer une routine.",
+              "english": "Review and evaluate a routine.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u5-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Votre routine est-elle régulière ?",
+              "english": "Is your routine regular?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u5-l6-block-03",
+              "kind": "Explanation",
+              "title": "Routine review",
+              "french": "Le matin, je me réveille à sept heures.",
+              "english": "Combine reflexive verbs, time expressions and sequencing words to describe a full day.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l6-block-03.mp3"
+            },
+            {
+              "id": "a1-u5-l6-block-04",
+              "kind": "Explanation",
+              "title": "Frequency and balance",
+              "french": "Je marche souvent.",
+              "english": "Use souvent, parfois, jamais and régulier to comment on a routine.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l6-block-04.mp3"
+            },
+            {
+              "id": "a1-u5-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Ma routine est simple. Le matin, je me réveille tôt. Ensuite, je me lave et je prends le petit-déjeuner. Le soir, je me couche à onze heures.",
+              "english": "My routine is simple. In the morning, I wake up early. Then I wash and have breakfast. In the evening, I go to bed at eleven.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u5-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Ma routine est régulière, mais je change parfois le week-end.",
+              "english": "My routine is regular, but I sometimes change it at the weekend.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l6-block-06.mp3"
+            },
+            {
+              "id": "a1-u5-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "J'organise ma semaine pour trouver un équilibre.",
+              "english": "I organise my week to find balance.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l6-block-07.mp3"
+            },
+            {
+              "id": "a1-u5-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez votre routine idéale.",
+              "english": "Describe your ideal routine.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u5-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u5-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u5-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u5-l6-ex-mc-01",
+                "a1-u5-l6-ex-mc-02",
+                "a1-u5-l6-ex-fb-01",
+                "a1-u5-l6-ex-wo-01",
+                "a1-u5-l6-ex-tr-01",
+                "a1-u5-l6-ex-dict-01",
+                "a1-u5-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u5-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : réviser la routine et l'équilibre.",
+              "english": "Today: review routine and balance.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u5-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « l'habitude ».",
+          "french": "J'ai une nouvelle habitude.",
+          "options": [
+            "l'habitude",
+            "le réveil",
+            "la douche",
+            "le trajet"
+          ],
+          "answer": "l'habitude",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une habitude is a habit.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je change ma routine pour avoir plus d'équilibre.",
+          "options": [
+            "Je change ma routine pour avoir plus d'équilibre.",
+            "Je change mon réveil pour me lever plus tôt.",
+            "J'organise ma semaine pour travailler plus.",
+            "Je fais une pause après mon trajet."
+          ],
+          "answer": "Je change ma routine pour avoir plus d'équilibre.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Changer ma routine, plus d'équilibre.",
+          "audioFile": "media/audio/a1-u5-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u5-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct reflexive form.",
+          "french": "Nous ___ couchons à onze heures.",
+          "options": [
+            "nous",
+            "me",
+            "te",
+            "se"
+          ],
+          "answer": "nous",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "With nous, use nous nous couchons.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I organise my week'.",
+          "french": null,
+          "options": null,
+          "answer": "J'organise ma semaine",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'organise",
+            "ma",
+            "semaine"
+          ],
+          "explanation": "J'organise, then ma semaine.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Ma routine est régulière.",
+          "options": null,
+          "answer": "My routine is regular.",
+          "acceptableAnswers": [
+            "My routine is regular"
+          ],
+          "tokens": null,
+          "explanation": "Régulière means regular.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u5-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je cherche un équilibre dans ma routine.",
+          "acceptableAnswers": [
+            "Je cherche un équilibre dans ma routine"
+          ],
+          "tokens": null,
+          "explanation": "I am looking for balance in my routine.",
+          "audioFile": "media/audio/a1-u5-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u5-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write six sentences about your routine and one change you want. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Ma routine est simple. Le matin, je me réveille tôt. Ensuite, je me lave et je prends le petit-déjeuner. Le soir, je me couche à onze heures.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Review the unit language and add one personal goal.",
+          "audioFile": null,
+          "checklist": [
+            "I described morning and evening.",
+            "I used reflexive verbs.",
+            "I used a frequency word.",
+            "I named one change."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u5-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Ma routine est simple. Le matin, je me réveille tôt. Ensuite, je me lave et je prends le petit-déjeuner. Le soir, je me couche à onze heures.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u5-l6-block-05"
+        },
+        {
+          "id": "a1-u5-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez votre routine idéale.",
+          "englishGuidance": "Describe your ideal routine.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u5-l6-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "habitude or habileté?",
+          "french": "une habitude / une habileté",
+          "englishGuidance": "Listen for the tu sound in habitude. Repeat both.",
+          "checklist": [
+            "I heard the difference.",
+            "I stressed the second syllable.",
+            "I used une habitude."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "a1-u5-can-01",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Listening",
+        "Recognition"
+      ],
+      "text": "Understand a simple description of someone's daily routine.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u5-can-02",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Meaning",
+        "Recognition"
+      ],
+      "text": "Understand clock times and a simple weekly schedule.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u5-can-03",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production",
+        "Meaning"
+      ],
+      "text": "Tell the time and ask for an appointment.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u5-can-04",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production",
+        "Grammar"
+      ],
+      "text": "Describe your day with reflexive verbs and sequencing words.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u5-can-05",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a simple daily or weekly schedule.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u5-can-06",
+      "level": "A1",
+      "mode": "Mediation",
+      "skills": [
+        "Production",
+        "Meaning"
+      ],
+      "text": "Explain someone's routine and comment on balance.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "a1-u5-edge-01",
+      "fromId": "a1-u5-l1",
+      "toId": "a1-u5-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u5-edge-02",
+      "fromId": "a1-u5-l2",
+      "toId": "a1-u5-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u5-edge-03",
+      "fromId": "a1-u5-l3",
+      "toId": "a1-u5-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u5-edge-04",
+      "fromId": "a1-u5-l4",
+      "toId": "a1-u5-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u5-edge-05",
+      "fromId": "a1-u5-l5",
+      "toId": "a1-u5-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u5-edge-06",
+      "fromId": "a1-u5-l6",
+      "toId": "a1-u5-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u5-edge-07",
+      "fromId": "a1-u5-in-01-check-01",
+      "toId": "a1-u5-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u5-edge-08",
+      "fromId": "a1-u5-in-02-check-01",
+      "toId": "a1-u5-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u5-edge-09",
+      "fromId": "a1-u5-in-03-check-01",
+      "toId": "a1-u5-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u5-edge-10",
+      "fromId": "a1-u5-in-04-check-01",
+      "toId": "a1-u5-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u5-edge-11",
+      "fromId": "a1-u5-in-05-check-01",
+      "toId": "a1-u5-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u5-edge-12",
+      "fromId": "a1-u5-in-06-check-01",
+      "toId": "a1-u5-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u5-edge-13",
+      "fromId": "a1-u5-task-01",
+      "toId": "a1-u5-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u5-edge-14",
+      "fromId": "a1-u5-l2-ex-fb-01",
+      "toId": "a1-u5-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "a1-u5-edge-15",
+      "fromId": "a1-u5-l2-ex-writ-01",
+      "toId": "a1-u5-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u5-edge-16",
+      "fromId": "a1-u5-l4-ex-writ-01",
+      "toId": "a1-u5-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u5-edge-17",
+      "fromId": "a1-u5-l5-ex-writ-01",
+      "toId": "a1-u5-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u5-edge-18",
+      "fromId": "a1-u5-l6-ex-writ-01",
+      "toId": "a1-u5-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "a1-u5-in-01",
+      "lessonId": "a1-u5-l1",
+      "title": "Ma journée",
+      "mode": "Reading",
+      "french": "Le matin, je me réveille à sept heures. Je me lève et je me lave. Je prends le petit-déjeuner à huit heures. L'après-midi, je travaille. Le soir, je rentre et je dîne. Je me couche à onze heures.",
+      "english": "In the morning, I wake up at seven. I get up and wash. I have breakfast at eight. In the afternoon, I work. In the evening, I come home and have dinner. I go to bed at eleven.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u5-l1-vocab-v01",
+        "a1-u5-l1-vocab-v02",
+        "a1-u5-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u5-l1-grammar-01",
+        "a1-u5-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u5-can-01"
+      ],
+      "checks": [
+        {
+          "id": "a1-u5-in-01-check-01",
+          "prompt": "What time does the writer wake up?",
+          "options": [
+            "Seven",
+            "Eight",
+            "Eleven",
+            "Six"
+          ],
+          "answer": "Seven",
+          "explanation": "Je me réveille à sept heures.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u5-in-01-check-02",
+          "prompt": "What does the writer do in the afternoon?",
+          "options": [
+            "Work",
+            "Sleep",
+            "Have breakfast",
+            "Go to bed"
+          ],
+          "answer": "Work",
+          "explanation": "L'après-midi, je travaille.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Compare your morning with the writer's.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u5-in-02",
+      "lessonId": "a1-u5-l2",
+      "title": "Mon emploi du temps",
+      "mode": "Reading",
+      "french": "Le lundi, mon cours commence à neuf heures et finit à dix heures et demie. À midi, je déjeune. L'après-midi, je travaille de deux heures à cinq heures. Le soir, je dîne à sept heures et quart.",
+      "english": "On Monday, my class starts at nine and finishes at half past ten. At noon, I have lunch. In the afternoon, I work from two to five. In the evening, I have dinner at quarter past seven.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u5-l2-vocab-v01",
+        "a1-u5-l2-vocab-v02",
+        "a1-u5-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u5-l2-grammar-01",
+        "a1-u5-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u5-can-02"
+      ],
+      "checks": [
+        {
+          "id": "a1-u5-in-02-check-01",
+          "prompt": "When does the class finish?",
+          "options": [
+            "Half past ten",
+            "Nine",
+            "Noon",
+            "Five"
+          ],
+          "answer": "Half past ten",
+          "explanation": "Il finit à dix heures et demie.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u5-in-02-check-02",
+          "prompt": "When does the writer have dinner?",
+          "options": [
+            "Quarter past seven",
+            "Seven",
+            "Half past seven",
+            "Six"
+          ],
+          "answer": "Quarter past seven",
+          "explanation": "Je dîne à sept heures et quart.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Explain the schedule to a partner in English.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u5-in-03",
+      "lessonId": "a1-u5-l3",
+      "title": "Ma soirée",
+      "mode": "Listening",
+      "french": "D'abord, je rentre à six heures. Ensuite, je prépare le dîner. Puis, je mange avec ma famille. Enfin, je lis un peu et je me couche.",
+      "english": "First, I come home at six. Then I prepare dinner. Then I eat with my family. Finally, I read a little and go to bed.",
+      "audioFile": "media/audio/a1-u5-in-03.mp3",
+      "vocabularyIds": [
+        "a1-u5-l3-vocab-v01",
+        "a1-u5-l3-vocab-v02",
+        "a1-u5-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u5-l3-grammar-01",
+        "a1-u5-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u5-can-03"
+      ],
+      "checks": [
+        {
+          "id": "a1-u5-in-03-check-01",
+          "prompt": "What does the speaker do first?",
+          "options": [
+            "Come home",
+            "Eat",
+            "Read",
+            "Sleep"
+          ],
+          "answer": "Come home",
+          "explanation": "D'abord, je rentre.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u5-in-03-check-02",
+          "prompt": "What does the speaker do finally?",
+          "options": [
+            "Read and go to bed",
+            "Prepare dinner",
+            "Eat",
+            "Come home"
+          ],
+          "answer": "Read and go to bed",
+          "explanation": "Enfin, je lis et je me couche.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Retell the evening in three English sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u5-in-04",
+      "lessonId": "a1-u5-l4",
+      "title": "Au cabinet",
+      "mode": "Reading",
+      "french": "Bonjour, le cabinet est ouvert du lundi au vendredi. Le matin est souvent complet. Je suis disponible mardi à dix heures ou jeudi à quinze heures. Pour annuler, téléphonez avant midi.",
+      "english": "Hello, the practice is open Monday to Friday. The morning is often fully booked. I am available on Tuesday at ten or Thursday at three. To cancel, phone before noon.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u5-l4-vocab-v01",
+        "a1-u5-l4-vocab-v02",
+        "a1-u5-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u5-l4-grammar-01",
+        "a1-u5-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u5-can-04"
+      ],
+      "checks": [
+        {
+          "id": "a1-u5-in-04-check-01",
+          "prompt": "When is the practice open?",
+          "options": [
+            "Monday to Friday",
+            "Every day",
+            "Saturday only",
+            "Sunday"
+          ],
+          "answer": "Monday to Friday",
+          "explanation": "Du lundi au vendredi.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u5-in-04-check-02",
+          "prompt": "When should you phone to cancel?",
+          "options": [
+            "Before noon",
+            "After noon",
+            "At midnight",
+            "On Sunday"
+          ],
+          "answer": "Before noon",
+          "explanation": "Téléphonez avant midi.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Explain the appointment options to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u5-in-05",
+      "lessonId": "a1-u5-l5",
+      "title": "Mon agenda",
+      "mode": "Reading",
+      "french": "Mon agenda est chargé. Le lundi, j'ai un cours de neuf heures à midi. Le mardi, je travaille jusqu'à dix-huit heures. Le mercredi, je fais du sport à partir de dix-sept heures. Le jeudi, j'ai une réunion. Le vendredi, je termine tôt. Le week-end, je me repose.",
+      "english": "My diary is busy. On Monday, I have a class from nine to noon. On Tuesday, I work until six p.m. On Wednesday, I do sport from five p.m. On Thursday, I have a meeting. On Friday, I finish early. At the weekend, I rest.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u5-l5-vocab-v01",
+        "a1-u5-l5-vocab-v02",
+        "a1-u5-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u5-l5-grammar-01",
+        "a1-u5-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u5-can-05"
+      ],
+      "checks": [
+        {
+          "id": "a1-u5-in-05-check-01",
+          "prompt": "When does the Monday class end?",
+          "options": [
+            "Noon",
+            "Nine",
+            "Six",
+            "Five"
+          ],
+          "answer": "Noon",
+          "explanation": "De neuf heures à midi.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u5-in-05-check-02",
+          "prompt": "What happens on Thursday?",
+          "options": [
+            "A meeting",
+            "Sport",
+            "A class",
+            "Rest"
+          ],
+          "answer": "A meeting",
+          "explanation": "Le jeudi, j'ai une réunion.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Summarise the agenda for a colleague.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u5-in-06",
+      "lessonId": "a1-u5-l6",
+      "title": "Une routine équilibrée",
+      "mode": "Reading",
+      "french": "Je me réveille à sept heures et je prends une douche. Mon trajet dure trente minutes. À midi, je fais une pause. Le soir, je rentre et je dîne avec ma famille. Je me couche à vingt-deux heures. Ma routine est régulière, mais je change parfois le week-end.",
+      "english": "I wake up at seven and take a shower. My commute takes thirty minutes. At noon, I take a break. In the evening, I come home and have dinner with my family. I go to bed at ten. My routine is regular, but I sometimes change it at the weekend.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u5-l6-vocab-v01",
+        "a1-u5-l6-vocab-v02",
+        "a1-u5-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u5-l6-grammar-01",
+        "a1-u5-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u5-can-06"
+      ],
+      "checks": [
+        {
+          "id": "a1-u5-in-06-check-01",
+          "prompt": "How long is the commute?",
+          "options": [
+            "Thirty minutes",
+            "One hour",
+            "Ten minutes",
+            "Two hours"
+          ],
+          "answer": "Thirty minutes",
+          "explanation": "Mon trajet dure trente minutes.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u5-in-06-check-02",
+          "prompt": "When does the writer go to bed?",
+          "options": [
+            "Ten p.m.",
+            "Seven a.m.",
+            "Noon",
+            "Midnight"
+          ],
+          "answer": "Ten p.m.",
+          "explanation": "Je me couche à vingt-deux heures.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Explain the routine and one healthy habit.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "a1-u5-task-01",
+      "lessonId": "a1-u5-l6",
+      "title": "My daily schedule",
+      "scenarioEnglish": "A friend wants to know how your week works. Explain your routine and when you are free.",
+      "inputIds": [
+        "a1-u5-in-01",
+        "a1-u5-in-05"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez votre emploi du temps pour une journée et une semaine. Utilisez les verbes pronominaux, les heures et les jours.",
+      "modelText": "Je me réveille à sept heures. Je me lève et je prends le petit-déjeuner. Je travaille de neuf heures à midi. Le lundi, j'ai un cours. Le mercredi, je fais du sport. Le week-end, je me repose.",
+      "rubric": [
+        {
+          "id": "a1-u5-task-01-rub-01",
+          "text": "The schedule names daily actions.",
+          "guidance": "Look for at least four routine verbs."
+        },
+        {
+          "id": "a1-u5-task-01-rub-02",
+          "text": "Times are clear and correct.",
+          "guidance": "Check à + time and heures."
+        },
+        {
+          "id": "a1-u5-task-01-rub-03",
+          "text": "Days and free time are included.",
+          "guidance": "Look for le lundi, le week-end and availability."
+        },
+        {
+          "id": "a1-u5-task-01-rub-04",
+          "text": "Reflexive verbs are formed correctly.",
+          "guidance": "Check me, te, se, nous, vous, se."
+        }
+      ],
+      "canDoIds": [
+        "a1-u5-can-06"
+      ],
+      "reflectionPrompt": "Which part of your week was hardest to explain?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "a1-u5-spiral-01",
+      "fromLessonId": "a1-u5-l1",
+      "toLessonId": "a1-u4-l1",
+      "itemIds": [
+        "a1-u4-l1-ex-mc-01"
+      ],
+      "note": "Recycle café vocabulary in a morning routine."
+    },
+    {
+      "id": "a1-u5-spiral-02",
+      "fromLessonId": "a1-u5-l6",
+      "toLessonId": "a1-u2-l1",
+      "itemIds": [
+        "a1-u2-l1-ex-mc-01"
+      ],
+      "note": "Recycle family vocabulary when describing the evening."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "a1-u5-cumcheck-01",
+    "title": "Daily routine cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "a1-u5-l1-ex-mc-01",
+      "a1-u5-l1-ex-mc-02",
+      "a1-u5-l1-ex-fb-01",
+      "a1-u5-l1-ex-wo-01",
+      "a1-u5-l1-ex-tr-01",
+      "a1-u5-l1-ex-dict-01",
+      "a1-u5-l2-ex-mc-01",
+      "a1-u5-l2-ex-mc-02",
+      "a1-u5-l2-ex-fb-01",
+      "a1-u5-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "a1-u5-can-01",
+      "a1-u5-can-02",
+      "a1-u5-can-03",
+      "a1-u5-can-04",
+      "a1-u5-can-05",
+      "a1-u5-can-06"
+    ]
+  }
+}

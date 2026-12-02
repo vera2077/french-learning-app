@@ -1,0 +1,3758 @@
+{
+  "id": "a2-u5",
+  "title": "Work, study and plans",
+  "description": "Talk about jobs, studies and future plans with confidence.",
+  "canDo": [
+    "Understand a short job interview and identify experience and availability.",
+    "Understand a training-course page and its practical details.",
+    "Talk about future work or study plans with aller + infinitive.",
+    "Describe studies, qualifications and how long you have studied.",
+    "Write a short professional profile with skills and goals.",
+    "Explain a simple career plan and its next step to someone else."
+  ],
+  "lessons": [
+    {
+      "id": "a2-u5-l1",
+      "unitId": "a2-u5",
+      "title": "Jobs",
+      "topic": "Professions and workplaces",
+      "summary": "Name common jobs and say where people work.",
+      "objectives": [
+        "Name common jobs.",
+        "Use aller + infinitive for plans.",
+        "Say where someone works."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u5-l1-grammar-01",
+          "title": "Professions and articles",
+          "explanation": "Use un/une before a job, but drop the article after être: Je suis ingénieur. Elle est infirmière.",
+          "examples": [
+            "Je suis professeur.",
+            "Elle est avocate.",
+            "Il est facteur."
+          ]
+        },
+        {
+          "id": "a2-u5-l1-grammar-02",
+          "title": "Aller + infinitive",
+          "explanation": "Use aller + infinitive for a plan in the near future: Je vais commencer. Nous allons déménager.",
+          "examples": [
+            "Je vais commencer lundi.",
+            "Nous allons déménager.",
+            "Elle va chercher un emploi."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u5-l1-vocab-v01",
+          "french": "métier",
+          "english": "job",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v01.mp3",
+          "exampleFrench": "Mon métier est professeur.",
+          "exampleEnglish": "My job is teacher."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v02",
+          "french": "ingénieur",
+          "english": "engineer",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v02.mp3",
+          "exampleFrench": "Elle est ingénieure.",
+          "exampleEnglish": "She is an engineer."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v03",
+          "french": "infirmier",
+          "english": "nurse",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v03.mp3",
+          "exampleFrench": "L'infirmier travaille à l'hôpital.",
+          "exampleEnglish": "The nurse works at the hospital."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v04",
+          "french": "professeur",
+          "english": "teacher",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v04.mp3",
+          "exampleFrench": "Le professeur explique la leçon.",
+          "exampleEnglish": "The teacher explains the lesson."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v05",
+          "french": "vendeur",
+          "english": "shop assistant",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v05.mp3",
+          "exampleFrench": "Le vendeur est aimable.",
+          "exampleEnglish": "The shop assistant is friendly."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v06",
+          "french": "cuisinier",
+          "english": "cook",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v06.mp3",
+          "exampleFrench": "Le cuisinier prépare le repas.",
+          "exampleEnglish": "The cook prepares the meal."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v07",
+          "french": "avocat",
+          "english": "lawyer",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v07.mp3",
+          "exampleFrench": "L'avocat défend son client.",
+          "exampleEnglish": "The lawyer defends his client."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v08",
+          "french": "comptable",
+          "english": "accountant",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v08.mp3",
+          "exampleFrench": "La comptable vérifie les chiffres.",
+          "exampleEnglish": "The accountant checks the figures."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v09",
+          "french": "facteur",
+          "english": "postman",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v09.mp3",
+          "exampleFrench": "Le facteur apporte une lettre.",
+          "exampleEnglish": "The postman brings a letter."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v10",
+          "french": "pompier",
+          "english": "firefighter",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v10.mp3",
+          "exampleFrench": "Le pompier est courageux.",
+          "exampleEnglish": "The firefighter is brave."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v11",
+          "french": "journaliste",
+          "english": "journalist",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v11.mp3",
+          "exampleFrench": "La journaliste pose une question.",
+          "exampleEnglish": "The journalist asks a question."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v12",
+          "french": "agriculteur",
+          "english": "farmer",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v12.mp3",
+          "exampleFrench": "L'agriculteur travaille dehors.",
+          "exampleEnglish": "The farmer works outside."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v13",
+          "french": "emploi",
+          "english": "job",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v13.mp3",
+          "exampleFrench": "Je cherche un emploi.",
+          "exampleEnglish": "I am looking for a job."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v14",
+          "french": "entreprise",
+          "english": "company",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v14.mp3",
+          "exampleFrench": "L'entreprise est petite.",
+          "exampleEnglish": "The company is small."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v15",
+          "french": "bureau",
+          "english": "office",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v15.mp3",
+          "exampleFrench": "Elle travaille au bureau.",
+          "exampleEnglish": "She works at the office."
+        },
+        {
+          "id": "a2-u5-l1-vocab-v16",
+          "french": "chômeur",
+          "english": "unemployed person",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l1-vocab-v16.mp3",
+          "exampleFrench": "Il est chômeur depuis un mois.",
+          "exampleEnglish": "He has been unemployed for a month."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u5-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet jobs and talk about future work.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u5-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Nommer des métiers et parler de projets professionnels.",
+              "english": "Name jobs and talk about work plans.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u5-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez ces mots : métier, ingénieur, infirmier, bureau.",
+              "english": "Look at these words: job, engineer, nurse, office.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u5-l1-block-03",
+              "kind": "Explanation",
+              "title": "Professions and articles",
+              "french": "Je suis professeur.",
+              "english": "Use un/une before a job, but drop the article after être: Je suis ingénieur. Elle est infirmière.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l1-block-03.mp3"
+            },
+            {
+              "id": "a2-u5-l1-block-04",
+              "kind": "Explanation",
+              "title": "Aller + infinitive",
+              "french": "Je vais commencer lundi.",
+              "english": "Use aller + infinitive for a plan in the near future: Je vais commencer. Nous allons déménager.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l1-block-04.mp3"
+            },
+            {
+              "id": "a2-u5-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Mon métier est professeur. Je vais commencer dans une nouvelle école.",
+              "english": "My job is teacher. I am going to start in a new school.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u5-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Mon métier est infirmier. Je travaille à l'hôpital.",
+              "english": "My job is nurse. I work at the hospital.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l1-block-06.mp3"
+            },
+            {
+              "id": "a2-u5-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je vais chercher un emploi dans une petite entreprise.",
+              "english": "I am going to look for a job in a small company.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l1-block-07.mp3"
+            },
+            {
+              "id": "a2-u5-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez le métier de deux personnes de votre famille.",
+              "english": "Introduce the jobs of two people in your family.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u5-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u5-l1-ex-mc-01",
+                "a2-u5-l1-ex-mc-02",
+                "a2-u5-l1-ex-fb-01",
+                "a2-u5-l1-ex-wo-01",
+                "a2-u5-l1-ex-tr-01",
+                "a2-u5-l1-ex-dict-01",
+                "a2-u5-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u5-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les métiers, aller + infinitif et les lieux de travail.",
+              "english": "Today: jobs, aller + infinitive and workplaces.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u5-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « métier ».",
+          "french": "Mon métier est professeur. Je vais commencer dans une nouvelle école.",
+          "options": [
+            "job",
+            "holiday",
+            "street",
+            "family"
+          ],
+          "answer": "job",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un métier is a job or profession.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Mon métier est infirmier. Je travaille à l'hôpital.",
+          "options": [
+            "Mon métier est infirmier. Je travaille à l'hôpital.",
+            "Mon métier est cuisinier. Je travaille au restaurant.",
+            "Mon métier est facteur. Je travaille dehors.",
+            "Mon métier est avocat. Je travaille au bureau."
+          ],
+          "answer": "Mon métier est infirmier. Je travaille à l'hôpital.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear métier, infirmier and hôpital.",
+          "audioFile": "media/audio/a2-u5-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u5-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of aller.",
+          "french": "Je ___ commencer un nouveau travail.",
+          "options": [
+            "vais",
+            "vas",
+            "va",
+            "allez"
+          ],
+          "answer": "vais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Je vais + infinitive expresses a near-future plan.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I am going to look for a job'.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais chercher un emploi",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "vais",
+            "chercher",
+            "un",
+            "emploi"
+          ],
+          "explanation": "Je vais + infinitive, then the object.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Elle va travailler dans une petite entreprise.",
+          "options": null,
+          "answer": "She is going to work in a small company.",
+          "acceptableAnswers": [
+            "She is going to work in a small company",
+            "She will work in a small company"
+          ],
+          "tokens": null,
+          "explanation": "Aller + infinitive expresses a plan.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais travailler dans un bureau.",
+          "acceptableAnswers": [
+            "Je vais travailler dans un bureau"
+          ],
+          "tokens": null,
+          "explanation": "I am going to work in an office.",
+          "audioFile": "media/audio/a2-u5-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u5-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four sentences about the jobs of people in your family. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Mon métier est professeur. Je vais commencer dans une nouvelle école.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use profession vocabulary and aller + infinitive.",
+          "audioFile": null,
+          "checklist": [
+            "I named at least three jobs.",
+            "I used mon/ma or son/sa correctly.",
+            "I checked the verb aller.",
+            "I read my sentences aloud."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u5-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Mon métier est professeur. Je vais commencer dans une nouvelle école.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u5-l1-block-05"
+        },
+        {
+          "id": "a2-u5-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez le métier de deux personnes de votre famille.",
+          "englishGuidance": "Introduce the jobs of two people in your family.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u5-l1-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "un/une",
+          "french": "un ingénieur / une ingénieure",
+          "englishGuidance": "Listen for the article and the final sound.",
+          "checklist": [
+            "I heard un or une.",
+            "I copied the rhythm.",
+            "I said the job clearly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        },
+        {
+          "id": "a2-u5-l1-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Aller + infinitive rhythm",
+          "french": "Je vais / cher-cher / un em-ploi.",
+          "englishGuidance": "Keep the groups short and even.",
+          "checklist": [
+            "I grouped the words.",
+            "I stressed emploi.",
+            "I finished the sentence."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u5-l2",
+      "unitId": "a2-u5",
+      "title": "Plans",
+      "topic": "Future plans and intentions",
+      "summary": "Talk about plans using the near future and time markers.",
+      "objectives": [
+        "Use aller + infinitive.",
+        "Use time markers for future plans.",
+        "Describe a training project."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u5-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u5-l2-grammar-01",
+          "title": "Futur proche",
+          "explanation": "Aller (present) + infinitive expresses a plan: Je vais commencer. Nous allons déménager.",
+          "examples": [
+            "Je vais commencer en janvier.",
+            "Nous allons déménager en juin.",
+            "Elle va terminer son diplôme."
+          ]
+        },
+        {
+          "id": "a2-u5-l2-grammar-02",
+          "title": "Time markers",
+          "explanation": "Use bientôt, l'année prochaine, en juin, ensuite to place a plan in time.",
+          "examples": [
+            "Je vais bientôt commencer.",
+            "L'année prochaine, je vais étudier.",
+            "Ensuite, je vais chercher un stage."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u5-l2-vocab-v01",
+          "french": "projet",
+          "english": "project",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v01.mp3",
+          "exampleFrench": "Mon projet est de changer de travail.",
+          "exampleEnglish": "My plan is to change jobs."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v02",
+          "french": "avenir",
+          "english": "future",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v02.mp3",
+          "exampleFrench": "Je pense à l'avenir.",
+          "exampleEnglish": "I am thinking about the future."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v03",
+          "french": "intention",
+          "english": "intention",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v03.mp3",
+          "exampleFrench": "Mon intention est de continuer.",
+          "exampleEnglish": "My intention is to continue."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v04",
+          "french": "espérer",
+          "english": "to hope",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v04.mp3",
+          "exampleFrench": "J'espère trouver un stage.",
+          "exampleEnglish": "I hope to find an internship."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v05",
+          "french": "penser",
+          "english": "to think",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v05.mp3",
+          "exampleFrench": "Je pense commencer en janvier.",
+          "exampleEnglish": "I think I will start in January."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v06",
+          "french": "vouloir",
+          "english": "to want",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v06.mp3",
+          "exampleFrench": "Je veux apprendre l'informatique.",
+          "exampleEnglish": "I want to learn IT."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v07",
+          "french": "aller",
+          "english": "to be going",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v07.mp3",
+          "exampleFrench": "Je vais déménager.",
+          "exampleEnglish": "I am going to move."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v08",
+          "french": "bientôt",
+          "english": "soon",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v08.mp3",
+          "exampleFrench": "Je vais bientôt commencer.",
+          "exampleEnglish": "I am going to start soon."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v09",
+          "french": "l'année prochaine",
+          "english": "next year",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v09.mp3",
+          "exampleFrench": "L'année prochaine, je ferai une formation.",
+          "exampleEnglish": "Next year, I will do a course."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v10",
+          "french": "déménager",
+          "english": "to move house",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v10.mp3",
+          "exampleFrench": "Nous allons déménager en juin.",
+          "exampleEnglish": "We are going to move in June."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v11",
+          "french": "commencer",
+          "english": "to start",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v11.mp3",
+          "exampleFrench": "Je vais commencer un nouveau cours.",
+          "exampleEnglish": "I am going to start a new course."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v12",
+          "french": "terminer",
+          "english": "to finish",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v12.mp3",
+          "exampleFrench": "Elle va terminer son diplôme.",
+          "exampleEnglish": "She is going to finish her degree."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v13",
+          "french": "formation",
+          "english": "training course",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v13.mp3",
+          "exampleFrench": "La formation dure six mois.",
+          "exampleEnglish": "The course lasts six months."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v14",
+          "french": "stage",
+          "english": "internship",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v14.mp3",
+          "exampleFrench": "Je cherche un stage en marketing.",
+          "exampleEnglish": "I am looking for a marketing internship."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v15",
+          "french": "diplôme",
+          "english": "degree",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v15.mp3",
+          "exampleFrench": "Il prépare un diplôme.",
+          "exampleEnglish": "He is preparing a degree."
+        },
+        {
+          "id": "a2-u5-l2-vocab-v16",
+          "french": "réussir",
+          "english": "to succeed",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l2-vocab-v16.mp3",
+          "exampleFrench": "J'espère réussir l'examen.",
+          "exampleEnglish": "I hope to pass the exam."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u5-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Talk about future plans and training.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u5-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Parler de projets avec le futur proche.",
+              "english": "Talk about plans with the near future.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u5-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez ces mots : projet, avenir, formation, stage.",
+              "english": "Look at these words: project, future, course, internship.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u5-l2-block-03",
+              "kind": "Explanation",
+              "title": "Futur proche",
+              "french": "Je vais commencer en janvier.",
+              "english": "Aller (present) + infinitive expresses a plan: Je vais commencer. Nous allons déménager.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l2-block-03.mp3"
+            },
+            {
+              "id": "a2-u5-l2-block-04",
+              "kind": "Explanation",
+              "title": "Time markers",
+              "french": "Je vais bientôt commencer.",
+              "english": "Use bientôt, l'année prochaine, en juin, ensuite to place a plan in time.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l2-block-04.mp3"
+            },
+            {
+              "id": "a2-u5-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Mon projet est de suivre une formation. Je vais commencer en janvier.",
+              "english": "My plan is to take a course. I am going to start in January.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u5-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "L'année prochaine, je vais suivre une formation.",
+              "english": "Next year, I am going to take a course.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l2-block-06.mp3"
+            },
+            {
+              "id": "a2-u5-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je vais terminer mon stage, puis je vais chercher un emploi.",
+              "english": "I am going to finish my internship, then look for a job.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l2-block-07.mp3"
+            },
+            {
+              "id": "a2-u5-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez deux projets pour l'année prochaine.",
+              "english": "Explain two plans for next year.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u5-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u5-l2-ex-mc-01",
+                "a2-u5-l2-ex-mc-02",
+                "a2-u5-l2-ex-fb-01",
+                "a2-u5-l2-ex-wo-01",
+                "a2-u5-l2-ex-tr-01",
+                "a2-u5-l2-ex-dict-01",
+                "a2-u5-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u5-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le futur proche et les indicateurs de temps.",
+              "english": "Today: the near future and time markers.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u5-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « projet ».",
+          "french": "Mon projet est de suivre une formation. Je vais commencer en janvier.",
+          "options": [
+            "project",
+            "problem",
+            "person",
+            "place"
+          ],
+          "answer": "project",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un projet is a plan or project.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "L'année prochaine, je vais suivre une formation.",
+          "options": [
+            "L'année prochaine, je vais suivre une formation.",
+            "L'année prochaine, je vais déménager.",
+            "L'année prochaine, je vais commencer un stage.",
+            "L'année prochaine, je vais terminer mes études."
+          ],
+          "answer": "L'année prochaine, je vais suivre une formation.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear l'année prochaine, formation and suivre.",
+          "audioFile": "media/audio/a2-u5-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u5-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of aller.",
+          "french": "Nous ___ déménager en juin.",
+          "options": [
+            "allons",
+            "allez",
+            "vais",
+            "vont"
+          ],
+          "answer": "allons",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Nous allons + infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I hope to start a course soon'.",
+          "french": null,
+          "options": null,
+          "answer": "J'espère commencer une formation bientôt",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'espère",
+            "commencer",
+            "une",
+            "formation",
+            "bientôt"
+          ],
+          "explanation": "Espérer + infinitive, then the time phrase.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je vais terminer mon stage en juillet.",
+          "options": null,
+          "answer": "I am going to finish my internship in July.",
+          "acceptableAnswers": [
+            "I am going to finish my internship in July",
+            "I will finish my internship in July"
+          ],
+          "tokens": null,
+          "explanation": "Aller + infinitive expresses a firm plan.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais bientôt commencer une formation.",
+          "acceptableAnswers": [
+            "Je vais bientôt commencer une formation"
+          ],
+          "tokens": null,
+          "explanation": "I am going to start a course soon.",
+          "audioFile": "media/audio/a2-u5-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u5-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short message about your plans for next year. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Mon projet est de suivre une formation. Je vais commencer en janvier.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use futur proche and time markers.",
+          "audioFile": null,
+          "checklist": [
+            "I used aller + infinitive.",
+            "I included a time phrase.",
+            "I gave two plans.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u5-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Mon projet est de suivre une formation. Je vais commencer en janvier.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u5-l2-block-05"
+        },
+        {
+          "id": "a2-u5-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez deux projets pour l'année prochaine.",
+          "englishGuidance": "Explain two plans for next year.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u5-l3",
+      "unitId": "a2-u5",
+      "title": "Studies",
+      "topic": "Courses, degrees and study habits",
+      "summary": "Talk about studies, courses and how long you have studied.",
+      "objectives": [
+        "Name courses and qualifications.",
+        "Use depuis with a duration.",
+        "Describe your study habits."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u5-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u5-l3-grammar-01",
+          "title": "Depuis + present",
+          "explanation": "Use depuis with the present to say how long an action has continued: J'étudie depuis deux ans.",
+          "examples": [
+            "J'étudie depuis deux ans.",
+            "Elle travaille ici depuis janvier.",
+            "Nous apprenons depuis un mois."
+          ]
+        },
+        {
+          "id": "a2-u5-l3-grammar-02",
+          "title": "Il y a + duration",
+          "explanation": "Use il y a + duration for a completed action in the past: Il y a deux ans, j'ai commencé.",
+          "examples": [
+            "Il y a deux ans, j'ai commencé.",
+            "Il y a un mois, elle est arrivée.",
+            "Il y a trois jours, nous avons commencé."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u5-l3-vocab-v01",
+          "french": "université",
+          "english": "university",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v01.mp3",
+          "exampleFrench": "Elle étudie à l'université.",
+          "exampleEnglish": "She studies at university."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v02",
+          "french": "lycée",
+          "english": "secondary school",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v02.mp3",
+          "exampleFrench": "Le lycée est près d'ici.",
+          "exampleEnglish": "The secondary school is near here."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v03",
+          "french": "cours",
+          "english": "class",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v03.mp3",
+          "exampleFrench": "Le cours commence à neuf heures.",
+          "exampleEnglish": "The class starts at nine."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v04",
+          "french": "matière",
+          "english": "subject",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v04.mp3",
+          "exampleFrench": "Ma matière préférée est l'histoire.",
+          "exampleEnglish": "My favourite subject is history."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v05",
+          "french": "examen",
+          "english": "exam",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v05.mp3",
+          "exampleFrench": "L'examen est difficile.",
+          "exampleEnglish": "The exam is difficult."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v06",
+          "french": "note",
+          "english": "grade",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v06.mp3",
+          "exampleFrench": "J'ai une bonne note.",
+          "exampleEnglish": "I have a good grade."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v07",
+          "french": "étudiant",
+          "english": "student",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v07.mp3",
+          "exampleFrench": "L'étudiant travaille à la bibliothèque.",
+          "exampleEnglish": "The student works at the library."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v08",
+          "french": "bibliothèque",
+          "english": "library",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v08.mp3",
+          "exampleFrench": "La bibliothèque est ouverte.",
+          "exampleEnglish": "The library is open."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v09",
+          "french": "recherche",
+          "english": "research",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v09.mp3",
+          "exampleFrench": "Elle fait des recherches.",
+          "exampleEnglish": "She does research."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v10",
+          "french": "mémoire",
+          "english": "dissertation",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v10.mp3",
+          "exampleFrench": "Il écrit son mémoire.",
+          "exampleEnglish": "He is writing his dissertation."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v11",
+          "french": "licence",
+          "english": "bachelor's degree",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v11.mp3",
+          "exampleFrench": "Elle prépare une licence.",
+          "exampleEnglish": "She is preparing a bachelor's degree."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v12",
+          "french": "master",
+          "english": "master's degree",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v12.mp3",
+          "exampleFrench": "Il suit un master.",
+          "exampleEnglish": "He is doing a master's."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v13",
+          "french": "inscription",
+          "english": "enrolment",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v13.mp3",
+          "exampleFrench": "L'inscription est en ligne.",
+          "exampleEnglish": "Enrolment is online."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v14",
+          "french": "bourse",
+          "english": "scholarship",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v14.mp3",
+          "exampleFrench": "Elle demande une bourse.",
+          "exampleEnglish": "She is applying for a scholarship."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v15",
+          "french": "apprendre",
+          "english": "to learn",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v15.mp3",
+          "exampleFrench": "J'apprends le français depuis deux ans.",
+          "exampleEnglish": "I have been learning French for two years."
+        },
+        {
+          "id": "a2-u5-l3-vocab-v16",
+          "french": "étudier",
+          "english": "to study",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l3-vocab-v16.mp3",
+          "exampleFrench": "Nous étudions le soir.",
+          "exampleEnglish": "We study in the evening."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u5-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Talk about courses, degrees and study time.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u5-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Parler de ses études et de leur durée.",
+              "english": "Talk about studies and how long you have studied.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u5-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez ces mots : université, cours, examen, bibliothèque.",
+              "english": "Look at these words: university, class, exam, library.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u5-l3-block-03",
+              "kind": "Explanation",
+              "title": "Depuis + present",
+              "french": "J'étudie depuis deux ans.",
+              "english": "Use depuis with the present to say how long an action has continued: J'étudie depuis deux ans.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l3-block-03.mp3"
+            },
+            {
+              "id": "a2-u5-l3-block-04",
+              "kind": "Explanation",
+              "title": "Il y a + duration",
+              "french": "Il y a deux ans, j'ai commencé.",
+              "english": "Use il y a + duration for a completed action in the past: Il y a deux ans, j'ai commencé.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l3-block-04.mp3"
+            },
+            {
+              "id": "a2-u5-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "J'étudie à l'université depuis deux ans. Je prépare une licence.",
+              "english": "I have been studying at university for two years. I am preparing a bachelor's degree.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u5-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "J'étudie à l'université depuis deux ans.",
+              "english": "I have been studying at university for two years.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l3-block-06.mp3"
+            },
+            {
+              "id": "a2-u5-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Elle étudie le soir et elle utilise la bibliothèque.",
+              "english": "She studies in the evening and uses the library.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l3-block-07.mp3"
+            },
+            {
+              "id": "a2-u5-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez votre parcours d'études en trois phrases.",
+              "english": "Present your studies in three sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u5-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u5-l3-ex-mc-01",
+                "a2-u5-l3-ex-mc-02",
+                "a2-u5-l3-ex-fb-01",
+                "a2-u5-l3-ex-wo-01",
+                "a2-u5-l3-ex-tr-01",
+                "a2-u5-l3-ex-dict-01",
+                "a2-u5-l3-ex-read-01",
+                "a2-u5-l3-ex-read-02",
+                "a2-u5-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u5-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les études, depuis et il y a.",
+              "english": "Today: studies, depuis and il y a.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u5-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « université ».",
+          "french": "J'étudie à l'université depuis deux ans. Je prépare une licence.",
+          "options": [
+            "university",
+            "library",
+            "school",
+            "office"
+          ],
+          "answer": "university",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une université is a university.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "J'étudie à l'université depuis deux ans.",
+          "options": [
+            "J'étudie à l'université depuis deux ans.",
+            "Je travaille à l'université depuis deux ans.",
+            "J'enseigne à l'université depuis deux ans.",
+            "Je cherche l'université depuis deux ans."
+          ],
+          "answer": "J'étudie à l'université depuis deux ans.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear étudier, université and depuis.",
+          "audioFile": "media/audio/a2-u5-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u5-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with depuis or il y a.",
+          "french": "J'apprends le français ___ deux ans.",
+          "options": [
+            "depuis",
+            "il y a",
+            "dans",
+            "pour"
+          ],
+          "answer": "depuis",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Depuis + duration describes an action that continues.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'She has been studying at university for a year'.",
+          "french": null,
+          "options": null,
+          "answer": "Elle étudie à l'université depuis un an",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Elle",
+            "étudie",
+            "à",
+            "l'université",
+            "depuis",
+            "un",
+            "an"
+          ],
+          "explanation": "Depuis + duration goes at the end.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Il prépare un master depuis septembre.",
+          "options": null,
+          "answer": "He has been preparing a master's since September.",
+          "acceptableAnswers": [
+            "He has been preparing a master's since September",
+            "He has prepared a master's since September"
+          ],
+          "tokens": null,
+          "explanation": "Depuis + a point in time marks the start.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Elle étudie à l'université depuis un an.",
+          "acceptableAnswers": [
+            "Elle étudie à l'université depuis un an"
+          ],
+          "tokens": null,
+          "explanation": "She has been studying at university for a year.",
+          "audioFile": "media/audio/a2-u5-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u5-l3-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "Why does the student visit the library?",
+          "french": "La bibliothèque est ouverte jusqu'à vingt heures. Les étudiants peuvent y travailler au calme. Pour emprunter un livre, il faut une carte d'étudiant.",
+          "options": [
+            "to study quietly",
+            "to buy a card",
+            "to meet a teacher",
+            "to take an exam"
+          ],
+          "answer": "to study quietly",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text says students can work there quietly.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l3-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What is needed to borrow a book?",
+          "french": "La bibliothèque est ouverte jusqu'à vingt heures. Les étudiants peuvent y travailler au calme. Pour emprunter un livre, il faut une carte d'étudiant.",
+          "options": [
+            "a student card",
+            "a password",
+            "a teacher",
+            "an exam"
+          ],
+          "answer": "a student card",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Il faut une carte d'étudiant.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short paragraph about your studies and how long you have studied. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "J'étudie à l'université depuis deux ans. Je prépare une licence.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use study vocabulary and depuis.",
+          "audioFile": null,
+          "checklist": [
+            "I named a subject or course.",
+            "I used depuis.",
+            "I gave a duration.",
+            "I checked verb forms."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u5-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "J'étudie à l'université depuis deux ans. Je prépare une licence.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u5-l3-block-05"
+        },
+        {
+          "id": "a2-u5-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez votre parcours d'études en trois phrases.",
+          "englishGuidance": "Present your studies in three sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u5-l4",
+      "unitId": "a2-u5",
+      "title": "A simple interview",
+      "topic": "Job interviews and polite questions",
+      "summary": "Ask and answer simple interview questions politely.",
+      "objectives": [
+        "Use polite question forms.",
+        "Describe experience and skills.",
+        "Talk about availability."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u5-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u5-l4-grammar-01",
+          "title": "Polite questions",
+          "explanation": "Pourriez-vous + infinitive and puis-je + infinitive make requests more polite.",
+          "examples": [
+            "Pourriez-vous présenter votre parcours ?",
+            "Puis-je poser une question ?",
+            "Pourriez-vous répéter, s'il vous plaît ?"
+          ]
+        },
+        {
+          "id": "a2-u5-l4-grammar-02",
+          "title": "Availability",
+          "explanation": "Use être disponible + time, and à partir de for a starting point.",
+          "examples": [
+            "Je suis disponible en mai.",
+            "Je suis disponible à partir de lundi.",
+            "Elle est disponible le matin."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u5-l4-vocab-v01",
+          "french": "entretien",
+          "english": "interview",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v01.mp3",
+          "exampleFrench": "J'ai un entretien demain.",
+          "exampleEnglish": "I have an interview tomorrow."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v02",
+          "french": "candidat",
+          "english": "candidate",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v02.mp3",
+          "exampleFrench": "Le candidat attend dehors.",
+          "exampleEnglish": "The candidate is waiting outside."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v03",
+          "french": "recruteur",
+          "english": "recruiter",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v03.mp3",
+          "exampleFrench": "Le recruteur pose des questions.",
+          "exampleEnglish": "The recruiter asks questions."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v04",
+          "french": "expérience",
+          "english": "experience",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v04.mp3",
+          "exampleFrench": "J'ai trois ans d'expérience.",
+          "exampleEnglish": "I have three years of experience."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v05",
+          "french": "compétence",
+          "english": "skill",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v05.mp3",
+          "exampleFrench": "Cette compétence est utile.",
+          "exampleEnglish": "This skill is useful."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v06",
+          "french": "qualité",
+          "english": "strength",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v06.mp3",
+          "exampleFrench": "Ma qualité est la patience.",
+          "exampleEnglish": "My strength is patience."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v07",
+          "french": "défaut",
+          "english": "weakness",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v07.mp3",
+          "exampleFrench": "Mon défaut est l'impatience.",
+          "exampleEnglish": "My weakness is impatience."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v08",
+          "french": "motivation",
+          "english": "motivation",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v08.mp3",
+          "exampleFrench": "Ma motivation est forte.",
+          "exampleEnglish": "My motivation is strong."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v09",
+          "french": "disponible",
+          "english": "available",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v09.mp3",
+          "exampleFrench": "Je suis disponible lundi.",
+          "exampleEnglish": "I am available on Monday."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v10",
+          "french": "salaire",
+          "english": "salary",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v10.mp3",
+          "exampleFrench": "Le salaire est correct.",
+          "exampleEnglish": "The salary is fair."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v11",
+          "french": "horaire",
+          "english": "schedule",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v11.mp3",
+          "exampleFrench": "L'horaire est flexible.",
+          "exampleEnglish": "The schedule is flexible."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v12",
+          "french": "contrat",
+          "english": "contract",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v12.mp3",
+          "exampleFrench": "Le contrat commence en mai.",
+          "exampleEnglish": "The contract starts in May."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v13",
+          "french": "question",
+          "english": "question",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v13.mp3",
+          "exampleFrench": "Puis-je poser une question ?",
+          "exampleEnglish": "May I ask a question?"
+        },
+        {
+          "id": "a2-u5-l4-vocab-v14",
+          "french": "réponse",
+          "english": "answer",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v14.mp3",
+          "exampleFrench": "Sa réponse est claire.",
+          "exampleEnglish": "Her answer is clear."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v15",
+          "french": "présenter",
+          "english": "to introduce",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v15.mp3",
+          "exampleFrench": "Je vais me présenter.",
+          "exampleEnglish": "I am going to introduce myself."
+        },
+        {
+          "id": "a2-u5-l4-vocab-v16",
+          "french": "embaucher",
+          "english": "to hire",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l4-vocab-v16.mp3",
+          "exampleFrench": "L'entreprise veut embaucher deux personnes.",
+          "exampleEnglish": "The company wants to hire two people."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u5-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Prepare for a simple job interview.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u5-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Poser et répondre à des questions d'entretien simples.",
+              "english": "Ask and answer simple interview questions.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u5-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez ces mots : entretien, candidat, expérience, compétence.",
+              "english": "Look at these words: interview, candidate, experience, skill.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u5-l4-block-03",
+              "kind": "Explanation",
+              "title": "Polite questions",
+              "french": "Pourriez-vous présenter votre parcours ?",
+              "english": "Pourriez-vous + infinitive and puis-je + infinitive make requests more polite.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l4-block-03.mp3"
+            },
+            {
+              "id": "a2-u5-l4-block-04",
+              "kind": "Explanation",
+              "title": "Availability",
+              "french": "Je suis disponible en mai.",
+              "english": "Use être disponible + time, and à partir de for a starting point.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l4-block-04.mp3"
+            },
+            {
+              "id": "a2-u5-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Bonjour, je m'appelle Lina. J'ai deux ans d'expérience et je suis disponible en mai.",
+              "english": "Hello, my name is Lina. I have two years of experience and I am available in May.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u5-l4-block-06",
+              "kind": "Dialogue",
+              "title": "At the interview",
+              "french": "Recruteur : Bonjour, asseyez-vous. Pourriez-vous vous présenter ?\nCandidat : Bonjour, je m'appelle Yanis. J'ai deux ans d'expérience dans une petite entreprise.\nRecruteur : Quelles sont vos qualités ?\nCandidat : Je suis organisé et j'aime travailler en équipe.\nRecruteur : Quand êtes-vous disponible ?\nCandidat : Je suis disponible à partir de mai.",
+              "english": "Recruiter: Hello, please sit down. Could you introduce yourself?\nCandidate: Hello, my name is Yanis. I have two years of experience in a small company.\nRecruiter: What are your strengths?\nCandidate: I am organised and I like working in a team.\nRecruiter: When are you available?\nCandidate: I am available from May.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l4-block-06.mp3"
+            },
+            {
+              "id": "a2-u5-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le candidat a trois ans d'expérience.",
+              "english": "The candidate has three years of experience.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l4-block-07.mp3"
+            },
+            {
+              "id": "a2-u5-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Pourriez-vous parler de votre expérience ? Oui, j'ai travaillé dans une entreprise.",
+              "english": "Could you talk about your experience? Yes, I worked in a company.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l4-block-08.mp3"
+            },
+            {
+              "id": "a2-u5-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Jouez un petit entretien : présentez-vous et posez deux questions.",
+              "english": "Role-play a short interview: introduce yourself and ask two questions.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u5-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u5-l4-ex-mc-01",
+                "a2-u5-l4-ex-mc-02",
+                "a2-u5-l4-ex-fb-01",
+                "a2-u5-l4-ex-wo-01",
+                "a2-u5-l4-ex-tr-01",
+                "a2-u5-l4-ex-dict-01",
+                "a2-u5-l4-ex-dialogue-01",
+                "a2-u5-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u5-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : l'entretien, les questions polies et la disponibilité.",
+              "english": "Today: the interview, polite questions and availability.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u5-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « entretien ».",
+          "french": "Bonjour, je m'appelle Lina. J'ai deux ans d'expérience et je suis disponible en mai.",
+          "options": [
+            "interview",
+            "meeting",
+            "holiday",
+            "exam"
+          ],
+          "answer": "interview",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un entretien is an interview.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le candidat a trois ans d'expérience.",
+          "options": [
+            "Le candidat a trois ans d'expérience.",
+            "Le recruteur a trois ans d'expérience.",
+            "Le candidat cherche un stage.",
+            "Le recruteur cherche un bureau."
+          ],
+          "answer": "Le candidat a trois ans d'expérience.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear candidat, trois ans and expérience.",
+          "audioFile": "media/audio/a2-u5-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u5-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete the polite question.",
+          "french": "Pourriez-vous ___ votre parcours ?",
+          "options": [
+            "présenter",
+            "présente",
+            "présentez",
+            "présentons"
+          ],
+          "answer": "présenter",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Pourriez-vous + infinitive is a polite request.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I have three years of experience'.",
+          "french": null,
+          "options": null,
+          "answer": "J'ai trois ans d'expérience",
+          "acceptableAnswers": null,
+          "tokens": [
+            "J'ai",
+            "trois",
+            "ans",
+            "d'expérience"
+          ],
+          "explanation": "Avoir + duration + de + noun.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je suis disponible à partir de lundi.",
+          "options": null,
+          "answer": "I am available from Monday.",
+          "acceptableAnswers": [
+            "I am available from Monday",
+            "I am available starting Monday"
+          ],
+          "tokens": null,
+          "explanation": "À partir de marks the start.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais me présenter et parler de mon expérience.",
+          "acceptableAnswers": [
+            "Je vais me présenter et parler de mon expérience"
+          ],
+          "tokens": null,
+          "explanation": "I am going to introduce myself and talk about my experience.",
+          "audioFile": "media/audio/a2-u5-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u5-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the polite question.",
+          "french": "___ vous présenter votre parcours ?",
+          "options": [
+            "Pourriez",
+            "Pouvez",
+            "Voulez",
+            "Devez"
+          ],
+          "answer": "Pourriez",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Pourriez-vous is the polite conditional form used in this interview context.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write four answers for a simple job interview: experience, skills, availability and motivation. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je m'appelle Lina. J'ai deux ans d'expérience et je suis disponible en mai.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use interview vocabulary and polite forms.",
+          "audioFile": null,
+          "checklist": [
+            "I described my experience.",
+            "I named two skills.",
+            "I said when I am available.",
+            "I explained my motivation."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u5-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Bonjour, je m'appelle Lina. J'ai deux ans d'expérience et je suis disponible en mai.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u5-l4-block-05"
+        },
+        {
+          "id": "a2-u5-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Jouez un petit entretien : présentez-vous et posez deux questions.",
+          "englishGuidance": "Role-play a short interview: introduce yourself and ask two questions.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u5-l5",
+      "unitId": "a2-u5",
+      "title": "A profile message",
+      "topic": "Professional profiles and goals",
+      "summary": "Write a short professional profile with skills and goals.",
+      "objectives": [
+        "Describe skills and experience.",
+        "Use adjective agreement.",
+        "Write a clear profile message."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u5-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u5-l5-grammar-01",
+          "title": "Adjective agreement",
+          "explanation": "Adjectives agree with the noun: organisé/organisée/organisés/organisées.",
+          "examples": [
+            "Elle est organisée.",
+            "Ils sont organisés.",
+            "Elles sont autonomes."
+          ]
+        },
+        {
+          "id": "a2-u5-l5-grammar-02",
+          "title": "Goal + infinitive",
+          "explanation": "Use mon objectif est de + infinitive to state a goal.",
+          "examples": [
+            "Mon objectif est de progresser.",
+            "Mon but est de rejoindre une équipe.",
+            "Je voudrais travailler à l'étranger."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u5-l5-vocab-v01",
+          "french": "profil",
+          "english": "profile",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v01.mp3",
+          "exampleFrench": "Mon profil est en ligne.",
+          "exampleEnglish": "My profile is online."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v02",
+          "french": "réseau",
+          "english": "network",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v02.mp3",
+          "exampleFrench": "Je développe mon réseau.",
+          "exampleEnglish": "I am building my network."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v03",
+          "french": "CV",
+          "english": "CV",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v03.mp3",
+          "exampleFrench": "J'envoie mon CV.",
+          "exampleEnglish": "I am sending my CV."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v04",
+          "french": "lettre de motivation",
+          "english": "cover letter",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v04.mp3",
+          "exampleFrench": "La lettre de motivation est courte.",
+          "exampleEnglish": "The cover letter is short."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v05",
+          "french": "parcours",
+          "english": "background",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v05.mp3",
+          "exampleFrench": "Mon parcours est varié.",
+          "exampleEnglish": "My background is varied."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v06",
+          "french": "objectif",
+          "english": "goal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v06.mp3",
+          "exampleFrench": "Mon objectif est un poste stable.",
+          "exampleEnglish": "My goal is a stable job."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v07",
+          "french": "langue",
+          "english": "language",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v07.mp3",
+          "exampleFrench": "Je parle trois langues.",
+          "exampleEnglish": "I speak three languages."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v08",
+          "french": "informatique",
+          "english": "IT",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v08.mp3",
+          "exampleFrench": "J'ai des compétences en informatique.",
+          "exampleEnglish": "I have IT skills."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v09",
+          "french": "équipe",
+          "english": "team",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v09.mp3",
+          "exampleFrench": "Je travaille en équipe.",
+          "exampleEnglish": "I work in a team."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v10",
+          "french": "autonome",
+          "english": "independent",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v10.mp3",
+          "exampleFrench": "Je suis autonome.",
+          "exampleEnglish": "I am independent."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v11",
+          "french": "organisé",
+          "english": "organised",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v11.mp3",
+          "exampleFrench": "Elle est très organisée.",
+          "exampleEnglish": "She is very organised."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v12",
+          "french": "contacter",
+          "english": "to contact",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v12.mp3",
+          "exampleFrench": "Vous pouvez me contacter par courriel.",
+          "exampleEnglish": "You can contact me by email."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v13",
+          "french": "rejoindre",
+          "english": "to join",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v13.mp3",
+          "exampleFrench": "Je voudrais rejoindre votre équipe.",
+          "exampleEnglish": "I would like to join your team."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v14",
+          "french": "opportunité",
+          "english": "opportunity",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v14.mp3",
+          "exampleFrench": "Cette opportunité m'intéresse.",
+          "exampleEnglish": "This opportunity interests me."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v15",
+          "french": "candidature",
+          "english": "application",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v15.mp3",
+          "exampleFrench": "J'envoie ma candidature.",
+          "exampleEnglish": "I am sending my application."
+        },
+        {
+          "id": "a2-u5-l5-vocab-v16",
+          "french": "poste",
+          "english": "position",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l5-vocab-v16.mp3",
+          "exampleFrench": "Le poste est à temps plein.",
+          "exampleEnglish": "The position is full-time."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u5-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Write a profile with skills, experience and goals.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u5-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Rédiger un court profil professionnel.",
+              "english": "Write a short professional profile.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u5-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez ces mots : profil, réseau, compétence, objectif.",
+              "english": "Look at these words: profile, network, skill, goal.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u5-l5-block-03",
+              "kind": "Explanation",
+              "title": "Adjective agreement",
+              "french": "Elle est organisée.",
+              "english": "Adjectives agree with the noun: organisé/organisée/organisés/organisées.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l5-block-03.mp3"
+            },
+            {
+              "id": "a2-u5-l5-block-04",
+              "kind": "Explanation",
+              "title": "Goal + infinitive",
+              "french": "Mon objectif est de progresser.",
+              "english": "Use mon objectif est de + infinitive to state a goal.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l5-block-04.mp3"
+            },
+            {
+              "id": "a2-u5-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je suis assistante et je parle trois langues. Mon objectif est de rejoindre une équipe internationale.",
+              "english": "I am an assistant and I speak three languages. My goal is to join an international team.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u5-l5-block-06",
+              "kind": "Reading",
+              "title": "A training course page",
+              "french": "Formation : communication professionnelle. Durée : huit semaines. Objectif : améliorer les présentations et les courriels. Public : jeunes diplômés. Inscription avant le 15 septembre. Les participants travaillent en petits groupes et préparent une présentation finale.",
+              "english": "Course: professional communication. Length: eight weeks. Goal: improve presentations and emails. Audience: recent graduates. Enrolment before 15 September. Participants work in small groups and prepare a final presentation.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l5-block-06.mp3"
+            },
+            {
+              "id": "a2-u5-l5-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je voudrais rejoindre votre équipe.",
+              "english": "I would like to join your team.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l5-block-07.mp3"
+            },
+            {
+              "id": "a2-u5-l5-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je travaille en équipe, je suis autonome et j'aime apprendre.",
+              "english": "I work in a team, I am independent and I like learning.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l5-block-08.mp3"
+            },
+            {
+              "id": "a2-u5-l5-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Rédigez un message de profil de quatre phrases.",
+              "english": "Write a four-sentence profile message.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l5-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u5-l5-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u5-l5-ex-mc-01",
+                "a2-u5-l5-ex-mc-02",
+                "a2-u5-l5-ex-fb-01",
+                "a2-u5-l5-ex-wo-01",
+                "a2-u5-l5-ex-tr-01",
+                "a2-u5-l5-ex-dict-01",
+                "a2-u5-l5-ex-read-01",
+                "a2-u5-l5-ex-read-02",
+                "a2-u5-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u5-l5-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le profil, les compétences et les objectifs.",
+              "english": "Today: the profile, skills and goals.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u5-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « profil ».",
+          "french": "Je suis assistante et je parle trois langues. Mon objectif est de rejoindre une équipe internationale.",
+          "options": [
+            "profile",
+            "letter",
+            "office",
+            "project"
+          ],
+          "answer": "profile",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un profil is a profile.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je voudrais rejoindre votre équipe.",
+          "options": [
+            "Je voudrais rejoindre votre équipe.",
+            "Je voudrais contacter votre équipe.",
+            "Je voudrais quitter votre équipe.",
+            "Je voudrais présenter votre équipe."
+          ],
+          "answer": "Je voudrais rejoindre votre équipe.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear voudrais, rejoindre and équipe.",
+          "audioFile": "media/audio/a2-u5-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u5-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct adjective form.",
+          "french": "Elle est très ___.",
+          "options": [
+            "organisée",
+            "organisé",
+            "organisées",
+            "organiser"
+          ],
+          "answer": "organisée",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The adjective agrees with elle: organisée.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I would like to join your team'.",
+          "french": null,
+          "options": null,
+          "answer": "Je voudrais rejoindre votre équipe",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "voudrais",
+            "rejoindre",
+            "votre",
+            "équipe"
+          ],
+          "explanation": "Vouloir in the conditional + infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Mon objectif est de travailler dans une équipe internationale.",
+          "options": null,
+          "answer": "My goal is to work in an international team.",
+          "acceptableAnswers": [
+            "My goal is to work in an international team",
+            "My objective is to work in an international team"
+          ],
+          "tokens": null,
+          "explanation": "Mon objectif est de + infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je parle trois langues et je travaille en équipe.",
+          "acceptableAnswers": [
+            "Je parle trois langues et je travaille en équipe"
+          ],
+          "tokens": null,
+          "explanation": "I speak three languages and I work in a team.",
+          "audioFile": "media/audio/a2-u5-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u5-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What do participants prepare?",
+          "french": "Formation : communication professionnelle. Durée : huit semaines. Objectif : améliorer les présentations et les courriels. Public : jeunes diplômés. Inscription avant le 15 septembre. Les participants travaillent en petits groupes et préparent une présentation finale.",
+          "options": [
+            "a final presentation",
+            "a written exam",
+            "a new office",
+            "a language test"
+          ],
+          "answer": "a final presentation",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "They prepare a final presentation.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "When is enrolment?",
+          "french": "Formation : communication professionnelle. Durée : huit semaines. Objectif : améliorer les présentations et les courriels. Public : jeunes diplômés. Inscription avant le 15 septembre. Les participants travaillent en petits groupes et préparent une présentation finale.",
+          "options": [
+            "before 15 September",
+            "after 15 September",
+            "in eight weeks",
+            "in May"
+          ],
+          "answer": "before 15 September",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Inscription avant le 15 septembre.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short profile message for a professional network. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je suis assistante et je parle trois langues. Mon objectif est de rejoindre une équipe internationale.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use profile vocabulary and a clear structure.",
+          "audioFile": null,
+          "checklist": [
+            "I gave my current role.",
+            "I named two skills.",
+            "I said what I am looking for.",
+            "I used a polite closing."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u5-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je suis assistante et je parle trois langues. Mon objectif est de rejoindre une équipe internationale.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u5-l5-block-05"
+        },
+        {
+          "id": "a2-u5-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Rédigez un message de profil de quatre phrases.",
+          "englishGuidance": "Write a four-sentence profile message.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a2-u5-l6",
+      "unitId": "a2-u5",
+      "title": "Review",
+      "topic": "Work, study and plans review",
+      "summary": "Review jobs, studies, interviews and future plans.",
+      "objectives": [
+        "Review work and study vocabulary.",
+        "Use futur proche and depuis.",
+        "Present a short career plan."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a2-u5-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a2-u5-l6-grammar-01",
+          "title": "Futur proche review",
+          "explanation": "Aller + infinitive for plans; use time markers to organize them.",
+          "examples": [
+            "Je vais candidater demain.",
+            "Nous allons suivre une formation.",
+            "Elle va progresser."
+          ]
+        },
+        {
+          "id": "a2-u5-l6-grammar-02",
+          "title": "Depuis and il y a review",
+          "explanation": "Depuis + present for an ongoing duration; il y a + duration for a past point.",
+          "examples": [
+            "Je travaille ici depuis un an.",
+            "Il y a un an, j'ai commencé.",
+            "Elle étudie depuis septembre."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a2-u5-l6-vocab-v01",
+          "french": "carrière",
+          "english": "career",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v01.mp3",
+          "exampleFrench": "Je construis ma carrière.",
+          "exampleEnglish": "I am building my career."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v02",
+          "french": "entretien d'embauche",
+          "english": "job interview",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v02.mp3",
+          "exampleFrench": "L'entretien d'embauche est important.",
+          "exampleEnglish": "The job interview is important."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v03",
+          "french": "plan de carrière",
+          "english": "career plan",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v03.mp3",
+          "exampleFrench": "Mon plan de carrière est clair.",
+          "exampleEnglish": "My career plan is clear."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v04",
+          "french": "objectif professionnel",
+          "english": "professional goal",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v04.mp3",
+          "exampleFrench": "Mon objectif professionnel est de devenir manager.",
+          "exampleEnglish": "My professional goal is to become a manager."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v05",
+          "french": "formation continue",
+          "english": "continuing education",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v05.mp3",
+          "exampleFrench": "La formation continue est utile.",
+          "exampleEnglish": "Continuing education is useful."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v06",
+          "french": "compétence technique",
+          "english": "technical skill",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v06.mp3",
+          "exampleFrench": "Cette compétence technique est demandée.",
+          "exampleEnglish": "This technical skill is in demand."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v07",
+          "french": "expérience professionnelle",
+          "english": "work experience",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v07.mp3",
+          "exampleFrench": "Mon expérience professionnelle est solide.",
+          "exampleEnglish": "My work experience is solid."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v08",
+          "french": "recherche d'emploi",
+          "english": "job search",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v08.mp3",
+          "exampleFrench": "Ma recherche d'emploi continue.",
+          "exampleEnglish": "My job search continues."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v09",
+          "french": "candidater",
+          "english": "to apply",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v09.mp3",
+          "exampleFrench": "Je vais candidater demain.",
+          "exampleEnglish": "I am going to apply tomorrow."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v10",
+          "french": "postuler",
+          "english": "to apply",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v10.mp3",
+          "exampleFrench": "Elle postule pour ce poste.",
+          "exampleEnglish": "She is applying for this position."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v11",
+          "french": "recruter",
+          "english": "to recruit",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v11.mp3",
+          "exampleFrench": "Ils vont recruter un assistant.",
+          "exampleEnglish": "They are going to recruit an assistant."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v12",
+          "french": "se préparer",
+          "english": "to prepare oneself",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v12.mp3",
+          "exampleFrench": "Je me prépare pour l'entretien.",
+          "exampleEnglish": "I am preparing for the interview."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v13",
+          "french": "se renseigner",
+          "english": "to find out",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v13.mp3",
+          "exampleFrench": "Je me renseigne sur l'entreprise.",
+          "exampleEnglish": "I am finding out about the company."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v14",
+          "french": "progresser",
+          "english": "to progress",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v14.mp3",
+          "exampleFrench": "Je veux progresser dans mon travail.",
+          "exampleEnglish": "I want to progress in my work."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v15",
+          "french": "réussir un entretien",
+          "english": "to succeed in an interview",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v15.mp3",
+          "exampleFrench": "Elle a réussi son entretien.",
+          "exampleEnglish": "She succeeded in her interview."
+        },
+        {
+          "id": "a2-u5-l6-vocab-v16",
+          "french": "prochaine étape",
+          "english": "next step",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a2-u5-l6-vocab-v16.mp3",
+          "exampleFrench": "La prochaine étape est la formation.",
+          "exampleEnglish": "The next step is the course."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a2-u5-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Review the unit and present a career plan.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a2-u5-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Réviser le travail, les études et les projets.",
+              "english": "Review work, studies and plans.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a2-u5-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez ces mots : carrière, entretien, formation, objectif.",
+              "english": "Look at these words: career, interview, course, goal.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a2-u5-l6-block-03",
+              "kind": "Explanation",
+              "title": "Futur proche review",
+              "french": "Je vais candidater demain.",
+              "english": "Aller + infinitive for plans; use time markers to organize them.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l6-block-03.mp3"
+            },
+            {
+              "id": "a2-u5-l6-block-04",
+              "kind": "Explanation",
+              "title": "Depuis and il y a review",
+              "french": "Je travaille ici depuis un an.",
+              "english": "Depuis + present for an ongoing duration; il y a + duration for a past point.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l6-block-04.mp3"
+            },
+            {
+              "id": "a2-u5-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Mon objectif est de devenir responsable. Je vais suivre une formation et candidater.",
+              "english": "My goal is to become a manager. I am going to take a course and apply.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a2-u5-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Je vais me préparer pour mon prochain entretien.",
+              "english": "I am going to prepare for my next interview.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l6-block-06.mp3"
+            },
+            {
+              "id": "a2-u5-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je me prépare pour l'entretien et je me renseigne sur l'entreprise.",
+              "english": "I am preparing for the interview and finding out about the company.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l6-block-07.mp3"
+            },
+            {
+              "id": "a2-u5-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Présentez votre plan de carrière en cinq phrases.",
+              "english": "Present your career plan in five sentences.",
+              "ipa": null,
+              "audioFile": "media/audio/a2-u5-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a2-u5-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a2-u5-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a2-u5-l6-ex-mc-01",
+                "a2-u5-l6-ex-mc-02",
+                "a2-u5-l6-ex-fb-01",
+                "a2-u5-l6-ex-wo-01",
+                "a2-u5-l6-ex-tr-01",
+                "a2-u5-l6-ex-dict-01",
+                "a2-u5-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a2-u5-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : révision du travail, des études et des projets.",
+              "english": "Today: review of work, studies and plans.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a2-u5-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « carrière ».",
+          "french": "Mon objectif est de devenir responsable. Je vais suivre une formation et candidater.",
+          "options": [
+            "career",
+            "course",
+            "contract",
+            "colleague"
+          ],
+          "answer": "career",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Une carrière is a career.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Je vais me préparer pour mon prochain entretien.",
+          "options": [
+            "Je vais me préparer pour mon prochain entretien.",
+            "Je vais me renseigner sur mon prochain entretien.",
+            "Je vais annuler mon prochain entretien.",
+            "Je vais terminer mon prochain entretien."
+          ],
+          "answer": "Je vais me préparer pour mon prochain entretien.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear préparer, prochain and entretien.",
+          "audioFile": "media/audio/a2-u5-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "a2-u5-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of aller.",
+          "french": "Ils ___ recruter un assistant.",
+          "options": [
+            "vont",
+            "allez",
+            "vais",
+            "va"
+          ],
+          "answer": "vont",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Ils vont + infinitive.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'My next step is a training course'.",
+          "french": null,
+          "options": null,
+          "answer": "Ma prochaine étape est une formation",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Ma",
+            "prochaine",
+            "étape",
+            "est",
+            "une",
+            "formation"
+          ],
+          "explanation": "Prochaine agrees with étape.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Je vais candidater pour ce poste demain.",
+          "options": null,
+          "answer": "I am going to apply for this position tomorrow.",
+          "acceptableAnswers": [
+            "I am going to apply for this position tomorrow",
+            "I will apply for this position tomorrow"
+          ],
+          "tokens": null,
+          "explanation": "Candidater pour un poste means apply for a position.",
+          "audioFile": null
+        },
+        {
+          "id": "a2-u5-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je veux progresser dans mon travail.",
+          "acceptableAnswers": [
+            "Je veux progresser dans mon travail"
+          ],
+          "tokens": null,
+          "explanation": "I want to progress in my work.",
+          "audioFile": "media/audio/a2-u5-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a2-u5-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short career plan: your goal, one skill to improve and your next step. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Mon objectif est de devenir responsable. Je vais suivre une formation et candidater.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use career vocabulary and futur proche.",
+          "audioFile": null,
+          "checklist": [
+            "I stated a goal.",
+            "I named a skill.",
+            "I described a next step.",
+            "I used future forms."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a2-u5-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Mon objectif est de devenir responsable. Je vais suivre une formation et candidater.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a2-u5-l6-block-05"
+        },
+        {
+          "id": "a2-u5-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Présentez votre plan de carrière en cinq phrases.",
+          "englishGuidance": "Present your career plan in five sentences.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "a2-u5-can-01",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Understand a short job interview and identify experience and availability.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u5-can-02",
+      "level": "A2",
+      "mode": "Reception",
+      "skills": [
+        "Meaning"
+      ],
+      "text": "Understand a training-course page and its practical details.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u5-can-03",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Talk about future work or study plans with aller + infinitive.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u5-can-04",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Describe studies, qualifications and how long you have studied.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u5-can-05",
+      "level": "A2",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a short professional profile with skills and goals.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a2-u5-can-06",
+      "level": "A2",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a simple career plan and its next step to someone else.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "a2-u5-edge-01",
+      "fromId": "a2-u5-l1",
+      "toId": "a2-u5-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u5-edge-02",
+      "fromId": "a2-u5-l2",
+      "toId": "a2-u5-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u5-edge-03",
+      "fromId": "a2-u5-l3",
+      "toId": "a2-u5-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u5-edge-04",
+      "fromId": "a2-u5-l4",
+      "toId": "a2-u5-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u5-edge-05",
+      "fromId": "a2-u5-l5",
+      "toId": "a2-u5-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u5-edge-06",
+      "fromId": "a2-u5-l6",
+      "toId": "a2-u5-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a2-u5-edge-07",
+      "fromId": "a2-u5-in-01-check-01",
+      "toId": "a2-u5-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u5-edge-08",
+      "fromId": "a2-u5-in-02-check-01",
+      "toId": "a2-u5-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u5-edge-09",
+      "fromId": "a2-u5-in-03-check-01",
+      "toId": "a2-u5-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u5-edge-10",
+      "fromId": "a2-u5-in-04-check-01",
+      "toId": "a2-u5-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u5-edge-11",
+      "fromId": "a2-u5-in-05-check-01",
+      "toId": "a2-u5-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u5-edge-12",
+      "fromId": "a2-u5-in-06-check-01",
+      "toId": "a2-u5-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u5-edge-13",
+      "fromId": "a2-u5-task-01",
+      "toId": "a2-u5-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u5-edge-14",
+      "fromId": "a2-u5-l2-ex-fb-01",
+      "toId": "a2-u5-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "a2-u5-edge-15",
+      "fromId": "a2-u5-l2-ex-writ-01",
+      "toId": "a2-u5-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u5-edge-16",
+      "fromId": "a2-u5-l4-ex-writ-01",
+      "toId": "a2-u5-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u5-edge-17",
+      "fromId": "a2-u5-l5-ex-writ-01",
+      "toId": "a2-u5-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a2-u5-edge-18",
+      "fromId": "a2-u5-l6-ex-writ-01",
+      "toId": "a2-u5-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "a2-u5-in-01",
+      "lessonId": "a2-u5-l1",
+      "title": "Job profiles",
+      "mode": "Reading",
+      "french": "Je m'appelle Sami. Je suis ingénieur dans une petite entreprise. Ma sœur est infirmière. Elle travaille à l'hôpital. Mon père est facteur et ma mère est professeure.",
+      "english": "Sami is an engineer. His sister is a nurse. His father is a postman and his mother is a teacher.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u5-l1-vocab-v01",
+        "a2-u5-l1-vocab-v02",
+        "a2-u5-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u5-l1-grammar-01",
+        "a2-u5-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u5-can-01"
+      ],
+      "checks": [
+        {
+          "id": "a2-u5-in-01-check-01",
+          "prompt": "What is Sami's job?",
+          "options": [
+            "engineer",
+            "nurse",
+            "postman",
+            "teacher"
+          ],
+          "answer": "engineer",
+          "explanation": "Sami says je suis ingénieur.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u5-in-01-check-02",
+          "prompt": "Where does his sister work?",
+          "options": [
+            "at the hospital",
+            "at the office",
+            "outside",
+            "at school"
+          ],
+          "answer": "at the hospital",
+          "explanation": "She works at the hospital.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key information to a partner in one or two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 developing"
+    },
+    {
+      "id": "a2-u5-in-02",
+      "lessonId": "a2-u5-l2",
+      "title": "A training plan",
+      "mode": "Reading",
+      "french": "Mon projet : suivre une formation en informatique. Je vais commencer en janvier. La formation dure six mois. Ensuite, je vais chercher un stage dans une entreprise.",
+      "english": "My plan: take an IT course. I am going to start in January. The course lasts six months. Then I am going to look for an internship in a company.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u5-l2-vocab-v01",
+        "a2-u5-l2-vocab-v02",
+        "a2-u5-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u5-l2-grammar-01",
+        "a2-u5-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u5-can-02"
+      ],
+      "checks": [
+        {
+          "id": "a2-u5-in-02-check-01",
+          "prompt": "When does the course start?",
+          "options": [
+            "January",
+            "June",
+            "July",
+            "December"
+          ],
+          "answer": "January",
+          "explanation": "The text says je vais commencer en janvier.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u5-in-02-check-02",
+          "prompt": "What does the person want after the course?",
+          "options": [
+            "an internship",
+            "a degree",
+            "a holiday",
+            "a house"
+          ],
+          "answer": "an internship",
+          "explanation": "Ensuite, je vais chercher un stage.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key information to a partner in one or two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 developing"
+    },
+    {
+      "id": "a2-u5-in-03",
+      "lessonId": "a2-u5-l3",
+      "title": "Course information",
+      "mode": "Reading",
+      "french": "Le cours d'histoire commence le 5 octobre. Il a lieu le mardi et le jeudi, de 14 h à 16 h. L'inscription est en ligne. Les étudiants peuvent demander une bourse.",
+      "english": "The history course starts on 5 October. It takes place on Tuesday and Thursday, from 2 pm to 4 pm. Enrolment is online. Students can apply for a scholarship.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u5-l3-vocab-v01",
+        "a2-u5-l3-vocab-v02",
+        "a2-u5-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u5-l3-grammar-01",
+        "a2-u5-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u5-can-03"
+      ],
+      "checks": [
+        {
+          "id": "a2-u5-in-03-check-01",
+          "prompt": "When does the course start?",
+          "options": [
+            "5 October",
+            "5 November",
+            "14 October",
+            "16 October"
+          ],
+          "answer": "5 October",
+          "explanation": "The text gives 5 octobre.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u5-in-03-check-02",
+          "prompt": "How can students enrol?",
+          "options": [
+            "online",
+            "by phone",
+            "at the library",
+            "in class"
+          ],
+          "answer": "online",
+          "explanation": "L'inscription est en ligne.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key information to a partner in one or two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 developing"
+    },
+    {
+      "id": "a2-u5-in-04",
+      "lessonId": "a2-u5-l4",
+      "title": "Interview notes",
+      "mode": "Reading",
+      "french": "Poste : assistant administratif. Le candidat a deux ans d'expérience. Il est organisé et travaille en équipe. Il est disponible en mai. Le salaire est de 2 100 euros par mois.",
+      "english": "Position: administrative assistant. The candidate has two years of experience. He is organised and works in a team. He is available in May. The salary is 2,100 euros per month.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u5-l4-vocab-v01",
+        "a2-u5-l4-vocab-v02",
+        "a2-u5-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u5-l4-grammar-01",
+        "a2-u5-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u5-can-04"
+      ],
+      "checks": [
+        {
+          "id": "a2-u5-in-04-check-01",
+          "prompt": "What is the candidate's experience?",
+          "options": [
+            "two years",
+            "three years",
+            "one month",
+            "five years"
+          ],
+          "answer": "two years",
+          "explanation": "The notes say deux ans d'expérience.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u5-in-04-check-02",
+          "prompt": "When is the candidate available?",
+          "options": [
+            "May",
+            "March",
+            "Monday",
+            "June"
+          ],
+          "answer": "May",
+          "explanation": "Il est disponible en mai.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key information to a partner in one or two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 developing"
+    },
+    {
+      "id": "a2-u5-in-05",
+      "lessonId": "a2-u5-l5",
+      "title": "Training course page",
+      "mode": "Reading",
+      "french": "Formation : communication professionnelle. Durée : huit semaines. Objectif : améliorer les présentations et les courriels. Public : jeunes diplômés. Inscription avant le 15 septembre.",
+      "english": "Course: professional communication. Length: eight weeks. Goal: improve presentations and emails. Audience: recent graduates. Enrolment before 15 September.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u5-l5-vocab-v01",
+        "a2-u5-l5-vocab-v02",
+        "a2-u5-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u5-l5-grammar-01",
+        "a2-u5-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u5-can-05"
+      ],
+      "checks": [
+        {
+          "id": "a2-u5-in-05-check-01",
+          "prompt": "How long is the course?",
+          "options": [
+            "eight weeks",
+            "eight months",
+            "two weeks",
+            "one year"
+          ],
+          "answer": "eight weeks",
+          "explanation": "Durée : huit semaines.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u5-in-05-check-02",
+          "prompt": "Who is the course for?",
+          "options": [
+            "recent graduates",
+            "children",
+            "managers only",
+            "teachers"
+          ],
+          "answer": "recent graduates",
+          "explanation": "Public : jeunes diplômés.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key information to a partner in one or two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 developing"
+    },
+    {
+      "id": "a2-u5-in-06",
+      "lessonId": "a2-u5-l6",
+      "title": "Career plan",
+      "mode": "Reading",
+      "french": "Mon objectif professionnel est de devenir responsable d'équipe. Je vais suivre une formation en gestion. Ensuite, je vais candidater pour un poste dans ma société. Je veux progresser étape par étape.",
+      "english": "My professional goal is to become a team leader. I am going to take a management course. Then I am going to apply for a position in my company. I want to progress step by step.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a2-u5-l6-vocab-v01",
+        "a2-u5-l6-vocab-v02",
+        "a2-u5-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "a2-u5-l6-grammar-01",
+        "a2-u5-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "a2-u5-can-06"
+      ],
+      "checks": [
+        {
+          "id": "a2-u5-in-06-check-01",
+          "prompt": "What is the person's goal?",
+          "options": [
+            "team leader",
+            "teacher",
+            "engineer",
+            "accountant"
+          ],
+          "answer": "team leader",
+          "explanation": "Devenir responsable d'équipe.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        },
+        {
+          "id": "a2-u5-in-06-check-02",
+          "prompt": "What will the person do after the course?",
+          "options": [
+            "apply for a position",
+            "leave the company",
+            "start a degree",
+            "change country"
+          ],
+          "answer": "apply for a position",
+          "explanation": "Ensuite, je vais candidater.",
+          "skill": "Meaning",
+          "acceptableAnswers": null
+        }
+      ],
+      "mediationPrompt": "Explain the key information to a partner in one or two sentences.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A2 developing"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "a2-u5-task-01",
+      "lessonId": "a2-u5-l6",
+      "title": "Profile and study plan",
+      "scenarioEnglish": "You are applying for a short training course and need to present your background and plans.",
+      "inputIds": [
+        "a2-u5-in-01",
+        "a2-u5-in-02"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Rédigez un court profil : votre situation actuelle, deux compétences et votre projet de formation. Ajoutez une phrase sur votre prochaine étape.",
+      "modelText": "Je suis assistant administratif et je travaille dans une petite entreprise. Je suis organisé et je parle deux langues. Je voudrais suivre une formation en communication professionnelle. Ma prochaine étape est de candidater avant septembre.",
+      "rubric": [
+        {
+          "id": "a2-u5-task-01-rub-01",
+          "text": "The profile states the current situation.",
+          "guidance": "Look for a job or study role."
+        },
+        {
+          "id": "a2-u5-task-01-rub-02",
+          "text": "The profile names two skills.",
+          "guidance": "Check adjectives and skills."
+        },
+        {
+          "id": "a2-u5-task-01-rub-03",
+          "text": "The training plan is clear.",
+          "guidance": "Look for vouloir, aller + infinitive or a course name."
+        },
+        {
+          "id": "a2-u5-task-01-rub-04",
+          "text": "The next step is explicit.",
+          "guidance": "Check prochaine étape or a future action."
+        }
+      ],
+      "canDoIds": [
+        "a2-u5-can-06"
+      ],
+      "reflectionPrompt": "Which part of your profile was hardest to make specific?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "a2-u5-spiral-01",
+      "fromLessonId": "a2-u5-l1",
+      "toLessonId": "a1-u4-l1",
+      "itemIds": [
+        "a1-u4-l1-ex-mc-01"
+      ],
+      "note": "Recycle café and shop vocabulary while talking about service jobs."
+    },
+    {
+      "id": "a2-u5-spiral-02",
+      "fromLessonId": "a2-u5-l6",
+      "toLessonId": "a1-u5-l1",
+      "itemIds": [
+        "a1-u5-l1-ex-mc-01"
+      ],
+      "note": "Recycle daily routine when describing a working day."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "a2-u5-cumcheck-01",
+    "title": "Work and study cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "a2-u5-l1-ex-mc-01",
+      "a2-u5-l1-ex-mc-02",
+      "a2-u5-l1-ex-fb-01",
+      "a2-u5-l1-ex-wo-01",
+      "a2-u5-l1-ex-tr-01",
+      "a2-u5-l1-ex-dict-01",
+      "a2-u5-l2-ex-mc-01",
+      "a2-u5-l2-ex-mc-02",
+      "a2-u5-l2-ex-fb-01",
+      "a2-u5-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "a2-u5-can-01",
+      "a2-u5-can-02",
+      "a2-u5-can-03",
+      "a2-u5-can-04",
+      "a2-u5-can-05",
+      "a2-u5-can-06"
+    ]
+  }
+}

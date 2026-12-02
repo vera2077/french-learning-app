@@ -1,0 +1,3725 @@
+{
+  "id": "a1-u6",
+  "title": "Town, directions and travel",
+  "description": "Find your way around town, ask for directions and buy a ticket.",
+  "canDo": [
+    "Understand simple directions to a place in town.",
+    "Understand a short timetable or ticket notice.",
+    "Ask politely where a place is.",
+    "Buy a simple ticket and understand the price.",
+    "Write a short route or one-day itinerary.",
+    "Explain a simple route to a visitor."
+  ],
+  "lessons": [
+    {
+      "id": "a1-u6-l1",
+      "unitId": "a1-u6",
+      "title": "Places in town",
+      "topic": "Local places",
+      "summary": "Name common places and say where they are.",
+      "objectives": [
+        "Name common places in town.",
+        "Use basic place vocabulary.",
+        "Ask where a place is."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u6-l1-grammar-01",
+          "title": "Places and articles",
+          "explanation": "Most place nouns use un/une. Use le, la, l' and les when the place is specific: la gare, le marché, l'école.",
+          "examples": [
+            "La gare est loin.",
+            "Le marché est ouvert.",
+            "L'école est petite."
+          ]
+        },
+        {
+          "id": "a1-u6-l1-grammar-02",
+          "title": "Où est...?",
+          "explanation": "Ask Où est followed by the place: Où est la banque ? Add s'il vous plaît for politeness.",
+          "examples": [
+            "Où est la poste ?",
+            "Où est le musée, s'il vous plaît ?",
+            "Où est la mairie ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u6-l1-vocab-v01",
+          "french": "banque",
+          "english": "bank",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v01.mp3",
+          "exampleFrench": "Je vais à la banque.",
+          "exampleEnglish": "I am going to the bank."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v02",
+          "french": "poste",
+          "english": "post office",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v02.mp3",
+          "exampleFrench": "La poste est ouverte.",
+          "exampleEnglish": "The post office is open."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v03",
+          "french": "mairie",
+          "english": "town hall",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v03.mp3",
+          "exampleFrench": "La mairie est sur la place.",
+          "exampleEnglish": "The town hall is on the square."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v04",
+          "french": "marché",
+          "english": "market",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v04.mp3",
+          "exampleFrench": "Le marché est le samedi.",
+          "exampleEnglish": "The market is on Saturday."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v05",
+          "french": "gare",
+          "english": "station",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v05.mp3",
+          "exampleFrench": "La gare est loin.",
+          "exampleEnglish": "The station is far."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v06",
+          "french": "bibliothèque",
+          "english": "library",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v06.mp3",
+          "exampleFrench": "La bibliothèque est calme.",
+          "exampleEnglish": "The library is quiet."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v07",
+          "french": "musée",
+          "english": "museum",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v07.mp3",
+          "exampleFrench": "Le musée est fermé le lundi.",
+          "exampleEnglish": "The museum is closed on Monday."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v08",
+          "french": "cinéma",
+          "english": "cinema",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v08.mp3",
+          "exampleFrench": "Le cinéma est près du parc.",
+          "exampleEnglish": "The cinema is near the park."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v09",
+          "french": "théâtre",
+          "english": "theatre",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v09.mp3",
+          "exampleFrench": "Le théâtre est au centre.",
+          "exampleEnglish": "The theatre is in the centre."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v10",
+          "french": "parc",
+          "english": "park",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v10.mp3",
+          "exampleFrench": "Le parc est grand.",
+          "exampleEnglish": "The park is big."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v11",
+          "french": "hôpital",
+          "english": "hospital",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v11.mp3",
+          "exampleFrench": "L'hôpital est à droite.",
+          "exampleEnglish": "The hospital is on the right."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v12",
+          "french": "école",
+          "english": "school",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v12.mp3",
+          "exampleFrench": "L'école est derrière la mairie.",
+          "exampleEnglish": "The school is behind the town hall."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v13",
+          "french": "rue",
+          "english": "street",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v13.mp3",
+          "exampleFrench": "La rue est petite.",
+          "exampleEnglish": "The street is small."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v14",
+          "french": "place",
+          "english": "square",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v14.mp3",
+          "exampleFrench": "La place est animée.",
+          "exampleEnglish": "The square is lively."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v15",
+          "french": "magasin",
+          "english": "shop",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v15.mp3",
+          "exampleFrench": "Le magasin ferme à sept heures.",
+          "exampleEnglish": "The shop closes at seven."
+        },
+        {
+          "id": "a1-u6-l1-vocab-v16",
+          "french": "quartier",
+          "english": "neighbourhood",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l1-vocab-v16.mp3",
+          "exampleFrench": "Mon quartier est tranquille.",
+          "exampleEnglish": "My neighbourhood is quiet."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u6-l1-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Meet places in town and ask where they are.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u6-l1-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Nommer les lieux de la ville.",
+              "english": "Name places in town.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u6-l1-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Regardez la photo : quels lieux reconnaissez-vous ?",
+              "english": "Look at the photo: which places do you recognise?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l1-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u6-l1-block-03",
+              "kind": "Explanation",
+              "title": "Places and articles",
+              "french": "La gare est loin.",
+              "english": "Most place nouns use un/une. Use le, la, l' and les when the place is specific: la gare, le marché, l'école.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l1-block-03.mp3"
+            },
+            {
+              "id": "a1-u6-l1-block-04",
+              "kind": "Explanation",
+              "title": "Où est...?",
+              "french": "Où est la poste ?",
+              "english": "Ask Où est followed by the place: Où est la banque ? Add s'il vous plaît for politeness.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l1-block-04.mp3"
+            },
+            {
+              "id": "a1-u6-l1-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "La banque est sur la place. La poste est à côté.",
+              "english": "The bank is on the square. The post office is next to it.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l1-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l1-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u6-l1-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le musée est fermé le lundi. La bibliothèque est ouverte.",
+              "english": "The museum is closed on Monday. The library is open.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l1-block-06.mp3"
+            },
+            {
+              "id": "a1-u6-l1-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "La gare est à droite, la mairie est à gauche.",
+              "english": "The station is on the right, the town hall on the left.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l1-block-07.mp3"
+            },
+            {
+              "id": "a1-u6-l1-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Nommez trois lieux dans votre quartier.",
+              "english": "Name three places in your neighbourhood.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l1-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l1-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u6-l1-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u6-l1-ex-mc-01",
+                "a1-u6-l1-ex-mc-02",
+                "a1-u6-l1-ex-fb-01",
+                "a1-u6-l1-ex-wo-01",
+                "a1-u6-l1-ex-tr-01",
+                "a1-u6-l1-ex-dict-01",
+                "a1-u6-l1-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u6-l1-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : la banque, la poste et la gare.",
+              "english": "Today: the bank, the post office and the station.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u6-l1-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « banque ».",
+          "french": "Je vais à la banque.",
+          "options": [
+            "bank",
+            "station",
+            "museum",
+            "school"
+          ],
+          "answer": "bank",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "La banque is the bank.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l1-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le musée est fermé le lundi.",
+          "options": [
+            "Le musée est fermé le lundi.",
+            "La banque est ouverte le lundi.",
+            "La gare est loin.",
+            "L'école est petite."
+          ],
+          "answer": "Le musée est fermé le lundi.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear musée, fermé and lundi.",
+          "audioFile": "media/audio/a1-u6-l1-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u6-l1-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct article.",
+          "french": "Je vais à ___ gare.",
+          "options": [
+            "la",
+            "le",
+            "les",
+            "l'"
+          ],
+          "answer": "la",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Gare is feminine, so use la.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l1-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to ask where the bank is.",
+          "french": null,
+          "options": null,
+          "answer": "Où est la banque",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Où",
+            "est",
+            "la",
+            "banque"
+          ],
+          "explanation": "Où est, then la banque.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l1-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La poste est sur la place.",
+          "options": null,
+          "answer": "The post office is on the square.",
+          "acceptableAnswers": [
+            "The post office is on the square",
+            "The post office is in the square"
+          ],
+          "tokens": null,
+          "explanation": "Sur la place means on/in the square.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l1-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "La gare est à droite.",
+          "acceptableAnswers": [
+            "La gare est à droite"
+          ],
+          "tokens": null,
+          "explanation": "The station is on the right.",
+          "audioFile": "media/audio/a1-u6-l1-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u6-l1-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences naming places in your town. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "La banque est sur la place. La poste est à côté.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use la, le or l' with each place.",
+          "audioFile": null,
+          "checklist": [
+            "I named three places.",
+            "I used the correct article.",
+            "I checked spelling."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u6-l1-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "La banque est sur la place. La poste est à côté.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u6-l1-block-05"
+        },
+        {
+          "id": "a1-u6-l1-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Nommez trois lieux dans votre quartier.",
+          "englishGuidance": "Name three places in your neighbourhood.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l2",
+      "unitId": "a1-u6",
+      "title": "Where are you going?",
+      "topic": "Aller and places",
+      "summary": "Say where you and others are going.",
+      "objectives": [
+        "Conjugate aller in the present.",
+        "Use à + place correctly.",
+        "Say where someone is going."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u6-l1"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u6-l2-grammar-01",
+          "title": "Aller + à",
+          "explanation": "Aller means to go. With à, use au for masculine places, à la for feminine places, à l' before a vowel and aux for plural places.",
+          "examples": [
+            "Je vais au marché.",
+            "Elle va à la banque.",
+            "Nous allons aux toilettes."
+          ]
+        },
+        {
+          "id": "a1-u6-l2-grammar-02",
+          "title": "Near future",
+          "explanation": "Use aller + infinitive to say what is going to happen: Je vais visiter le musée.",
+          "examples": [
+            "Je vais visiter la gare.",
+            "Nous allons manger.",
+            "Il va partir bientôt."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u6-l2-vocab-v01",
+          "french": "aller",
+          "english": "to go",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v01.mp3",
+          "exampleFrench": "Je vais au marché.",
+          "exampleEnglish": "I am going to the market."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v02",
+          "french": "je vais",
+          "english": "I go",
+          "gender": "None",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v02.mp3",
+          "exampleFrench": "Je vais à la gare.",
+          "exampleEnglish": "I am going to the station."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v03",
+          "french": "tu vas",
+          "english": "you go",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v03.mp3",
+          "exampleFrench": "Tu vas à l'école.",
+          "exampleEnglish": "You are going to school."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v04",
+          "french": "il va",
+          "english": "he goes",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v04.mp3",
+          "exampleFrench": "Il va au cinéma.",
+          "exampleEnglish": "He is going to the cinema."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v05",
+          "french": "nous allons",
+          "english": "we go",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v05.mp3",
+          "exampleFrench": "Nous allons au parc.",
+          "exampleEnglish": "We are going to the park."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v06",
+          "french": "vous allez",
+          "english": "you go",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v06.mp3",
+          "exampleFrench": "Vous allez à la poste.",
+          "exampleEnglish": "You are going to the post office."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v07",
+          "french": "ils vont",
+          "english": "they go",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v07.mp3",
+          "exampleFrench": "Ils vont à la banque.",
+          "exampleEnglish": "They are going to the bank."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v08",
+          "french": "à la gare",
+          "english": "to the station",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v08.mp3",
+          "exampleFrench": "Je vais à la gare.",
+          "exampleEnglish": "I am going to the station."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v09",
+          "french": "au marché",
+          "english": "to the market",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v09.mp3",
+          "exampleFrench": "Elle va au marché.",
+          "exampleEnglish": "She is going to the market."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v10",
+          "french": "à la banque",
+          "english": "to the bank",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v10.mp3",
+          "exampleFrench": "Nous allons à la banque.",
+          "exampleEnglish": "We are going to the bank."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v11",
+          "french": "aux toilettes",
+          "english": "to the toilets",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v11.mp3",
+          "exampleFrench": "Où sont les toilettes ? Je vais aux toilettes.",
+          "exampleEnglish": "Where are the toilets? I am going to the toilets."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v12",
+          "french": "chez le médecin",
+          "english": "to the doctor's",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v12.mp3",
+          "exampleFrench": "Je vais chez le médecin.",
+          "exampleEnglish": "I am going to the doctor's."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v13",
+          "french": "chez moi",
+          "english": "to my place",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v13.mp3",
+          "exampleFrench": "Il vient chez moi.",
+          "exampleEnglish": "He is coming to my place."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v14",
+          "french": "tout près",
+          "english": "very near",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v14.mp3",
+          "exampleFrench": "La gare est tout près.",
+          "exampleEnglish": "The station is very near."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v15",
+          "french": "loin",
+          "english": "far",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v15.mp3",
+          "exampleFrench": "Le musée est loin.",
+          "exampleEnglish": "The museum is far."
+        },
+        {
+          "id": "a1-u6-l2-vocab-v16",
+          "french": "bientôt",
+          "english": "soon",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l2-vocab-v16.mp3",
+          "exampleFrench": "Le bus arrive bientôt.",
+          "exampleEnglish": "The bus arrives soon."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u6-l2-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Use aller with places.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u6-l2-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Dire où je vais.",
+              "english": "Say where I am going.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u6-l2-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Où allez-vous ce matin ?",
+              "english": "Where are you going this morning?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l2-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u6-l2-block-03",
+              "kind": "Explanation",
+              "title": "Aller + à",
+              "french": "Je vais au marché.",
+              "english": "Aller means to go. With à, use au for masculine places, à la for feminine places, à l' before a vowel and aux for plural places.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l2-block-03.mp3"
+            },
+            {
+              "id": "a1-u6-l2-block-04",
+              "kind": "Explanation",
+              "title": "Near future",
+              "french": "Je vais visiter la gare.",
+              "english": "Use aller + infinitive to say what is going to happen: Je vais visiter le musée.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l2-block-04.mp3"
+            },
+            {
+              "id": "a1-u6-l2-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je vais au marché, puis je vais à la poste.",
+              "english": "I am going to the market, then to the post office.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l2-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l2-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u6-l2-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Elle va à la gare. Nous allons au parc.",
+              "english": "She is going to the station. We are going to the park.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l2-block-06.mp3"
+            },
+            {
+              "id": "a1-u6-l2-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Je vais chez le médecin à dix heures.",
+              "english": "I am going to the doctor's at ten.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l2-block-07.mp3"
+            },
+            {
+              "id": "a1-u6-l2-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Dites où vous allez après le cours.",
+              "english": "Say where you are going after class.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l2-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l2-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u6-l2-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u6-l2-ex-mc-01",
+                "a1-u6-l2-ex-mc-02",
+                "a1-u6-l2-ex-fb-01",
+                "a1-u6-l2-ex-wo-01",
+                "a1-u6-l2-ex-tr-01",
+                "a1-u6-l2-ex-dict-01",
+                "a1-u6-l2-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u6-l2-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : aller, au, à la et aux.",
+              "english": "Today: aller, au, à la and aux.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u6-l2-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « Je vais au marché. ».",
+          "french": "Je vais au marché.",
+          "options": [
+            "I am going to the market.",
+            "I am going to the station.",
+            "I am going to the bank.",
+            "I am going to school."
+          ],
+          "answer": "I am going to the market.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Au marché means to the market.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l2-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Elle va à la gare.",
+          "options": [
+            "Elle va à la gare.",
+            "Il va au parc.",
+            "Nous allons à la banque.",
+            "Ils vont à l'école."
+          ],
+          "answer": "Elle va à la gare.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear elle, va and gare.",
+          "audioFile": "media/audio/a1-u6-l2-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u6-l2-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct form of aller.",
+          "french": "Nous ___ au cinéma.",
+          "options": [
+            "allons",
+            "allez",
+            "vont",
+            "va"
+          ],
+          "answer": "allons",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Nous allons is the nous form.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l2-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'I am going to the bank'.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais à la banque",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Je",
+            "vais",
+            "à",
+            "la",
+            "banque"
+          ],
+          "explanation": "Je vais, then à la banque.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l2-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Nous allons au parc.",
+          "options": null,
+          "answer": "We are going to the park.",
+          "acceptableAnswers": [
+            "We are going to the park",
+            "We go to the park"
+          ],
+          "tokens": null,
+          "explanation": "Allons is we go/we are going.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l2-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais à la poste.",
+          "acceptableAnswers": [
+            "Je vais à la poste"
+          ],
+          "tokens": null,
+          "explanation": "I am going to the post office.",
+          "audioFile": "media/audio/a1-u6-l2-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u6-l2-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three sentences saying where you and two friends are going. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais au marché, puis je vais à la poste.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use aller + à + place.",
+          "audioFile": null,
+          "checklist": [
+            "I used je vais, il va or elle va.",
+            "I used au, à la or aux.",
+            "I checked the place names."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u6-l2-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je vais au marché, puis je vais à la poste.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u6-l2-block-05"
+        },
+        {
+          "id": "a1-u6-l2-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Dites où vous allez après le cours.",
+          "englishGuidance": "Say where you are going after class.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u6-l2-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "au or à la",
+          "french": "au marché / à la banque",
+          "englishGuidance": "Listen for the difference between au and à la, then repeat each phrase.",
+          "checklist": [
+            "I heard au clearly.",
+            "I heard à la clearly.",
+            "I repeated both without adding a sound."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l3",
+      "unitId": "a1-u6",
+      "title": "Asking the way",
+      "topic": "Directions",
+      "summary": "Ask for and follow simple directions.",
+      "objectives": [
+        "Ask where a place is.",
+        "Understand left, right and straight ahead.",
+        "Give a short route."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u6-l2"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u6-l3-grammar-01",
+          "title": "Imperative directions",
+          "explanation": "Give directions with the vous imperative: allez, tournez, traversez. The form is the same as the present vous form without vous.",
+          "examples": [
+            "Allez tout droit.",
+            "Tournez à gauche.",
+            "Traversez la rue."
+          ]
+        },
+        {
+          "id": "a1-u6-l3-grammar-02",
+          "title": "Position phrases",
+          "explanation": "Use à côté de, en face de, entre, derrière and devant to locate a place.",
+          "examples": [
+            "La banque est à côté de la poste.",
+            "Le parc est en face de l'école.",
+            "Le musée est entre la gare et la mairie."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u6-l3-vocab-v01",
+          "french": "Où est la gare ?",
+          "english": "Where is the station?",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v01.mp3",
+          "exampleFrench": "Où est la gare, s'il vous plaît ?",
+          "exampleEnglish": "Where is the station, please?"
+        },
+        {
+          "id": "a1-u6-l3-vocab-v02",
+          "french": "C'est par où ?",
+          "english": "Which way is it?",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v02.mp3",
+          "exampleFrench": "C'est par où, la mairie ?",
+          "exampleEnglish": "Which way is the town hall?"
+        },
+        {
+          "id": "a1-u6-l3-vocab-v03",
+          "french": "tout droit",
+          "english": "straight ahead",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v03.mp3",
+          "exampleFrench": "Allez tout droit.",
+          "exampleEnglish": "Go straight ahead."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v04",
+          "french": "à gauche",
+          "english": "on the left",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v04.mp3",
+          "exampleFrench": "La banque est à gauche.",
+          "exampleEnglish": "The bank is on the left."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v05",
+          "french": "à droite",
+          "english": "on the right",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v05.mp3",
+          "exampleFrench": "Le musée est à droite.",
+          "exampleEnglish": "The museum is on the right."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v06",
+          "french": "au coin",
+          "english": "on the corner",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v06.mp3",
+          "exampleFrench": "La poste est au coin.",
+          "exampleEnglish": "The post office is on the corner."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v07",
+          "french": "en face de",
+          "english": "opposite",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v07.mp3",
+          "exampleFrench": "L'école est en face de la mairie.",
+          "exampleEnglish": "The school is opposite the town hall."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v08",
+          "french": "à côté de",
+          "english": "next to",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v08.mp3",
+          "exampleFrench": "Le parc est à côté de la gare.",
+          "exampleEnglish": "The park is next to the station."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v09",
+          "french": "entre",
+          "english": "between",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v09.mp3",
+          "exampleFrench": "La banque est entre la poste et le cinéma.",
+          "exampleEnglish": "The bank is between the post office and the cinema."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v10",
+          "french": "derrière",
+          "english": "behind",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v10.mp3",
+          "exampleFrench": "Le jardin est derrière le musée.",
+          "exampleEnglish": "The garden is behind the museum."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v11",
+          "french": "devant",
+          "english": "in front of",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v11.mp3",
+          "exampleFrench": "Attendez devant la gare.",
+          "exampleEnglish": "Wait in front of the station."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v12",
+          "french": "tourner",
+          "english": "to turn",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v12.mp3",
+          "exampleFrench": "Tournez à droite.",
+          "exampleEnglish": "Turn right."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v13",
+          "french": "traverser",
+          "english": "to cross",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v13.mp3",
+          "exampleFrench": "Traversez la rue.",
+          "exampleEnglish": "Cross the street."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v14",
+          "french": "le pont",
+          "english": "the bridge",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v14.mp3",
+          "exampleFrench": "Le pont est près du théâtre.",
+          "exampleEnglish": "The bridge is near the theatre."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v15",
+          "french": "près d'ici",
+          "english": "near here",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v15.mp3",
+          "exampleFrench": "La bibliothèque est près d'ici.",
+          "exampleEnglish": "The library is near here."
+        },
+        {
+          "id": "a1-u6-l3-vocab-v16",
+          "french": "loin d'ici",
+          "english": "far from here",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l3-vocab-v16.mp3",
+          "exampleFrench": "La gare est loin d'ici.",
+          "exampleEnglish": "The station is far from here."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u6-l3-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Ask for directions and locate places.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u6-l3-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Demander et suivre un itinéraire simple.",
+              "english": "Ask for and follow simple directions.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u6-l3-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Comment allez-vous à la gare ?",
+              "english": "How do you go to the station?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l3-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u6-l3-block-03",
+              "kind": "Explanation",
+              "title": "Imperative directions",
+              "french": "Allez tout droit.",
+              "english": "Give directions with the vous imperative: allez, tournez, traversez. The form is the same as the present vous form without vous.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l3-block-03.mp3"
+            },
+            {
+              "id": "a1-u6-l3-block-04",
+              "kind": "Explanation",
+              "title": "Position phrases",
+              "french": "La banque est à côté de la poste.",
+              "english": "Use à côté de, en face de, entre, derrière and devant to locate a place.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l3-block-04.mp3"
+            },
+            {
+              "id": "a1-u6-l3-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Allez tout droit, puis tournez à droite. La gare est au coin.",
+              "english": "Go straight ahead, then turn right. The station is on the corner.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l3-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l3-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u6-l3-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Tournez à gauche après le pont. La banque est à droite.",
+              "english": "Turn left after the bridge. The bank is on the right.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l3-block-06.mp3"
+            },
+            {
+              "id": "a1-u6-l3-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Excusez-moi, où est la bibliothèque ? Elle est en face de la mairie.",
+              "english": "Excuse me, where is the library? It is opposite the town hall.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l3-block-07.mp3"
+            },
+            {
+              "id": "a1-u6-l3-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Expliquez le chemin de la gare à la poste.",
+              "english": "Explain the route from the station to the post office.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l3-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l3-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u6-l3-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u6-l3-ex-mc-01",
+                "a1-u6-l3-ex-mc-02",
+                "a1-u6-l3-ex-fb-01",
+                "a1-u6-l3-ex-wo-01",
+                "a1-u6-l3-ex-tr-01",
+                "a1-u6-l3-ex-dict-01",
+                "a1-u6-l3-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u6-l3-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : tout droit, à gauche et à droite.",
+              "english": "Today: straight ahead, left and right.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u6-l3-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « tout droit ».",
+          "french": "Allez tout droit.",
+          "options": [
+            "straight ahead",
+            "on the left",
+            "behind",
+            "far"
+          ],
+          "answer": "straight ahead",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Tout droit means straight ahead.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l3-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Tournez à gauche après le pont.",
+          "options": [
+            "Tournez à gauche après le pont.",
+            "Tournez à droite avant la gare.",
+            "Allez tout droit jusqu'au parc.",
+            "Traversez la rue devant l'école."
+          ],
+          "answer": "Tournez à gauche après le pont.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear tournez, gauche and pont.",
+          "audioFile": "media/audio/a1-u6-l3-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u6-l3-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct direction word.",
+          "french": "La banque est ___ de la poste.",
+          "options": [
+            "à côté",
+            "tout droit",
+            "loin",
+            "devant"
+          ],
+          "answer": "à côté",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "À côté de means next to.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l3-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'Turn right'.",
+          "french": null,
+          "options": null,
+          "answer": "Tournez à droite",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Tournez",
+            "à",
+            "droite"
+          ],
+          "explanation": "Tournez, then à droite.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l3-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "La gare est en face du parc.",
+          "options": null,
+          "answer": "The station is opposite the park.",
+          "acceptableAnswers": [
+            "The station is opposite the park",
+            "The station is across from the park"
+          ],
+          "tokens": null,
+          "explanation": "En face de means opposite.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l3-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Allez tout droit.",
+          "acceptableAnswers": [
+            "Allez tout droit"
+          ],
+          "tokens": null,
+          "explanation": "Go straight ahead.",
+          "audioFile": "media/audio/a1-u6-l3-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u6-l3-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write three directions from your home to a nearby shop. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Allez tout droit, puis tournez à droite. La gare est au coin.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use the vous imperative.",
+          "audioFile": null,
+          "checklist": [
+            "I used tout droit, à gauche or à droite.",
+            "I named a landmark.",
+            "I checked the imperative forms."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u6-l3-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Allez tout droit, puis tournez à droite. La gare est au coin.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u6-l3-block-05"
+        },
+        {
+          "id": "a1-u6-l3-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Expliquez le chemin de la gare à la poste.",
+          "englishGuidance": "Explain the route from the station to the post office.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u6-l3-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Direction rhythm",
+          "french": "Allez / tout droit / puis tournez / à droite.",
+          "englishGuidance": "Pause briefly at each slash and keep the final syllable clear.",
+          "checklist": [
+            "I paused at each slash.",
+            "I kept the liaison in tout droit.",
+            "I finished à droite clearly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l4",
+      "unitId": "a1-u6",
+      "title": "Buying a ticket",
+      "topic": "Transport tickets",
+      "summary": "Ask for a ticket and understand times and platforms.",
+      "objectives": [
+        "Ask for a single or return ticket.",
+        "Understand prices and times.",
+        "Find a platform."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u6-l3"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u6-l4-grammar-01",
+          "title": "Polite requests",
+          "explanation": "Use Je voudrais + noun for a polite request. Add s'il vous plaît at the end.",
+          "examples": [
+            "Je voudrais un billet.",
+            "Je voudrais un aller-retour, s'il vous plaît.",
+            "Je voudrais deux billets."
+          ]
+        },
+        {
+          "id": "a1-u6-l4-grammar-02",
+          "title": "Questions about travel",
+          "explanation": "Use Quel est le prix ?, À quelle heure est le départ ? and De quel quai part le train ?",
+          "examples": [
+            "Quel est le prix ?",
+            "À quelle heure est le départ ?",
+            "De quel quai part le train ?"
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u6-l4-vocab-v01",
+          "french": "guichet",
+          "english": "ticket window",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v01.mp3",
+          "exampleFrench": "Le guichet est ouvert.",
+          "exampleEnglish": "The ticket window is open."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v02",
+          "french": "billet",
+          "english": "ticket",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v02.mp3",
+          "exampleFrench": "Je voudrais un billet.",
+          "exampleEnglish": "I would like a ticket."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v03",
+          "french": "aller simple",
+          "english": "single ticket",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v03.mp3",
+          "exampleFrench": "Un aller simple pour Paris.",
+          "exampleEnglish": "A single ticket to Paris."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v04",
+          "french": "aller-retour",
+          "english": "return ticket",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v04.mp3",
+          "exampleFrench": "Un aller-retour, s'il vous plaît.",
+          "exampleEnglish": "A return ticket, please."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v05",
+          "french": "tarif",
+          "english": "fare",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v05.mp3",
+          "exampleFrench": "Le tarif est de cinq euros.",
+          "exampleEnglish": "The fare is five euros."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v06",
+          "french": "prix",
+          "english": "price",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v06.mp3",
+          "exampleFrench": "Quel est le prix ?",
+          "exampleEnglish": "What is the price?"
+        },
+        {
+          "id": "a1-u6-l4-vocab-v07",
+          "french": "départ",
+          "english": "departure",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v07.mp3",
+          "exampleFrench": "Le départ est à neuf heures.",
+          "exampleEnglish": "The departure is at nine."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v08",
+          "french": "arrivée",
+          "english": "arrival",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v08.mp3",
+          "exampleFrench": "L'arrivée est à midi.",
+          "exampleEnglish": "The arrival is at noon."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v09",
+          "french": "quai",
+          "english": "platform",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v09.mp3",
+          "exampleFrench": "Le train part du quai trois.",
+          "exampleEnglish": "The train leaves from platform three."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v10",
+          "french": "voie",
+          "english": "track",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v10.mp3",
+          "exampleFrench": "La voie numéro deux.",
+          "exampleEnglish": "Track number two."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v11",
+          "french": "horaire",
+          "english": "timetable",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v11.mp3",
+          "exampleFrench": "Voici l'horaire des trains.",
+          "exampleEnglish": "Here is the train timetable."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v12",
+          "french": "machine",
+          "english": "machine",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v12.mp3",
+          "exampleFrench": "La machine prend les cartes.",
+          "exampleEnglish": "The machine takes cards."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v13",
+          "french": "carte",
+          "english": "card",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v13.mp3",
+          "exampleFrench": "Je paie par carte.",
+          "exampleEnglish": "I pay by card."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v14",
+          "french": "espèces",
+          "english": "cash",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v14.mp3",
+          "exampleFrench": "Vous payez en espèces ?",
+          "exampleEnglish": "Are you paying in cash?"
+        },
+        {
+          "id": "a1-u6-l4-vocab-v15",
+          "french": "contrôleur",
+          "english": "inspector",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v15.mp3",
+          "exampleFrench": "Le contrôleur vérifie les billets.",
+          "exampleEnglish": "The inspector checks the tickets."
+        },
+        {
+          "id": "a1-u6-l4-vocab-v16",
+          "french": "prochain",
+          "english": "next",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l4-vocab-v16.mp3",
+          "exampleFrench": "Le prochain train est à dix heures.",
+          "exampleEnglish": "The next train is at ten."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u6-l4-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Buy a ticket at the station.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u6-l4-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Acheter un billet et comprendre les horaires.",
+              "english": "Buy a ticket and understand times.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u6-l4-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Avez-vous déjà acheté un billet de train ?",
+              "english": "Have you ever bought a train ticket?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l4-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u6-l4-block-03",
+              "kind": "Explanation",
+              "title": "Polite requests",
+              "french": "Je voudrais un billet.",
+              "english": "Use Je voudrais + noun for a polite request. Add s'il vous plaît at the end.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l4-block-03.mp3"
+            },
+            {
+              "id": "a1-u6-l4-block-04",
+              "kind": "Explanation",
+              "title": "Questions about travel",
+              "french": "Quel est le prix ?",
+              "english": "Use Quel est le prix ?, À quelle heure est le départ ? and De quel quai part le train ?",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l4-block-04.mp3"
+            },
+            {
+              "id": "a1-u6-l4-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Bonjour, je voudrais un aller-retour pour Paris, s'il vous plaît.",
+              "english": "Hello, I would like a return ticket to Paris, please.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l4-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l4-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u6-l4-block-06",
+              "kind": "Dialogue",
+              "title": "At the ticket window",
+              "french": "— Bonjour, je voudrais un aller-retour pour Paris, s'il vous plaît.\n— Très bien. Le départ est à dix heures, quai trois.\n— Merci. Je paie par carte.",
+              "english": "— Hello, I would like a return ticket to Paris, please.\n— Very good. The departure is at ten, platform three.\n— Thank you. I am paying by card.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l4-block-06.mp3"
+            },
+            {
+              "id": "a1-u6-l4-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le prochain train part du quai trois à dix heures.",
+              "english": "The next train leaves from platform three at ten.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l4-block-07.mp3"
+            },
+            {
+              "id": "a1-u6-l4-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Le tarif est de douze euros. Vous payez par carte ?",
+              "english": "The fare is twelve euros. Are you paying by card?",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l4-block-08.mp3"
+            },
+            {
+              "id": "a1-u6-l4-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Achetez un billet pour Lyon, aller simple.",
+              "english": "Buy a single ticket to Lyon.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l4-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l4-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u6-l4-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u6-l4-ex-mc-01",
+                "a1-u6-l4-ex-mc-02",
+                "a1-u6-l4-ex-fb-01",
+                "a1-u6-l4-ex-wo-01",
+                "a1-u6-l4-ex-tr-01",
+                "a1-u6-l4-ex-dict-01",
+                "a1-u6-l4-ex-dialogue-01",
+                "a1-u6-l4-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u6-l4-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le guichet, le billet et le quai.",
+              "english": "Today: the ticket window, the ticket and the platform.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u6-l4-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « guichet ».",
+          "french": "Le guichet est ouvert.",
+          "options": [
+            "ticket window",
+            "platform",
+            "timetable",
+            "inspector"
+          ],
+          "answer": "ticket window",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le guichet is the ticket window.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l4-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le prochain train part du quai trois.",
+          "options": [
+            "Le prochain train part du quai trois.",
+            "Le train arrive à la gare.",
+            "Le billet coûte douze euros.",
+            "Le guichet est fermé."
+          ],
+          "answer": "Le prochain train part du quai trois.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear prochain, train, quai and trois.",
+          "audioFile": "media/audio/a1-u6-l4-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u6-l4-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct ticket type.",
+          "french": "Je voudrais un ___ simple pour Lyon.",
+          "options": [
+            "aller",
+            "retour",
+            "billet",
+            "quai"
+          ],
+          "answer": "aller",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un aller simple is a single ticket.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l4-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to ask the price.",
+          "french": null,
+          "options": null,
+          "answer": "Quel est le prix",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Quel",
+            "est",
+            "le",
+            "prix"
+          ],
+          "explanation": "Quel est, then le prix.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l4-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Le départ est à neuf heures.",
+          "options": null,
+          "answer": "The departure is at nine.",
+          "acceptableAnswers": [
+            "The departure is at nine",
+            "The departure is at nine o'clock"
+          ],
+          "tokens": null,
+          "explanation": "Le départ means the departure.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l4-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Un aller-retour, s'il vous plaît.",
+          "acceptableAnswers": [
+            "Un aller-retour, s'il vous plaît"
+          ],
+          "tokens": null,
+          "explanation": "A return ticket, please.",
+          "audioFile": "media/audio/a1-u6-l4-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u6-l4-ex-dialogue-01",
+          "type": "DialogueCompletion",
+          "skill": "Production",
+          "prompt": "Choose the polite request at the ticket window.",
+          "french": "Bonjour, ___ un billet pour Paris, s'il vous plaît.",
+          "options": [
+            "je voudrais",
+            "je suis",
+            "j'habite",
+            "je regarde"
+          ],
+          "answer": "je voudrais",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "In this ticket-window context, je voudrais is the polite request form.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l4-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short dialogue buying a ticket to Nice. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Bonjour, je voudrais un aller-retour pour Paris, s'il vous plaît.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use je voudrais and s'il vous plaît.",
+          "audioFile": null,
+          "checklist": [
+            "I asked for a ticket politely.",
+            "I named a destination.",
+            "I used a time or platform detail."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u6-l4-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Bonjour, je voudrais un aller-retour pour Paris, s'il vous plaît.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u6-l4-block-05"
+        },
+        {
+          "id": "a1-u6-l4-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Achetez un billet pour Lyon, aller simple.",
+          "englishGuidance": "Buy a single ticket to Lyon.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u6-l4-spk-mini-01",
+          "kind": "MinimalPair",
+          "title": "billet or billet électronique",
+          "french": "un billet / un billet électronique",
+          "englishGuidance": "Notice the extra word and keep the rhythm even.",
+          "checklist": [
+            "I heard both forms.",
+            "I kept the final consonant in billet.",
+            "I repeated the longer phrase clearly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l5",
+      "unitId": "a1-u6",
+      "title": "A day out",
+      "topic": "Planning a visit",
+      "summary": "Plan a simple day out with times and places.",
+      "objectives": [
+        "Name tourist places.",
+        "Use time expressions for a day.",
+        "Write a simple plan."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u6-l4"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u6-l5-grammar-01",
+          "title": "Time expressions",
+          "explanation": "Use le matin, l'après-midi and le soir to order a day. Add à + time for exact times.",
+          "examples": [
+            "Le matin, je visite la cathédrale.",
+            "L'après-midi, nous allons au jardin.",
+            "Le soir, nous dînons à huit heures."
+          ]
+        },
+        {
+          "id": "a1-u6-l5-grammar-02",
+          "title": "Future proche",
+          "explanation": "Use aller + infinitive for plans: Je vais visiter le musée.",
+          "examples": [
+            "Je vais visiter le château.",
+            "Nous allons prendre le bateau.",
+            "Elle va réserver une table."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u6-l5-vocab-v01",
+          "french": "visiter",
+          "english": "to visit",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v01.mp3",
+          "exampleFrench": "Je vais visiter le musée.",
+          "exampleEnglish": "I am going to visit the museum."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v02",
+          "french": "monument",
+          "english": "monument",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v02.mp3",
+          "exampleFrench": "Ce monument est ancien.",
+          "exampleEnglish": "This monument is old."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v03",
+          "french": "cathédrale",
+          "english": "cathedral",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v03.mp3",
+          "exampleFrench": "La cathédrale est au centre.",
+          "exampleEnglish": "The cathedral is in the centre."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v04",
+          "french": "château",
+          "english": "castle",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v04.mp3",
+          "exampleFrench": "Le château est ouvert.",
+          "exampleEnglish": "The castle is open."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v05",
+          "french": "jardin",
+          "english": "garden",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v05.mp3",
+          "exampleFrench": "Le jardin est gratuit.",
+          "exampleEnglish": "The garden is free."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v06",
+          "french": "bateau",
+          "english": "boat",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v06.mp3",
+          "exampleFrench": "Nous prenons le bateau.",
+          "exampleEnglish": "We take the boat."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v07",
+          "french": "promenade",
+          "english": "walk",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v07.mp3",
+          "exampleFrench": "La promenade est agréable.",
+          "exampleEnglish": "The walk is pleasant."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v08",
+          "french": "déjeuner",
+          "english": "lunch",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v08.mp3",
+          "exampleFrench": "Le déjeuner est à midi.",
+          "exampleEnglish": "Lunch is at noon."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v09",
+          "french": "retour",
+          "english": "return",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v09.mp3",
+          "exampleFrench": "Le retour est à six heures.",
+          "exampleEnglish": "The return is at six."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v10",
+          "french": "matin",
+          "english": "morning",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v10.mp3",
+          "exampleFrench": "Le matin, je visite la cathédrale.",
+          "exampleEnglish": "In the morning, I visit the cathedral."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v11",
+          "french": "après-midi",
+          "english": "afternoon",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v11.mp3",
+          "exampleFrench": "L'après-midi, nous allons au jardin.",
+          "exampleEnglish": "In the afternoon, we go to the garden."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v12",
+          "french": "soir",
+          "english": "evening",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v12.mp3",
+          "exampleFrench": "Le soir, nous dînons.",
+          "exampleEnglish": "In the evening, we have dinner."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v13",
+          "french": "entrée",
+          "english": "admission",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v13.mp3",
+          "exampleFrench": "L'entrée coûte huit euros.",
+          "exampleEnglish": "Admission costs eight euros."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v14",
+          "french": "gratuit",
+          "english": "free",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v14.mp3",
+          "exampleFrench": "Le musée est gratuit le dimanche.",
+          "exampleEnglish": "The museum is free on Sunday."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v15",
+          "french": "réservation",
+          "english": "booking",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v15.mp3",
+          "exampleFrench": "J'ai une réservation.",
+          "exampleEnglish": "I have a booking."
+        },
+        {
+          "id": "a1-u6-l5-vocab-v16",
+          "french": "billet électronique",
+          "english": "electronic ticket",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l5-vocab-v16.mp3",
+          "exampleFrench": "Voici mon billet électronique.",
+          "exampleEnglish": "Here is my electronic ticket."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u6-l5-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Plan a day out with times.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u6-l5-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Organiser une journée de visite.",
+              "english": "Plan a day out.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u6-l5-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Que visitez-vous dans une nouvelle ville ?",
+              "english": "What do you visit in a new city?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l5-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u6-l5-block-03",
+              "kind": "Explanation",
+              "title": "Time expressions",
+              "french": "Le matin, je visite la cathédrale.",
+              "english": "Use le matin, l'après-midi and le soir to order a day. Add à + time for exact times.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l5-block-03.mp3"
+            },
+            {
+              "id": "a1-u6-l5-block-04",
+              "kind": "Explanation",
+              "title": "Future proche",
+              "french": "Je vais visiter le château.",
+              "english": "Use aller + infinitive for plans: Je vais visiter le musée.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l5-block-04.mp3"
+            },
+            {
+              "id": "a1-u6-l5-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Le matin, je visite la cathédrale. L'après-midi, je fais une promenade.",
+              "english": "In the morning, I visit the cathedral. In the afternoon, I take a walk.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l5-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l5-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u6-l5-block-06",
+              "kind": "Reading",
+              "title": "A Sunday in town",
+              "french": "Le dimanche, la ville est calme. Le matin, je visite la cathédrale avec une amie. À midi, nous déjeunons dans un petit café près du marché. L'après-midi, nous prenons le bateau sur la rivière. Le musée est gratuit, mais nous préférons le jardin. Le soir, nous rentrons à la maison.",
+              "english": "On Sunday, the town is quiet. In the morning, I visit the cathedral with a friend. At noon, we have lunch in a small café near the market. In the afternoon, we take the boat on the river. The museum is free, but we prefer the garden. In the evening, we return home.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l5-block-06.mp3"
+            },
+            {
+              "id": "a1-u6-l5-block-07",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Le musée est gratuit le dimanche. La réservation est à midi.",
+              "english": "The museum is free on Sunday. The booking is at noon.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l5-block-07.mp3"
+            },
+            {
+              "id": "a1-u6-l5-block-08",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "Nous prenons le bateau à trois heures et nous revenons le soir.",
+              "english": "We take the boat at three and return in the evening.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l5-block-08.mp3"
+            },
+            {
+              "id": "a1-u6-l5-block-09",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Planifiez une matinée et un après-midi dans votre ville.",
+              "english": "Plan a morning and an afternoon in your town.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l5-block-09.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l5-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u6-l5-block-10",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u6-l5-ex-mc-01",
+                "a1-u6-l5-ex-mc-02",
+                "a1-u6-l5-ex-fb-01",
+                "a1-u6-l5-ex-wo-01",
+                "a1-u6-l5-ex-tr-01",
+                "a1-u6-l5-ex-dict-01",
+                "a1-u6-l5-ex-read-01",
+                "a1-u6-l5-ex-read-02",
+                "a1-u6-l5-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u6-l5-block-11",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : le matin, l'après-midi et le soir.",
+              "english": "Today: morning, afternoon and evening.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u6-l5-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « château ».",
+          "french": "Le château est ouvert.",
+          "options": [
+            "castle",
+            "market",
+            "station",
+            "garden"
+          ],
+          "answer": "castle",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le château is the castle.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l5-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Le musée est gratuit le dimanche.",
+          "options": [
+            "Le musée est gratuit le dimanche.",
+            "Le château est fermé le lundi.",
+            "Le bateau part à midi.",
+            "Le jardin coûte huit euros."
+          ],
+          "answer": "Le musée est gratuit le dimanche.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear musée, gratuit and dimanche.",
+          "audioFile": "media/audio/a1-u6-l5-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u6-l5-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct time expression.",
+          "french": "___ , je visite la cathédrale.",
+          "options": [
+            "Le matin",
+            "Le soir",
+            "La nuit",
+            "Le prix"
+          ],
+          "answer": "Le matin",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Le matin means in the morning.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l5-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'We are going to take the boat'.",
+          "french": null,
+          "options": null,
+          "answer": "Nous allons prendre le bateau",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Nous",
+            "allons",
+            "prendre",
+            "le",
+            "bateau"
+          ],
+          "explanation": "Nous allons, then prendre le bateau.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l5-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "L'entrée coûte huit euros.",
+          "options": null,
+          "answer": "Admission costs eight euros.",
+          "acceptableAnswers": [
+            "Admission costs eight euros",
+            "Entry costs eight euros"
+          ],
+          "tokens": null,
+          "explanation": "L'entrée is admission or entry.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l5-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Le matin, je visite le musée.",
+          "acceptableAnswers": [
+            "Le matin, je visite le musée"
+          ],
+          "tokens": null,
+          "explanation": "In the morning, I visit the museum.",
+          "audioFile": "media/audio/a1-u6-l5-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u6-l5-ex-read-01",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "When does the narrator visit the cathedral?",
+          "french": "Le dimanche, la ville est calme. Le matin, je visite la cathédrale avec une amie.",
+          "options": [
+            "In the morning",
+            "At noon",
+            "In the afternoon",
+            "In the evening"
+          ],
+          "answer": "In the morning",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text says le matin.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l5-ex-read-02",
+          "type": "ReadingComprehension",
+          "skill": "Meaning",
+          "prompt": "What do they do in the afternoon?",
+          "french": "L'après-midi, nous prenons le bateau sur la rivière.",
+          "options": [
+            "Take the boat",
+            "Visit the museum",
+            "Have lunch",
+            "Return home"
+          ],
+          "answer": "Take the boat",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "The text says nous prenons le bateau.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l5-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short plan for a day out with three times. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Le matin, je visite la cathédrale. L'après-midi, je fais une promenade.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use le matin, l'après-midi and le soir.",
+          "audioFile": null,
+          "checklist": [
+            "I gave a morning, afternoon and evening activity.",
+            "I used aller + infinitive or a time phrase.",
+            "I checked the place names."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u6-l5-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Le matin, je visite la cathédrale. L'après-midi, je fais une promenade.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u6-l5-block-05"
+        },
+        {
+          "id": "a1-u6-l5-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Planifiez une matinée et un après-midi dans votre ville.",
+          "englishGuidance": "Plan a morning and an afternoon in your town.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l6",
+      "unitId": "a1-u6",
+      "title": "Town review",
+      "topic": "Consolidation",
+      "summary": "Review places, directions and transport.",
+      "objectives": [
+        "Review town vocabulary.",
+        "Give and follow a route.",
+        "Use transport phrases."
+      ],
+      "estimatedMinutes": 26,
+      "prerequisiteLessonIds": [
+        "a1-u6-l5"
+      ],
+      "spiralFromLessonIds": [],
+      "recycledItemIds": [],
+      "grammar": [
+        {
+          "id": "a1-u6-l6-grammar-01",
+          "title": "Prepositions review",
+          "explanation": "Review à côté de, en face de, entre, derrière and devant. Use them to describe where places are.",
+          "examples": [
+            "La gare est à côté du parc.",
+            "La banque est en face de la poste.",
+            "Le musée est entre la mairie et l'école."
+          ]
+        },
+        {
+          "id": "a1-u6-l6-grammar-02",
+          "title": "Transport review",
+          "explanation": "Use à pied, en bus, en train and en voiture. Use prendre le bus/métro/taxi.",
+          "examples": [
+            "Je vais à pied.",
+            "Nous prenons le bus.",
+            "Ils vont en train."
+          ]
+        }
+      ],
+      "vocabulary": [
+        {
+          "id": "a1-u6-l6-vocab-v01",
+          "french": "se diriger",
+          "english": "to head",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v01.mp3",
+          "exampleFrench": "Je me dirige vers la gare.",
+          "exampleEnglish": "I head towards the station."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v02",
+          "french": "indiquer",
+          "english": "to indicate",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v02.mp3",
+          "exampleFrench": "Pouvez-vous indiquer le chemin ?",
+          "exampleEnglish": "Can you show the way?"
+        },
+        {
+          "id": "a1-u6-l6-vocab-v03",
+          "french": "itinéraire",
+          "english": "route",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v03.mp3",
+          "exampleFrench": "Voici mon itinéraire.",
+          "exampleEnglish": "Here is my route."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v04",
+          "french": "plan",
+          "english": "map",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v04.mp3",
+          "exampleFrench": "Regardez le plan de la ville.",
+          "exampleEnglish": "Look at the city map."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v05",
+          "french": "chemin",
+          "english": "way",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v05.mp3",
+          "exampleFrench": "C'est le bon chemin.",
+          "exampleEnglish": "It is the right way."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v06",
+          "french": "arrêt",
+          "english": "stop",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v06.mp3",
+          "exampleFrench": "Le bus s'arrête ici.",
+          "exampleEnglish": "The bus stops here."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v07",
+          "french": "bus",
+          "english": "bus",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v07.mp3",
+          "exampleFrench": "Je prends le bus.",
+          "exampleEnglish": "I take the bus."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v08",
+          "french": "métro",
+          "english": "metro",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v08.mp3",
+          "exampleFrench": "Le métro est rapide.",
+          "exampleEnglish": "The metro is fast."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v09",
+          "french": "tramway",
+          "english": "tram",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v09.mp3",
+          "exampleFrench": "Le tramway passe devant la gare.",
+          "exampleEnglish": "The tram passes in front of the station."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v10",
+          "french": "taxi",
+          "english": "taxi",
+          "gender": "m",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v10.mp3",
+          "exampleFrench": "Nous prenons un taxi.",
+          "exampleEnglish": "We take a taxi."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v11",
+          "french": "voiture",
+          "english": "car",
+          "gender": "f",
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v11.mp3",
+          "exampleFrench": "Je vais en voiture.",
+          "exampleEnglish": "I go by car."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v12",
+          "french": "à pied",
+          "english": "on foot",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v12.mp3",
+          "exampleFrench": "Je vais à pied.",
+          "exampleEnglish": "I go on foot."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v13",
+          "french": "en bus",
+          "english": "by bus",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v13.mp3",
+          "exampleFrench": "Nous allons en bus.",
+          "exampleEnglish": "We go by bus."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v14",
+          "french": "en train",
+          "english": "by train",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v14.mp3",
+          "exampleFrench": "Ils vont en train.",
+          "exampleEnglish": "They go by train."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v15",
+          "french": "descendre",
+          "english": "to get off",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v15.mp3",
+          "exampleFrench": "Descendez à la troisième station.",
+          "exampleEnglish": "Get off at the third station."
+        },
+        {
+          "id": "a1-u6-l6-vocab-v16",
+          "french": "demander",
+          "english": "to ask",
+          "gender": null,
+          "ipa": null,
+          "audioFile": "media/audio/a1-u6-l6-vocab-v16.mp3",
+          "exampleFrench": "Demandez au conducteur.",
+          "exampleEnglish": "Ask the driver."
+        }
+      ],
+      "sections": [
+        {
+          "id": "a1-u6-l6-section-01",
+          "kind": "Orientation",
+          "title": "Orientation",
+          "objective": "Consolidate town language.",
+          "estimatedMinutes": 4,
+          "blocks": [
+            {
+              "id": "a1-u6-l6-block-01",
+              "kind": "Objective",
+              "title": "Lesson goal",
+              "french": "Réviser les lieux, les directions et les transports.",
+              "english": "Review places, directions and transport.",
+              "ipa": null,
+              "audioFile": null
+            },
+            {
+              "id": "a1-u6-l6-block-02",
+              "kind": "WarmUp",
+              "title": "Warm up",
+              "french": "Quel transport préférez-vous ?",
+              "english": "Which transport do you prefer?",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l6-section-02",
+          "kind": "Presentation",
+          "title": "Presentation",
+          "objective": "Notice the forms and meaning in a short model.",
+          "estimatedMinutes": 8,
+          "blocks": [
+            {
+              "id": "a1-u6-l6-block-03",
+              "kind": "Explanation",
+              "title": "Prepositions review",
+              "french": "La gare est à côté du parc.",
+              "english": "Review à côté de, en face de, entre, derrière and devant. Use them to describe where places are.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l6-block-03.mp3"
+            },
+            {
+              "id": "a1-u6-l6-block-04",
+              "kind": "Explanation",
+              "title": "Transport review",
+              "french": "Je vais à pied.",
+              "english": "Use à pied, en bus, en train and en voiture. Use prendre le bus/métro/taxi.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l6-block-04.mp3"
+            },
+            {
+              "id": "a1-u6-l6-block-05",
+              "kind": "Example",
+              "title": "Model",
+              "french": "Je vais à la gare en bus, puis je continue à pied.",
+              "english": "I go to the station by bus, then continue on foot.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l6-block-05.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l6-section-03",
+          "kind": "Communication",
+          "title": "Communication",
+          "objective": "Use the language in listening, reading and speaking.",
+          "estimatedMinutes": 9,
+          "blocks": [
+            {
+              "id": "a1-u6-l6-block-06",
+              "kind": "Listening",
+              "title": "Listen",
+              "french": "Prenez le métro, descendez à la troisième station et tournez à gauche.",
+              "english": "Take the metro, get off at the third station and turn left.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l6-block-06.mp3"
+            },
+            {
+              "id": "a1-u6-l6-block-07",
+              "kind": "GuidedPractice",
+              "title": "Guided practice",
+              "french": "L'arrêt est devant la mairie ; le musée est derrière la gare.",
+              "english": "The stop is in front of the town hall; the museum is behind the station.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l6-block-07.mp3"
+            },
+            {
+              "id": "a1-u6-l6-block-08",
+              "kind": "PracticePrompt",
+              "title": "Your turn",
+              "french": "Décrivez votre trajet quotidien.",
+              "english": "Describe your daily route.",
+              "ipa": null,
+              "audioFile": "media/audio/a1-u6-l6-block-08.mp3"
+            }
+          ]
+        },
+        {
+          "id": "a1-u6-l6-section-04",
+          "kind": "Consolidation",
+          "title": "Consolidation",
+          "objective": "Check what you can do and note one next step.",
+          "estimatedMinutes": 5,
+          "blocks": [
+            {
+              "id": "a1-u6-l6-block-09",
+              "kind": "Checkpoint",
+              "title": "Checkpoint",
+              "french": null,
+              "english": "Check your understanding before moving on.",
+              "ipa": null,
+              "audioFile": null,
+              "exerciseIds": [
+                "a1-u6-l6-ex-mc-01",
+                "a1-u6-l6-ex-mc-02",
+                "a1-u6-l6-ex-fb-01",
+                "a1-u6-l6-ex-wo-01",
+                "a1-u6-l6-ex-tr-01",
+                "a1-u6-l6-ex-dict-01",
+                "a1-u6-l6-ex-writ-01"
+              ]
+            },
+            {
+              "id": "a1-u6-l6-block-10",
+              "kind": "Recap",
+              "title": "Recap",
+              "french": "Aujourd'hui : les lieux, les directions et les transports.",
+              "english": "Today: places, directions and transport.",
+              "ipa": null,
+              "audioFile": null
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "a1-u6-l6-ex-mc-01",
+          "type": "MultipleChoice",
+          "skill": "Recognition",
+          "prompt": "Choose the English meaning of « itinéraire ».",
+          "french": "Voici mon itinéraire.",
+          "options": [
+            "route",
+            "ticket",
+            "platform",
+            "map"
+          ],
+          "answer": "route",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Un itinéraire is a route.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l6-ex-mc-02",
+          "type": "MultipleChoice",
+          "skill": "Listening",
+          "prompt": "Listen and choose the sentence you hear.",
+          "french": "Prenez le métro et descendez à la troisième station.",
+          "options": [
+            "Prenez le métro et descendez à la troisième station.",
+            "Prenez le bus et restez jusqu'au parc.",
+            "Allez à pied jusqu'à la gare.",
+            "Tournez à droite après le pont."
+          ],
+          "answer": "Prenez le métro et descendez à la troisième station.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "You hear métro, descendez and station.",
+          "audioFile": "media/audio/a1-u6-l6-ex-mc-02.mp3"
+        },
+        {
+          "id": "a1-u6-l6-ex-fb-01",
+          "type": "FillBlank",
+          "skill": "Grammar",
+          "prompt": "Complete with the correct transport phrase.",
+          "french": "Je vais à la gare ___ bus.",
+          "options": [
+            "en",
+            "à",
+            "au",
+            "aux"
+          ],
+          "answer": "en",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "En bus means by bus.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l6-ex-wo-01",
+          "type": "WordOrder",
+          "skill": "Production",
+          "prompt": "Put the words in order to say 'The museum is behind the station'.",
+          "french": null,
+          "options": null,
+          "answer": "Le musée est derrière la gare",
+          "acceptableAnswers": null,
+          "tokens": [
+            "Le",
+            "musée",
+            "est",
+            "derrière",
+            "la",
+            "gare"
+          ],
+          "explanation": "Le musée, est, derrière la gare.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l6-ex-tr-01",
+          "type": "Translation",
+          "skill": "Meaning",
+          "prompt": "Translate this French sentence into English.",
+          "french": "Descendez à la troisième station.",
+          "options": null,
+          "answer": "Get off at the third station.",
+          "acceptableAnswers": [
+            "Get off at the third station",
+            "Get out at the third station"
+          ],
+          "tokens": null,
+          "explanation": "Descendre means to get off.",
+          "audioFile": null
+        },
+        {
+          "id": "a1-u6-l6-ex-dict-01",
+          "type": "Dictation",
+          "skill": "Listening",
+          "prompt": "Replay the audio and type exactly what you hear. The French transcript stays hidden until feedback.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais à pied.",
+          "acceptableAnswers": [
+            "Je vais à pied"
+          ],
+          "tokens": null,
+          "explanation": "I go on foot.",
+          "audioFile": "media/audio/a1-u6-l6-ex-dict-01.mp3"
+        },
+        {
+          "id": "a1-u6-l6-ex-writ-01",
+          "type": "Writing",
+          "skill": "Production",
+          "prompt": "Write a short route from your home to a place in town. Self-assessment only; no automatic scoring.",
+          "french": null,
+          "options": null,
+          "answer": "Je vais à la gare en bus, puis je continue à pied.",
+          "acceptableAnswers": null,
+          "tokens": null,
+          "explanation": "Use directions and transport vocabulary.",
+          "audioFile": null,
+          "checklist": [
+            "I named the starting point and destination.",
+            "I used two direction phrases.",
+            "I named a transport or walking."
+          ]
+        }
+      ],
+      "speaking": [
+        {
+          "id": "a1-u6-l6-spk-shadow-01",
+          "kind": "Shadowing",
+          "title": "Shadow the model",
+          "french": "Je vais à la gare en bus, puis je continue à pied.",
+          "englishGuidance": "Play the model audio and repeat it, copying the rhythm.",
+          "checklist": [
+            "Did I say the words clearly?",
+            "Did I keep the rhythm?",
+            "Did I finish the sentence?"
+          ],
+          "guidance": "Model audio comes from the same lesson.",
+          "modelItemId": "a1-u6-l6-block-05"
+        },
+        {
+          "id": "a1-u6-l6-spk-prompt-01",
+          "kind": "SpeakingPrompt",
+          "title": "Say it yourself",
+          "french": "Décrivez votre trajet quotidien.",
+          "englishGuidance": "Describe your daily route.",
+          "checklist": [
+            "Did I use the key phrase?",
+            "Did I speak clearly?",
+            "Did I finish my idea?"
+          ],
+          "guidance": "Self-assessment only.",
+          "modelItemId": null
+        },
+        {
+          "id": "a1-u6-l6-spk-rhyt-01",
+          "kind": "RhythmGuidance",
+          "title": "Route rhythm",
+          "french": "Prenez le bus / descendez / puis tournez à gauche.",
+          "englishGuidance": "Group each instruction and pause between them.",
+          "checklist": [
+            "I grouped the instructions.",
+            "I linked prenez le bus smoothly.",
+            "I finished tournez à gauche clearly."
+          ],
+          "guidance": "Text-only practice.",
+          "modelItemId": null
+        }
+      ]
+    }
+  ],
+  "canDoGraph": [
+    {
+      "id": "a1-u6-can-01",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Listening"
+      ],
+      "text": "Understand simple directions to a place in town.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u6-can-02",
+      "level": "A1",
+      "mode": "Reception",
+      "skills": [
+        "Recognition"
+      ],
+      "text": "Understand a short timetable or ticket notice.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u6-can-03",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Ask politely where a place is.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u6-can-04",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Buy a simple ticket and understand the price.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u6-can-05",
+      "level": "A1",
+      "mode": "Production",
+      "skills": [
+        "Production"
+      ],
+      "text": "Write a short route or one-day itinerary.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    },
+    {
+      "id": "a1-u6-can-06",
+      "level": "A1",
+      "mode": "Mediation",
+      "skills": [
+        "Production"
+      ],
+      "text": "Explain a simple route to a visitor.",
+      "provenance": "Local outcome adapted from CEFR Companion Volume scales.",
+      "parentIds": null,
+      "evidenceRule": {
+        "minFirstAttemptSuccesses": 2,
+        "minDelayedSuccesses": 1,
+        "minCumulativeSuccesses": 1,
+        "minArtefacts": 1,
+        "recencyDays": 90
+      }
+    }
+  ],
+  "canDoEdges": [
+    {
+      "id": "a1-u6-edge-01",
+      "fromId": "a1-u6-l1",
+      "toId": "a1-u6-can-01",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u6-edge-02",
+      "fromId": "a1-u6-l2",
+      "toId": "a1-u6-can-02",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u6-edge-03",
+      "fromId": "a1-u6-l3",
+      "toId": "a1-u6-can-03",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u6-edge-04",
+      "fromId": "a1-u6-l4",
+      "toId": "a1-u6-can-04",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u6-edge-05",
+      "fromId": "a1-u6-l5",
+      "toId": "a1-u6-can-05",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u6-edge-06",
+      "fromId": "a1-u6-l6",
+      "toId": "a1-u6-can-06",
+      "kind": "Teaches"
+    },
+    {
+      "id": "a1-u6-edge-07",
+      "fromId": "a1-u6-in-01-check-01",
+      "toId": "a1-u6-can-01",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u6-edge-08",
+      "fromId": "a1-u6-in-02-check-01",
+      "toId": "a1-u6-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u6-edge-09",
+      "fromId": "a1-u6-in-03-check-01",
+      "toId": "a1-u6-can-03",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u6-edge-10",
+      "fromId": "a1-u6-in-04-check-01",
+      "toId": "a1-u6-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u6-edge-11",
+      "fromId": "a1-u6-in-05-check-01",
+      "toId": "a1-u6-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u6-edge-12",
+      "fromId": "a1-u6-in-06-check-01",
+      "toId": "a1-u6-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u6-edge-13",
+      "fromId": "a1-u6-task-01",
+      "toId": "a1-u6-can-06",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u6-edge-14",
+      "fromId": "a1-u6-l2-ex-fb-01",
+      "toId": "a1-u6-can-02",
+      "kind": "Practises"
+    },
+    {
+      "id": "a1-u6-edge-15",
+      "fromId": "a1-u6-l2-ex-writ-01",
+      "toId": "a1-u6-can-02",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u6-edge-16",
+      "fromId": "a1-u6-l4-ex-writ-01",
+      "toId": "a1-u6-can-04",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u6-edge-17",
+      "fromId": "a1-u6-l5-ex-writ-01",
+      "toId": "a1-u6-can-05",
+      "kind": "Evidences"
+    },
+    {
+      "id": "a1-u6-edge-18",
+      "fromId": "a1-u6-l6-ex-writ-01",
+      "toId": "a1-u6-can-06",
+      "kind": "Evidences"
+    }
+  ],
+  "inputLibrary": [
+    {
+      "id": "a1-u6-in-01",
+      "lessonId": "a1-u6-l1",
+      "title": "Places near the station",
+      "mode": "Reading",
+      "french": "Près de la gare, il y a une banque, une poste et un petit marché. La bibliothèque est en face de la mairie.",
+      "english": "Near the station there is a bank, a post office and a small market. The library is opposite the town hall.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u6-l1-vocab-v01",
+        "a1-u6-l1-vocab-v02",
+        "a1-u6-l1-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u6-l1-grammar-01",
+        "a1-u6-l1-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u6-can-01"
+      ],
+      "checks": [
+        {
+          "id": "a1-u6-in-01-check-01",
+          "prompt": "What is near the station?",
+          "options": [
+            "A bank, a post office and a market",
+            "A museum and a castle",
+            "A school and a park",
+            "A hospital and a theatre"
+          ],
+          "answer": "A bank, a post office and a market",
+          "explanation": "The text lists une banque, une poste et un petit marché.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u6-in-01-check-02",
+          "prompt": "Where is the library?",
+          "options": [
+            "Opposite the town hall",
+            "Behind the station",
+            "Next to the market",
+            "In the hospital"
+          ],
+          "answer": "Opposite the town hall",
+          "explanation": "The text says en face de la mairie.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Explain to a visitor which two places are near the station.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u6-in-02",
+      "lessonId": "a1-u6-l2",
+      "title": "After-school plans",
+      "mode": "Listening",
+      "french": "Après l'école, Léa va à la bibliothèque. Tom va au parc avec un ami.",
+      "english": "After school, Léa is going to the library. Tom is going to the park with a friend.",
+      "audioFile": "media/audio/a1-u6-in-02.mp3",
+      "vocabularyIds": [
+        "a1-u6-l2-vocab-v01",
+        "a1-u6-l2-vocab-v02",
+        "a1-u6-l2-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u6-l2-grammar-01",
+        "a1-u6-l2-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u6-can-02"
+      ],
+      "checks": [
+        {
+          "id": "a1-u6-in-02-check-01",
+          "prompt": "Where is Léa going?",
+          "options": [
+            "To the library",
+            "To the park",
+            "To the bank",
+            "To the market"
+          ],
+          "answer": "To the library",
+          "explanation": "Léa va à la bibliothèque.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u6-in-02-check-02",
+          "prompt": "Who is going to the park?",
+          "options": [
+            "Tom",
+            "Léa",
+            "Léa and Tom",
+            "The teacher"
+          ],
+          "answer": "Tom",
+          "explanation": "Tom va au parc.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Tell a friend where Léa and Tom are going.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u6-in-03",
+      "lessonId": "a1-u6-l3",
+      "title": "Finding the museum",
+      "mode": "Listening",
+      "french": "Pour aller au musée, allez tout droit jusqu'à la place. Le musée est à gauche, derrière la cathédrale.",
+      "english": "To get to the museum, go straight ahead to the square. The museum is on the left, behind the cathedral.",
+      "audioFile": "media/audio/a1-u6-in-03.mp3",
+      "vocabularyIds": [
+        "a1-u6-l3-vocab-v01",
+        "a1-u6-l3-vocab-v02",
+        "a1-u6-l3-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u6-l3-grammar-01",
+        "a1-u6-l3-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u6-can-03"
+      ],
+      "checks": [
+        {
+          "id": "a1-u6-in-03-check-01",
+          "prompt": "Where is the museum?",
+          "options": [
+            "Behind the cathedral",
+            "Opposite the station",
+            "Next to the bank",
+            "In the market"
+          ],
+          "answer": "Behind the cathedral",
+          "explanation": "The text says derrière la cathédrale.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u6-in-03-check-02",
+          "prompt": "Which way do you go first?",
+          "options": [
+            "Straight ahead",
+            "Left",
+            "Right",
+            "Back"
+          ],
+          "answer": "Straight ahead",
+          "explanation": "Allez tout droit is the first direction.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Explain the route to the museum in your own words.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u6-in-04",
+      "lessonId": "a1-u6-l4",
+      "title": "Station announcement",
+      "mode": "Reading",
+      "french": "Le train pour Lyon part à 14 h 20, voie 5. Les billets sont disponibles au guichet et à la machine.",
+      "english": "The train to Lyon leaves at 14:20, track 5. Tickets are available at the ticket window and at the machine.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u6-l4-vocab-v01",
+        "a1-u6-l4-vocab-v02",
+        "a1-u6-l4-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u6-l4-grammar-01",
+        "a1-u6-l4-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u6-can-04"
+      ],
+      "checks": [
+        {
+          "id": "a1-u6-in-04-check-01",
+          "prompt": "What time does the Lyon train leave?",
+          "options": [
+            "14:20",
+            "10:00",
+            "12:30",
+            "15:20"
+          ],
+          "answer": "14:20",
+          "explanation": "The text gives 14 h 20.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u6-in-04-check-02",
+          "prompt": "Where can you buy a ticket?",
+          "options": [
+            "At the ticket window or machine",
+            "Only on the train",
+            "At the museum",
+            "At the library"
+          ],
+          "answer": "At the ticket window or machine",
+          "explanation": "The text says au guichet et à la machine.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Tell a traveller the time and track for the Lyon train.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u6-in-05",
+      "lessonId": "a1-u6-l5",
+      "title": "Sunday plan",
+      "mode": "Reading",
+      "french": "Dimanche : 9 h, cathédrale ; 12 h, déjeuner au café ; 15 h, bateau ; 18 h, retour.",
+      "english": "Sunday: 9 a.m., cathedral; 12 p.m., lunch at the café; 3 p.m., boat; 6 p.m., return.",
+      "audioFile": null,
+      "vocabularyIds": [
+        "a1-u6-l5-vocab-v01",
+        "a1-u6-l5-vocab-v02",
+        "a1-u6-l5-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u6-l5-grammar-01",
+        "a1-u6-l5-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u6-can-05"
+      ],
+      "checks": [
+        {
+          "id": "a1-u6-in-05-check-01",
+          "prompt": "What happens at three o'clock?",
+          "options": [
+            "A boat trip",
+            "Lunch",
+            "A museum visit",
+            "The return home"
+          ],
+          "answer": "A boat trip",
+          "explanation": "15 h is the boat.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u6-in-05-check-02",
+          "prompt": "When do they return?",
+          "options": [
+            "At six",
+            "At noon",
+            "At nine",
+            "At three"
+          ],
+          "answer": "At six",
+          "explanation": "18 h is six in the evening.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Explain the Sunday plan to a friend.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    },
+    {
+      "id": "a1-u6-in-06",
+      "lessonId": "a1-u6-l6",
+      "title": "A short route",
+      "mode": "Listening",
+      "french": "Pour aller au marché, prenez le bus numéro sept. Descendez devant la mairie et traversez la place.",
+      "english": "To get to the market, take bus number seven. Get off in front of the town hall and cross the square.",
+      "audioFile": "media/audio/a1-u6-in-06.mp3",
+      "vocabularyIds": [
+        "a1-u6-l6-vocab-v01",
+        "a1-u6-l6-vocab-v02",
+        "a1-u6-l6-vocab-v03"
+      ],
+      "grammarIds": [
+        "a1-u6-l6-grammar-01",
+        "a1-u6-l6-grammar-02"
+      ],
+      "canDoIds": [
+        "a1-u6-can-06"
+      ],
+      "checks": [
+        {
+          "id": "a1-u6-in-06-check-01",
+          "prompt": "Which bus do you take?",
+          "options": [
+            "Number seven",
+            "Number three",
+            "Number ten",
+            "The metro"
+          ],
+          "answer": "Number seven",
+          "explanation": "The text says bus numéro sept.",
+          "skill": "Meaning"
+        },
+        {
+          "id": "a1-u6-in-06-check-02",
+          "prompt": "Where do you get off?",
+          "options": [
+            "In front of the town hall",
+            "Behind the station",
+            "At the museum",
+            "At the library"
+          ],
+          "answer": "In front of the town hall",
+          "explanation": "Descendez devant la mairie.",
+          "skill": "Meaning"
+        }
+      ],
+      "mediationPrompt": "Explain the route to the market.",
+      "provenance": "Original text authored for this app",
+      "licenceNote": "Original; no third-party text or audio",
+      "difficultyBand": "A1 short"
+    }
+  ],
+  "taskPacks": [
+    {
+      "id": "a1-u6-task-01",
+      "lessonId": "a1-u6-l6",
+      "title": "A one-day itinerary",
+      "scenarioEnglish": "A visitor is coming to your town for one day. Plan a simple itinerary with places, times and transport.",
+      "inputIds": [
+        "a1-u6-in-05",
+        "a1-u6-in-06"
+      ],
+      "artefactType": "Text",
+      "frenchPrompt": "Écrivez un itinéraire d'une journée : le matin, l'après-midi et le soir. Donnez les lieux, les heures et le transport.",
+      "modelText": "Le matin, je visite la cathédrale à neuf heures. À midi, nous déjeunons près du marché. L'après-midi, nous prenons le bateau à trois heures. Le soir, nous rentrons en bus.",
+      "rubric": [
+        {
+          "id": "a1-u6-task-01-rub-01",
+          "text": "The itinerary has morning, afternoon and evening parts.",
+          "guidance": "Check the three time blocks."
+        },
+        {
+          "id": "a1-u6-task-01-rub-02",
+          "text": "The places are named clearly.",
+          "guidance": "Look for town vocabulary."
+        },
+        {
+          "id": "a1-u6-task-01-rub-03",
+          "text": "Times and transport are included.",
+          "guidance": "Check à + time and en/à pied."
+        },
+        {
+          "id": "a1-u6-task-01-rub-04",
+          "text": "The route is easy to follow.",
+          "guidance": "Read it aloud in order."
+        }
+      ],
+      "canDoIds": [
+        "a1-u6-can-06"
+      ],
+      "reflectionPrompt": "Which part of the itinerary was hardest to write, and why?"
+    }
+  ],
+  "spiralLinks": [
+    {
+      "id": "a1-u6-spiral-01",
+      "fromLessonId": "a1-u6-l2",
+      "toLessonId": "a1-u5-l1",
+      "itemIds": [
+        "a1-u5-l1-ex-mc-01"
+      ],
+      "note": "Recycle daily routine while saying where you go."
+    },
+    {
+      "id": "a1-u6-spiral-02",
+      "fromLessonId": "a1-u6-l6",
+      "toLessonId": "a1-u4-l4",
+      "itemIds": [
+        "a1-u4-l4-ex-mc-01"
+      ],
+      "note": "Recycle market vocabulary in a town route."
+    }
+  ],
+  "cumulativeCheck": {
+    "id": "a1-u6-cumcheck-01",
+    "title": "Town and travel cumulative check",
+    "description": "A mixed session drawn from this unit's auto-graded exercises, in authored order.",
+    "itemIds": [
+      "a1-u6-l1-ex-mc-01",
+      "a1-u6-l1-ex-mc-02",
+      "a1-u6-l1-ex-fb-01",
+      "a1-u6-l1-ex-wo-01",
+      "a1-u6-l1-ex-tr-01",
+      "a1-u6-l1-ex-dict-01",
+      "a1-u6-l2-ex-mc-01",
+      "a1-u6-l2-ex-mc-02",
+      "a1-u6-l2-ex-fb-01",
+      "a1-u6-l2-ex-wo-01"
+    ],
+    "canDoIds": [
+      "a1-u6-can-01",
+      "a1-u6-can-02",
+      "a1-u6-can-03",
+      "a1-u6-can-04",
+      "a1-u6-can-05",
+      "a1-u6-can-06"
+    ]
+  }
+}
